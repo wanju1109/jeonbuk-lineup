@@ -17,25 +17,25 @@
     "jeonbuk_match": false,
     "venue": "안양 종합",
     "attendance_hint": {
-      "avg": 7320,
-      "games": 17,
-      "total": 124439
+      "avg": 7138,
+      "games": 18,
+      "total": 128491
     },
     "kickoff": "2026-12-05T19:00:00+09:00",
     "kickoff_label": "2026-12-05 19:00 KST",
     "date_md": "12/05",
     "label": "안양 VS 광주 (224, 12/05)",
-    "hours_to_kickoff": 160.3,
+    "hours_to_kickoff": 154.2,
     "within_48h": false,
     "published": false,
-    "generated_at": "2026-11-29T02:42:22.500881+09:00",
+    "generated_at": "2026-11-29T08:49:57.156049+09:00",
     "preview_hours": 48.0
   },
   "headline": "38R PREVIEW · 안양 vs 광주",
   "thesis": "안양 vs 광주. 안양 최근 D W L D W, 광주 최근 W D D W W. 홈 안양이(가) 템포를 가져가며 xG 1.11 수준의 기회를 유지할 수 있는지가 관건입니다.",
   "briefing": [
     "안양 vs 광주. 안양 최근 D W L D W (2승 2무 1패 / 최근 5경기). 광주 최근 W D D W W (3승 2무 0패 / 최근 5경기).",
-    "최근 5경기 평균 — 안양 xG 1.11·슈팅 12.4, 광주 xG 1.67·슈팅 11.6. 패스 성공률 72.2% vs 80.0%.",
+    "최근 5경기 평균 — 안양 xG 1.11·슈팅 12.4, 광주 xG 1.67·슈팅 11.6. 패스 성공률 72.0% vs 80.0%.",
     "올 시즌 맞대결 2경기 — 안양 기준 1승 1무 0패.",
     "경기장 안양 종합 · 안양 홈. 홈팀이 템포와 공간을 가져가는지 먼저 보면 됩니다.",
     "선수 포커스 — 안양: 최근 가용 칠판 데이터 5경기 기준, 광주: 최근 가용 칠판 데이터 5경기 기준."
@@ -86,7 +86,7 @@
       },
       {
         "label": "패스 성공률",
-        "jeonbuk": 72.2,
+        "jeonbuk": 72.0,
         "opponent": 80.0,
         "suffix": "%",
         "better": "opponent"
@@ -596,7 +596,7 @@
         "goals_against": 0,
         "stats_limited": false,
         "score_source": "official",
-        "pass_pct": 70.2,
+        "pass_pct": 69.2,
         "final_third_pct": 23.2,
         "presses": 15,
         "stats_source": "portal"
@@ -763,7 +763,7 @@
       "avg_xga": 1.31,
       "avg_shots": 12.4,
       "avg_sot": 4.6,
-      "avg_pass_pct": 72.2,
+      "avg_pass_pct": 72.0,
       "avg_final_third_pct": 25.0,
       "avg_presses": 17.0,
       "avg_x": 49.6,
