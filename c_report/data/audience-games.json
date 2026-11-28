@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-27T23:04:05.508665+00:00",
+  "updated_at": "2026-11-28T21:57:23.425449+00:00",
   "year": "2026",
   "league_id": "1",
   "source": "kleague.com/record/audienceDetailList.do",
-  "count": 216,
+  "count": 220,
   "games": {
     "72": {
       "game_id": "72",
@@ -72,6 +72,20 @@
       "attendance": 28288,
       "attendance_home": 24760,
       "attendance_away": 3528,
+      "weekday": "주말",
+      "meet_seq": 1
+    },
+    "217": {
+      "game_id": "217",
+      "year": "2026",
+      "date": "2026-11-28",
+      "home": "서울",
+      "away": "대전",
+      "score": "4:1",
+      "venue": "서울 월드컵 경기장",
+      "attendance": 27477,
+      "attendance_home": 27477,
+      "attendance_away": 0,
       "weekday": "주말",
       "meet_seq": 1
     },
@@ -1293,6 +1307,20 @@
       "weekday": "주말",
       "meet_seq": 1
     },
+    "219": {
+      "game_id": "219",
+      "year": "2026",
+      "date": "2026-11-28",
+      "home": "포항",
+      "away": "광주",
+      "score": "2:4",
+      "venue": "포항 스틸야드",
+      "attendance": 7865,
+      "attendance_home": 7865,
+      "attendance_away": 0,
+      "weekday": "주말",
+      "meet_seq": 1
+    },
     "37": {
       "game_id": "37",
       "year": "2026",
@@ -2329,6 +2357,20 @@
       "weekday": "-",
       "meet_seq": 1
     },
+    "218": {
+      "game_id": "218",
+      "year": "2026",
+      "date": "2026-11-28",
+      "home": "안양",
+      "away": "제주",
+      "score": "1:0",
+      "venue": "안양 종합 운동장",
+      "attendance": 4052,
+      "attendance_home": 4052,
+      "attendance_away": 0,
+      "weekday": "주말",
+      "meet_seq": 1
+    },
     "180": {
       "game_id": "180",
       "year": "2026",
@@ -2383,6 +2425,20 @@
       "attendance_home": 3779,
       "attendance_away": 57,
       "weekday": "-",
+      "meet_seq": 1
+    },
+    "220": {
+      "game_id": "220",
+      "year": "2026",
+      "date": "2026-11-28",
+      "home": "부천",
+      "away": "김천",
+      "score": "1:2",
+      "venue": "부천 종합 운동장",
+      "attendance": 3748,
+      "attendance_home": 3698,
+      "attendance_away": 50,
+      "weekday": "주말",
       "meet_seq": 1
     },
     "99": {
