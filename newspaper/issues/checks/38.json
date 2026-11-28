@@ -1,0 +1,517 @@
+{
+ "no": 38,
+ "date": "2026-11-29",
+ "rows": [
+  {
+   "id": "83640003a2",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북, 오늘 오후 2시 울산 원정… 시즌 마지막 현대가 더비",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "29일 오후 2시 문수, 올 시즌 마지막 현대가 더비 원문 확인"
+  },
+  {
+   "id": "3b2e87dc8d",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "올 시즌 울산전 3전 3승의 전북이 문수에서 37라운드를 치른다. 울산이 이기면 2위를 확정하고, 이날은 김현석 감독의 홈 고별전이다.",
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20261127511540",
+   "verdict": "일치",
+   "memo": "3전 3승(이투데이), 울산 승리 시 2위 확정 조건과 대전 28일 패배(마이데일리), 김현석 홈 고별전 확인"
+  },
+  {
+   "id": "e1cf9b40d4",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 7위 · 승점 49 · 12승 13무 11패",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 7, pts 49, 12-13-11"
+  },
+  {
+   "id": "747d25a585",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "오늘 14:00 울산 원정 (K리그1 37R · 문수축구경기장)",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "29일 오후 2시 울산문수축구경기장 37라운드. 스포츠월드도 오후 2시"
+  },
+  {
+   "id": "7078a59f05",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12월 2일(수) 19:00 감바 오사카 홈 (ACLE 6차전)",
+   "grade": "보도",
+   "source_name": "J리그 ACLE 경기 페이지",
+   "source_url": "https://www.jleague.jp/en/match/acle/2026/120201/",
+   "verdict": "일치",
+   "memo": "2026.12.2 19:00 전주월드컵경기장, ACLE 리그 스테이지 6차전 확인(JST=KST)"
+  },
+  {
+   "id": "d5b6e9904c",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "12월 6일(일) 인천 홈 (K리그1 38R)",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx upcoming_league 2026-12-06 전북(홈)-인천 38R"
+  },
+  {
+   "id": "d8ab6c344d",
+   "where": "1면 hero '전북, 오늘 오후 2시 울' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울 대 전북 경기의 조위제",
+   "ref": {
+    "image": "commons:조위제:260411",
+    "desc": "조위제 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 조위제 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "28ee964ffe",
+   "where": "1면 hero '전북, 오늘 오후 2시 울'",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북, 오늘 오후 2시 울산 원정… 시즌 마지막 현대가 더비 / 올 시즌 세 번 만나 2-0, 3-1, 1-0으로 모두 이겼다. 울산은 이기면 2위를 확정한다",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "오후 2시, 2-0·3-1·1-0 전승, 울산 2위 확정 조건은 스포츠월드·마이데일리"
+  },
+  {
+   "id": "ead46b350b",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북이 29일 오후 2시 울산문수축구경기장에서 울산 HD와 K리그1 37라운드를 치른다.",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "29일 오후 2시 울산문수축구경기장 37라운드"
+  },
+  {
+   "id": "b6e3ebe116",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "울산은 현대가 더비 5연패 중이다.",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "'현대가 더비 5연패에 빠진 울산' 원문"
+  },
+  {
+   "id": "bba9d950b6",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "지난 21일 서울과의 홈경기에서 0-1로 져 리그 2연패에 빠졌다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx last 11-21 서울전 0-1 홈 패, form 마지막 두 경기 강원 L·서울 L"
+  },
+  {
+   "id": "dbcb1830e0",
+   "where": "2면 article '울산의 두 공격수, 전북의'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "울산은 최근 8경기 연속 실점했다.",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "'울산은 최근 8경기 연속 실점' 원문"
+  },
+  {
+   "id": "f0d578d858",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김현석 · 울산 HD 감독",
+   "ref": {
+    "image": "coach:c03",
+    "desc": "김현석 감독"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20261127511540",
+   "verdict": "일치",
+   "memo": "photo_catalog coach:c03 김현석 울산 HD, 기사에서 울산 감독 확인"
+  },
+  {
+   "id": "a77f079eb2",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "오늘이 마지막 홈경기",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "'올 시즌을 끝으로 팀을 떠나는 김 감독의 홈 고별전' 원문"
+  },
+  {
+   "id": "106bbfdc15",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "야고 · 울산 99번",
+   "ref": {
+    "image": "player:20230315",
+    "desc": "야고"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog 야고 울산 99"
+  },
+  {
+   "id": "11a07842ef",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이동경 · 울산 10번",
+   "ref": {
+    "image": "player:20180088",
+    "desc": "이동경"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog 이동경 울산 10"
+  },
+  {
+   "id": "9c8f5e61a8",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "전병관 · 전북 14번",
+   "ref": {
+    "image": "player:20210124",
+    "desc": "전병관"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog 전병관 전북 14"
+  },
+  {
+   "id": "c0e0db4cf1",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울 대 전북 경기의 모따",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: Bruno Mota(모따) 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "b6698d44f3",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이승우 · 전북 10번",
+   "ref": {
+    "image": "player:20220042",
+    "desc": "이승우"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog 이승우 전북 10"
+  },
+  {
+   "id": "6633fa4a8b",
+   "where": "3면 article '문수에서 나온 데뷔골'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "문수에서 나온 데뷔골",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260711500049",
+   "verdict": "일치",
+   "memo": "7월 11일 문수 원정 김예건 데뷔골"
+  },
+  {
+   "id": "03ddcd58f0",
+   "where": "3면 article '문수에서 나온 데뷔골'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "올 시즌 두 번째 맞대결은 7월 11일 문수에서 열렸다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260711500049",
+   "verdict": "일치",
+   "memo": "7월 11일 울산 문수 17라운드 원정 3-1"
+  },
+  {
+   "id": "8e76b316b6",
+   "where": "3면 article '문수에서 나온 데뷔골'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "프로 두 번째 경기에서 나온 데뷔골이었다.",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/article/2026071123063023027",
+   "verdict": "일치",
+   "memo": "김예건 프로 두 번째 경기 데뷔골, 2008년생, 후반 34분. 전북일보도 같은 내용"
+  },
+  {
+   "id": "4b6e7818ec",
+   "where": "3면 article '문수에서 나온 데뷔골'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이 승리로 전북은 현대가 더비 사상 첫 4연승을 기록했다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260711500049",
+   "verdict": "일치",
+   "memo": "'현대가 더비 사상 첫 4연승' 원문"
+  },
+  {
+   "id": "1e19dcf2cd",
+   "where": "4면 article '서울, 대관식 날 대전에 '",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "서울이 우승 대관식 날인 28일 오후 2시 서울월드컵경기장에서 대전을 4-1로 꺾었다.",
+   "grade": "보도",
+   "source_name": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026112814151616855",
+   "verdict": "일치",
+   "memo": "28일 오후 2시 서울월드컵경기장 4-1, 제목에 우승 대관식. 득점자 손정범 2·조영욱·야잔, 루빅손"
+  },
+  {
+   "id": "2105b7d067",
+   "where": "4면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김기동 · FC 서울 감독",
+   "ref": {
+    "image": "coach:c02",
+    "desc": "김기동 감독"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx last managers away 김기동(서울), photo_catalog coach:c02 FC 서울"
+  },
+  {
+   "id": "84d43a619c",
+   "where": "4면 article '전북 U15·U12, 도 '",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대 U15와 U12가 28일 완산생활체육공원에서 열린 2026 전북특별자치도교육감배 겸 전북특별자치도축구협회장배 결승에서 나란히 이겼다.",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475",
+   "verdict": "일치",
+   "memo": "28일 완산생활체육공원 결승, 대회명 원문 표기, U15·U12 동반 우승"
+  },
+  {
+   "id": "d0ec4619c8",
+   "where": "4면 table 'U15 개인상'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "최우수선수상 · 한견우",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475",
+   "verdict": "일치",
+   "memo": "U15 최우수 선수상 한견우"
+  },
+  {
+   "id": "d02536b249",
+   "where": "4면 table 'U15 개인상'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "수비상 · 박유찬",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475",
+   "verdict": "일치",
+   "memo": "U15 수비상 박유찬"
+  },
+  {
+   "id": "ff7de6ab2c",
+   "where": "4면 table 'U15 개인상'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "득점상 · 부준영",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475",
+   "verdict": "일치",
+   "memo": "U15 득점상 부준영"
+  },
+  {
+   "id": "cf811aa521",
+   "where": "4면 quote '오늘의 질문: 올 시즌 현'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "오늘의 질문: 올 시즌 현대가 더비 최고의 골은? 4월 조위제의 선제 헤더, 김예건의 데뷔골, 모따의 결승 헤더 가운데 골라 댓글로 남겨 주세요.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202604041648003",
+   "verdict": "일치",
+   "memo": "조위제 전반 9분 헤더 선제골(스포츠경향), 김예건 데뷔골(전북일보), 모따 결승 헤더(스페셜타임스) 원문 확인"
+  },
+  {
+   "id": "deaef0688f",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[보도] 29일 오후 2시 울산 원정 · 울산문수축구경기장, 올 시즌 마지막 현대가 더비",
+   "ref": {
+    "source_name": "이투데이",
+    "source_url": "https://www.etoday.co.kr/news/view/2653415"
+   },
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "29일 오후 2시 울산문수축구경기장, 시즌 마지막 현대가 더비"
+  },
+  {
+   "id": "8f441ca7b5",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 김현석 감독, 오늘이 울산 홈 고별전 · 올 시즌을 끝으로 울산을 떠난다",
+   "ref": {
+    "source_name": "스포츠월드",
+    "source_url": "https://www.sportsworldi.com/newsView/20261127511540"
+   },
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2653415",
+   "verdict": "일치",
+   "memo": "'올 시즌을 끝으로 팀을 떠나는 김 감독의 홈 고별전' 원문, 스포츠월드도 홈 고별전"
+  },
+  {
+   "id": "3bc12e74e9",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 서울 4-1 대전, 울산은 이기면 2위 확정 · 28일 37라운드 결과",
+   "ref": {
+    "source_name": "마이데일리",
+    "source_url": "https://www.mydaily.co.kr/page/view/2026112814151616855"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026112814151616855",
+   "verdict": "일치",
+   "memo": "서울 4-1 대전 확인. 대전 패배+울산 승리 시 2위 확정 조건은 스포츠월드 원문"
+  },
+  {
+   "id": "428a60222a",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 전북 U15·U12 동반 우승 · 28일 완산생활체육공원 결승",
+   "ref": {
+    "source_name": "포포투",
+    "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475"
+   },
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://fourfourtwo.co.kr/news/articleView.html?idxno=101475",
+   "verdict": "일치",
+   "memo": "28일 완산생활체육공원 결승 동반 우승"
+  },
+  {
+   "id": "633e01450d",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 7월 11일 문수 원정에서 데뷔골을 넣은 2008년생 선수는? / A. 김예건",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/article/2026071123063023027",
+   "verdict": "일치",
+   "memo": "'2008년생 특급 유망주 김예건' 데뷔골, 7월 11일 울산 원정"
+  }
+ ]
+}
