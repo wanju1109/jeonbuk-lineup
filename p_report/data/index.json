@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:06:06.463593+09:00",
+  "updated_at": "2026-11-29T02:43:11.430996+09:00",
   "preview_hours": 48.0,
   "active_game_id": "221",
   "matches": [
@@ -11,7 +11,7 @@
       "away": "전북",
       "kickoff": "2026-11-29T19:00:00+09:00",
       "kickoff_label": "2026-11-29 19:00 KST",
-      "hours_to_kickoff": 25.9,
+      "hours_to_kickoff": 16.3,
       "within_48h": true,
       "published": true,
       "jeonbuk_match": true,
@@ -26,12 +26,57 @@
       "away": "강원",
       "kickoff": "2026-11-29T19:00:00+09:00",
       "kickoff_label": "2026-11-29 19:00 KST",
-      "hours_to_kickoff": 25.9,
+      "hours_to_kickoff": 16.3,
       "within_48h": true,
       "published": true,
       "jeonbuk_match": false,
       "headline": "37R PREVIEW · 인천 vs 강원",
       "file": "./data/222.json"
+    },
+    {
+      "game_id": "223",
+      "year": "2026",
+      "round": 38,
+      "home": "제주",
+      "away": "부천",
+      "kickoff": "2026-12-05T19:00:00+09:00",
+      "kickoff_label": "2026-12-05 19:00 KST",
+      "hours_to_kickoff": 160.3,
+      "within_48h": false,
+      "published": false,
+      "jeonbuk_match": false,
+      "headline": "38R PREVIEW · 제주 vs 부천",
+      "file": "./data/223.json"
+    },
+    {
+      "game_id": "224",
+      "year": "2026",
+      "round": 38,
+      "home": "안양",
+      "away": "광주",
+      "kickoff": "2026-12-05T19:00:00+09:00",
+      "kickoff_label": "2026-12-05 19:00 KST",
+      "hours_to_kickoff": 160.3,
+      "within_48h": false,
+      "published": false,
+      "jeonbuk_match": false,
+      "headline": "38R PREVIEW · 안양 vs 광주",
+      "file": "./data/224.json"
+    },
+    {
+      "game_id": "225",
+      "year": "2026",
+      "round": 38,
+      "home": "김천",
+      "away": "포항",
+      "kickoff": "2026-12-05T19:00:00+09:00",
+      "kickoff_label": "2026-12-05 19:00 KST",
+      "hours_to_kickoff": 160.3,
+      "within_48h": false,
+      "published": false,
+      "jeonbuk_match": false,
+      "headline": "38R PREVIEW · 김천 vs 포항",
+      "file": "./data/225.json"
     }
   ]
 }
