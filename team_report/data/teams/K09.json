@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k09-sm.png",
   "home_url": "https://www.fcseoul.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
     "rank": 1,
     "teams": 12,
-    "played": 36,
-    "win": 21,
+    "played": 37,
+    "win": 22,
     "draw": 7,
     "loss": 8,
-    "gf": 63,
-    "ga": 32,
-    "gd": 31,
-    "points": 70,
-    "ppg": 1.94,
-    "remaining": 7,
+    "gf": 67,
+    "ga": 33,
+    "gd": 34,
+    "points": 73,
+    "ppg": 1.97,
+    "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 0,
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": null,
-    "gap_below": 13,
+    "gap_below": 16,
     "above": "",
     "below": "울산"
   },
   "splits": {
     "home": {
-      "played": 18,
-      "win": 9,
+      "played": 19,
+      "win": 10,
       "draw": 4,
       "loss": 5,
-      "gf": 28,
-      "ga": 17,
-      "gd": 11,
-      "points": 31,
-      "ppg": 1.72
+      "gf": 32,
+      "ga": 18,
+      "gd": 14,
+      "points": 34,
+      "ppg": 1.79
     },
     "away": {
       "played": 18,
@@ -92,17 +92,17 @@
       "D",
       "L",
       "L",
+      "W",
       "W"
     ],
     "last5": [
       "D",
-      "D",
       "L",
       "L",
+      "W",
       "W"
     ],
     "last10": [
-      "W",
       "L",
       "W",
       "L",
@@ -111,31 +111,32 @@
       "D",
       "L",
       "L",
+      "W",
       "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 1,
-      "draw": 2,
+      "win": 2,
+      "draw": 1,
       "loss": 2,
-      "gf": 5,
-      "ga": 6,
-      "gd": -1,
-      "points": 5
+      "gf": 7,
+      "ga": 5,
+      "gd": 2,
+      "points": 7
     },
     "last10_record": {
       "played": 10,
       "win": 4,
       "draw": 2,
       "loss": 4,
-      "gf": 11,
-      "ga": 11,
-      "gd": 0,
+      "gf": 14,
+      "ga": 12,
+      "gd": 2,
       "points": 14
     },
     "streaks": {
       "current_type": "W",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 5,
       "longest_unbeaten": 7,
       "longest_winless": 4,
@@ -143,11 +144,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.75,
+    "gf_per_game": 1.81,
     "ga_per_game": 0.89,
     "clean_sheets": 14,
     "failed_to_score": 7,
-    "both_scored": 19,
+    "both_scored": 20,
     "one_goal_games": 20,
     "biggest_win": {
       "round": 24,
@@ -423,6 +424,13 @@
         "points": 70,
         "played": 36,
         "gd": 31
+      },
+      {
+        "round": 37,
+        "rank": 1,
+        "points": 73,
+        "played": 37,
+        "gd": 34
       }
     ],
     "best_rank": 1,
@@ -439,15 +447,15 @@
       "ppg": 2.21
     },
     "second_half": {
-      "played": 17,
-      "win": 8,
+      "played": 18,
+      "win": 9,
       "draw": 4,
       "loss": 5,
-      "gf": 29,
-      "ga": 18,
-      "gd": 11,
-      "points": 28,
-      "ppg": 1.65
+      "gf": 33,
+      "ga": 19,
+      "gd": 14,
+      "points": 31,
+      "ppg": 1.72
     }
   },
   "fixtures": [
@@ -810,6 +818,16 @@
       "gf": 1,
       "ga": 0,
       "result": "W"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "H",
+      "opponent_id": "K10",
+      "opponent": "대전 하나",
+      "gf": 4,
+      "ga": 1,
+      "result": "W"
     }
   ],
   "squad": {
@@ -940,18 +958,18 @@
         "points": 6
       }
     ],
-    "goal_share": 0.254
+    "goal_share": 0.239
   },
   "attendance": {
-    "avg": 21011,
-    "total": 378203,
-    "games": 18,
-    "home_fans_avg": 18950,
+    "avg": 21352,
+    "total": 405680,
+    "games": 19,
+    "home_fans_avg": 19399,
     "away_fans_avg": 1343
   },
   "context": {
     "band": "우승 경쟁",
-    "detail": "리그를 이끄는 자리에서 남은 7경기를 관리하면 트로피가 손에 들어옵니다.",
+    "detail": "리그를 이끄는 자리에서 남은 6경기를 관리하면 트로피가 손에 들어옵니다.",
     "tags": [
       "리그 최상급 화력",
       "리그 최고 수비",

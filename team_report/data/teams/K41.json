@@ -8,20 +8,20 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k41-sm.png",
   "home_url": "https://gimhaefc2008.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:55+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 17,
     "teams": 17,
-    "played": 31,
+    "played": 32,
     "win": 3,
     "draw": 9,
-    "loss": 19,
+    "loss": 20,
     "gf": 27,
-    "ga": 64,
-    "gd": -37,
+    "ga": 66,
+    "gd": -39,
     "points": 18,
-    "ppg": 0.58,
-    "remaining": 1,
+    "ppg": 0.56,
+    "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 51,
     "gap_to_cut": 30,
@@ -33,15 +33,15 @@
   },
   "splits": {
     "home": {
-      "played": 15,
+      "played": 16,
       "win": 0,
       "draw": 5,
-      "loss": 10,
+      "loss": 11,
       "gf": 13,
-      "ga": 33,
-      "gd": -20,
+      "ga": 35,
+      "gd": -22,
       "points": 5,
-      "ppg": 0.33
+      "ppg": 0.31
     },
     "away": {
       "played": 16,
@@ -87,17 +87,17 @@
       "W",
       "D",
       "L",
+      "L",
       "L"
     ],
     "last5": [
-      "L",
       "W",
       "D",
+      "L",
       "L",
       "L"
     ],
     "last10": [
-      "L",
       "D",
       "L",
       "L",
@@ -105,6 +105,7 @@
       "L",
       "W",
       "D",
+      "L",
       "L",
       "L"
     ],
@@ -113,9 +114,9 @@
       "win": 1,
       "draw": 1,
       "loss": 3,
-      "gf": 7,
-      "ga": 14,
-      "gd": -7,
+      "gf": 5,
+      "ga": 10,
+      "gd": -5,
       "points": 4
     },
     "last10_record": {
@@ -124,13 +125,13 @@
       "draw": 3,
       "loss": 6,
       "gf": 10,
-      "ga": 24,
-      "gd": -14,
+      "ga": 23,
+      "gd": -13,
       "points": 6
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 1,
       "longest_unbeaten": 3,
       "longest_winless": 11,
@@ -138,10 +139,10 @@
     }
   },
   "scoring": {
-    "gf_per_game": 0.87,
+    "gf_per_game": 0.84,
     "ga_per_game": 2.06,
     "clean_sheets": 2,
-    "failed_to_score": 10,
+    "failed_to_score": 11,
     "both_scored": 19,
     "one_goal_games": 9,
     "biggest_win": {
@@ -169,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 13,
+        "rank": 14,
         "points": 0,
         "played": 1,
         "gd": -3
@@ -397,9 +398,16 @@
         "points": 18,
         "played": 31,
         "gd": -37
+      },
+      {
+        "round": 34,
+        "rank": 17,
+        "points": 18,
+        "played": 32,
+        "gd": -39
       }
     ],
-    "best_rank": 13,
+    "best_rank": 14,
     "worst_rank": 17,
     "first_half": {
       "played": 16,
@@ -413,15 +421,15 @@
       "ppg": 0.56
     },
     "second_half": {
-      "played": 15,
+      "played": 16,
       "win": 1,
       "draw": 6,
-      "loss": 8,
+      "loss": 9,
       "gf": 14,
-      "ga": 31,
-      "gd": -17,
+      "ga": 33,
+      "gd": -19,
       "points": 9,
-      "ppg": 0.6
+      "ppg": 0.56
     }
   },
   "fixtures": [
@@ -734,6 +742,16 @@
       "gf": 0,
       "ga": 3,
       "result": "L"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K08",
+      "opponent": "성남 FC",
+      "gf": 0,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {
@@ -872,7 +890,8 @@
     "detail": "순위표 바닥. 내년을 위한 재건이 먼저 보이는 자리입니다.",
     "tags": [
       "득점 빈곤",
-      "수비 불안"
+      "수비 불안",
+      "원정에 강한 팀"
     ]
   },
   "profile": {

@@ -8,9 +8,9 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k05-sm.png",
   "home_url": "https://www.hyundai-motorsfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
-    "rank": 7,
+    "rank": 8,
     "teams": 12,
     "played": 36,
     "win": 12,
@@ -23,13 +23,13 @@
     "ppg": 1.36,
     "remaining": 7,
     "scheduled": 43,
-    "gap_to_leader": 21,
+    "gap_to_leader": 24,
     "gap_to_cut": 2,
     "cut_rank": 6,
-    "gap_above": 2,
-    "gap_below": 2,
-    "above": "제주",
-    "below": "안양"
+    "gap_above": 1,
+    "gap_below": 4,
+    "above": "안양",
+    "below": "포항"
   },
   "splits": {
     "home": {
@@ -195,7 +195,7 @@
       },
       {
         "round": 4,
-        "rank": 7,
+        "rank": 6,
         "points": 5,
         "played": 4,
         "gd": 0
@@ -420,6 +420,13 @@
       {
         "round": 36,
         "rank": 7,
+        "points": 49,
+        "played": 36,
+        "gd": 8
+      },
+      {
+        "round": 37,
+        "rank": 8,
         "points": 49,
         "played": 36,
         "gd": 8

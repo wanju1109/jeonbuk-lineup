@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k31-sm.png",
   "home_url": "https://www.seoulelandfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:54+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 4,
     "teams": 17,
@@ -393,6 +393,13 @@
       },
       {
         "round": 33,
+        "rank": 4,
+        "points": 58,
+        "played": 31,
+        "gd": 19
+      },
+      {
+        "round": 34,
         "rank": 4,
         "points": 58,
         "played": 31,
@@ -867,10 +874,10 @@
     "goal_share": 0.241
   },
   "attendance": {
-    "avg": 21011,
-    "total": 378203,
-    "games": 18,
-    "home_fans_avg": 18950,
+    "avg": 21352,
+    "total": 405680,
+    "games": 19,
+    "home_fans_avg": 19399,
     "away_fans_avg": 1343
   },
   "context": {

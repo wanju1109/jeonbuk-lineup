@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k32-sm.png",
   "home_url": "https://www.greenersfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:55+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 15,
     "teams": 17,
@@ -394,6 +394,13 @@
       },
       {
         "round": 33,
+        "rank": 15,
+        "points": 29,
+        "played": 32,
+        "gd": -23
+      },
+      {
+        "round": 34,
         "rank": 15,
         "points": 29,
         "played": 32,

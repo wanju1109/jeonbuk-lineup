@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:54+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 6,
     "teams": 17,
@@ -393,6 +393,13 @@
       },
       {
         "round": 33,
+        "rank": 6,
+        "points": 48,
+        "played": 31,
+        "gd": 12
+      },
+      {
+        "round": 34,
         "rank": 6,
         "points": 48,
         "played": 31,

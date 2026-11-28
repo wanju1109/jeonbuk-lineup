@@ -8,26 +8,26 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k35-sm.png",
   "home_url": "https://gimcheonfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
     "rank": 10,
     "teams": 12,
-    "played": 36,
-    "win": 6,
+    "played": 37,
+    "win": 7,
     "draw": 20,
     "loss": 10,
-    "gf": 35,
-    "ga": 43,
-    "gd": -8,
-    "points": 38,
-    "ppg": 1.06,
-    "remaining": 7,
+    "gf": 37,
+    "ga": 44,
+    "gd": -7,
+    "points": 41,
+    "ppg": 1.11,
+    "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 32,
-    "gap_to_cut": 13,
+    "gap_to_cut": 10,
     "cut_rank": 6,
-    "gap_above": 7,
-    "gap_below": 5,
+    "gap_above": 4,
+    "gap_below": 8,
     "above": "포항",
     "below": "부천"
   },
@@ -44,15 +44,15 @@
       "ppg": 0.89
     },
     "away": {
-      "played": 18,
-      "win": 4,
+      "played": 19,
+      "win": 5,
       "draw": 10,
       "loss": 4,
-      "gf": 19,
-      "ga": 19,
-      "gd": 0,
-      "points": 22,
-      "ppg": 1.22
+      "gf": 21,
+      "ga": 20,
+      "gd": 1,
+      "points": 25,
+      "ppg": 1.32
     }
   },
   "form": {
@@ -92,49 +92,50 @@
       "L",
       "D",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5": [
-      "D",
       "L",
       "D",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last10": [
       "D",
       "D",
-      "D",
       "W",
       "L",
       "D",
       "L",
       "D",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 1,
-      "draw": 2,
+      "win": 2,
+      "draw": 1,
       "loss": 2,
       "gf": 5,
-      "ga": 6,
-      "gd": -1,
-      "points": 5
+      "ga": 5,
+      "gd": 0,
+      "points": 7
     },
     "last10_record": {
       "played": 10,
-      "win": 2,
-      "draw": 5,
+      "win": 3,
+      "draw": 4,
       "loss": 3,
       "gf": 11,
-      "ga": 11,
-      "gd": 0,
-      "points": 11
+      "ga": 10,
+      "gd": 1,
+      "points": 13
     },
     "streaks": {
-      "current_type": "L",
+      "current_type": "W",
       "current_len": 1,
       "longest_win": 2,
       "longest_unbeaten": 7,
@@ -143,12 +144,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 0.97,
+    "gf_per_game": 1.0,
     "ga_per_game": 1.19,
     "clean_sheets": 9,
     "failed_to_score": 11,
-    "both_scored": 21,
-    "one_goal_games": 10,
+    "both_scored": 22,
+    "one_goal_games": 11,
     "biggest_win": {
       "round": 30,
       "date": "2026-09-19",
@@ -423,6 +424,13 @@
         "points": 38,
         "played": 36,
         "gd": -8
+      },
+      {
+        "round": 37,
+        "rank": 10,
+        "points": 41,
+        "played": 37,
+        "gd": -7
       }
     ],
     "best_rank": 4,
@@ -439,15 +447,15 @@
       "ppg": 0.89
     },
     "second_half": {
-      "played": 17,
-      "win": 4,
+      "played": 18,
+      "win": 5,
       "draw": 9,
       "loss": 4,
-      "gf": 17,
-      "ga": 17,
-      "gd": 0,
-      "points": 21,
-      "ppg": 1.24
+      "gf": 19,
+      "ga": 18,
+      "gd": 1,
+      "points": 24,
+      "ppg": 1.33
     }
   },
   "fixtures": [
@@ -810,6 +818,16 @@
       "gf": 0,
       "ga": 1,
       "result": "L"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "A",
+      "opponent_id": "K26",
+      "opponent": "부천 FC",
+      "gf": 2,
+      "ga": 1,
+      "result": "W"
     }
   ],
   "squad": {
@@ -940,14 +958,14 @@
         "points": 3
       }
     ],
-    "goal_share": 0.086
+    "goal_share": 0.081
   },
   "attendance": {
     "avg": 2041,
     "total": 36734,
     "games": 18,
     "home_fans_avg": 1399,
-    "away_fans_avg": 218
+    "away_fans_avg": 209
   },
   "context": {
     "band": "강등 확정",

@@ -8,28 +8,28 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k04-sm.png",
   "home_url": "https://www.jejuskfc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
     "rank": 6,
     "teams": 12,
-    "played": 36,
+    "played": 37,
     "win": 13,
     "draw": 12,
-    "loss": 11,
+    "loss": 12,
     "gf": 42,
-    "ga": 39,
-    "gd": 3,
+    "ga": 40,
+    "gd": 2,
     "points": 51,
-    "ppg": 1.42,
-    "remaining": 7,
+    "ppg": 1.38,
+    "remaining": 6,
     "scheduled": 43,
-    "gap_to_leader": 19,
+    "gap_to_leader": 22,
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 0,
-    "gap_below": 2,
+    "gap_below": 1,
     "above": "강원",
-    "below": "전북"
+    "below": "안양"
   },
   "splits": {
     "home": {
@@ -44,15 +44,15 @@
       "ppg": 1.28
     },
     "away": {
-      "played": 18,
+      "played": 19,
       "win": 8,
       "draw": 4,
-      "loss": 6,
+      "loss": 7,
       "gf": 23,
-      "ga": 20,
-      "gd": 3,
+      "ga": 21,
+      "gd": 2,
       "points": 28,
-      "ppg": 1.56
+      "ppg": 1.47
     }
   },
   "form": {
@@ -92,17 +92,17 @@
       "L",
       "D",
       "D",
-      "W"
+      "W",
+      "L"
     ],
     "last5": [
       "L",
-      "L",
       "D",
       "D",
-      "W"
+      "W",
+      "L"
     ],
     "last10": [
-      "D",
       "W",
       "D",
       "W",
@@ -111,30 +111,31 @@
       "L",
       "D",
       "D",
-      "W"
+      "W",
+      "L"
     ],
     "last5_record": {
       "played": 5,
       "win": 1,
       "draw": 2,
       "loss": 2,
-      "gf": 6,
-      "ga": 8,
+      "gf": 4,
+      "ga": 6,
       "gd": -2,
       "points": 5
     },
     "last10_record": {
       "played": 10,
       "win": 3,
-      "draw": 4,
-      "loss": 3,
+      "draw": 3,
+      "loss": 4,
       "gf": 11,
-      "ga": 12,
-      "gd": -1,
-      "points": 13
+      "ga": 13,
+      "gd": -2,
+      "points": 12
     },
     "streaks": {
-      "current_type": "W",
+      "current_type": "L",
       "current_len": 1,
       "longest_win": 2,
       "longest_unbeaten": 9,
@@ -143,12 +144,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.17,
+    "gf_per_game": 1.14,
     "ga_per_game": 1.08,
     "clean_sheets": 12,
-    "failed_to_score": 7,
+    "failed_to_score": 8,
     "both_scored": 21,
-    "one_goal_games": 17,
+    "one_goal_games": 18,
     "biggest_win": {
       "round": 26,
       "date": "2026-08-30",
@@ -174,7 +175,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 9,
+        "rank": 8,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -423,6 +424,13 @@
         "points": 51,
         "played": 36,
         "gd": 3
+      },
+      {
+        "round": 37,
+        "rank": 6,
+        "points": 51,
+        "played": 37,
+        "gd": 2
       }
     ],
     "best_rank": 3,
@@ -439,15 +447,15 @@
       "ppg": 1.26
     },
     "second_half": {
-      "played": 17,
+      "played": 18,
       "win": 7,
       "draw": 6,
-      "loss": 4,
+      "loss": 5,
       "gf": 25,
-      "ga": 20,
-      "gd": 5,
+      "ga": 21,
+      "gd": 4,
       "points": 27,
-      "ppg": 1.59
+      "ppg": 1.5
     }
   },
   "fixtures": [
@@ -810,6 +818,16 @@
       "gf": 1,
       "ga": 0,
       "result": "W"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "A",
+      "opponent_id": "K27",
+      "opponent": "FC 안양",
+      "gf": 0,
+      "ga": 1,
+      "result": "L"
     }
   ],
   "squad": {
@@ -954,7 +972,6 @@
     "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
     "tags": [
       "실리 축구",
-      "무승부 체질",
       "한 골 승부사"
     ]
   },

@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k42-sm.png",
   "home_url": "https://www.yonginfc.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:54+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 13,
     "teams": 17,
-    "played": 31,
+    "played": 32,
     "win": 7,
     "draw": 12,
-    "loss": 12,
-    "gf": 38,
-    "ga": 50,
-    "gd": -12,
+    "loss": 13,
+    "gf": 39,
+    "ga": 52,
+    "gd": -13,
     "points": 33,
-    "ppg": 1.06,
-    "remaining": 1,
+    "ppg": 1.03,
+    "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 36,
     "gap_to_cut": 15,
     "cut_rank": 6,
-    "gap_above": 2,
+    "gap_above": 3,
     "gap_below": 0,
-    "above": "파주",
+    "above": "천안",
     "below": "충북청주"
   },
   "splits": {
     "home": {
-      "played": 15,
+      "played": 16,
       "win": 3,
       "draw": 7,
-      "loss": 5,
-      "gf": 19,
-      "ga": 23,
-      "gd": -4,
+      "loss": 6,
+      "gf": 20,
+      "ga": 25,
+      "gd": -5,
       "points": 16,
-      "ppg": 1.07
+      "ppg": 1.0
     },
     "away": {
       "played": 16,
@@ -87,17 +87,17 @@
       "W",
       "W",
       "L",
+      "L",
       "L"
     ],
     "last5": [
+      "W",
+      "W",
       "L",
-      "W",
-      "W",
       "L",
       "L"
     ],
     "last10": [
-      "W",
       "D",
       "L",
       "D",
@@ -105,6 +105,7 @@
       "L",
       "W",
       "W",
+      "L",
       "L",
       "L"
     ],
@@ -113,37 +114,37 @@
       "win": 2,
       "draw": 0,
       "loss": 3,
-      "gf": 6,
-      "ga": 13,
-      "gd": -7,
+      "gf": 7,
+      "ga": 11,
+      "gd": -4,
       "points": 6
     },
     "last10_record": {
       "played": 10,
-      "win": 3,
+      "win": 2,
       "draw": 2,
-      "loss": 5,
-      "gf": 12,
-      "ga": 19,
-      "gd": -7,
-      "points": 11
+      "loss": 6,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
+      "points": 8
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 2,
       "longest_unbeaten": 7,
       "longest_winless": 7,
-      "longest_loss": 2
+      "longest_loss": 3
     }
   },
   "scoring": {
-    "gf_per_game": 1.23,
-    "ga_per_game": 1.61,
+    "gf_per_game": 1.22,
+    "ga_per_game": 1.62,
     "clean_sheets": 7,
     "failed_to_score": 9,
-    "both_scored": 18,
-    "one_goal_games": 6,
+    "both_scored": 19,
+    "one_goal_games": 7,
     "biggest_win": {
       "round": 24,
       "date": "2026-08-30",
@@ -169,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 7,
+        "rank": 8,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -397,9 +398,16 @@
         "points": 33,
         "played": 31,
         "gd": -12
+      },
+      {
+        "round": 34,
+        "rank": 13,
+        "points": 33,
+        "played": 32,
+        "gd": -13
       }
     ],
-    "best_rank": 7,
+    "best_rank": 8,
     "worst_rank": 16,
     "first_half": {
       "played": 16,
@@ -413,15 +421,15 @@
       "ppg": 1.06
     },
     "second_half": {
-      "played": 15,
+      "played": 16,
       "win": 4,
       "draw": 4,
-      "loss": 7,
-      "gf": 18,
-      "ga": 27,
-      "gd": -9,
+      "loss": 8,
+      "gf": 19,
+      "ga": 29,
+      "gd": -10,
       "points": 16,
-      "ppg": 1.07
+      "ppg": 1.0
     }
   },
   "fixtures": [
@@ -734,6 +742,16 @@
       "gf": 0,
       "ga": 5,
       "result": "L"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K40",
+      "opponent": "파주 프런티어",
+      "gf": 1,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {
@@ -864,7 +882,7 @@
         "points": 2
       }
     ],
-    "goal_share": 0.263
+    "goal_share": 0.256
   },
   "attendance": null,
   "context": {

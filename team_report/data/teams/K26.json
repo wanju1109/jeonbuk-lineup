@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k26-sm.png",
   "home_url": "https://www.bfc1995.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
     "rank": 11,
     "teams": 12,
-    "played": 36,
+    "played": 37,
     "win": 7,
     "draw": 12,
-    "loss": 17,
-    "gf": 37,
-    "ga": 55,
-    "gd": -18,
+    "loss": 18,
+    "gf": 38,
+    "ga": 57,
+    "gd": -19,
     "points": 33,
-    "ppg": 0.92,
-    "remaining": 7,
+    "ppg": 0.89,
+    "remaining": 6,
     "scheduled": 43,
-    "gap_to_leader": 37,
+    "gap_to_leader": 40,
     "gap_to_cut": 18,
     "cut_rank": 6,
-    "gap_above": 5,
-    "gap_below": 7,
+    "gap_above": 8,
+    "gap_below": 4,
     "above": "김천",
     "below": "광주"
   },
   "splits": {
     "home": {
-      "played": 19,
+      "played": 20,
       "win": 3,
       "draw": 8,
-      "loss": 8,
-      "gf": 20,
-      "ga": 31,
-      "gd": -11,
+      "loss": 9,
+      "gf": 21,
+      "ga": 33,
+      "gd": -12,
       "points": 17,
-      "ppg": 0.89
+      "ppg": 0.85
     },
     "away": {
       "played": 17,
@@ -92,18 +92,18 @@
       "L",
       "L",
       "D",
+      "L",
       "L"
     ],
     "last5": [
       "L",
       "L",
-      "L",
       "D",
+      "L",
       "L"
     ],
     "last10": [
       "L",
-      "L",
       "D",
       "L",
       "L",
@@ -111,6 +111,7 @@
       "L",
       "L",
       "D",
+      "L",
       "L"
     ],
     "last5_record": {
@@ -128,27 +129,27 @@
       "win": 0,
       "draw": 2,
       "loss": 8,
-      "gf": 9,
-      "ga": 26,
-      "gd": -17,
+      "gf": 10,
+      "ga": 23,
+      "gd": -13,
       "points": 2
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 2,
       "longest_unbeaten": 5,
-      "longest_winless": 12,
+      "longest_winless": 13,
       "longest_loss": 5
     }
   },
   "scoring": {
     "gf_per_game": 1.03,
-    "ga_per_game": 1.53,
+    "ga_per_game": 1.54,
     "clean_sheets": 9,
     "failed_to_score": 14,
-    "both_scored": 17,
-    "one_goal_games": 13,
+    "both_scored": 18,
+    "one_goal_games": 14,
     "biggest_win": {
       "round": 24,
       "date": "2026-08-22",
@@ -423,6 +424,13 @@
         "points": 33,
         "played": 36,
         "gd": -18
+      },
+      {
+        "round": 37,
+        "rank": 11,
+        "points": 33,
+        "played": 37,
+        "gd": -19
       }
     ],
     "best_rank": 2,
@@ -439,15 +447,15 @@
       "ppg": 1.0
     },
     "second_half": {
-      "played": 17,
+      "played": 18,
       "win": 3,
       "draw": 5,
-      "loss": 9,
-      "gf": 20,
-      "ga": 31,
-      "gd": -11,
+      "loss": 10,
+      "gf": 21,
+      "ga": 33,
+      "gd": -12,
       "points": 14,
-      "ppg": 0.82
+      "ppg": 0.78
     }
   },
   "fixtures": [
@@ -810,6 +818,16 @@
       "gf": 2,
       "ga": 4,
       "result": "L"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "H",
+      "opponent_id": "K35",
+      "opponent": "김천 상무",
+      "gf": 1,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {
@@ -940,22 +958,22 @@
         "points": 7
       }
     ],
-    "goal_share": 0.297
+    "goal_share": 0.289
   },
   "attendance": {
-    "avg": 6407,
-    "total": 121725,
-    "games": 19,
-    "home_fans_avg": 5418,
+    "avg": 6274,
+    "total": 125473,
+    "games": 20,
+    "home_fans_avg": 5332,
     "away_fans_avg": 546
   },
   "context": {
-    "band": "중위권",
-    "detail": "위도 아래도 멀어진 자리. 시즌의 방향을 스스로 정해야 합니다.",
+    "band": "잔류 경쟁",
+    "detail": "바로 아래와 4점 차. 한 번만 미끄러져도 최하위 자리가 눈앞입니다.",
     "tags": [
+      "득점 빈곤",
       "수비 불안",
-      "침묵하는 공격",
-      "무승부 체질"
+      "침묵하는 공격"
     ]
   },
   "profile": {

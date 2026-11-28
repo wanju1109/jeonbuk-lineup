@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k36-sm.png",
   "home_url": "https://www.gimpofc.com",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:54+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 8,
     "teams": 17,
@@ -29,7 +29,7 @@
     "gap_above": 5,
     "gap_below": 1,
     "above": "충남아산",
-    "below": "경남"
+    "below": "성남"
   },
   "splits": {
     "home": {
@@ -386,6 +386,13 @@
       },
       {
         "round": 33,
+        "rank": 8,
+        "points": 39,
+        "played": 31,
+        "gd": -3
+      },
+      {
+        "round": 34,
         "rank": 8,
         "points": 39,
         "played": 31,

@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k07-sm.png",
   "home_url": "https://www.dragons.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:55+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 16,
     "teams": 17,
@@ -169,7 +169,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 2,
+        "rank": 1,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -397,9 +397,16 @@
         "points": 25,
         "played": 31,
         "gd": -19
+      },
+      {
+        "round": 34,
+        "rank": 16,
+        "points": 25,
+        "played": 31,
+        "gd": -19
       }
     ],
-    "best_rank": 2,
+    "best_rank": 1,
     "worst_rank": 16,
     "first_half": {
       "played": 16,

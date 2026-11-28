@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k17-sm.png",
   "home_url": "https://daegufc.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:54+09:00",
+  "generated_at": "2026-11-29T07:43:29+09:00",
   "table": {
     "rank": 3,
     "teams": 17,
@@ -393,6 +393,13 @@
       },
       {
         "round": 33,
+        "rank": 3,
+        "points": 59,
+        "played": 31,
+        "gd": 21
+      },
+      {
+        "round": 34,
         "rank": 3,
         "points": 59,
         "played": 31,

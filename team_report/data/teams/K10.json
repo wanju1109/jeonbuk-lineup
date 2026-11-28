@@ -8,22 +8,22 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k10-sm.png",
   "home_url": "https://www.dhcfc.kr",
   "season": "2026",
-  "generated_at": "2026-11-28T09:28:53+09:00",
+  "generated_at": "2026-11-29T07:43:28+09:00",
   "table": {
     "rank": 3,
     "teams": 12,
-    "played": 36,
+    "played": 37,
     "win": 15,
     "draw": 11,
-    "loss": 10,
-    "gf": 58,
-    "ga": 42,
-    "gd": 16,
+    "loss": 11,
+    "gf": 59,
+    "ga": 46,
+    "gd": 13,
     "points": 56,
-    "ppg": 1.56,
-    "remaining": 7,
+    "ppg": 1.51,
+    "remaining": 6,
     "scheduled": 43,
-    "gap_to_leader": 14,
+    "gap_to_leader": 17,
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 1,
@@ -44,15 +44,15 @@
       "ppg": 1.5
     },
     "away": {
-      "played": 18,
+      "played": 19,
       "win": 8,
       "draw": 5,
-      "loss": 5,
-      "gf": 32,
-      "ga": 20,
-      "gd": 12,
+      "loss": 6,
+      "gf": 33,
+      "ga": 24,
+      "gd": 9,
       "points": 29,
-      "ppg": 1.61
+      "ppg": 1.53
     }
   },
   "form": {
@@ -92,18 +92,18 @@
       "W",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last5": [
       "W",
-      "W",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last10": [
       "W",
-      "W",
       "D",
       "D",
       "W",
@@ -111,31 +111,32 @@
       "W",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last5_record": {
       "played": 5,
-      "win": 4,
+      "win": 3,
       "draw": 1,
-      "loss": 0,
-      "gf": 10,
-      "ga": 4,
-      "gd": 6,
-      "points": 13
+      "loss": 1,
+      "gf": 8,
+      "ga": 6,
+      "gd": 2,
+      "points": 10
     },
     "last10_record": {
       "played": 10,
-      "win": 7,
+      "win": 6,
       "draw": 3,
-      "loss": 0,
-      "gf": 23,
-      "ga": 10,
-      "gd": 13,
-      "points": 24
+      "loss": 1,
+      "gf": 19,
+      "ga": 14,
+      "gd": 5,
+      "points": 21
     },
     "streaks": {
-      "current_type": "W",
-      "current_len": 2,
+      "current_type": "L",
+      "current_len": 1,
       "longest_win": 3,
       "longest_unbeaten": 10,
       "longest_winless": 9,
@@ -143,11 +144,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.61,
-    "ga_per_game": 1.17,
+    "gf_per_game": 1.59,
+    "ga_per_game": 1.24,
     "clean_sheets": 10,
     "failed_to_score": 10,
-    "both_scored": 20,
+    "both_scored": 21,
     "one_goal_games": 12,
     "biggest_win": {
       "round": 27,
@@ -160,13 +161,13 @@
       "result": "W"
     },
     "biggest_loss": {
-      "round": 7,
-      "date": "2026-04-12",
-      "venue": "H",
-      "opponent_id": "K21",
-      "opponent": "강원 FC",
-      "gf": 0,
-      "ga": 2,
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "A",
+      "opponent_id": "K09",
+      "opponent": "FC 서울",
+      "gf": 1,
+      "ga": 4,
       "result": "L"
     }
   },
@@ -209,7 +210,7 @@
       },
       {
         "round": 6,
-        "rank": 7,
+        "rank": 6,
         "points": 6,
         "played": 6,
         "gd": 0
@@ -423,6 +424,13 @@
         "points": 56,
         "played": 36,
         "gd": 16
+      },
+      {
+        "round": 37,
+        "rank": 3,
+        "points": 56,
+        "played": 37,
+        "gd": 13
       }
     ],
     "best_rank": 3,
@@ -439,15 +447,15 @@
       "ppg": 1.05
     },
     "second_half": {
-      "played": 17,
+      "played": 18,
       "win": 11,
       "draw": 3,
-      "loss": 3,
-      "gf": 37,
-      "ga": 22,
-      "gd": 15,
+      "loss": 4,
+      "gf": 38,
+      "ga": 26,
+      "gd": 12,
       "points": 36,
-      "ppg": 2.12
+      "ppg": 2.0
     }
   },
   "fixtures": [
@@ -810,6 +818,16 @@
       "gf": 3,
       "ga": 1,
       "result": "W"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-28",
+      "venue": "A",
+      "opponent_id": "K09",
+      "opponent": "FC 서울",
+      "gf": 1,
+      "ga": 4,
+      "result": "L"
     }
   ],
   "squad": {
@@ -940,7 +958,7 @@
         "points": 4
       }
     ],
-    "goal_share": 0.155
+    "goal_share": 0.153
   },
   "attendance": {
     "avg": 7911,
