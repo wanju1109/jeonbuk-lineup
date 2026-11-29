@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29 07:32:00",
+  "generated_at": "2026-11-30 06:31:23",
   "season": 2026,
   "current_round": {
-    "K1": 37,
+    "K1": 38,
     "K2": 34
   },
   "method": {
@@ -20,26 +20,26 @@
   },
   "summary": {
     "K1": {
-      "wdl_hit": 90,
-      "wdl_total": 220,
-      "wdl_rate": 40.91,
+      "wdl_hit": 92,
+      "wdl_total": 222,
+      "wdl_rate": 41.44,
       "ou_hit": 116,
-      "ou_total": 220,
-      "ou_rate": 52.73,
+      "ou_total": 222,
+      "ou_rate": 52.25,
       "rates": {
-        "wdl": 40.91,
-        "ou25": 52.73
+        "wdl": 41.44,
+        "ou25": 52.25
       },
       "hits": {
         "wdl": {
-          "hit": 90,
-          "total": 220,
-          "rate": 40.91
+          "hit": 92,
+          "total": 222,
+          "rate": 41.44
         },
         "ou25": {
           "hit": 116,
-          "total": 220,
-          "rate": 52.73
+          "total": 222,
+          "rate": 52.25
         }
       },
       "by_round": {
@@ -692,46 +692,46 @@
           }
         },
         "37": {
-          "wdl_rate": 50.0,
-          "ou_rate": 25.0,
+          "wdl_rate": 66.67,
+          "ou_rate": 16.67,
           "rates": {
-            "wdl": 50.0,
-            "ou25": 25.0
+            "wdl": 66.67,
+            "ou25": 16.67
           },
           "raw": {
             "wdl": [
-              2,
-              4
+              4,
+              6
             ],
             "ou25": [
               1,
-              4
+              6
             ]
           }
         }
       }
     },
     "K2": {
-      "wdl_hit": 125,
-      "wdl_total": 266,
-      "wdl_rate": 46.99,
-      "ou_hit": 143,
-      "ou_total": 266,
-      "ou_rate": 53.76,
+      "wdl_hit": 126,
+      "wdl_total": 272,
+      "wdl_rate": 46.32,
+      "ou_hit": 147,
+      "ou_total": 272,
+      "ou_rate": 54.04,
       "rates": {
-        "wdl": 46.99,
-        "ou25": 53.76
+        "wdl": 46.32,
+        "ou25": 54.04
       },
       "hits": {
         "wdl": {
-          "hit": 125,
-          "total": 266,
-          "rate": 46.99
+          "hit": 126,
+          "total": 272,
+          "rate": 46.32
         },
         "ou25": {
-          "hit": 143,
-          "total": 266,
-          "rate": 53.76
+          "hit": 147,
+          "total": 272,
+          "rate": 54.04
         }
       },
       "by_round": {
@@ -1330,20 +1330,20 @@
           }
         },
         "34": {
-          "wdl_rate": 50.0,
-          "ou_rate": 50.0,
+          "wdl_rate": 25.0,
+          "ou_rate": 62.5,
           "rates": {
-            "wdl": 50.0,
-            "ou25": 50.0
+            "wdl": 25.0,
+            "ou25": 62.5
           },
           "raw": {
             "wdl": [
-              1,
-              2
+              2,
+              8
             ],
             "ou25": [
-              1,
-              2
+              5,
+              8
             ]
           }
         }
@@ -37203,8 +37203,11 @@
       "home": "충남 아산",
       "away": "부산 아이파크",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        0,
+        0
+      ],
       "form": {
         "home": "LWDLW",
         "away": "LLLDD",
@@ -37238,8 +37241,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 오버 (신뢰 높음)",
         "paragraphs": [
@@ -37272,8 +37281,11 @@
       "home": "천안 시티",
       "away": "대구 FC",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        1
+      ],
       "form": {
         "home": "LDLDL",
         "away": "LLWWD",
@@ -37307,8 +37319,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 높음)",
         "paragraphs": [
@@ -37421,8 +37439,11 @@
       "home": "김포 FC",
       "away": "화성 FC",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        0,
+        1
+      ],
       "form": {
         "home": "DDDWD",
         "away": "WWDDL",
@@ -37456,8 +37477,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "패",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 승 · U/O 2.5 언더 (신뢰 낮음)",
         "paragraphs": [
@@ -37489,8 +37516,11 @@
       "home": "경남 FC",
       "away": "서울 이랜드",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        0,
+        2
+      ],
       "form": {
         "home": "DDLDD",
         "away": "WWDWD",
@@ -37524,8 +37554,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "패",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": true,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 높음)",
         "paragraphs": [
@@ -37558,8 +37594,11 @@
       "home": "전남 드래곤즈",
       "away": "수원 삼성",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        2,
+        2
+      ],
       "form": {
         "home": "WDLLW",
         "away": "WDWDW",
@@ -37593,8 +37632,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 높음)",
         "paragraphs": [
@@ -37628,8 +37673,11 @@
       "home": "수원 FC",
       "away": "충북 청주",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        3,
+        3
+      ],
       "form": {
         "home": "DWWDW",
         "away": "DDLWD",
@@ -37663,8 +37711,14 @@
           "line": 2.5
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 승 · U/O 2.5 오버 (신뢰 높음)",
         "paragraphs": [
@@ -39325,8 +39379,11 @@
       "home": "울산 HD",
       "away": "전북 현대",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        2
+      ],
       "form": {
         "home": "WLLWD",
         "away": "LDLWD",
@@ -39360,8 +39417,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "패",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": true,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 보통)",
         "paragraphs": [
@@ -39390,8 +39453,11 @@
       "home": "인천 유나이티드",
       "away": "강원 FC",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        4
+      ],
       "form": {
         "home": "LDWDW",
         "away": "DLWDD",
@@ -39425,8 +39491,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "패",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": true,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 보통)",
         "paragraphs": [

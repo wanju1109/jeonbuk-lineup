@@ -1,7 +1,7 @@
 {
   "version": "league-performance-v1",
-  "as_of": "2026-11-28",
-  "source_sha256": "21bb3a8522cd906400b99399227b7702cb478fb1a7c9f7a595bb3f9d8aed0f67",
+  "as_of": "2026-11-29",
+  "source_sha256": "d5c27d835a891b4528d8b896949b49ffc0b18de08d83b7afaee3c84c63c38463",
   "weights": {
     "results": 0.5,
     "change": 0.3,
@@ -14,50 +14,50 @@
       "id": "c01",
       "name": "정정용",
       "old_editorial": 80,
-      "new": 33.7,
+      "new": 43.7,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 33.7,
+      "score": 43.7,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 45.833,
+          "score": 58.333,
           "weight": 0.5,
-          "contribution": 22.917
+          "contribution": 29.167
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 27.479,
+          "score": 28.89,
           "weight": 0.3,
-          "contribution": 8.244
+          "contribution": 8.667
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 12.5,
+          "score": 29.167,
           "weight": 0.2,
-          "contribution": 2.5
+          "contribution": 5.833
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 36,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 36경기 기준.",
+      "n": 37,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 37경기 기준.",
       "inputs": {
-        "points": 49,
-        "ppg": 1.3611,
-        "adjusted_ppg": 1.3562,
-        "league_ppg": 1.3341,
+        "points": 52,
+        "ppg": 1.4054,
+        "adjusted_ppg": 1.393,
+        "league_ppg": 1.3356,
         "recent_n": 8,
-        "recent_points": 6,
+        "recent_points": 9,
         "previous_n": 38,
         "previous_ppg": 2.0789,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.563
+        "relative_change": -0.5277
       },
       "game_ids": [
         "2026-K1-4",
@@ -95,7 +95,8 @@
         "2026-K1-194",
         "2026-K1-199",
         "2026-K1-209",
-        "2026-K1-211"
+        "2026-K1-211",
+        "2026-K1-221"
       ]
     },
     {
@@ -117,9 +118,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 72.535,
+          "score": 72.485,
           "weight": 0.3,
-          "contribution": 21.76
+          "contribution": 21.746
         },
         {
           "key": "recent",
@@ -138,14 +139,14 @@
       "inputs": {
         "points": 73,
         "ppg": 1.973,
-        "adjusted_ppg": 1.8594,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 1.8597,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 11,
         "previous_n": 37,
         "previous_ppg": 1.3243,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.5634
+        "relative_change": 0.5621
       },
       "game_ids": [
         "2026-K1-1",
@@ -191,10 +192,10 @@
       "id": "c03",
       "name": "김현석",
       "old_editorial": 72,
-      "new": 75.5,
+      "new": 70.1,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 75.5,
+      "score": 70.1,
       "components": [
         {
           "key": "results",
@@ -206,35 +207,35 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 64.124,
+          "score": 62.708,
           "weight": 0.3,
-          "contribution": 19.237
+          "contribution": 18.812
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 62.5,
+          "score": 37.5,
           "weight": 0.2,
-          "contribution": 12.5
+          "contribution": 7.5
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 36,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 36경기 기준.",
+      "n": 37,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 37경기 기준.",
       "inputs": {
         "points": 57,
-        "ppg": 1.5833,
-        "adjusted_ppg": 1.538,
-        "league_ppg": 1.3341,
+        "ppg": 1.5405,
+        "adjusted_ppg": 1.5041,
+        "league_ppg": 1.3356,
         "recent_n": 8,
-        "recent_points": 13,
+        "recent_points": 10,
         "previous_n": 37,
         "previous_ppg": 1.1892,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.3531
+        "relative_change": 0.3177
       },
       "game_ids": [
         "2026-K1-2",
@@ -272,57 +273,58 @@
         "2026-K1-193",
         "2026-K1-202",
         "2026-K1-207",
-        "2026-K1-214"
+        "2026-K1-214",
+        "2026-K1-221"
       ]
     },
     {
       "id": "c04",
       "name": "정경호",
       "old_editorial": 73,
-      "new": 54.6,
+      "new": 64.2,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 54.6,
+      "score": 64.2,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 62.5,
+          "score": 70.833,
           "weight": 0.5,
-          "contribution": 31.25
+          "contribution": 35.417
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 52.775,
+          "score": 54.147,
           "weight": 0.3,
-          "contribution": 15.832
+          "contribution": 16.244
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 37.5,
+          "score": 62.5,
           "weight": 0.2,
-          "contribution": 7.5
+          "contribution": 12.5
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 36,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 36경기 기준.",
+      "n": 37,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 37경기 기준.",
       "inputs": {
-        "points": 51,
-        "ppg": 1.4167,
-        "adjusted_ppg": 1.4017,
-        "league_ppg": 1.3341,
+        "points": 54,
+        "ppg": 1.4595,
+        "adjusted_ppg": 1.4374,
+        "league_ppg": 1.3356,
         "recent_n": 8,
-        "recent_points": 9,
+        "recent_points": 12,
         "previous_n": 38,
         "previous_ppg": 1.3684,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.0694
+        "relative_change": 0.1037
       },
       "game_ids": [
         "2026-K1-2",
@@ -360,7 +362,8 @@
         "2026-K1-198",
         "2026-K1-202",
         "2026-K1-209",
-        "2026-K1-213"
+        "2026-K1-213",
+        "2026-K1-222"
       ]
     },
     {
@@ -382,9 +385,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 45.868,
+          "score": 45.819,
           "weight": 0.3,
-          "contribution": 13.76
+          "contribution": 13.746
         },
         {
           "key": "recent",
@@ -403,14 +406,14 @@
       "inputs": {
         "points": 56,
         "ppg": 1.5135,
-        "adjusted_ppg": 1.4816,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 1.4819,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 17,
         "previous_n": 37,
         "previous_ppg": 1.6757,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.1033
+        "relative_change": -0.1045
       },
       "game_ids": [
         "2026-K1-6",
@@ -456,17 +459,17 @@
       "id": "c06",
       "name": "윤정환",
       "old_editorial": 80,
-      "new": 66.2,
+      "new": 58.3,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 66.2,
+      "score": 58.3,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 70.833,
+          "score": 58.333,
           "weight": 0.5,
-          "contribution": 35.417
+          "contribution": 29.167
         },
         {
           "key": "change",
@@ -478,24 +481,24 @@
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 79.167,
+          "score": 70.833,
           "weight": 0.2,
-          "contribution": 15.833
+          "contribution": 14.167
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 36,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 36경기 기준.",
+      "n": 37,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 37경기 기준.",
       "inputs": {
         "points": 52,
-        "ppg": 1.4444,
-        "adjusted_ppg": 1.4244,
-        "league_ppg": 1.3341,
+        "ppg": 1.4054,
+        "adjusted_ppg": 1.393,
+        "league_ppg": 1.3356,
         "recent_n": 8,
-        "recent_points": 15,
+        "recent_points": 14,
         "previous_n": 0,
         "previous_ppg": null,
         "comparison": "동일 리그 이전 표본 부족 → 중립 50점",
@@ -537,17 +540,18 @@
         "2026-K1-197",
         "2026-K1-203",
         "2026-K1-208",
-        "2026-K1-214"
+        "2026-K1-214",
+        "2026-K1-222"
       ]
     },
     {
       "id": "c07",
       "name": "박태하",
       "old_editorial": 71,
-      "new": 32.0,
+      "new": 30.3,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 32.0,
+      "score": 30.3,
       "components": [
         {
           "key": "results",
@@ -559,16 +563,16 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 41.423,
+          "score": 41.374,
           "weight": 0.3,
-          "contribution": 12.427
+          "contribution": 12.412
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 25.0,
+          "score": 16.667,
           "weight": 0.2,
-          "contribution": 5.0
+          "contribution": 3.333
         }
       ],
       "season": 2026,
@@ -580,14 +584,14 @@
       "inputs": {
         "points": 45,
         "ppg": 1.2162,
-        "adjusted_ppg": 1.2372,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 1.2374,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 8,
         "previous_n": 37,
         "previous_ppg": 1.5135,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.2144
+        "relative_change": -0.2156
       },
       "game_ids": [
         "2026-K1-3",
@@ -633,10 +637,10 @@
       "id": "c08",
       "name": "유병훈",
       "old_editorial": 74,
-      "new": 51.0,
+      "new": 51.8,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 51.0,
+      "score": 51.8,
       "components": [
         {
           "key": "results",
@@ -648,16 +652,16 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 54.757,
+          "score": 54.708,
           "weight": 0.3,
-          "contribution": 16.427
+          "contribution": 16.412
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 79.167,
+          "score": 83.333,
           "weight": 0.2,
-          "contribution": 15.833
+          "contribution": 16.667
         }
       ],
       "season": 2026,
@@ -669,14 +673,14 @@
       "inputs": {
         "points": 50,
         "ppg": 1.3514,
-        "adjusted_ppg": 1.3483,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 1.3485,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 15,
         "previous_n": 37,
         "previous_ppg": 1.2432,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.1189
+        "relative_change": 0.1177
       },
       "game_ids": [
         "2026-K1-6",
@@ -758,8 +762,8 @@
       "inputs": {
         "points": 33,
         "ppg": 0.8919,
-        "adjusted_ppg": 0.9705,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 0.9708,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 1,
         "previous_n": 2,
@@ -811,10 +815,10 @@
       "id": "c10",
       "name": "주승진",
       "old_editorial": 66,
-      "new": 30.9,
+      "new": 30.8,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 30.9,
+      "score": 30.8,
       "components": [
         {
           "key": "results",
@@ -826,9 +830,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 34.814,
+          "score": 34.765,
           "weight": 0.3,
-          "contribution": 10.444
+          "contribution": 10.429
         },
         {
           "key": "recent",
@@ -847,14 +851,14 @@
       "inputs": {
         "points": 41,
         "ppg": 1.1081,
-        "adjusted_ppg": 1.1483,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 1.1485,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 11,
         "previous_n": 38,
         "previous_ppg": 1.6053,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.3796
+        "relative_change": -0.3809
       },
       "game_ids": [
         "2026-K1-3",
@@ -900,10 +904,10 @@
       "id": "c11",
       "name": "이정규",
       "old_editorial": 63,
-      "new": 26.9,
+      "new": 27.7,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 26.9,
+      "score": 27.7,
       "components": [
         {
           "key": "results",
@@ -915,16 +919,16 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 29.868,
+          "score": 29.819,
           "weight": 0.3,
-          "contribution": 8.96
+          "contribution": 8.946
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 79.167,
+          "score": 83.333,
           "weight": 0.2,
-          "contribution": 15.833
+          "contribution": 16.667
         }
       ],
       "season": 2026,
@@ -936,14 +940,14 @@
       "inputs": {
         "points": 29,
         "ppg": 0.7838,
-        "adjusted_ppg": 0.8816,
-        "league_ppg": 1.3341,
+        "adjusted_ppg": 0.8819,
+        "league_ppg": 1.3356,
         "recent_n": 8,
         "recent_points": 15,
         "previous_n": 37,
         "previous_ppg": 1.4324,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.5033
+        "relative_change": -0.5045
       },
       "game_ids": [
         "2026-K1-5",
@@ -989,10 +993,10 @@
       "id": "c12",
       "name": "이정효",
       "old_editorial": 87,
-      "new": 86.4,
+      "new": 86.1,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 86.4,
+      "score": 86.1,
       "components": [
         {
           "key": "results",
@@ -1004,9 +1008,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 61.54,
+          "score": 60.622,
           "weight": 0.3,
-          "contribution": 18.462
+          "contribution": 18.187
         },
         {
           "key": "recent",
@@ -1019,20 +1023,20 @@
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 69,
-        "ppg": 2.2258,
-        "adjusted_ppg": 2.0457,
-        "league_ppg": 1.3477,
+        "points": 70,
+        "ppg": 2.1875,
+        "adjusted_ppg": 2.0187,
+        "league_ppg": 1.3438,
         "recent_n": 8,
-        "recent_points": 22,
+        "recent_points": 20,
         "previous_n": 39,
         "previous_ppg": 1.8462,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.2885
+        "relative_change": 0.2656
       },
       "game_ids": [
         "2026-K2-2",
@@ -1065,17 +1069,18 @@
         "2026-K2-235",
         "2026-K2-244",
         "2026-K2-254",
-        "2026-K2-257"
+        "2026-K2-257",
+        "2026-K2-271"
       ]
     },
     {
       "id": "c13",
       "name": "최성용",
       "old_editorial": 70,
-      "new": 81.2,
+      "new": 80.9,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 81.2,
+      "score": 80.9,
       "components": [
         {
           "key": "results",
@@ -1087,9 +1092,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 71.505,
+          "score": 70.541,
           "weight": 0.3,
-          "contribution": 21.452
+          "contribution": 21.162
         },
         {
           "key": "recent",
@@ -1102,20 +1107,20 @@
       "season": 2026,
       "start": "2026-04-21",
       "source": "https://www.kleague.com/news_view.do?seq=94950",
-      "n": 23,
-      "through": "2026-11-22",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 23경기 기준.",
+      "n": 24,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 24경기 기준.",
       "inputs": {
-        "points": 48,
-        "ppg": 2.087,
-        "adjusted_ppg": 1.8959,
-        "league_ppg": 1.3465,
+        "points": 49,
+        "ppg": 2.0417,
+        "adjusted_ppg": 1.8666,
+        "league_ppg": 1.3413,
         "recent_n": 8,
         "recent_points": 17,
         "previous_n": 8,
         "previous_ppg": 1.375,
         "comparison": "재임 전 같은 시즌",
-        "relative_change": 0.5376
+        "relative_change": 0.5135
       },
       "game_ids": [
         "2026-K2-73",
@@ -1140,7 +1145,8 @@
         "2026-K2-233",
         "2026-K2-244",
         "2026-K2-249",
-        "2026-K2-261"
+        "2026-K2-261",
+        "2026-K2-267"
       ]
     },
     {
@@ -1177,14 +1183,14 @@
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 63,
-        "ppg": 2.0323,
-        "adjusted_ppg": 1.8918,
-        "league_ppg": 1.3477,
+        "points": 64,
+        "ppg": 2.0,
+        "adjusted_ppg": 1.8687,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 19,
         "previous_n": 0,
@@ -1223,31 +1229,32 @@
         "2026-K2-236",
         "2026-K2-245",
         "2026-K2-250",
-        "2026-K2-259"
+        "2026-K2-259",
+        "2026-K2-272"
       ]
     },
     {
       "id": "c15",
       "name": "김도균",
       "old_editorial": 76,
-      "new": 72.9,
+      "new": 76.2,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 72.9,
+      "score": 76.2,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 79.412,
+          "score": 85.294,
           "weight": 0.5,
-          "contribution": 39.706
+          "contribution": 42.647
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 57.56,
+          "score": 58.924,
           "weight": 0.3,
-          "contribution": 17.268
+          "contribution": 17.677
         },
         {
           "key": "recent",
@@ -1260,20 +1267,20 @@
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-22",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 58,
-        "ppg": 1.871,
-        "adjusted_ppg": 1.7636,
-        "league_ppg": 1.3477,
+        "points": 61,
+        "ppg": 1.9062,
+        "adjusted_ppg": 1.7937,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 16,
         "previous_n": 40,
         "previous_ppg": 1.625,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.189
+        "relative_change": 0.2231
       },
       "game_ids": [
         "2026-K2-2",
@@ -1306,57 +1313,58 @@
         "2026-K2-231",
         "2026-K2-242",
         "2026-K2-253",
-        "2026-K2-264"
+        "2026-K2-264",
+        "2026-K2-270"
       ]
     },
     {
       "id": "c16",
       "name": "차두리",
       "old_editorial": 75,
-      "new": 62.8,
+      "new": 66.8,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 62.8,
+      "score": 66.8,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 67.647,
+          "score": 73.529,
           "weight": 0.5,
-          "contribution": 33.824
+          "contribution": 36.765
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 67.236,
+          "score": 68.856,
           "weight": 0.3,
-          "contribution": 20.171
+          "contribution": 20.657
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 44.118,
+          "score": 47.059,
           "weight": 0.2,
-          "contribution": 8.824
+          "contribution": 9.412
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-07",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 48,
-        "ppg": 1.5484,
-        "adjusted_ppg": 1.5072,
-        "league_ppg": 1.3477,
+        "points": 51,
+        "ppg": 1.5938,
+        "adjusted_ppg": 1.5437,
+        "league_ppg": 1.3438,
         "recent_n": 8,
-        "recent_points": 9,
+        "recent_points": 11,
         "previous_n": 39,
         "previous_ppg": 1.0256,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.4309
+        "relative_change": 0.4714
       },
       "game_ids": [
         "2026-K2-4",
@@ -1389,57 +1397,58 @@
         "2026-K2-230",
         "2026-K2-240",
         "2026-K2-241",
-        "2026-K2-252"
+        "2026-K2-252",
+        "2026-K2-269"
       ]
     },
     {
       "id": "c17",
       "name": "조성환",
       "old_editorial": 74,
-      "new": 64.6,
+      "new": 62.1,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 64.6,
+      "score": 62.1,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 73.529,
+          "score": 67.647,
           "weight": 0.5,
-          "contribution": 36.765
+          "contribution": 33.824
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 55.496,
+          "score": 55.091,
           "weight": 0.3,
-          "contribution": 16.649
+          "contribution": 16.527
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 55.882,
+          "score": 58.824,
           "weight": 0.2,
-          "contribution": 11.176
+          "contribution": 11.765
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 49,
-        "ppg": 1.5806,
-        "adjusted_ppg": 1.5329,
-        "league_ppg": 1.3477,
+        "points": 50,
+        "ppg": 1.5625,
+        "adjusted_ppg": 1.5188,
+        "league_ppg": 1.3438,
         "recent_n": 8,
-        "recent_points": 11,
+        "recent_points": 12,
         "previous_n": 39,
         "previous_ppg": 1.4103,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.1374
+        "relative_change": 0.1273
       },
       "game_ids": [
         "2026-K2-8",
@@ -1472,57 +1481,58 @@
         "2026-K2-232",
         "2026-K2-237",
         "2026-K2-255",
-        "2026-K2-258"
+        "2026-K2-258",
+        "2026-K2-266"
       ]
     },
     {
       "id": "c18",
       "name": "배성재",
       "old_editorial": 61,
-      "new": 48.6,
+      "new": 40.6,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 48.6,
+      "score": 40.6,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 50.0,
+          "score": 44.118,
           "weight": 0.5,
-          "contribution": 25.0
+          "contribution": 22.059
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 56.979,
+          "score": 55.856,
           "weight": 0.3,
-          "contribution": 17.094
+          "contribution": 16.757
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 32.353,
+          "score": 8.824,
           "weight": 0.2,
-          "contribution": 6.471
+          "contribution": 1.765
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
         "points": 38,
-        "ppg": 1.2258,
-        "adjusted_ppg": 1.2508,
-        "league_ppg": 1.3477,
+        "ppg": 1.1875,
+        "adjusted_ppg": 1.2188,
+        "league_ppg": 1.3438,
         "recent_n": 8,
-        "recent_points": 8,
+        "recent_points": 5,
         "previous_n": 39,
         "previous_ppg": 1.0256,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.1745
+        "relative_change": 0.1464
       },
       "game_ids": [
         "2026-K2-6",
@@ -1555,17 +1565,18 @@
         "2026-K2-237",
         "2026-K2-241",
         "2026-K2-250",
-        "2026-K2-257"
+        "2026-K2-257",
+        "2026-K2-270"
       ]
     },
     {
       "id": "c19",
       "name": "고정운",
       "old_editorial": 70,
-      "new": 48.0,
+      "new": 46.5,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 48.0,
+      "score": 46.5,
       "components": [
         {
           "key": "results",
@@ -1577,35 +1588,35 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 45.239,
+          "score": 44.091,
           "weight": 0.3,
-          "contribution": 13.572
+          "contribution": 13.227
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 32.353,
+          "score": 26.471,
           "weight": 0.2,
-          "contribution": 6.471
+          "contribution": 5.294
         }
       ],
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-21",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
         "points": 39,
-        "ppg": 1.2581,
-        "adjusted_ppg": 1.2765,
-        "league_ppg": 1.3477,
+        "ppg": 1.2188,
+        "adjusted_ppg": 1.2437,
+        "league_ppg": 1.3438,
         "recent_n": 8,
-        "recent_points": 8,
+        "recent_points": 7,
         "previous_n": 39,
         "previous_ppg": 1.4103,
         "comparison": "전년 같은 리그",
-        "relative_change": -0.119
+        "relative_change": -0.1477
       },
       "game_ids": [
         "2026-K2-15",
@@ -1638,38 +1649,39 @@
         "2026-K2-234",
         "2026-K2-243",
         "2026-K2-251",
-        "2026-K2-259"
+        "2026-K2-259",
+        "2026-K2-269"
       ]
     },
     {
       "id": "c20",
       "name": "김해운",
       "old_editorial": 58,
-      "new": 37.2,
+      "new": 41.4,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 37.2,
+      "score": 41.4,
       "components": [
         {
           "key": "results",
           "label": "재임 성과",
-          "score": 32.353,
+          "score": 38.235,
           "weight": 0.5,
-          "contribution": 16.176
+          "contribution": 19.118
         },
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 48.464,
+          "score": 48.743,
           "weight": 0.3,
-          "contribution": 14.539
+          "contribution": 14.623
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 32.353,
+          "score": 38.235,
           "weight": 0.2,
-          "contribution": 6.471
+          "contribution": 7.647
         }
       ],
       "season": 2026,
@@ -1681,14 +1693,14 @@
       "inputs": {
         "points": 15,
         "ppg": 1.1538,
-        "adjusted_ppg": 1.2332,
-        "league_ppg": 1.3622,
+        "adjusted_ppg": 1.2289,
+        "league_ppg": 1.351,
         "recent_n": 8,
         "recent_points": 8,
         "previous_n": 19,
         "previous_ppg": 1.2105,
         "comparison": "재임 전 같은 시즌",
-        "relative_change": -0.0384
+        "relative_change": -0.0314
       },
       "game_ids": [
         "2026-K2-176",
@@ -1710,10 +1722,10 @@
       "id": "c21",
       "name": "최윤겸",
       "old_editorial": 67,
-      "new": 28.8,
+      "new": 30.6,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 28.8,
+      "score": 30.6,
       "components": [
         {
           "key": "results",
@@ -1732,9 +1744,9 @@
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 17.647,
+          "score": 26.471,
           "weight": 0.2,
-          "contribution": 3.529
+          "contribution": 5.294
         }
       ],
       "season": 2026,
@@ -1746,8 +1758,8 @@
       "inputs": {
         "points": 33,
         "ppg": 1.0312,
-        "adjusted_ppg": 1.0945,
-        "league_ppg": 1.3477,
+        "adjusted_ppg": 1.0938,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 7,
         "previous_n": 0,
@@ -1809,9 +1821,9 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 63.439,
+          "score": 63.367,
           "weight": 0.3,
-          "contribution": 19.032
+          "contribution": 19.01
         },
         {
           "key": "recent",
@@ -1824,20 +1836,20 @@
       "season": 2026,
       "start": "2026-01-01",
       "source": "team_report/data/team_profiles.json + 기존 개막 감독 프로필",
-      "n": 31,
-      "through": "2026-11-22",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 31경기 기준.",
+      "n": 32,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 32경기 기준.",
       "inputs": {
-        "points": 36,
-        "ppg": 1.1613,
-        "adjusted_ppg": 1.1995,
-        "league_ppg": 1.3477,
+        "points": 37,
+        "ppg": 1.1562,
+        "adjusted_ppg": 1.1938,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 15,
         "previous_n": 39,
         "previous_ppg": 0.7692,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.336
+        "relative_change": 0.3342
       },
       "game_ids": [
         "2026-K2-3",
@@ -1870,17 +1882,18 @@
         "2026-K2-238",
         "2026-K2-248",
         "2026-K2-255",
-        "2026-K2-263"
+        "2026-K2-263",
+        "2026-K2-267"
       ]
     },
     {
       "id": "c23",
       "name": "최문식",
       "old_editorial": 66,
-      "new": 28.2,
+      "new": 30.0,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 28.2,
+      "score": 30.0,
       "components": [
         {
           "key": "results",
@@ -1892,16 +1905,16 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 57.792,
+          "score": 57.92,
           "weight": 0.3,
-          "contribution": 17.338
+          "contribution": 17.376
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 17.647,
+          "score": 26.471,
           "weight": 0.2,
-          "contribution": 3.529
+          "contribution": 5.294
         }
       ],
       "season": 2026,
@@ -1913,14 +1926,14 @@
       "inputs": {
         "points": 29,
         "ppg": 0.9062,
-        "adjusted_ppg": 0.9945,
-        "league_ppg": 1.3477,
+        "adjusted_ppg": 0.9938,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 7,
         "previous_n": 39,
         "previous_ppg": 0.6923,
         "comparison": "전년 같은 리그",
-        "relative_change": 0.1948
+        "relative_change": 0.198
       },
       "game_ids": [
         "2026-K2-1",
@@ -1961,10 +1974,10 @@
       "id": "c24",
       "name": "임관식",
       "old_editorial": 60,
-      "new": 24.7,
+      "new": 25.3,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 24.7,
+      "score": 25.3,
       "components": [
         {
           "key": "results",
@@ -1976,35 +1989,35 @@
         {
           "key": "change",
           "label": "기준 대비 변화",
-          "score": 53.892,
+          "score": 54.02,
           "weight": 0.3,
-          "contribution": 16.168
+          "contribution": 16.206
         },
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 5.882,
+          "score": 8.824,
           "weight": 0.2,
-          "contribution": 1.176
+          "contribution": 1.765
         }
       ],
       "season": 2026,
       "start": "2026-05-01",
       "source": "https://www.transfermarkt.co.kr/kwan-sik-lim/profil/trainer/65581",
-      "n": 22,
-      "through": "2026-11-22",
-      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 22경기 기준.",
+      "n": 23,
+      "through": "2026-11-29",
+      "reason": "재임 성과 50% + 기준 대비 변화 30% + 최근 8경기 20%. 23경기 기준.",
       "inputs": {
-        "points": 20,
-        "ppg": 0.9091,
-        "adjusted_ppg": 1.0261,
-        "league_ppg": 1.3479,
+        "points": 21,
+        "ppg": 0.913,
+        "adjusted_ppg": 1.0239,
+        "league_ppg": 1.3425,
         "recent_n": 8,
         "recent_points": 5,
         "previous_n": 9,
         "previous_ppg": 0.5556,
         "comparison": "재임 전 같은 시즌",
-        "relative_change": 0.0973
+        "relative_change": 0.1005
       },
       "game_ids": [
         "2026-K2-85",
@@ -2028,17 +2041,18 @@
         "2026-K2-233",
         "2026-K2-246",
         "2026-K2-253",
-        "2026-K2-262"
+        "2026-K2-262",
+        "2026-K2-271"
       ]
     },
     {
       "id": "c25",
       "name": "손현준",
       "old_editorial": 59,
-      "new": 17.6,
+      "new": 18.2,
       "version": "league-performance-v1",
       "status": "scored",
-      "score": 17.6,
+      "score": 18.2,
       "components": [
         {
           "key": "results",
@@ -2057,9 +2071,9 @@
         {
           "key": "recent",
           "label": "최근 8경기",
-          "score": 5.882,
+          "score": 8.824,
           "weight": 0.2,
-          "contribution": 1.176
+          "contribution": 1.765
         }
       ],
       "season": 2026,
@@ -2071,8 +2085,8 @@
       "inputs": {
         "points": 18,
         "ppg": 0.5625,
-        "adjusted_ppg": 0.7195,
-        "league_ppg": 1.3477,
+        "adjusted_ppg": 0.7188,
+        "league_ppg": 1.3438,
         "recent_n": 8,
         "recent_points": 5,
         "previous_n": 0,
