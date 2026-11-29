@@ -1,0 +1,722 @@
+{
+ "no": "221-full",
+ "live": "221-full",
+ "date": "2026-11-29",
+ "matchday_after": false,
+ "headline": "전북, 울산 원정 2-1 승리… 티아고 후반 2골",
+ "summary": "전북이 37라운드 울산 원정에서 2-1로 이겼다. 티아고가 68분과 75분에 골을 넣었고 두 골 모두 이동준이 도왔다. 송범근은 선방 8개를 기록했다.",
+ "strip": [
+  "K리그1 37R 울산 1-2 전북 (경기 종료)",
+  "티아고 68' 75' · 이진현 82'",
+  "다음 경기 12월 6일 인천 홈"
+ ],
+ "pages": [
+  {
+   "tab": "결과",
+   "teaser": "",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.11.29",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Tiago Orobó:250702",
+     "kicker": "37R 울산 원정 · 후반 총정리",
+     "title": "전북, 울산 원정 2-1 승리… 티아고 후반 2골",
+     "dek": "전반 0-0 뒤 티아고가 68분과 75분에 골을 넣었다. 두 골 모두 이동준이 도왔다.",
+     "caption": "자료 사진 · Tiago Orobó 경기 사진(2025.07.02 FC 서울 vs 전북)",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 29일 오후 2시 울산 문수 축구경기장에서 열린 K리그1 37라운드 원정에서 울산을 2-1로 이겼다. 전반을 0-0으로 마친 뒤 티아고가 후반 68분과 75분에 연속골을 넣었다.",
+      "K리그 매치센터 기록으로 두 골 모두 이동준이 도왔다. 이동준은 61분 이탈로 대신 들어가 도움 2개를 기록했다. 같은 시각 전병관 대신 이승우도 투입됐다.",
+      "티아고는 이날 슈팅 3개를 모두 골문 안으로 보냈고 그중 2개가 골이 됐다. 전북의 슈팅은 6개(유효 4개)였다.",
+      "울산은 82분 이진현이 보야니치의 도움으로 한 골을 만회했다. 울산은 슈팅 17개, 유효슈팅 9개를 기록했고 송범근이 선방 8개로 버텼다.",
+      "전북은 경기 전 K리그1 8위, 승점 49였다. 시즌 마지막 경기는 12월 6일 인천과의 38라운드 홈경기다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 4,
+     "title": "경기 기록 (울산-전북)",
+     "items": [
+      {
+       "value": "1-2",
+       "label": "최종 스코어",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "17-6",
+       "label": "슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "9-4",
+       "label": "유효슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "8",
+       "label": "송범근 선방",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "후반",
+   "teaser": "교체 뒤 14분 동안 두 골, 후반의 기록",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.11.29",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "최종 스코어",
+     "chart": "scoreboard",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "팀 기록 비교",
+     "chart": "compare",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "timeline",
+     "span": 8,
+     "kicker": "후반 장면",
+     "title": "후반 45분의 기록",
+     "items": [
+      {
+       "date": "후반 시작",
+       "title": "맹성웅 → 김진규",
+       "text": "전북이 후반 시작과 함께 첫 교체를 했다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "58분",
+       "title": "티아고 유효슈팅",
+       "text": "전북의 후반 첫 유효슈팅.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "61분",
+       "title": "이탈로 → 이동준, 전병관 → 이승우",
+       "text": "전북이 공격진 두 자리를 한꺼번에 바꿨다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "68분",
+       "title": "티아고 선제골",
+       "text": "이동준의 도움.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "75분",
+       "title": "티아고 추가골",
+       "text": "다시 이동준의 도움. 2-0.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "82분",
+       "title": "이진현 만회골",
+       "text": "보야니치의 도움. 2-1.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "종료",
+       "title": "2-1 승리",
+       "text": "울산은 후반에 유효슈팅 7개를 기록했다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20170121",
+     "big": "도움 2",
+     "paragraphs": [
+      "61분 교체 투입",
+      "티아고 두 골 모두 도왔다",
+      "키패스 2개"
+     ],
+     "caption": "후반의 선수 · 이동준",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 12,
+     "kicker": "조간 분석",
+     "title": "교체 7분 뒤 첫 골, 그리고 버티기",
+     "paragraphs": [
+      "K리그 매치센터 기록으로 보면 전북의 후반은 61분 교체가 분기점이었다는 것이 조간 분석이다. 이동준과 이승우가 들어간 지 7분 만에 첫 골, 14분 만에 두 번째 골이 나왔다.",
+      "후반 슈팅은 울산 13개(유효 7개), 전북 4개(유효 3개)였다. 전북은 후반 유효슈팅 3개 가운데 2개를 골로 바꿨다. 울산은 후반 코너킥 5개를 얻었고 전북은 하나도 없었다.",
+      "조간 프리뷰는 이 경기에서 볼 것으로 '리드 후 템포 관리'를 꼽았다. 전북은 82분 실점 뒤에도 리드를 지켰다. 그 사이 79분 이영재 대신 김영빈을 넣었고, 92분에는 최우진 대신 김하준이 들어갔다.",
+      "이영재는 교체되기 전까지 패스 64개 중 55개를 성공했고 볼 회복 14개로 팀에서 가장 많았다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "인터뷰",
+   "teaser": "정정용 감독의 말과 다음 경기",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.11.29",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "감독 인터뷰",
+     "title": "정정용 감독 인터뷰는 내일 조간에서",
+     "image": "commons:정정용:260411",
+     "caption": "자료 사진 · 정정용 경기 사진(2026.04.11 FC 서울 vs 전북)",
+     "paragraphs": [
+      "이 글을 쓰는 시각까지 정정용 감독의 경기 뒤 인터뷰 기사를 찾지 못했다. 감독 인터뷰는 내일 조간에서 전한다.",
+      "내일 조간은 조간 선정 평점과 MOM도 함께 싣는다.",
+      "전북의 시즌 마지막 경기는 12월 6일 인천과의 38라운드 홈경기다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "list",
+     "span": 4,
+     "kicker": "조간 분석",
+     "title": "다음에 볼 것",
+     "items": [
+      {
+       "tag": "최종전",
+       "title": "12월 6일 인천 홈",
+       "text": "시즌 마지막 38라운드. 전북의 홈 최종전이다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "공격",
+       "title": "티아고·이동준 조합",
+       "text": "이날 전북의 두 골은 모두 이동준의 도움, 티아고의 마무리였다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "수비",
+       "title": "후반 유효슈팅 7개",
+       "text": "울산은 후반에만 유효슈팅 7개를 기록했다. 리드를 잡은 뒤 상대 슈팅을 줄이는 것이 숙제로 남았다는 것이 조간 분석이다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "카드",
+       "title": "경고 3장",
+       "text": "전북은 조위제·김영빈·이승우가 경고를 받았다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20170121": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20170121.png",
+   "alt": "이동준",
+   "back_no": 7,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 36,
+    "w": 17,
+    "d": 6,
+    "l": 13,
+    "gf": 57,
+    "ga": 51,
+    "pts": 57,
+    "rank": 2,
+    "gd": 6
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 36,
+    "w": 14,
+    "d": 10,
+    "l": 12,
+    "gf": 46,
+    "ga": 38,
+    "pts": 52,
+    "rank": 4,
+    "gd": 8
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 36,
+    "w": 12,
+    "d": 15,
+    "l": 9,
+    "gf": 45,
+    "ga": 37,
+    "pts": 51,
+    "rank": 5,
+    "gd": 8
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 37,
+    "w": 13,
+    "d": 12,
+    "l": 12,
+    "gf": 42,
+    "ga": 40,
+    "pts": 51,
+    "rank": 6,
+    "gd": 2
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 37,
+    "w": 12,
+    "d": 14,
+    "l": 11,
+    "gf": 44,
+    "ga": 51,
+    "pts": 50,
+    "rank": 7,
+    "gd": -7
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 36,
+    "w": 12,
+    "d": 13,
+    "l": 11,
+    "gf": 45,
+    "ga": 37,
+    "pts": 49,
+    "rank": 8,
+    "gd": 8
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 37,
+    "w": 11,
+    "d": 12,
+    "l": 14,
+    "gf": 36,
+    "ga": 47,
+    "pts": 45,
+    "rank": 9,
+    "gd": -11
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 37,
+    "w": 7,
+    "d": 20,
+    "l": 10,
+    "gf": 37,
+    "ga": 44,
+    "pts": 41,
+    "rank": 10,
+    "gd": -7
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 37,
+    "w": 7,
+    "d": 12,
+    "l": 18,
+    "gf": 38,
+    "ga": 57,
+    "pts": 33,
+    "rank": 11,
+    "gd": -19
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 37,
+    "w": 5,
+    "d": 14,
+    "l": 18,
+    "gf": 40,
+    "ga": 75,
+    "pts": 29,
+    "rank": 12,
+    "gd": -35
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 8,
+   "pts": 49,
+   "w": 12,
+   "d": 13,
+   "l": 11,
+   "gf": 45,
+   "ga": 37
+  },
+  "form": [
+   {
+    "r": "L",
+    "label": "서울 1-2"
+   },
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-11-29",
+   "time": "",
+   "home": "울산",
+   "away": "전북",
+   "opp": "울산 HD",
+   "opp_short": "울산",
+   "is_home": false,
+   "round": 37,
+   "venue": "",
+   "comp": "K리그1 37R",
+   "home_note": "2위 · 승점 57",
+   "away_note": "8위 · 승점 49",
+   "when_label": "11월 29일(일)",
+   "d_minus": 0
+  },
+  "last": {
+   "game_id": "221",
+   "date": "2026-11-29",
+   "round": 37,
+   "home": "울산",
+   "away": "전북",
+   "venue": "울산 문수 축구경기장",
+   "comp": "K리그1 37R",
+   "score": [
+    1,
+    2
+   ],
+   "date_label": "11월 29일 14:00 킥오프",
+   "goals": [
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "68'",
+     "minute": 68,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "75'",
+     "minute": 75,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "이진현",
+     "label": "82'",
+     "minute": 82,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     17,
+     6
+    ],
+    [
+     "유효슈팅",
+     9,
+     4
+    ],
+    [
+     "점유율",
+     50.0,
+     50.0,
+     "%"
+    ],
+    [
+     "코너킥",
+     7,
+     4
+    ],
+    [
+     "파울",
+     14,
+     8
+    ],
+    [
+     "경고",
+     4,
+     3
+    ],
+    [
+     "오프사이드",
+     2,
+     1
+    ]
+   ],
+   "partial": true,
+   "live": "full"
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-11-29",
+    "home": "울산",
+    "away": "전북",
+    "round": 37
+   },
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}

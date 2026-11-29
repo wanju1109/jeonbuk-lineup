@@ -1,0 +1,370 @@
+{
+ "key": "221-full",
+ "date": "2026-11-29",
+ "rows": [
+  {
+   "id": "b688936fef",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 울산 원정 2-1 승리… 티아고 후반 2골",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "FE 울산 1-2 전북, timeline 득점 티아고 68·75(half 2) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "9e7ac70591",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북이 37라운드 울산 원정에서 2-1로 이겼다. 티아고가 68분과 75분에 골을 넣었고 두 골 모두 이동준이 도왔다. 송범근은 선방 8개를 기록했다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "37R 울산 원정 1-2, 득점 티아고 68·75, 도움 이동준 68·75, players.away 송범근 선방 8 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "611101a6c5",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 37R 울산 1-2 전북 (경기 종료)",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "gameStatus=FE, round 37, 울산 홈, 1-2 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "f510917045",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "티아고 68' 75' · 이진현 82'",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 득점 티아고 68, 75 / 울산 이진현 82 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "90b9be041a",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "다음 경기 12월 6일 인천 홈",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.upcoming_league 2026-12-06 전북(홈) vs 인천 38R (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "df1b0294a6",
+   "where": "1면 hero '전북, 울산 원정 2-1 ' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · Tiago Orobó 경기 사진(2025.07.02 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:Tiago Orobó:250702",
+    "desc": "Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:Tiago Orobó:250702 desc: Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "ee06c11b7e",
+   "where": "1면 hero '전북, 울산 원정 2-1 '",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 울산 원정 2-1 승리… 티아고 후반 2골 / 전반 0-0 뒤 티아고가 68분과 75분에 골을 넣었다. 두 골 모두 이동준이 도왔다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "half_time_score 0-0, 득점 티아고 68·75, 도움 이동준 68·75 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "5872c7b615",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 29일 오후 2시 울산 문수 축구경기장에서 열린 K리그1 37라운드 원정에서 울산을 2-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "plan kickoff 2026-11-29T14:00+09:00, venue 울산 문수 축구경기장, round 37, 최종 1-2 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "d12f4d79bf",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전반을 0-0으로 마친 뒤 티아고가 후반 68분과 75분에 연속골을 넣었다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "half_time_score [0,0], timeline 득점 티아고 68·75 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "ae5900f21e",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "시즌 마지막 경기는 12월 6일 인천과의 38라운드 홈경기다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.upcoming_league 남은 경기 2026-12-06 전북 vs 인천 38R(마지막 항목) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "eb1b30f000",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 시작 맹성웅 → 김진규 · 전북이 후반 시작과 함께 첫 교체를 했다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline half2 minute45 교체 전북 맹성웅→김진규 (전북 첫 교체 이벤트) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "847cde223a",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "58분 티아고 유효슈팅 · 전북의 후반 첫 유효슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 58 유효슈팅 전북 티아고 (전북 후반 첫 유효슈팅 이벤트) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "3347a21447",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "61분 이탈로 → 이동준, 전병관 → 이승우 · 전북이 공격진 두 자리를 한꺼번에 바꿨다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 61 교체 이탈로→이동준, 61 전병관→이승우 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "e3edbb7f0f",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "68분 티아고 선제골 · 이동준의 도움.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 68 득점 티아고, 68 도움 이동준 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "da2a82b612",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "75분 티아고 추가골 · 다시 이동준의 도움. 2-0.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 75 득점 티아고, 75 도움 이동준, 스코어 2-0 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "af9c2da5aa",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "82분 이진현 만회골 · 보야니치의 도움. 2-1.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 82 득점 울산 이진현, 도움 보야니치 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "50ada887f8",
+   "where": "2면 timeline '후반 45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "종료 2-1 승리 · 울산은 후반에 유효슈팅 7개를 기록했다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "FE 1-2, second_half_record.home.onTarget=7 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "7ff3b8e697",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "후반의 선수 · 이동준",
+   "ref": {
+    "image": "player:20170121",
+    "desc": "이동준"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "players.away 이동준 도움 2, timeline 교체 61 이탈로→이동준, 도움 68·75 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "f44ed4b884",
+   "where": "2면 article '교체 7분 뒤 첫 골, 그'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "교체 7분 뒤 첫 골, 그리고 버티기",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "교체 61 → 첫 골 68 (7분). '버티기'는 82 실점 후 1-2 종료를 뜻하는 조간 표현 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "3763309830",
+   "where": "2면 article '교체 7분 뒤 첫 골, 그'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이동준과 이승우가 들어간 지 7분 만에 첫 골, 14분 만에 두 번째 골이 나왔다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "교체 61, 득점 68(+7), 75(+14). 분기점 해석은 조간 분석으로 명시 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "3f16ef7bca",
+   "where": "3면 article '정정용 감독 인터뷰는 내일' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 정정용 경기 사진(2026.04.11 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:정정용:260411",
+    "desc": "정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:정정용:260411 desc: 정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "45cebfb563",
+   "where": "3면 article '정정용 감독 인터뷰는 내일'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북의 시즌 마지막 경기는 12월 6일 인천과의 38라운드 홈경기다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.upcoming_league 남은 경기 2026-12-06 전북 vs 인천 38R(마지막 항목) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "a5fb6a912b",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[최종전] 12월 6일 인천 홈 · 시즌 마지막 38라운드. 전북의 홈 최종전이다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.upcoming_league 2026-12-06 전북(홈) vs 인천 38R, 마지막 남은 경기 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "d32ef01bb2",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공격] 티아고·이동준 조합 · 이날 전북의 두 골은 모두 이동준의 도움, 티아고의 마무리였다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 득점 티아고 68·75, 도움 이동준 68·75 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "fb09cc3d28",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[수비] 후반 유효슈팅 7개 · 울산은 후반에만 유효슈팅 7개를 기록했다. 리드를 잡은 뒤 상대 슈팅을 줄이는 것이 숙제로 남았다는 것이 조간 분석이다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "second_half_record.home.onTarget=7 (숙제 판단은 조간 분석으로 명시) (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  },
+  {
+   "id": "cec068b95a",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[카드] 경고 3장 · 전북은 조위제·김영빈·이승우가 경고를 받았다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 경고 전북 조위제 21, 김영빈 84, 이승우 92; record.away.yellowCards=3 (snapshot 재조회 2회 live2·live3 동일 확인 후 대조)"
+  }
+ ]
+}
