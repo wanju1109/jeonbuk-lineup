@@ -1,0 +1,316 @@
+{
+ "key": "221-half",
+ "date": "2026-11-29",
+ "rows": [
+  {
+   "id": "dc9af62a9b",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전반 0-0, 송범근이 울산 유효슈팅 2개를 막았다",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record.home.onTarget=2, players.away 송범근 선방=2, 전반 0-0(gameStatus 1E) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "e14a2f1e50",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "울산 원정 37라운드 전반은 0-0. 울산이 점유율 58%와 슈팅 4개로 앞섰고, 전북은 슈팅 2개와 코너킥 4개를 기록했다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record.home.possession=58, home.attempts=4, away.attempts=2, away.corners=4 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "a266b12021",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 37R 울산 0-0 전북 (전반 종료)",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "gameStatus=1E, 0-0, round 37 울산 홈 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "a446afb155",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "경기 전 8위 · 승점 49",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank=8 pts=49 (경기 전 순위표) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "90b9be041a",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "다음 경기 12월 6일 인천 홈",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.upcoming_league 2026-12-06 전북 vs 인천 38R (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "daab442b78",
+   "where": "1면 hero '전반 0-0, 송범근이 울' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 송범근 경기 사진(2026.09.12 전북 vs FC 서울)",
+   "ref": {
+    "image": "commons:송범근:260912",
+    "desc": "송범근 경기 사진. 2026.09.12 전북 vs FC 서울"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:송범근:260912 desc: 송범근 경기 사진. 2026.09.12 전북 vs FC 서울"
+  },
+  {
+   "id": "4a80219707",
+   "where": "1면 hero '전반 0-0, 송범근이 울'",
+   "kind": "제목",
+   "risk": [],
+   "text": "전반 0-0, 송범근이 울산 유효슈팅 2개를 막았다 / 울산 점유율 58%, 슈팅 4-2. 전북은 코너킥 4개를 얻었다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record possession 58, attempts 4-2, away.corners 4 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "fd9ff2d152",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 29일 오후 2시 울산 문수 축구경기장에서 열린 K리그1 37라운드 울산 원정 전반을 0-0으로 마쳤다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "plan game kickoff 2026-11-29T14:00+09:00, venue 울산 문수 축구경기장, round 37 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "6c77c69e25",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "4분 이동경 유효슈팅 · 울산의 첫 유효슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 4분 유효슈팅 울산 이동경 (첫 유효슈팅 이벤트) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "dcce9f3b84",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "6분 에릭 유효슈팅 · 송범근이 선방 2개를 기록했다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 6분 유효슈팅 에릭, players 송범근 선방 2 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "0fd2402d9a",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "9분 전병관 슈팅 · 전북의 전반 첫 슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 9분 전병관 첫 전북 슈팅 이벤트, players 전병관 슈팅 1 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "1ae4824a0c",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "14분 에릭 경고 · 울산의 첫 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 14분 경고 에릭, 울산 첫 경고 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "fb247f43e0",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "21분 조위제 경고 · 전북은 전반 경고 1장.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 21분 조위제 경고, record.away.yellowCards=1 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "a31138a45d",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "30분 박용우 경고 · 울산 두 번째 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 30분 박용우 경고(울산 두 번째) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "affeeedd95",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "34분 울산 교체 · 이용 대신 윤종규가 들어갔다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 34분 교체 player=이용 player2=윤종규, players.home 이용 pos 0(교체아웃) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "9e7baab328",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "35분 윤종규 경고 · 교체로 들어간 뒤 경고를 받았다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 35분 경고 윤종규 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "4c87547b10",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "37분 조위제 슈팅 · 전북의 전반 두 번째 슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 37분 조위제, players.away 조위제 슈팅 1, away.attempts=2 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "9f3a38f6e7",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "전반의 선수 · 송범근",
+   "ref": {
+    "image": "player:20180025",
+    "desc": "송범근"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "players.away 송범근 선방 2, home.onTarget 2, 0-0 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "11eb0c9573",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공격] 티아고·이탈로의 첫 슈팅 · 전반 전북 슈팅 2개는 전병관과 조위제가 때렸다. 최전방 티아고와 이탈로는 슈팅 기록이 없었다. 이탈로는 패스 21개를 모두 성공했다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "players: 전병관·조위제 슈팅 각1, 티아고·이탈로 슈팅 없음, 이탈로 패스 21/21 (후반 전망은 조간 의견) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "830f35fce4",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[세트피스] 코너킥 4개를 골로 · 전북은 전반 코너킥 4개를 얻어 울산(2개)보다 많았다. 슈팅이 적은 날 세트피스가 득점 통로가 될 수 있다는 것이 조간 분석이다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record corners away 4 home 2 (득점 통로 전망은 조간 의견으로 명시) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "4ad220da5a",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[카드] 경고 3장을 안은 울산 · 울산은 에릭·박용우·윤종규가 전반에 경고를 받았다. 이 선수들이 후반에 몸싸움을 어떻게 가져가는지 볼 만하다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 경고 에릭·박용우·윤종규 (이후 문장은 의견) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "cd50abda76",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[순위] 경기 전 8위 · 승점 49 · 전북은 경기 전 K리그1 8위, 승점 49였다. 다음 경기는 12월 6일 인천과 홈 38라운드다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=221&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.jeonbuk 8위 49, upcoming_league 12-06 전북-인천 38R (snapshot 재조회 2회로 대조)"
+  }
+ ]
+}
