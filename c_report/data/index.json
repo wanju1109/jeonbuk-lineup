@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:59:10.047435+00:00",
+  "updated_at": "2026-11-29T21:58:33.115181+00:00",
   "matches": [
     {
       "game_id": "4",
@@ -552,7 +552,9 @@
       "venue": "울산 문수",
       "attendance": 15120,
       "file": "./data/221.json",
-      "label": "울산 VS 전북 (221, 11/29)"
+      "label": "울산 VS 전북 (221, 11/29)",
+      "attendance_home": 14266,
+      "attendance_away": 854
     }
   ]
 }
