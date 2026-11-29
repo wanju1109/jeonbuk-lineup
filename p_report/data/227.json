@@ -1,0 +1,1262 @@
+{
+  "meta": {
+    "game_id": "227",
+    "year": "2026",
+    "round": 38,
+    "competition": "하나은행 K리그1",
+    "home": {
+      "name": "강원",
+      "team_id": "K21"
+    },
+    "away": {
+      "name": "서울",
+      "team_id": "K09"
+    },
+    "opponent": "서울",
+    "ha": "H",
+    "jeonbuk_match": false,
+    "venue": "강릉하이원아레나",
+    "attendance_hint": {
+      "avg": 5856,
+      "games": 19,
+      "total": 111262
+    },
+    "kickoff": "2026-12-06T19:00:00+09:00",
+    "kickoff_label": "2026-12-06 19:00 KST",
+    "date_md": "12/06",
+    "label": "강원 VS 서울 (227, 12/06)",
+    "hours_to_kickoff": 159.9,
+    "within_48h": false,
+    "published": false,
+    "generated_at": "2026-11-30T03:03:56.938476+09:00",
+    "preview_hours": 48.0
+  },
+  "headline": "38R PREVIEW · 강원 vs 서울",
+  "thesis": "강원 vs 서울. 강원 최근 D L W L W, 서울 최근 D L L W W. 홈 강원이(가) 템포를 가져가며 xG 1.48 수준의 기회를 유지할 수 있는지가 관건입니다.",
+  "briefing": [
+    "강원 vs 서울. 강원 최근 D L W L W (2승 1무 2패 / 최근 5경기). 서울 최근 D L L W W (2승 1무 2패 / 최근 5경기).",
+    "최근 5경기 평균 — 강원 xG 1.48·슈팅 13.6, 서울 xG 1.34·슈팅 11.8. 패스 성공률 69.9% vs 69.1%.",
+    "올 시즌 맞대결 2경기 — 강원 기준 0승 1무 1패.",
+    "경기장 강릉하이원아레나 · 강원 홈. 홈팀이 템포와 공간을 가져가는지 먼저 보면 됩니다.",
+    "선수 포커스 — 강원: 최근 가용 칠판 데이터 5경기 기준, 서울: 최근 가용 칠판 데이터 5경기 기준."
+  ],
+  "scout": {
+    "contrast": "강원은 기회 창출↑, 슈팅 많음, 수비 기회 허용 흐름이고, 서울은(는) 수비 기회 허용, 적극 압박 그림입니다. 최근 xG 1.48 vs 1.34, 슈팅 13.6 vs 11.8, 파이널 서드 터치 28.2% vs 23.2%입니다.",
+    "edge": [
+      "홈 이점(강원). 익숙한 경기장에서 라인 높이·템포 조절이 유리합니다."
+    ],
+    "risk": [
+      "조급한 장거리 슈팅은 금물. 기회가 비슷할수록 전환 수비 한 장면이 승부처입니다."
+    ],
+    "target": [
+      "중원 볼 경합과 측면 숫자 — 누가 더 넓게 펼치는지가 초반 분위기를 가릅니다.",
+      "첫 골 전후 템포 변화 — K리그는 선제골 이후 한 방 역습이 자주 나옵니다.",
+      "세트피스·코너 연결 — xG가 낮을수록 dead ball 비중이 커집니다."
+    ],
+    "caution": [
+      "서울 압박 시도가 많습니다. 강원 빌드업 첫 패스 실수를 줄여야 합니다.",
+      "서울 역습 첫 패스와 강원의 앞공간 커버."
+    ]
+  },
+  "matchup": {
+    "rows": [
+      {
+        "label": "경기당 xG",
+        "jeonbuk": 1.48,
+        "opponent": 1.34,
+        "better": "jeonbuk"
+      },
+      {
+        "label": "경기당 xGA(허용 xG)",
+        "jeonbuk": 1.67,
+        "opponent": 1.63,
+        "better": "opponent"
+      },
+      {
+        "label": "슈팅",
+        "jeonbuk": 13.6,
+        "opponent": 11.8,
+        "better": "jeonbuk"
+      },
+      {
+        "label": "유효슈팅",
+        "jeonbuk": 6.2,
+        "opponent": 4.6,
+        "better": "jeonbuk"
+      },
+      {
+        "label": "패스 성공률",
+        "jeonbuk": 69.9,
+        "opponent": 69.1,
+        "suffix": "%",
+        "better": "jeonbuk"
+      },
+      {
+        "label": "파이널 서드 터치",
+        "jeonbuk": 28.2,
+        "opponent": 23.2,
+        "suffix": "%",
+        "better": "jeonbuk"
+      },
+      {
+        "label": "압박 시도(PPDA proxy)",
+        "jeonbuk": 21.0,
+        "opponent": 21.4,
+        "better": "opponent"
+      }
+    ],
+    "summary": "최근 5경기 기준 — 강원 xG 1.48 / xGA 1.67, 서울 xG 1.34 / xGA 1.63."
+  },
+  "pulse": {
+    "home": {
+      "name": "강원",
+      "sample": 5,
+      "points": 7,
+      "ppg": 1.4,
+      "goals_pg": 2.0,
+      "conceded_pg": 1.8,
+      "xg_delta": 2.59,
+      "xg_sample": 5,
+      "clean_sheets": 0
+    },
+    "away": {
+      "name": "서울",
+      "sample": 5,
+      "points": 7,
+      "ppg": 1.4,
+      "goals_pg": 1.4,
+      "conceded_pg": 1.0,
+      "xg_delta": 0.29,
+      "xg_sample": 5,
+      "clean_sheets": 1
+    },
+    "verdict": "최근 승점 흐름은 팽팽합니다. 한 번의 전환·세트피스가 결과를 바꿀 수 있는 매치업입니다.",
+    "sample_note": "최근 5경기 기준 · xG 대비 득점은 xG가 있는 경기만 반영"
+  },
+  "lineups": {
+    "home": {
+      "team": "강원",
+      "xi": [
+        {
+          "player_id": "20130134",
+          "name": "박청효",
+          "back_no": 1,
+          "pos": "GK",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 519,
+          "score": 65.0
+        },
+        {
+          "player_id": "20160098",
+          "name": "김대원",
+          "back_no": 7,
+          "pos": "MF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 519,
+          "score": 65.0
+        },
+        {
+          "player_id": "20170182",
+          "name": "이유현",
+          "back_no": 97,
+          "pos": "MF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 502,
+          "score": 64.86
+        },
+        {
+          "player_id": "20230270",
+          "name": "강준혁",
+          "back_no": 99,
+          "pos": "DF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 330,
+          "score": 63.26
+        },
+        {
+          "player_id": "20200077",
+          "name": "서민우",
+          "back_no": 4,
+          "pos": "MF",
+          "starts": 4,
+          "apps": 5,
+          "minutes": 376,
+          "score": 60.31
+        },
+        {
+          "player_id": "20200066",
+          "name": "고영준",
+          "back_no": 11,
+          "pos": "FW",
+          "starts": 4,
+          "apps": 5,
+          "minutes": 294,
+          "score": 49.34
+        },
+        {
+          "player_id": "20180057",
+          "name": "최병찬",
+          "back_no": 96,
+          "pos": "FW",
+          "starts": 4,
+          "apps": 4,
+          "minutes": 262,
+          "score": 46.62
+        },
+        {
+          "player_id": "20180157",
+          "name": "박호영",
+          "back_no": 24,
+          "pos": "DF",
+          "starts": 2,
+          "apps": 2,
+          "minutes": 191,
+          "score": 37.86
+        },
+        {
+          "player_id": "20170164",
+          "name": "모재현",
+          "back_no": 10,
+          "pos": "MF",
+          "starts": 2,
+          "apps": 2,
+          "minutes": 188,
+          "score": 37.84
+        },
+        {
+          "player_id": "20210104",
+          "name": "이기혁",
+          "back_no": 13,
+          "pos": "DF",
+          "starts": 3,
+          "apps": 4,
+          "minutes": 360,
+          "score": 37.29
+        },
+        {
+          "player_id": "20240097",
+          "name": "신민하",
+          "back_no": 47,
+          "pos": "DF",
+          "starts": 2,
+          "apps": 3,
+          "minutes": 223,
+          "score": 35.36
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "20230308",
+          "name": "강투지",
+          "back_no": 23,
+          "pos": "DF",
+          "starts": 3,
+          "apps": 4,
+          "minutes": 385,
+          "score": 30.15
+        },
+        {
+          "player_id": "20180235",
+          "name": "김동현",
+          "back_no": 6,
+          "pos": "MF",
+          "starts": 2,
+          "apps": 5,
+          "minutes": 179,
+          "score": 27.79
+        },
+        {
+          "player_id": "20100014",
+          "name": "홍철",
+          "back_no": 33,
+          "pos": "DF",
+          "starts": 2,
+          "apps": 4,
+          "minutes": 219,
+          "score": 25.74
+        },
+        {
+          "player_id": "20260348",
+          "name": "제시",
+          "back_no": 70,
+          "pos": "MF",
+          "starts": 2,
+          "apps": 3,
+          "minutes": 222,
+          "score": 22.79
+        },
+        {
+          "player_id": "20160113",
+          "name": "김건희",
+          "back_no": 9,
+          "pos": "FW",
+          "starts": 1,
+          "apps": 3,
+          "minutes": 208,
+          "score": 21.03
+        }
+      ],
+      "sample_games": 5,
+      "confidence": "높음",
+      "excluded": [],
+      "method": "최근 가용 경기의 선발 횟수·출전 시간·최신 경기 가중치로 산출(이적·경고누적 제외)",
+      "disclaimer": "예상 XI이며 부상·징계·당일 컨디션·감독 선택은 완벽히 반영되지 않을 수 있습니다. 공식 선발 명단과 다를 수 있습니다."
+    },
+    "away": {
+      "team": "서울",
+      "xi": [
+        {
+          "player_id": "20200301",
+          "name": "구성윤",
+          "back_no": 25,
+          "pos": "GK",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 406,
+          "score": 63.99
+        },
+        {
+          "player_id": "20170185",
+          "name": "김진수",
+          "back_no": 22,
+          "pos": "DF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 406,
+          "score": 63.99
+        },
+        {
+          "player_id": "20260048",
+          "name": "로스",
+          "back_no": 37,
+          "pos": "DF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 406,
+          "score": 63.99
+        },
+        {
+          "player_id": "20160099",
+          "name": "정승원",
+          "back_no": 7,
+          "pos": "MF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 406,
+          "score": 63.99
+        },
+        {
+          "player_id": "20240179",
+          "name": "안데르손",
+          "back_no": 10,
+          "pos": "MF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 398,
+          "score": 63.97
+        },
+        {
+          "player_id": "20260045",
+          "name": "바베츠",
+          "back_no": 6,
+          "pos": "MF",
+          "starts": 5,
+          "apps": 5,
+          "minutes": 391,
+          "score": 63.85
+        },
+        {
+          "player_id": "20170229",
+          "name": "문선민",
+          "back_no": 27,
+          "pos": "FW",
+          "starts": 3,
+          "apps": 5,
+          "minutes": 231,
+          "score": 52.11
+        },
+        {
+          "player_id": "20180233",
+          "name": "박수일",
+          "back_no": 66,
+          "pos": "DF",
+          "starts": 4,
+          "apps": 4,
+          "minutes": 299,
+          "score": 46.99
+        },
+        {
+          "player_id": "20240324",
+          "name": "야잔",
+          "back_no": 5,
+          "pos": "DF",
+          "starts": 4,
+          "apps": 4,
+          "minutes": 306,
+          "score": 42.99
+        },
+        {
+          "player_id": "20250331",
+          "name": "클리말라",
+          "back_no": 9,
+          "pos": "FW",
+          "starts": 3,
+          "apps": 5,
+          "minutes": 273,
+          "score": 42.27
+        },
+        {
+          "player_id": "20260049",
+          "name": "손정범",
+          "back_no": 42,
+          "pos": "MF",
+          "starts": 3,
+          "apps": 5,
+          "minutes": 221,
+          "score": 35.01
+        }
+      ],
+      "bench": [
+        {
+          "player_id": "20180073",
+          "name": "조영욱",
+          "back_no": 18,
+          "pos": "FW",
+          "starts": 2,
+          "apps": 2,
+          "minutes": 117,
+          "score": 25.17
+        },
+        {
+          "player_id": "20230093",
+          "name": "황도윤",
+          "back_no": 41,
+          "pos": "MF",
+          "starts": 1,
+          "apps": 3,
+          "minutes": 71,
+          "score": 23.71
+        },
+        {
+          "player_id": "20200041",
+          "name": "최준",
+          "back_no": 16,
+          "pos": "DF",
+          "starts": 1,
+          "apps": 4,
+          "minutes": 107,
+          "score": 23.07
+        },
+        {
+          "player_id": "20170052",
+          "name": "이승모",
+          "back_no": 8,
+          "pos": "MF",
+          "starts": 2,
+          "apps": 3,
+          "minutes": 157,
+          "score": 22.17
+        },
+        {
+          "player_id": "20180008",
+          "name": "이상민",
+          "back_no": 4,
+          "pos": "DF",
+          "starts": 1,
+          "apps": 1,
+          "minutes": 86,
+          "score": 20.86
+        }
+      ],
+      "sample_games": 5,
+      "confidence": "높음",
+      "excluded": [],
+      "method": "최근 가용 경기의 선발 횟수·출전 시간·최신 경기 가중치로 산출(이적·경고누적 제외)",
+      "disclaimer": "예상 XI이며 부상·징계·당일 컨디션·감독 선택은 완벽히 반영되지 않을 수 있습니다. 공식 선발 명단과 다를 수 있습니다."
+    }
+  },
+  "h2h_summary": {
+    "wins": 0,
+    "draws": 1,
+    "losses": 1,
+    "games": 2
+  },
+  "form": {
+    "jeonbuk": [
+      {
+        "game_id": "198",
+        "year": "2026",
+        "round": 33,
+        "date": "2026-10-24",
+        "home": "서울",
+        "away": "강원",
+        "score": "1:1",
+        "result": "D",
+        "opponent": "서울",
+        "ha": "A",
+        "xg": 1.87,
+        "xga": 1.31,
+        "shots": 11,
+        "sot": 5,
+        "goals_for": 1,
+        "goals_against": 1,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 71.6,
+        "final_third_pct": 22.5,
+        "presses": 20,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "202",
+        "year": "2026",
+        "round": 34,
+        "date": "2026-11-01",
+        "home": "울산",
+        "away": "강원",
+        "score": "2:1",
+        "result": "L",
+        "opponent": "울산",
+        "ha": "A",
+        "xg": 0.53,
+        "xga": 1.67,
+        "shots": 9,
+        "sot": 5,
+        "goals_for": 1,
+        "goals_against": 2,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 70.1,
+        "final_third_pct": 21.7,
+        "presses": 11,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "209",
+        "year": "2026",
+        "round": 35,
+        "date": "2026-11-08",
+        "home": "강원",
+        "away": "전북",
+        "score": "3:2",
+        "result": "W",
+        "opponent": "전북",
+        "ha": "H",
+        "xg": 1.53,
+        "xga": 1.41,
+        "shots": 22,
+        "sot": 11,
+        "goals_for": 3,
+        "goals_against": 2
+      },
+      {
+        "game_id": "213",
+        "year": "2026",
+        "round": 36,
+        "date": "2026-11-21",
+        "home": "강원",
+        "away": "대전",
+        "score": "1:3",
+        "result": "L",
+        "opponent": "대전",
+        "ha": "H",
+        "xg": 1.09,
+        "xga": 1.68,
+        "shots": 14,
+        "sot": 6,
+        "goals_for": 1,
+        "goals_against": 3,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 71.0,
+        "final_third_pct": 34.9,
+        "presses": 29,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "222",
+        "year": "2026",
+        "round": 37,
+        "date": "2026-11-29",
+        "home": "인천",
+        "away": "강원",
+        "score": "1:4",
+        "result": "W",
+        "opponent": "인천",
+        "ha": "A",
+        "xg": 2.39,
+        "xga": 2.26,
+        "shots": 12,
+        "sot": 4,
+        "goals_for": 4,
+        "goals_against": 1,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 68.2,
+        "final_third_pct": 26.4,
+        "presses": 15,
+        "stats_source": "portal"
+      }
+    ],
+    "opponent": [
+      {
+        "game_id": "198",
+        "year": "2026",
+        "round": 33,
+        "date": "2026-10-24",
+        "home": "서울",
+        "away": "강원",
+        "score": "1:1",
+        "result": "D",
+        "opponent": "강원",
+        "ha": "H",
+        "xg": 1.31,
+        "xga": 1.87,
+        "shots": 9,
+        "sot": 4,
+        "goals_for": 1,
+        "goals_against": 1,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 62.4,
+        "final_third_pct": 20.5,
+        "presses": 8,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "203",
+        "year": "2026",
+        "round": 34,
+        "date": "2026-11-01",
+        "home": "서울",
+        "away": "인천",
+        "score": "0:1",
+        "result": "L",
+        "opponent": "인천",
+        "ha": "H",
+        "xg": 0.49,
+        "xga": 0.53,
+        "shots": 7,
+        "sot": 2,
+        "goals_for": 0,
+        "goals_against": 1,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 68.0,
+        "final_third_pct": 17.9,
+        "presses": 13,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "207",
+        "year": "2026",
+        "round": 35,
+        "date": "2026-11-08",
+        "home": "서울",
+        "away": "울산",
+        "score": "1:2",
+        "result": "L",
+        "opponent": "울산",
+        "ha": "H",
+        "xg": 1.74,
+        "xga": 1.24,
+        "shots": 15,
+        "sot": 6,
+        "goals_for": 1,
+        "goals_against": 2,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 78.8,
+        "final_third_pct": 29.4,
+        "presses": 39,
+        "stats_source": "portal"
+      },
+      {
+        "game_id": "211",
+        "year": "2026",
+        "round": 36,
+        "date": "2026-11-21",
+        "home": "전북",
+        "away": "서울",
+        "score": "0:1",
+        "result": "W",
+        "opponent": "전북",
+        "ha": "A",
+        "xg": 0.77,
+        "xga": 3.25,
+        "shots": 10,
+        "sot": 5,
+        "goals_for": 1,
+        "goals_against": 0
+      },
+      {
+        "game_id": "217",
+        "year": "2026",
+        "round": 37,
+        "date": "2026-11-28",
+        "home": "서울",
+        "away": "대전",
+        "score": "4:1",
+        "result": "W",
+        "opponent": "대전",
+        "ha": "H",
+        "xg": 2.4,
+        "xga": 1.26,
+        "shots": 18,
+        "sot": 6,
+        "goals_for": 4,
+        "goals_against": 1,
+        "stats_limited": false,
+        "score_source": "official",
+        "pass_pct": 67.5,
+        "final_third_pct": 25.0,
+        "presses": 21,
+        "stats_source": "portal"
+      }
+    ]
+  },
+  "h2h": [
+    {
+      "game_id": "55",
+      "round": 10,
+      "date": "2026-04-25",
+      "home": "강원",
+      "away": "서울",
+      "score": "1:2",
+      "result": "L",
+      "venue": "강릉하이원아레나"
+    },
+    {
+      "game_id": "102",
+      "round": 17,
+      "date": "2026-07-12",
+      "home": "서울",
+      "away": "강원",
+      "score": "0:0",
+      "result": "D",
+      "venue": "서울 월드컵"
+    }
+  ],
+  "style": {
+    "jeonbuk": {
+      "name": "강원",
+      "team_id": "K21",
+      "tags": [
+        "기회 창출↑",
+        "슈팅 많음",
+        "수비 기회 허용",
+        "전진 점유",
+        "적극 압박"
+      ],
+      "record": "2승 1무 2패 / 최근 5경기",
+      "goals_for": 10,
+      "goals_against": 9,
+      "goal_diff": 1,
+      "avg_xg": 1.48,
+      "avg_xga": 1.67,
+      "avg_shots": 13.6,
+      "avg_sot": 6.2,
+      "avg_pass_pct": 69.9,
+      "avg_final_third_pct": 28.2,
+      "avg_presses": 21.0,
+      "avg_x": 50.5,
+      "samples": 5
+    },
+    "opponent": {
+      "name": "서울",
+      "team_id": "K09",
+      "tags": [
+        "수비 기회 허용",
+        "적극 압박"
+      ],
+      "record": "2승 1무 2패 / 최근 5경기",
+      "goals_for": 7,
+      "goals_against": 5,
+      "goal_diff": 2,
+      "avg_xg": 1.34,
+      "avg_xga": 1.63,
+      "avg_shots": 11.8,
+      "avg_sot": 4.6,
+      "avg_pass_pct": 69.1,
+      "avg_final_third_pct": 23.2,
+      "avg_presses": 21.4,
+      "avg_x": 48.8,
+      "samples": 5
+    }
+  },
+  "players": {
+    "jeonbuk": [
+      {
+        "player_id": "20160098",
+        "name": "김대원",
+        "back_no": 7,
+        "pos": "MF",
+        "games": 5,
+        "xg": 0.45,
+        "goals": 0,
+        "shots": 10,
+        "keypass": 10,
+        "touches": 246,
+        "press": 26,
+        "minutes": 519,
+        "note": "키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+        "stat_line": "최근 5경기 · xG 0.45 · 골 0 · 슈팅 10 · 키패스 10 · 압박 26 · 터치 246"
+      },
+      {
+        "player_id": "20260348",
+        "name": "제시",
+        "back_no": 70,
+        "pos": "MF",
+        "games": 3,
+        "xg": 0.55,
+        "goals": 1,
+        "shots": 2,
+        "keypass": 4,
+        "touches": 80,
+        "press": 3,
+        "minutes": 222,
+        "note": "마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요.",
+        "stat_line": "최근 3경기 · xG 0.55 · 골 1 · 슈팅 2 · 키패스 4"
+      },
+      {
+        "player_id": "20200077",
+        "name": "서민우",
+        "back_no": 4,
+        "pos": "MF",
+        "games": 5,
+        "xg": 0.0,
+        "goals": 0,
+        "shots": 0,
+        "keypass": 8,
+        "touches": 272,
+        "press": 6,
+        "minutes": 376,
+        "note": "키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+        "stat_line": "최근 5경기 · xG 0.0 · 골 0 · 슈팅 0 · 키패스 8 · 압박 6 · 터치 272"
+      },
+      {
+        "player_id": "20210116",
+        "name": "박상혁",
+        "back_no": 19,
+        "pos": "대기",
+        "games": 3,
+        "xg": 1.03,
+        "goals": 1,
+        "shots": 6,
+        "keypass": 0,
+        "touches": 45,
+        "press": 0,
+        "minutes": 106,
+        "note": "마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요.",
+        "stat_line": "최근 3경기 · xG 1.03 · 골 1 · 슈팅 6 · 키패스 0"
+      }
+    ],
+    "opponent_danger": [
+      {
+        "player_id": "20160099",
+        "name": "정승원",
+        "back_no": 7,
+        "pos": "MF",
+        "games": 5,
+        "xg": 1.78,
+        "goals": 3,
+        "shots": 16,
+        "keypass": 8,
+        "touches": 280,
+        "press": 31,
+        "minutes": 406,
+        "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "stat_line": "최근 5경기 · xG 1.78 · 골 3 · 슈팅 16 · 키패스 8 · 압박 31 · 터치 280"
+      },
+      {
+        "player_id": "20250331",
+        "name": "클리말라",
+        "back_no": 9,
+        "pos": "대기",
+        "games": 5,
+        "xg": 2.92,
+        "goals": 4,
+        "shots": 13,
+        "keypass": 3,
+        "touches": 128,
+        "press": 1,
+        "minutes": 273,
+        "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "stat_line": "최근 5경기 · xG 2.92 · 골 4 · 슈팅 13 · 키패스 3 · 터치 128"
+      },
+      {
+        "player_id": "20240179",
+        "name": "안데르손",
+        "back_no": 10,
+        "pos": "MF",
+        "games": 5,
+        "xg": 0.85,
+        "goals": 1,
+        "shots": 6,
+        "keypass": 10,
+        "touches": 278,
+        "press": 10,
+        "minutes": 398,
+        "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "stat_line": "최근 5경기 · xG 0.85 · 골 1 · 슈팅 6 · 키패스 10 · 압박 10 · 터치 278"
+      },
+      {
+        "player_id": "20170229",
+        "name": "문선민",
+        "back_no": 27,
+        "pos": "FW",
+        "games": 5,
+        "xg": 0.37,
+        "goals": 1,
+        "shots": 3,
+        "keypass": 10,
+        "touches": 174,
+        "press": 15,
+        "minutes": 231,
+        "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "stat_line": "최근 5경기 · xG 0.37 · 골 1 · 슈팅 3 · 키패스 10 · 압박 15 · 터치 174"
+      }
+    ],
+    "opponent_hub": [
+      {
+        "player_id": "20170185",
+        "name": "김진수",
+        "back_no": 22,
+        "pos": "DF",
+        "games": 5,
+        "xg": 0.08,
+        "goals": 1,
+        "shots": 4,
+        "keypass": 5,
+        "touches": 312,
+        "press": 21,
+        "minutes": 406,
+        "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "stat_line": "최근 5경기 · xG 0.08 · 골 1 · 슈팅 4 · 키패스 5 · 압박 21 · 터치 312"
+      },
+      {
+        "player_id": "20260045",
+        "name": "바베츠",
+        "back_no": 6,
+        "pos": "MF",
+        "games": 5,
+        "xg": 0.61,
+        "goals": 1,
+        "shots": 8,
+        "keypass": 3,
+        "touches": 369,
+        "press": 2,
+        "minutes": 391,
+        "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "stat_line": "최근 5경기 · xG 0.61 · 골 1 · 슈팅 8 · 키패스 3 · 터치 369"
+      },
+      {
+        "player_id": "20180233",
+        "name": "박수일",
+        "back_no": 66,
+        "pos": "DF",
+        "games": 4,
+        "xg": 0.04,
+        "goals": 0,
+        "shots": 1,
+        "keypass": 3,
+        "touches": 211,
+        "press": 7,
+        "minutes": 299,
+        "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "stat_line": "최근 4경기 · xG 0.04 · 골 0 · 슈팅 1 · 키패스 3 · 압박 7 · 터치 211"
+      },
+      {
+        "player_id": "20260048",
+        "name": "로스",
+        "back_no": 37,
+        "pos": "DF",
+        "games": 5,
+        "xg": 0.08,
+        "goals": 0,
+        "shots": 1,
+        "keypass": 1,
+        "touches": 382,
+        "press": 0,
+        "minutes": 406,
+        "note": "볼 순환의 허브. 압박 타이밍을 여기에 맞추면 상대 템포가 죽습니다.",
+        "stat_line": "최근 5경기 · xG 0.08 · 골 0 · 슈팅 1 · 키패스 1 · 터치 382"
+      }
+    ],
+    "meta": {
+      "jeonbuk": {
+        "games": 5,
+        "sample_note": "최근 가용 칠판 데이터 5경기 기준",
+        "game_ids": [
+          "121",
+          "138",
+          "143",
+          "166",
+          "209"
+        ]
+      },
+      "opponent": {
+        "games": 5,
+        "sample_note": "최근 가용 칠판 데이터 5경기 기준",
+        "game_ids": [
+          "130",
+          "135",
+          "139",
+          "169",
+          "211"
+        ]
+      }
+    }
+  },
+  "cards": [
+    {
+      "key": "jb_key",
+      "label": "강원 핵심 선수",
+      "items": [
+        "#7 김대원 — 최근 5경기 · xG 0.45 · 골 0 · 슈팅 10 · 키패스 10 · 압박 26 · 터치 246. 키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+        "#70 제시 — 최근 3경기 · xG 0.55 · 골 1 · 슈팅 2 · 키패스 4. 마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요.",
+        "#4 서민우 — 최근 5경기 · xG 0.0 · 골 0 · 슈팅 0 · 키패스 8 · 압박 6 · 터치 272. 키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+        "#19 박상혁 — 최근 3경기 · xG 1.03 · 골 1 · 슈팅 6 · 키패스 0. 마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요."
+      ],
+      "players": [
+        {
+          "player_id": "20160098",
+          "name": "김대원",
+          "back_no": 7,
+          "pos": "MF",
+          "games": 5,
+          "xg": 0.45,
+          "goals": 0,
+          "shots": 10,
+          "keypass": 10,
+          "touches": 246,
+          "press": 26,
+          "minutes": 519,
+          "note": "키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+          "stat_line": "최근 5경기 · xG 0.45 · 골 0 · 슈팅 10 · 키패스 10 · 압박 26 · 터치 246"
+        },
+        {
+          "player_id": "20260348",
+          "name": "제시",
+          "back_no": 70,
+          "pos": "MF",
+          "games": 3,
+          "xg": 0.55,
+          "goals": 1,
+          "shots": 2,
+          "keypass": 4,
+          "touches": 80,
+          "press": 3,
+          "minutes": 222,
+          "note": "마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요.",
+          "stat_line": "최근 3경기 · xG 0.55 · 골 1 · 슈팅 2 · 키패스 4"
+        },
+        {
+          "player_id": "20200077",
+          "name": "서민우",
+          "back_no": 4,
+          "pos": "MF",
+          "games": 5,
+          "xg": 0.0,
+          "goals": 0,
+          "shots": 0,
+          "keypass": 8,
+          "touches": 272,
+          "press": 6,
+          "minutes": 376,
+          "note": "키패스로 공격 루트를 여는 타입. 하프스페이스·측면 전환의 종착점이 됩니다.",
+          "stat_line": "최근 5경기 · xG 0.0 · 골 0 · 슈팅 0 · 키패스 8 · 압박 6 · 터치 272"
+        },
+        {
+          "player_id": "20210116",
+          "name": "박상혁",
+          "back_no": 19,
+          "pos": "대기",
+          "games": 3,
+          "xg": 1.03,
+          "goals": 1,
+          "shots": 6,
+          "keypass": 0,
+          "touches": 45,
+          "press": 0,
+          "minutes": 106,
+          "note": "마무·기회 창출의 중심축. 박스 진입·컷백 완성도를 이 선수에게 연결하세요.",
+          "stat_line": "최근 3경기 · xG 1.03 · 골 1 · 슈팅 6 · 키패스 0"
+        }
+      ]
+    },
+    {
+      "key": "opp_watch",
+      "label": "조심할 서울 선수",
+      "items": [
+        "#7 정승원 — 최근 5경기 · xG 1.78 · 골 3 · 슈팅 16 · 키패스 8 · 압박 31 · 터치 280. 박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "#9 클리말라 — 최근 5경기 · xG 2.92 · 골 4 · 슈팅 13 · 키패스 3 · 터치 128. 박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "#10 안데르손 — 최근 5경기 · xG 0.85 · 골 1 · 슈팅 6 · 키패스 10 · 압박 10 · 터치 278. 박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+        "#27 문선민 — 최근 5경기 · xG 0.37 · 골 1 · 슈팅 3 · 키패스 10 · 압박 15 · 터치 174. 박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요."
+      ],
+      "players": [
+        {
+          "player_id": "20160099",
+          "name": "정승원",
+          "back_no": 7,
+          "pos": "MF",
+          "games": 5,
+          "xg": 1.78,
+          "goals": 3,
+          "shots": 16,
+          "keypass": 8,
+          "touches": 280,
+          "press": 31,
+          "minutes": 406,
+          "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+          "stat_line": "최근 5경기 · xG 1.78 · 골 3 · 슈팅 16 · 키패스 8 · 압박 31 · 터치 280"
+        },
+        {
+          "player_id": "20250331",
+          "name": "클리말라",
+          "back_no": 9,
+          "pos": "대기",
+          "games": 5,
+          "xg": 2.92,
+          "goals": 4,
+          "shots": 13,
+          "keypass": 3,
+          "touches": 128,
+          "press": 1,
+          "minutes": 273,
+          "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+          "stat_line": "최근 5경기 · xG 2.92 · 골 4 · 슈팅 13 · 키패스 3 · 터치 128"
+        },
+        {
+          "player_id": "20240179",
+          "name": "안데르손",
+          "back_no": 10,
+          "pos": "MF",
+          "games": 5,
+          "xg": 0.85,
+          "goals": 1,
+          "shots": 6,
+          "keypass": 10,
+          "touches": 278,
+          "press": 10,
+          "minutes": 398,
+          "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+          "stat_line": "최근 5경기 · xG 0.85 · 골 1 · 슈팅 6 · 키패스 10 · 압박 10 · 터치 278"
+        },
+        {
+          "player_id": "20170229",
+          "name": "문선민",
+          "back_no": 27,
+          "pos": "FW",
+          "games": 5,
+          "xg": 0.37,
+          "goals": 1,
+          "shots": 3,
+          "keypass": 10,
+          "touches": 174,
+          "press": 15,
+          "minutes": 231,
+          "note": "박스 안·주변 마무리를 최우선 마크. 세트피스·크로스가 오면 1순위로 붙으세요.",
+          "stat_line": "최근 5경기 · xG 0.37 · 골 1 · 슈팅 3 · 키패스 10 · 압박 15 · 터치 174"
+        }
+      ]
+    },
+    {
+      "key": "opp_hub",
+      "label": "최근 서울 전개 중심",
+      "items": [
+        "#22 김진수 — 최근 5경기 · xG 0.08 · 골 1 · 슈팅 4 · 키패스 5 · 압박 21 · 터치 312. 서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "#6 바베츠 — 최근 5경기 · xG 0.61 · 골 1 · 슈팅 8 · 키패스 3 · 터치 369. 서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "#66 박수일 — 최근 4경기 · xG 0.04 · 골 0 · 슈팅 1 · 키패스 3 · 압박 7 · 터치 211. 서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+        "#37 로스 — 최근 5경기 · xG 0.08 · 골 0 · 슈팅 1 · 키패스 1 · 터치 382. 볼 순환의 허브. 압박 타이밍을 여기에 맞추면 상대 템포가 죽습니다."
+      ],
+      "players": [
+        {
+          "player_id": "20170185",
+          "name": "김진수",
+          "back_no": 22,
+          "pos": "DF",
+          "games": 5,
+          "xg": 0.08,
+          "goals": 1,
+          "shots": 4,
+          "keypass": 5,
+          "touches": 312,
+          "press": 21,
+          "minutes": 406,
+          "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+          "stat_line": "최근 5경기 · xG 0.08 · 골 1 · 슈팅 4 · 키패스 5 · 압박 21 · 터치 312"
+        },
+        {
+          "player_id": "20260045",
+          "name": "바베츠",
+          "back_no": 6,
+          "pos": "MF",
+          "games": 5,
+          "xg": 0.61,
+          "goals": 1,
+          "shots": 8,
+          "keypass": 3,
+          "touches": 369,
+          "press": 2,
+          "minutes": 391,
+          "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+          "stat_line": "최근 5경기 · xG 0.61 · 골 1 · 슈팅 8 · 키패스 3 · 터치 369"
+        },
+        {
+          "player_id": "20180233",
+          "name": "박수일",
+          "back_no": 66,
+          "pos": "DF",
+          "games": 4,
+          "xg": 0.04,
+          "goals": 0,
+          "shots": 1,
+          "keypass": 3,
+          "touches": 211,
+          "press": 7,
+          "minutes": 299,
+          "note": "서울 최근 공격이 이 선수의 연결을 거쳐 가는 비중이 큽니다. 압박 트리거로 잡으세요.",
+          "stat_line": "최근 4경기 · xG 0.04 · 골 0 · 슈팅 1 · 키패스 3 · 압박 7 · 터치 211"
+        },
+        {
+          "player_id": "20260048",
+          "name": "로스",
+          "back_no": 37,
+          "pos": "DF",
+          "games": 5,
+          "xg": 0.08,
+          "goals": 0,
+          "shots": 1,
+          "keypass": 1,
+          "touches": 382,
+          "press": 0,
+          "minutes": 406,
+          "note": "볼 순환의 허브. 압박 타이밍을 여기에 맞추면 상대 템포가 죽습니다.",
+          "stat_line": "최근 5경기 · xG 0.08 · 골 0 · 슈팅 1 · 키패스 1 · 터치 382"
+        }
+      ]
+    },
+    {
+      "key": "prep",
+      "label": "매치업 대비 포인트",
+      "items": [
+        "서울 최근 압박 시도가 많습니다(경기당 21.4). 빌드업은 짧은 3패스·서드맨으로 첫 압박을 통과해야 합니다.",
+        "서울 허용 xG 1.63로 수비 구멍이 있습니다. 초반 압박으로 실수를 유도한 뒤 빠른 전환으로 xG를 쌓는 편이 맞습니다.",
+        "홈에서는 초반부터 라인 높이를 올려 상대를 하프라인 밖으로 밀어내고, 관중 앞에서 전환 속도를 유지하세요."
+      ],
+      "players": []
+    }
+  ],
+  "sources": [
+    "c_report/data/schedule.json",
+    "c_report/data/index.json",
+    "c_report chalk board match files",
+    "c_report/data/club-attendance.json"
+  ],
+  "note": "킥오프 시각이 일정에 없으면 당일 19:00 KST로 가정합니다. 포털 확정 시각과 다를 수 있습니다. 선수 포커스는 가용 칠판 경기 기준입니다."
+}
