@@ -1,0 +1,501 @@
+{
+ "no": 39,
+ "date": "2026-11-30",
+ "rows": [
+  {
+   "id": "7781631977",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "티아고 두 골, 전북 울산 원정 2-1 승리… 현대가 더비 6연승",
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3766683",
+   "verdict": "일치",
+   "memo": "티아고 두 골, 2-1(ctx score 1-2), 6연승 '지난 시즌부터 계산한 울산 상대 연승 6경기' 확인"
+  },
+  {
+   "id": "e6f861bf59",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "리그 4경기 무승을 끊고 승점 52로 5위. 4위 강원과 2점 차로 6일 인천과 최종전",
+   "grade": "보도",
+   "source_name": "한국연예스포츠신문",
+   "source_url": "https://www.koreaes.com/news/articleView.html?idxno=407446",
+   "verdict": "일치",
+   "memo": "'13승13무11패(승점 52)로 5위', 강원 54 4위 확인. 4경기 무승은 톱스타뉴스, 최종전 6일 인천은 ctx next"
+  },
+  {
+   "id": "e8cac15041",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "37R 울산 1-2 전북",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.last round 37, score [1,2] 울산 홈"
+  },
+  {
+   "id": "a77f8eb88c",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "5위 · 승점 52 · 리그 1경기 남음",
+   "grade": "보도",
+   "source_name": "한국연예스포츠신문",
+   "source_url": "https://www.koreaes.com/news/articleView.html?idxno=407446",
+   "verdict": "일치",
+   "memo": "5위·승점52 원문 확인. 남은 경기 1은 ctx upcoming_league(12-06 인천) 1경기"
+  },
+  {
+   "id": "19c32561fc",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-2 · 2일(수) 19:00 감바 오사카 홈 (ACLE 6차전)",
+   "grade": "보도",
+   "source_name": "J리그 ACLE 경기 페이지",
+   "source_url": "https://www.jleague.jp/en/match/acle/2026/120201/",
+   "verdict": "일치",
+   "memo": "Wed 2 Dec 2026 19:00 JST(=KST), Jeonju World Cup Stadium, Matchday 6, 전북 홈"
+  },
+  {
+   "id": "6330b6ea38",
+   "where": "1면 hero '티아고 두 골, 전북 울산' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 티아고",
+   "ref": {
+    "image": "commons:Tiago Orobó:250702",
+    "desc": "Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:Tiago Orobó:250702 desc '2025.07.02 FC 서울 vs 전북' 티아고"
+  },
+  {
+   "id": "390a4d07c8",
+   "where": "1면 hero '티아고 두 골, 전북 울산'",
+   "kind": "제목",
+   "risk": [],
+   "text": "티아고 두 골, 전북 울산 원정 2-1 승리… 현대가 더비 6연승 / 리그 4경기 무승을 끊었다. 승점 52로 5위, 4위 강원과는 2점 차",
+   "grade": "보도",
+   "source_name": "한국연예스포츠신문",
+   "source_url": "https://www.koreaes.com/news/articleView.html?idxno=407446",
+   "verdict": "일치",
+   "memo": "무승 탈출(톱스타 '4경기 무승(2무2패)'), 5위 승점52, 강원 54 4위 → 2점 차"
+  },
+  {
+   "id": "16a91cf86a",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 29일 울산 문수축구경기장에서 열린 K리그1 37라운드 원정 경기에서 울산 HD를 2-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.last date 2026-11-29, venue 울산 문수, round 37, score 1-2 원정 승. 문수축구경기장 명칭은 엑스포츠뉴스 원문"
+  },
+  {
+   "id": "b9a23c0de5",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "티아고가 후반 23분과 30분에 연속골을 넣었고, 울산은 후반 37분 이진현의 골로 한 골을 따라붙었다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.last.goals 티아고 68'·75'(후반 23·30분), 이진현 82'(후반 37분)"
+  },
+  {
+   "id": "355fb0d166",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 골은 처음에 오프사이드로 취소됐다가 비디오 판독(VAR) 끝에 인정됐다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2224189",
+   "verdict": "일치",
+   "memo": "'VAR 결과 이동준의 위치가 문제 없던 것으로' 오프사이드 취소 뒤 인정 확인"
+  },
+  {
+   "id": "e81ed68978",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북은 리그 4경기 연속 무승(2무 2패)에서 벗어났다.",
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16288901",
+   "verdict": "일치",
+   "memo": "'최근 리그 4경기 무승(2무 2패) 부진에서도 벗어났다' 확인, ctx form 마지막 4경기 D D L L과 일치"
+  },
+  {
+   "id": "37d9f94acf",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이 경기는 전북에서 2017년부터 2022년까지 뛴 이용의 은퇴 경기였다.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "전북 2017~2022 전성기, 은퇴 경기 확인"
+  },
+  {
+   "id": "4e55590a03",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "2일(수) 19:00 감바 오사카 홈 · D-2",
+   "grade": "보도",
+   "source_name": "J리그 ACLE 경기 페이지",
+   "source_url": "https://www.jleague.jp/en/match/acle/2026/120201/",
+   "verdict": "일치",
+   "memo": "12/2(수) 19:00 전주월드컵경기장 홈. D-2는 11/30 기준 계산"
+  },
+  {
+   "id": "8ac92391bf",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이동준 · 전북 7번",
+   "ref": {
+    "image": "player:20170121",
+    "desc": "이동준"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20170121 이동준 no 7"
+  },
+  {
+   "id": "b6b0b2157e",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이승우",
+   "ref": {
+    "image": "commons:이승우:260411",
+    "desc": "이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:이승우:260411 desc '2026.04.11 FC 서울 vs 전북' 이승우"
+  },
+  {
+   "id": "ed0d3fe5d6",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "조위제 · 조간 선정 숨은 MVP",
+   "ref": {
+    "image": "player:20220174",
+    "desc": "조위제"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20220174 조위제. 선정 근거 data.last.players 조위제 def_actions 14, pass 36/40 (조간 선정 표기)"
+  },
+  {
+   "id": "c5d28c5773",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "숨은 MVP",
+   "grade": "의견",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "조간 자체 선정 표기"
+  },
+  {
+   "id": "139f10c93b",
+   "where": "3면 figs '재미있는 숫자'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이영재 패스 성공 · 두 팀 최다 · 52개",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.last.players 이영재 pass_ok 52/pass_att 59, 두 팀 최다 확인(다음 박용우·박지수 39)"
+  },
+  {
+   "id": "4fa84cf719",
+   "where": "4면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "티아고 · 평점 8.5(조간 선정)",
+   "ref": {
+    "image": "player:20220244",
+    "desc": "티아고"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20220244 티아고. 평점 근거 data.last.players 티아고 shots 3, on_target 3, goals 2 (조간 선정 표기)"
+  },
+  {
+   "id": "96850f9fab",
+   "where": "4면 article '티아고, 슈팅 3개로 두 '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 골은 흘러나온 공을 놓치지 않은 위치 선정에서, 두 번째 골은 1대1에서 침착한 마무리에서 나왔다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2224189",
+   "verdict": "일치",
+   "memo": "첫 골 흘러나온 공 마무리, 두 번째 골 조현우와 일대일 확인. '침착한'은 조간 평가"
+  },
+  {
+   "id": "451b79d06c",
+   "where": "5면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이용 · 29일 은퇴 경기",
+   "ref": {
+    "image": "player:20100096",
+    "desc": "이용"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "29일 이용 은퇴 경기 확인. 사진은 photo_catalog player:20100096 이용"
+  },
+  {
+   "id": "73aa1e8dc3",
+   "where": "5면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2010년 울산 데뷔",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "'2010년 울산에서 데뷔한 이용' 확인"
+  },
+  {
+   "id": "7225535116",
+   "where": "5면 article '전북에서 전성기를 보낸 이'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북에서 전성기를 보낸 이용, 전북을 상대로 은퇴 경기",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "전북 2017~2022 전성기, 이날 상대 전북 확인"
+  },
+  {
+   "id": "fb9a2bdce4",
+   "where": "5면 article '전북에서 전성기를 보낸 이'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "29일 경기는 이용의 은퇴 경기였다.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "은퇴 경기 확인"
+  },
+  {
+   "id": "1a6aa349d7",
+   "where": "5면 article '전북에서 전성기를 보낸 이'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "이용은 2010년 울산에서 데뷔해 상주 상무, 전북, 수원FC를 거쳤다.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "'2010년 울산에서 데뷔한 이용은 상주 상무와 전북, 수원FC를 거치며' 확인"
+  },
+  {
+   "id": "edb9a13c29",
+   "where": "5면 article '전북에서 전성기를 보낸 이'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "울산은 은퇴한 그를 지난 8월 선수로 다시 등록해 이 무대를 마련했다.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "'지난 8월 선수로 재등록' 확인"
+  },
+  {
+   "id": "3667fc64b7",
+   "where": "5면 article '전북에서 전성기를 보낸 이'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "하프타임에는 두 구단 단장이 함께 은퇴 행사에 나섰다.",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202611291558003/",
+   "verdict": "일치",
+   "memo": "'양 팀 단장이 나란히 등장하는 성대한 은퇴 행사' 하프타임 확인"
+  },
+  {
+   "id": "6024f9324c",
+   "where": "6면 article '같은 날 강원이 인천을 4'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "같은 날 인천축구전용경기장에서는 강원이 인천을 4-1로 이겼다.",
+   "grade": "보도",
+   "source_name": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026112918175429544",
+   "verdict": "일치",
+   "memo": "'29일 인천축구전용경기장에서 ... 4-1로 승리' 확인"
+  },
+  {
+   "id": "16fa6f6d16",
+   "where": "6면 article '같은 날 강원이 인천을 4'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "울산은 이 경기를 이기면 2위를 확정할 수 있었지만 2연패에 빠졌다.",
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3766683",
+   "verdict": "일치",
+   "memo": "'이날 이겼다면 울산은 2위를 확정할 수 있었다', 2연패 확인"
+  },
+  {
+   "id": "c0e722de15",
+   "where": "6면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정경호 · 강원 FC 감독",
+   "ref": {
+    "image": "coach:c04",
+    "desc": "정경호 감독"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog coach:c04 정경호 강원 FC 감독"
+  },
+  {
+   "id": "2d13318ab0",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[보도] 2일 19:00 감바 오사카전 · ACLE 리그 스테이지 6차전, 전주월드컵경기장. 전북은 2승 1무 2패로 11위다.",
+   "ref": {
+    "source_name": "J리그 ACLE 경기 페이지",
+    "source_url": "https://www.jleague.jp/en/match/acle/2026/120201/"
+   },
+   "grade": "보도",
+   "source_name": "J리그 ACLE 경기 페이지",
+   "source_url": "https://www.jleague.jp/en/match/acle/2026/120201/",
+   "verdict": "일치",
+   "memo": "19:00, Jeonju World Cup Stadium, Matchday 6, Jeonbuk No.11 2W1D2L 확인"
+  },
+  {
+   "id": "5d4928bd36",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 티아고, 시즌 12·13호 골 · 울산전 두 골로 시즌 13골이 됐다.",
+   "ref": {
+    "source_name": "국제뉴스",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3766683"
+   },
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3766683",
+   "verdict": "일치",
+   "memo": "'시즌 득점을 12, 13호까지 쌓았다' 확인"
+  },
+  {
+   "id": "efe45166d8",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 현대가 더비 6연승 · 지난 시즌 2승에 올 시즌 4승을 더했다.",
+   "ref": {
+    "source_name": "톱스타뉴스",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16288901"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16288901",
+   "verdict": "일치",
+   "memo": "'현대가 더비 6연승(2025년 2승·2026년 4승)' 확인"
+  },
+  {
+   "id": "b647f0aca1",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 강원 4-1 인천, 4위 다툼은 최종전으로 · 강원 승점 54, 전북·인천 52.",
+   "ref": {
+    "source_name": "마이데일리",
+    "source_url": "https://www.mydaily.co.kr/page/view/2026112918175429544"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026112918175429544",
+   "verdict": "일치",
+   "memo": "강원 승점54 4위, 인천 52 6위, 인천 최종전 상대 전북(승점52) 확인"
+  }
+ ]
+}
