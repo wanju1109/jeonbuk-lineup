@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k10-sm.png",
   "home_url": "https://www.dhcfc.kr",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
     "rank": 3,
     "teams": 12,
@@ -27,9 +27,9 @@
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 1,
-    "gap_below": 4,
+    "gap_below": 2,
     "above": "울산",
-    "below": "인천"
+    "below": "강원"
   },
   "splits": {
     "home": {
@@ -175,7 +175,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 6,
+        "rank": 7,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -210,7 +210,7 @@
       },
       {
         "round": 6,
-        "rank": 6,
+        "rank": 7,
         "points": 6,
         "played": 6,
         "gd": 0
@@ -965,7 +965,7 @@
     "total": 142402,
     "games": 18,
     "home_fans_avg": 6644,
-    "away_fans_avg": 826
+    "away_fans_avg": 849
   },
   "context": {
     "band": "ACL 진출권",

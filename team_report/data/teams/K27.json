@@ -8,9 +8,9 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k27-sm.png",
   "home_url": "https://www.fc-anyang.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
-    "rank": 7,
+    "rank": 8,
     "teams": 12,
     "played": 37,
     "win": 12,
@@ -24,12 +24,12 @@
     "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 23,
-    "gap_to_cut": 1,
+    "gap_to_cut": 2,
     "cut_rank": 6,
     "gap_above": 1,
-    "gap_below": 1,
+    "gap_below": 5,
     "above": "제주",
-    "below": "전북"
+    "below": "포항"
   },
   "splits": {
     "home": {
@@ -175,7 +175,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 7,
+        "rank": 5,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -427,7 +427,7 @@
       },
       {
         "round": 37,
-        "rank": 7,
+        "rank": 8,
         "points": 50,
         "played": 37,
         "gd": -7
@@ -964,12 +964,12 @@
     "avg": 7138,
     "total": 128491,
     "games": 18,
-    "home_fans_avg": 6276,
+    "home_fans_avg": 6264,
     "away_fans_avg": 894
   },
   "context": {
     "band": "파이널A 추격",
-    "detail": "6위와 1점 차. 상위 스플릿이 아직 사정권입니다.",
+    "detail": "6위와 2점 차. 상위 스플릿이 아직 사정권입니다.",
     "tags": [
       "무승부 체질",
       "한 골 승부사"

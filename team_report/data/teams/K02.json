@@ -8,20 +8,20 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k02-sm.png",
   "home_url": "https://www.bluewings.kr",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:37+09:00",
   "table": {
     "rank": 1,
     "teams": 17,
-    "played": 31,
+    "played": 32,
     "win": 21,
-    "draw": 6,
+    "draw": 7,
     "loss": 4,
-    "gf": 55,
-    "ga": 26,
+    "gf": 57,
+    "ga": 28,
     "gd": 29,
-    "points": 69,
-    "ppg": 2.23,
-    "remaining": 1,
+    "points": 70,
+    "ppg": 2.19,
+    "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 0,
     "gap_to_cut": 0,
@@ -44,15 +44,15 @@
       "ppg": 2.31
     },
     "away": {
-      "played": 15,
+      "played": 16,
       "win": 10,
-      "draw": 2,
+      "draw": 3,
       "loss": 3,
-      "gf": 27,
-      "ga": 14,
+      "gf": 29,
+      "ga": 16,
       "gd": 13,
-      "points": 32,
-      "ppg": 2.13
+      "points": 33,
+      "ppg": 2.06
     }
   },
   "form": {
@@ -87,14 +87,15 @@
       "W",
       "D",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "last5": [
       "W",
-      "W",
       "D",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "last10": [
       "W",
@@ -103,46 +104,46 @@
       "W",
       "W",
       "W",
-      "W",
       "D",
       "W",
-      "W"
+      "W",
+      "D"
     ],
     "last5_record": {
       "played": 5,
-      "win": 4,
-      "draw": 1,
+      "win": 3,
+      "draw": 2,
       "loss": 0,
-      "gf": 12,
+      "gf": 11,
       "ga": 5,
-      "gd": 7,
-      "points": 13
+      "gd": 6,
+      "points": 11
     },
     "last10_record": {
       "played": 10,
-      "win": 9,
-      "draw": 1,
+      "win": 8,
+      "draw": 2,
       "loss": 0,
-      "gf": 24,
-      "ga": 7,
-      "gd": 17,
-      "points": 28
+      "gf": 25,
+      "ga": 9,
+      "gd": 16,
+      "points": 26
     },
     "streaks": {
-      "current_type": "W",
-      "current_len": 2,
+      "current_type": "D",
+      "current_len": 1,
       "longest_win": 7,
-      "longest_unbeaten": 15,
+      "longest_unbeaten": 16,
       "longest_winless": 2,
       "longest_loss": 1
     }
   },
   "scoring": {
-    "gf_per_game": 1.77,
-    "ga_per_game": 0.84,
+    "gf_per_game": 1.78,
+    "ga_per_game": 0.88,
     "clean_sheets": 15,
     "failed_to_score": 4,
-    "both_scored": 15,
+    "both_scored": 16,
     "one_goal_games": 15,
     "biggest_win": {
       "round": 28,
@@ -401,8 +402,8 @@
       {
         "round": 34,
         "rank": 1,
-        "points": 69,
-        "played": 31,
+        "points": 70,
+        "played": 32,
         "gd": 29
       }
     ],
@@ -420,15 +421,15 @@
       "ppg": 2.0
     },
     "second_half": {
-      "played": 15,
+      "played": 16,
       "win": 11,
-      "draw": 4,
+      "draw": 5,
       "loss": 0,
-      "gf": 33,
-      "ga": 12,
+      "gf": 35,
+      "ga": 14,
       "gd": 21,
-      "points": 37,
-      "ppg": 2.47
+      "points": 38,
+      "ppg": 2.38
     }
   },
   "fixtures": [
@@ -741,6 +742,16 @@
       "gf": 3,
       "ga": 1,
       "result": "W"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "A",
+      "opponent_id": "K07",
+      "opponent": "전남 드래곤즈",
+      "gf": 2,
+      "ga": 2,
+      "result": "D"
     }
   ],
   "squad": {
@@ -871,12 +882,12 @@
         "points": 6
       }
     ],
-    "goal_share": 0.309
+    "goal_share": 0.298
   },
   "attendance": null,
   "context": {
     "band": "자동 승격권",
-    "detail": "리그 선두에서 남은 1경기를 버티면 다이렉트 승격입니다.",
+    "detail": "리그 선두에서 남은 0경기를 버티면 다이렉트 승격입니다.",
     "tags": [
       "화력 우위",
       "리그 최고 수비",

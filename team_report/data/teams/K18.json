@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k18-sm.png",
   "home_url": "https://www.incheonutd.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
-    "rank": 4,
+    "rank": 6,
     "teams": 12,
-    "played": 36,
+    "played": 37,
     "win": 14,
     "draw": 10,
-    "loss": 12,
-    "gf": 46,
-    "ga": 38,
-    "gd": 8,
+    "loss": 13,
+    "gf": 47,
+    "ga": 42,
+    "gd": 5,
     "points": 52,
-    "ppg": 1.44,
-    "remaining": 7,
+    "ppg": 1.41,
+    "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 21,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 4,
+    "gap_above": 0,
     "gap_below": 1,
-    "above": "대전",
-    "below": "강원"
+    "above": "전북",
+    "below": "제주"
   },
   "splits": {
     "home": {
-      "played": 18,
+      "played": 19,
       "win": 8,
       "draw": 4,
-      "loss": 6,
-      "gf": 25,
-      "ga": 18,
-      "gd": 7,
+      "loss": 7,
+      "gf": 26,
+      "ga": 22,
+      "gd": 4,
       "points": 28,
-      "ppg": 1.56
+      "ppg": 1.47
     },
     "away": {
       "played": 18,
@@ -92,17 +92,17 @@
       "W",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
     ],
     "last5": [
-      "D",
       "W",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
     ],
     "last10": [
-      "W",
       "L",
       "D",
       "D",
@@ -111,30 +111,31 @@
       "W",
       "W",
       "L",
-      "W"
+      "W",
+      "L"
     ],
     "last5_record": {
       "played": 5,
       "win": 3,
-      "draw": 1,
-      "loss": 1,
+      "draw": 0,
+      "loss": 2,
       "gf": 7,
-      "ga": 5,
-      "gd": 2,
-      "points": 10
+      "ga": 8,
+      "gd": -1,
+      "points": 9
     },
     "last10_record": {
       "played": 10,
-      "win": 5,
+      "win": 4,
       "draw": 3,
-      "loss": 2,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
-      "points": 18
+      "loss": 3,
+      "gf": 13,
+      "ga": 12,
+      "gd": 1,
+      "points": 15
     },
     "streaks": {
-      "current_type": "W",
+      "current_type": "L",
       "current_len": 1,
       "longest_win": 2,
       "longest_unbeaten": 6,
@@ -143,11 +144,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.28,
-    "ga_per_game": 1.06,
+    "gf_per_game": 1.27,
+    "ga_per_game": 1.14,
     "clean_sheets": 10,
     "failed_to_score": 8,
-    "both_scored": 20,
+    "both_scored": 21,
     "one_goal_games": 20,
     "biggest_win": {
       "round": 15,
@@ -160,13 +161,13 @@
       "result": "W"
     },
     "biggest_loss": {
-      "round": 4,
-      "date": "2026-03-18",
+      "round": 37,
+      "date": "2026-11-29",
       "venue": "H",
-      "opponent_id": "K10",
-      "opponent": "대전 하나",
+      "opponent_id": "K21",
+      "opponent": "강원 FC",
       "gf": 1,
-      "ga": 3,
+      "ga": 4,
       "result": "L"
     }
   },
@@ -426,10 +427,10 @@
       },
       {
         "round": 37,
-        "rank": 4,
+        "rank": 6,
         "points": 52,
-        "played": 36,
-        "gd": 8
+        "played": 37,
+        "gd": 5
       }
     ],
     "best_rank": 4,
@@ -446,15 +447,15 @@
       "ppg": 1.42
     },
     "second_half": {
-      "played": 17,
+      "played": 18,
       "win": 6,
       "draw": 7,
-      "loss": 4,
-      "gf": 22,
-      "ga": 18,
-      "gd": 4,
+      "loss": 5,
+      "gf": 23,
+      "ga": 22,
+      "gd": 1,
       "points": 25,
-      "ppg": 1.47
+      "ppg": 1.39
     }
   },
   "fixtures": [
@@ -817,6 +818,16 @@
       "gf": 2,
       "ga": 1,
       "result": "W"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K21",
+      "opponent": "강원 FC",
+      "gf": 1,
+      "ga": 4,
+      "result": "L"
     }
   ],
   "squad": {
@@ -947,21 +958,20 @@
         "points": 9
       }
     ],
-    "goal_share": 0.326
+    "goal_share": 0.319
   },
   "attendance": {
-    "avg": 10038,
-    "total": 180687,
-    "games": 18,
-    "home_fans_avg": 8884,
+    "avg": 10048,
+    "total": 190917,
+    "games": 19,
+    "home_fans_avg": 8924,
     "away_fans_avg": 1468
   },
   "context": {
     "band": "파이널A 경쟁",
     "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
     "tags": [
-      "화력 우위",
-      "수비 안정",
+      "실리 축구",
       "한 골 승부사"
     ]
   },

@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k22-sm.png",
   "home_url": "https://www.gwangjufc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:37+09:00",
   "table": {
     "rank": 12,
     "teams": 12,
@@ -24,7 +24,7 @@
     "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 44,
-    "gap_to_cut": 22,
+    "gap_to_cut": 23,
     "cut_rank": 6,
     "gap_above": 4,
     "gap_below": null,
@@ -189,7 +189,7 @@
       },
       {
         "round": 3,
-        "rank": 5,
+        "rank": 4,
         "points": 5,
         "played": 3,
         "gd": 1
@@ -965,7 +965,7 @@
     "total": 62083,
     "games": 19,
     "home_fans_avg": 2747,
-    "away_fans_avg": 300
+    "away_fans_avg": 293
   },
   "context": {
     "band": "승강 플레이오프권",

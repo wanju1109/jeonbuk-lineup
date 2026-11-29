@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k41-sm.png",
   "home_url": "https://gimhaefc2008.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:38+09:00",
   "table": {
     "rank": 17,
     "teams": 17,
@@ -23,10 +23,10 @@
     "ppg": 0.56,
     "remaining": 0,
     "scheduled": 32,
-    "gap_to_leader": 51,
-    "gap_to_cut": 30,
+    "gap_to_leader": 52,
+    "gap_to_cut": 32,
     "cut_rank": 6,
-    "gap_above": 7,
+    "gap_above": 8,
     "gap_below": null,
     "above": "전남",
     "below": ""
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 14,
+        "rank": 15,
         "points": 0,
         "played": 1,
         "gd": -3
@@ -407,7 +407,7 @@
         "gd": -39
       }
     ],
-    "best_rank": 14,
+    "best_rank": 15,
     "worst_rank": 17,
     "first_half": {
       "played": 16,

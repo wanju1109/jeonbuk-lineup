@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k34-sm.png",
   "home_url": "https://www.asanfc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:37+09:00",
   "table": {
     "rank": 7,
     "teams": 17,
-    "played": 31,
+    "played": 32,
     "win": 11,
-    "draw": 11,
+    "draw": 12,
     "loss": 9,
     "gf": 43,
     "ga": 35,
     "gd": 8,
-    "points": 44,
-    "ppg": 1.42,
-    "remaining": 1,
+    "points": 45,
+    "ppg": 1.41,
+    "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 25,
-    "gap_to_cut": 4,
+    "gap_to_cut": 5,
     "cut_rank": 6,
-    "gap_above": 4,
-    "gap_below": 5,
-    "above": "화성",
+    "gap_above": 5,
+    "gap_below": 6,
+    "above": "부산",
     "below": "김포"
   },
   "splits": {
     "home": {
-      "played": 15,
+      "played": 16,
       "win": 8,
-      "draw": 4,
+      "draw": 5,
       "loss": 3,
       "gf": 29,
       "ga": 18,
       "gd": 11,
-      "points": 28,
-      "ppg": 1.87
+      "points": 29,
+      "ppg": 1.81
     },
     "away": {
       "played": 16,
@@ -87,17 +87,17 @@
       "W",
       "W",
       "D",
+      "D",
       "D"
     ],
     "last5": [
+      "W",
+      "W",
       "D",
-      "W",
-      "W",
       "D",
       "D"
     ],
     "last10": [
-      "W",
       "L",
       "L",
       "W",
@@ -105,6 +105,7 @@
       "D",
       "W",
       "W",
+      "D",
       "D",
       "D"
     ],
@@ -120,28 +121,28 @@
     },
     "last10_record": {
       "played": 10,
-      "win": 4,
-      "draw": 4,
+      "win": 3,
+      "draw": 5,
       "loss": 2,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
-      "points": 16
+      "gf": 12,
+      "ga": 8,
+      "gd": 4,
+      "points": 14
     },
     "streaks": {
       "current_type": "D",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 2,
-      "longest_unbeaten": 7,
+      "longest_unbeaten": 8,
       "longest_winless": 4,
       "longest_loss": 2
     }
   },
   "scoring": {
-    "gf_per_game": 1.39,
-    "ga_per_game": 1.13,
-    "clean_sheets": 8,
-    "failed_to_score": 8,
+    "gf_per_game": 1.34,
+    "ga_per_game": 1.09,
+    "clean_sheets": 9,
+    "failed_to_score": 9,
     "both_scored": 18,
     "one_goal_games": 11,
     "biggest_win": {
@@ -401,8 +402,8 @@
       {
         "round": 34,
         "rank": 7,
-        "points": 44,
-        "played": 31,
+        "points": 45,
+        "played": 32,
         "gd": 8
       }
     ],
@@ -420,15 +421,15 @@
       "ppg": 1.5
     },
     "second_half": {
-      "played": 15,
+      "played": 16,
       "win": 5,
-      "draw": 5,
+      "draw": 6,
       "loss": 5,
       "gf": 19,
       "ga": 16,
       "gd": 3,
-      "points": 20,
-      "ppg": 1.33
+      "points": 21,
+      "ppg": 1.31
     }
   },
   "fixtures": [
@@ -741,6 +742,16 @@
       "gf": 1,
       "ga": 1,
       "result": "D"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K06",
+      "opponent": "부산 아이파크",
+      "gf": 0,
+      "ga": 0,
+      "result": "D"
     }
   ],
   "squad": {
@@ -879,6 +890,7 @@
     "detail": "승격권과는 멀어졌고 강등 걱정도 없는, 시즌의 색이 옅어진 구간입니다.",
     "tags": [
       "수비 안정",
+      "실리 축구",
       "홈 강세",
       "무승부 체질"
     ]

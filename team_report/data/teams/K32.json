@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k32-sm.png",
   "home_url": "https://www.greenersfc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:38+09:00",
   "table": {
     "rank": 15,
     "teams": 17,
@@ -23,12 +23,12 @@
     "ppg": 0.91,
     "remaining": 0,
     "scheduled": 32,
-    "gap_to_leader": 40,
-    "gap_to_cut": 19,
+    "gap_to_leader": 41,
+    "gap_to_cut": 21,
     "cut_rank": 6,
     "gap_above": 4,
-    "gap_below": 4,
-    "above": "충북청주",
+    "gap_below": 3,
+    "above": "용인",
     "below": "전남"
   },
   "splits": {
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 3,
+        "rank": 2,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -407,7 +407,7 @@
         "gd": -23
       }
     ],
-    "best_rank": 3,
+    "best_rank": 2,
     "worst_rank": 16,
     "first_half": {
       "played": 16,

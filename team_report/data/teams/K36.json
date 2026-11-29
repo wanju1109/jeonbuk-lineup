@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k36-sm.png",
   "home_url": "https://www.gimpofc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:38+09:00",
   "table": {
     "rank": 8,
     "teams": 17,
-    "played": 31,
+    "played": 32,
     "win": 9,
     "draw": 12,
-    "loss": 10,
+    "loss": 11,
     "gf": 39,
-    "ga": 42,
-    "gd": -3,
+    "ga": 43,
+    "gd": -4,
     "points": 39,
-    "ppg": 1.26,
-    "remaining": 1,
+    "ppg": 1.22,
+    "remaining": 0,
     "scheduled": 32,
-    "gap_to_leader": 30,
-    "gap_to_cut": 9,
+    "gap_to_leader": 31,
+    "gap_to_cut": 11,
     "cut_rank": 6,
-    "gap_above": 5,
+    "gap_above": 6,
     "gap_below": 1,
     "above": "충남아산",
     "below": "성남"
   },
   "splits": {
     "home": {
-      "played": 15,
+      "played": 16,
       "win": 3,
       "draw": 6,
-      "loss": 6,
+      "loss": 7,
       "gf": 19,
-      "ga": 21,
-      "gd": -2,
+      "ga": 22,
+      "gd": -3,
       "points": 15,
-      "ppg": 1.0
+      "ppg": 0.94
     },
     "away": {
       "played": 16,
@@ -87,18 +87,18 @@
       "L",
       "L",
       "D",
+      "L",
       "L"
     ],
     "last5": [
-      "W",
       "L",
       "L",
       "D",
+      "L",
       "L"
     ],
     "last10": [
       "L",
-      "L",
       "D",
       "W",
       "L",
@@ -106,31 +106,32 @@
       "L",
       "L",
       "D",
+      "L",
       "L"
     ],
     "last5_record": {
       "played": 5,
-      "win": 1,
+      "win": 0,
       "draw": 1,
-      "loss": 3,
-      "gf": 8,
+      "loss": 4,
+      "gf": 4,
       "ga": 11,
-      "gd": -3,
-      "points": 4
+      "gd": -7,
+      "points": 1
     },
     "last10_record": {
       "played": 10,
       "win": 2,
       "draw": 2,
       "loss": 6,
-      "gf": 13,
-      "ga": 20,
-      "gd": -7,
+      "gf": 12,
+      "ga": 17,
+      "gd": -5,
       "points": 8
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 3,
       "longest_unbeaten": 5,
       "longest_winless": 6,
@@ -138,12 +139,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.26,
-    "ga_per_game": 1.35,
+    "gf_per_game": 1.22,
+    "ga_per_game": 1.34,
     "clean_sheets": 7,
-    "failed_to_score": 6,
+    "failed_to_score": 7,
     "both_scored": 19,
-    "one_goal_games": 12,
+    "one_goal_games": 13,
     "biggest_win": {
       "round": 29,
       "date": "2026-10-17",
@@ -395,8 +396,8 @@
         "round": 34,
         "rank": 8,
         "points": 39,
-        "played": 31,
-        "gd": -3
+        "played": 32,
+        "gd": -4
       }
     ],
     "best_rank": 5,
@@ -413,15 +414,15 @@
       "ppg": 1.5
     },
     "second_half": {
-      "played": 15,
+      "played": 16,
       "win": 3,
       "draw": 6,
-      "loss": 6,
+      "loss": 7,
       "gf": 20,
-      "ga": 24,
-      "gd": -4,
+      "ga": 25,
+      "gd": -5,
       "points": 15,
-      "ppg": 1.0
+      "ppg": 0.94
     }
   },
   "fixtures": [
@@ -731,6 +732,16 @@
       "venue": "H",
       "opponent_id": "K29",
       "opponent": "수원 FC",
+      "gf": 0,
+      "ga": 1,
+      "result": "L"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K39",
+      "opponent": "화성 FC",
       "gf": 0,
       "ga": 1,
       "result": "L"

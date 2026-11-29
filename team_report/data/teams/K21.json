@@ -8,28 +8,28 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k21-sm.png",
   "home_url": "https://www.gangwon-fc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
-    "rank": 5,
+    "rank": 4,
     "teams": 12,
-    "played": 36,
-    "win": 12,
+    "played": 37,
+    "win": 13,
     "draw": 15,
     "loss": 9,
-    "gf": 45,
-    "ga": 37,
-    "gd": 8,
-    "points": 51,
-    "ppg": 1.42,
-    "remaining": 7,
+    "gf": 49,
+    "ga": 38,
+    "gd": 11,
+    "points": 54,
+    "ppg": 1.46,
+    "remaining": 6,
     "scheduled": 43,
-    "gap_to_leader": 22,
+    "gap_to_leader": 19,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 1,
-    "gap_below": 0,
-    "above": "인천",
-    "below": "제주"
+    "gap_above": 2,
+    "gap_below": 2,
+    "above": "대전",
+    "below": "전북"
   },
   "splits": {
     "home": {
@@ -44,15 +44,15 @@
       "ppg": 1.42
     },
     "away": {
-      "played": 17,
-      "win": 6,
+      "played": 18,
+      "win": 7,
       "draw": 6,
       "loss": 5,
-      "gf": 21,
-      "ga": 18,
-      "gd": 3,
-      "points": 24,
-      "ppg": 1.41
+      "gf": 25,
+      "ga": 19,
+      "gd": 6,
+      "points": 27,
+      "ppg": 1.5
     }
   },
   "form": {
@@ -92,18 +92,18 @@
       "D",
       "L",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5": [
       "D",
-      "D",
       "L",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last10": [
       "D",
-      "D",
       "L",
       "D",
       "W",
@@ -111,30 +111,31 @@
       "D",
       "L",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 1,
-      "draw": 2,
+      "win": 2,
+      "draw": 1,
       "loss": 2,
-      "gf": 7,
+      "gf": 10,
       "ga": 9,
-      "gd": -2,
-      "points": 5
+      "gd": 1,
+      "points": 7
     },
     "last10_record": {
       "played": 10,
-      "win": 2,
-      "draw": 5,
+      "win": 3,
+      "draw": 4,
       "loss": 3,
-      "gf": 12,
+      "gf": 15,
       "ga": 13,
-      "gd": -1,
-      "points": 11
+      "gd": 2,
+      "points": 13
     },
     "streaks": {
-      "current_type": "L",
+      "current_type": "W",
       "current_len": 1,
       "longest_win": 3,
       "longest_unbeaten": 9,
@@ -143,20 +144,20 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.25,
+    "gf_per_game": 1.32,
     "ga_per_game": 1.03,
     "clean_sheets": 14,
     "failed_to_score": 9,
-    "both_scored": 18,
+    "both_scored": 19,
     "one_goal_games": 9,
     "biggest_win": {
-      "round": 27,
-      "date": "2026-09-06",
+      "round": 37,
+      "date": "2026-11-29",
       "venue": "A",
-      "opponent_id": "K27",
-      "opponent": "FC 안양",
-      "gf": 3,
-      "ga": 0,
+      "opponent_id": "K18",
+      "opponent": "인천 유나이티드",
+      "gf": 4,
+      "ga": 1,
       "result": "W"
     },
     "biggest_loss": {
@@ -209,7 +210,7 @@
       },
       {
         "round": 6,
-        "rank": 7,
+        "rank": 6,
         "points": 6,
         "played": 6,
         "gd": 0
@@ -426,10 +427,10 @@
       },
       {
         "round": 37,
-        "rank": 5,
-        "points": 51,
-        "played": 36,
-        "gd": 8
+        "rank": 4,
+        "points": 54,
+        "played": 37,
+        "gd": 11
       }
     ],
     "best_rank": 2,
@@ -446,15 +447,15 @@
       "ppg": 1.68
     },
     "second_half": {
-      "played": 17,
-      "win": 4,
+      "played": 18,
+      "win": 5,
       "draw": 7,
       "loss": 6,
-      "gf": 21,
-      "ga": 25,
-      "gd": -4,
-      "points": 19,
-      "ppg": 1.12
+      "gf": 25,
+      "ga": 26,
+      "gd": -1,
+      "points": 22,
+      "ppg": 1.22
     }
   },
   "fixtures": [
@@ -817,6 +818,16 @@
       "gf": 1,
       "ga": 3,
       "result": "L"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-29",
+      "venue": "A",
+      "opponent_id": "K18",
+      "opponent": "인천 유나이티드",
+      "gf": 4,
+      "ga": 1,
+      "result": "W"
     }
   ],
   "squad": {
@@ -947,21 +958,21 @@
         "points": 3
       }
     ],
-    "goal_share": 0.222
+    "goal_share": 0.204
   },
   "attendance": {
     "avg": 5856,
     "total": 111262,
     "games": 19,
     "home_fans_avg": 5439,
-    "away_fans_avg": 588
+    "away_fans_avg": 589
   },
   "context": {
     "band": "파이널A 경쟁",
     "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
     "tags": [
+      "화력 우위",
       "수비 안정",
-      "실리 축구",
       "클린시트 다수",
       "무승부 체질"
     ]

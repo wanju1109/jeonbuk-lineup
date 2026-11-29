@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k40-sm.png",
   "home_url": "https://www.pajufrontier.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:38+09:00",
   "table": {
     "rank": 11,
     "teams": 17,
@@ -23,11 +23,11 @@
     "ppg": 1.19,
     "remaining": 0,
     "scheduled": 32,
-    "gap_to_leader": 31,
-    "gap_to_cut": 10,
+    "gap_to_leader": 32,
+    "gap_to_cut": 12,
     "cut_rank": 6,
     "gap_above": 0,
-    "gap_below": 2,
+    "gap_below": 1,
     "above": "경남",
     "below": "천안"
   },
@@ -184,7 +184,7 @@
       },
       {
         "round": 3,
-        "rank": 11,
+        "rank": 10,
         "points": 3,
         "played": 3,
         "gd": -1

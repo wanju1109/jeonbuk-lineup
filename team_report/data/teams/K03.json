@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k03-sm.png",
   "home_url": "https://www.steelers.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
     "rank": 9,
     "teams": 12,
@@ -24,11 +24,11 @@
     "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 28,
-    "gap_to_cut": 6,
+    "gap_to_cut": 7,
     "cut_rank": 6,
-    "gap_above": 4,
+    "gap_above": 5,
     "gap_below": 4,
-    "above": "전북",
+    "above": "안양",
     "below": "김천"
   },
   "splits": {
@@ -175,7 +175,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 5,
+        "rank": 6,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -189,7 +189,7 @@
       },
       {
         "round": 3,
-        "rank": 4,
+        "rank": 5,
         "points": 5,
         "played": 3,
         "gd": 1
@@ -964,12 +964,12 @@
     "avg": 7076,
     "total": 120294,
     "games": 17,
-    "home_fans_avg": 6573,
+    "home_fans_avg": 6562,
     "away_fans_avg": 950
   },
   "context": {
     "band": "파이널A 추격",
-    "detail": "6위와 6점 차. 상위 스플릿이 아직 사정권입니다.",
+    "detail": "6위와 7점 차. 상위 스플릿이 아직 사정권입니다.",
     "tags": [
       "득점 빈곤",
       "침묵하는 공격"

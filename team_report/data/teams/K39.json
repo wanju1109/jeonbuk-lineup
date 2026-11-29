@@ -8,28 +8,28 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:29+09:00",
+  "generated_at": "2026-11-30T08:03:37+09:00",
   "table": {
-    "rank": 6,
+    "rank": 5,
     "teams": 17,
-    "played": 31,
-    "win": 13,
+    "played": 32,
+    "win": 14,
     "draw": 9,
     "loss": 9,
-    "gf": 45,
+    "gf": 46,
     "ga": 33,
-    "gd": 12,
-    "points": 48,
-    "ppg": 1.55,
-    "remaining": 1,
+    "gd": 13,
+    "points": 51,
+    "ppg": 1.59,
+    "remaining": 0,
     "scheduled": 32,
-    "gap_to_leader": 21,
+    "gap_to_leader": 19,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 1,
-    "gap_below": 4,
-    "above": "부산",
-    "below": "충남아산"
+    "gap_above": 9,
+    "gap_below": 1,
+    "above": "대구",
+    "below": "부산"
   },
   "splits": {
     "home": {
@@ -44,15 +44,15 @@
       "ppg": 1.81
     },
     "away": {
-      "played": 15,
-      "win": 5,
+      "played": 16,
+      "win": 6,
       "draw": 4,
       "loss": 6,
-      "gf": 17,
+      "gf": 18,
       "ga": 15,
-      "gd": 2,
-      "points": 19,
-      "ppg": 1.27
+      "gd": 3,
+      "points": 22,
+      "ppg": 1.38
     }
   },
   "form": {
@@ -87,17 +87,17 @@
       "L",
       "D",
       "L",
+      "W",
       "W"
     ],
     "last5": [
       "L",
-      "L",
       "D",
       "L",
+      "W",
       "W"
     ],
     "last10": [
-      "L",
       "W",
       "D",
       "W",
@@ -106,31 +106,32 @@
       "L",
       "D",
       "L",
+      "W",
       "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 1,
+      "win": 2,
       "draw": 1,
-      "loss": 3,
-      "gf": 4,
-      "ga": 6,
-      "gd": -2,
-      "points": 4
+      "loss": 2,
+      "gf": 5,
+      "ga": 5,
+      "gd": 0,
+      "points": 7
     },
     "last10_record": {
       "played": 10,
-      "win": 3,
+      "win": 4,
       "draw": 3,
-      "loss": 4,
-      "gf": 11,
-      "ga": 11,
-      "gd": 0,
-      "points": 12
+      "loss": 3,
+      "gf": 12,
+      "ga": 10,
+      "gd": 2,
+      "points": 15
     },
     "streaks": {
       "current_type": "W",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 3,
       "longest_unbeaten": 8,
       "longest_winless": 5,
@@ -138,12 +139,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.45,
-    "ga_per_game": 1.06,
-    "clean_sheets": 10,
+    "gf_per_game": 1.44,
+    "ga_per_game": 1.03,
+    "clean_sheets": 11,
     "failed_to_score": 8,
     "both_scored": 16,
-    "one_goal_games": 15,
+    "one_goal_games": 16,
     "biggest_win": {
       "round": 20,
       "date": "2026-08-01",
@@ -400,10 +401,10 @@
       },
       {
         "round": 34,
-        "rank": 6,
-        "points": 48,
-        "played": 31,
-        "gd": 12
+        "rank": 5,
+        "points": 51,
+        "played": 32,
+        "gd": 13
       }
     ],
     "best_rank": 4,
@@ -420,15 +421,15 @@
       "ppg": 1.56
     },
     "second_half": {
-      "played": 15,
-      "win": 6,
+      "played": 16,
+      "win": 7,
       "draw": 5,
       "loss": 4,
-      "gf": 22,
+      "gf": 23,
       "ga": 14,
-      "gd": 8,
-      "points": 23,
-      "ppg": 1.53
+      "gd": 9,
+      "points": 26,
+      "ppg": 1.62
     }
   },
   "fixtures": [
@@ -741,6 +742,16 @@
       "gf": 1,
       "ga": 0,
       "result": "W"
+    },
+    {
+      "round": 34,
+      "date": "2026-11-29",
+      "venue": "A",
+      "opponent_id": "K36",
+      "opponent": "김포 FC",
+      "gf": 1,
+      "ga": 0,
+      "result": "W"
     }
   ],
   "squad": {
@@ -871,14 +882,14 @@
         "points": 6
       }
     ],
-    "goal_share": 0.244
+    "goal_share": 0.239
   },
   "attendance": null,
   "context": {
     "band": "승격 플레이오프권",
     "detail": "3위부터 6위가 겨루는 플레이오프 진입권. 순위 한 칸이 대진을 통째로 바꿉니다.",
     "tags": [
-      "수비 안정",
+      "리그 최고 수비",
       "한 골 승부사"
     ]
   },

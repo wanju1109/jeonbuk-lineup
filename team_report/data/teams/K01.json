@@ -8,20 +8,20 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k01-sm.png",
   "home_url": "https://www.uhdfc.com",
   "season": "2026",
-  "generated_at": "2026-11-29T07:43:28+09:00",
+  "generated_at": "2026-11-30T08:03:36+09:00",
   "table": {
     "rank": 2,
     "teams": 12,
-    "played": 36,
+    "played": 37,
     "win": 17,
     "draw": 6,
-    "loss": 13,
-    "gf": 57,
-    "ga": 51,
-    "gd": 6,
+    "loss": 14,
+    "gf": 58,
+    "ga": 53,
+    "gd": 5,
     "points": 57,
-    "ppg": 1.58,
-    "remaining": 7,
+    "ppg": 1.54,
+    "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 16,
     "gap_to_cut": 0,
@@ -33,15 +33,15 @@
   },
   "splits": {
     "home": {
-      "played": 18,
+      "played": 19,
       "win": 10,
       "draw": 2,
-      "loss": 6,
-      "gf": 32,
-      "ga": 27,
-      "gd": 5,
+      "loss": 7,
+      "gf": 33,
+      "ga": 29,
+      "gd": 4,
       "points": 32,
-      "ppg": 1.78
+      "ppg": 1.68
     },
     "away": {
       "played": 18,
@@ -92,17 +92,17 @@
       "D",
       "W",
       "W",
+      "L",
       "L"
     ],
     "last5": [
-      "W",
       "D",
       "W",
       "W",
+      "L",
       "L"
     ],
     "last10": [
-      "D",
       "W",
       "W",
       "L",
@@ -111,31 +111,32 @@
       "D",
       "W",
       "W",
+      "L",
       "L"
     ],
     "last5_record": {
       "played": 5,
-      "win": 3,
+      "win": 2,
       "draw": 1,
-      "loss": 1,
-      "gf": 9,
-      "ga": 7,
-      "gd": 2,
-      "points": 10
+      "loss": 2,
+      "gf": 8,
+      "ga": 8,
+      "gd": 0,
+      "points": 7
     },
     "last10_record": {
       "played": 10,
       "win": 5,
-      "draw": 2,
-      "loss": 3,
-      "gf": 16,
-      "ga": 14,
-      "gd": 2,
-      "points": 17
+      "draw": 1,
+      "loss": 4,
+      "gf": 17,
+      "ga": 16,
+      "gd": 1,
+      "points": 16
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 3,
       "longest_unbeaten": 4,
       "longest_winless": 5,
@@ -143,12 +144,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.58,
-    "ga_per_game": 1.42,
+    "gf_per_game": 1.57,
+    "ga_per_game": 1.43,
     "clean_sheets": 6,
     "failed_to_score": 6,
-    "both_scored": 26,
-    "one_goal_games": 18,
+    "both_scored": 27,
+    "one_goal_games": 19,
     "biggest_win": {
       "round": 8,
       "date": "2026-04-19",
@@ -428,8 +429,8 @@
         "round": 37,
         "rank": 2,
         "points": 57,
-        "played": 36,
-        "gd": 6
+        "played": 37,
+        "gd": 5
       }
     ],
     "best_rank": 1,
@@ -446,15 +447,15 @@
       "ppg": 1.47
     },
     "second_half": {
-      "played": 17,
+      "played": 18,
       "win": 9,
       "draw": 2,
-      "loss": 6,
-      "gf": 30,
-      "ga": 23,
-      "gd": 7,
+      "loss": 7,
+      "gf": 31,
+      "ga": 25,
+      "gd": 6,
       "points": 29,
-      "ppg": 1.71
+      "ppg": 1.61
     }
   },
   "fixtures": [
@@ -817,6 +818,16 @@
       "gf": 1,
       "ga": 2,
       "result": "L"
+    },
+    {
+      "round": 37,
+      "date": "2026-11-29",
+      "venue": "H",
+      "opponent_id": "K05",
+      "opponent": "전북 현대",
+      "gf": 1,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {
@@ -947,13 +958,13 @@
         "points": 5
       }
     ],
-    "goal_share": 0.298
+    "goal_share": 0.293
   },
   "attendance": {
-    "avg": 11483,
-    "total": 206696,
-    "games": 18,
-    "home_fans_avg": 10771,
+    "avg": 11675,
+    "total": 221816,
+    "games": 19,
+    "home_fans_avg": 10955,
     "away_fans_avg": 1363
   },
   "context": {
