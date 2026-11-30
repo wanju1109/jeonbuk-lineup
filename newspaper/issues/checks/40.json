@@ -1,0 +1,471 @@
+{
+ "no": 40,
+ "date": "2026-12-01",
+ "rows": [
+  {
+   "id": "7f193f34ad",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북의 11월, 리그 1승 2패… 마지막 울산 원정에서 승리",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.month 3경기 1승0무2패, 마지막 울산 원정 2-1 승(data.last)"
+  },
+  {
+   "id": "faae73ff45",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "11월 리그 3경기 승점 3, 4득점 5실점. ACLE 포함 공식전 5경기 2승 3패로 한 달을 마쳤다. 리그는 6일 인천과 최종전만 남았다",
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2654823",
+   "verdict": "일치",
+   "memo": "리그 3경기 승점3·4득5실은 ctx data.month. ACLE 조호르 2-0(마이데일리)·가시마 0-3(이투데이) 합쳐 2승3패, 6일 인천 최종전 ctx next"
+  },
+  {
+   "id": "3d89b64fe3",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52 · 리그 1경기 남음",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank5 pts52, upcoming_league 1경기"
+  },
+  {
+   "id": "0ee171637b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-1 · 2일(수) 19:00 감바 오사카 홈 (ACLE 6차전)",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "구단 일정 2026.12.02(수) 19:00 전주월드컵경기장 감바 오사카. 이투데이도 같은 시각"
+  },
+  {
+   "id": "dad44d988e",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-5 · 6일(일) 14:00 인천 홈 (K리그1 38R)",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "구단 일정 2026.12.06(일) 14:00 홈 38R 인천. starting11 05:00 GMT=14:00 KST 일치"
+  },
+  {
+   "id": "afd1bf7c69",
+   "where": "1면 hero '전북의 11월, 리그 1승' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이동준",
+   "ref": {
+    "image": "commons:이동준:260411",
+    "desc": "이동준 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc: 이동준 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "447ee8a89d",
+   "where": "1면 hero '전북의 11월, 리그 1승'",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북의 11월, 리그 1승 2패… 마지막 울산 원정에서 승리 / 리그 3경기에서 승점 3. 조간이 뽑은 11월의 선수는 세 경기에서 골과 결정적 장면을 만든 이동준이다",
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815",
+   "verdict": "일치",
+   "memo": "리그 1승2패·승점3은 ctx data.month. 11월의 선수는 조간 의견, 세 경기 장면은 마이데일리·포포투·국제뉴스로 확인"
+  },
+  {
+   "id": "72ea66d5da",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "8일 강원 원정에서 2-3, 21일 서울과의 홈경기에서 0-1로 졌고, 29일 울산 원정에서 2-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.month.results 11.08 강원 원정 2-3, 11.21 서울 홈 0-1, 11.29 울산 원정 2-1"
+  },
+  {
+   "id": "8cea809d94",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "강원전부터 가시마전까지 공식전 3연패가 이어졌지만 울산전 승리로 끊었다.",
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815",
+   "verdict": "일치",
+   "memo": "원문: '공식전 3연패를 끊은 전북'. 강원(8일)·서울(21일)·가시마(25일) 패배는 ctx·이투데이"
+  },
+  {
+   "id": "8ce2ac11a5",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "2일 전주에서 감바 오사카와 ACLE 6차전을 치르고, 6일 오후 2시 승점이 같은 6위 인천과 리그 최종전을 갖는다.",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "12.02 19:00 감바 전주, 12.06 14:00 인천 홈. 인천 6위 승점52 = ctx standings"
+  },
+  {
+   "id": "f668d1d6c1",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "6일(일) 14:00 인천과 리그 최종전 · D-5",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "12.06(일) 14:00 인천 홈, ctx next d_minus 5"
+  },
+  {
+   "id": "35550f6e67",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "조간 선정 11월의 선수 이동준",
+   "ref": {
+    "image": "player:20170121",
+    "desc": "이동준"
+   },
+   "grade": "사진정보",
+   "source_name": "전북현대 공식 선수 프로필",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20170121 = 이동준(전북 7번) 공식 프로필 사진. 11월의 선수는 조간 자체 선정"
+  },
+  {
+   "id": "44a8824b1f",
+   "where": "2면 article '세 경기에서 결정적 장면을'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이승우의 패스를 받아 뒷공간으로 파고들어 첫 골의 발판을 놓았고, 역습에서 오른쪽을 돌파한 뒤 티아고에게 공을 내줘 결승골을 도왔다.",
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815",
+   "verdict": "일치",
+   "memo": "원문: 이승우 패스 받은 이동준 뒷공간 침투→티아고 득점, 후반 30분 역습 오른쪽 돌파 후 티아고에게 패스→결승골"
+  },
+  {
+   "id": "9177d6dd44",
+   "where": "2면 article '세 경기에서 결정적 장면을'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "11월 리그 최다 득점자는 2골의 티아고다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.month.scorers 티아고 2, 이동준 1, 콤파뇨 1"
+  },
+  {
+   "id": "ff769beefe",
+   "where": "2면 timeline '11월을 만든 다섯 장면'",
+   "kind": "경과",
+   "risk": [],
+   "text": "11.03 모따 헤더·이탈로 PK, 조호르 2-0 · 김진규의 크로스를 모따가 머리로 넣었고, 이동준이 얻은 페널티킥을 이탈로가 성공했다.",
+   "ref": {
+    "source_name": "마이데일리",
+    "source_url": "https://www.mydaily.co.kr/page/view/2026110323294437888"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026110323294437888",
+   "verdict": "일치",
+   "memo": "원문: 전반 21분 김진규 크로스 모따 헤더, 전반 막판 이동준이 얻은 PK 이탈로 성공, 2-0"
+  },
+  {
+   "id": "0ebfcbd87d",
+   "where": "2면 timeline '11월을 만든 다섯 장면'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "수상·징계·부상"
+   ],
+   "text": "11.08 콤파뇨 복귀골, 강원 원정은 2-3 · 콤파뇨가 페널티킥으로 1년 만에 K리그 골을 넣었다. 후반 추가시간 박상혁에게 결승골을 내줬다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20261108500455"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261108500455",
+   "verdict": "일치",
+   "memo": "원문: 콤파뇨 PK로 1년 만에 K리그 복귀골, 후반 추가시간 박상혁 극장골로 2-3 패"
+  },
+  {
+   "id": "76ca7de4b2",
+   "where": "2면 timeline '11월을 만든 다섯 장면'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "11.21 서울과 홈경기 0-1 · 13일 만의 리그 경기에서 골을 넣지 못했다. 관중은 8,411명이었다.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://data.kleague.com"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.month 11.21 서울 홈 0-1, home_attendance_avg 8411(홈 1경기). 11.08 이후 13일 만"
+  },
+  {
+   "id": "de55b07194",
+   "where": "2면 timeline '11월을 만든 다섯 장면'",
+   "kind": "경과",
+   "risk": [],
+   "text": "11.25 가시마 원정 0-3 · ACLE 2승 1무 2패, 승점 7로 동아시아 16개 팀 가운데 11위가 됐다.",
+   "ref": {
+    "source_name": "이투데이",
+    "source_url": "https://www.etoday.co.kr/news/view/2654823"
+   },
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2654823",
+   "verdict": "일치",
+   "memo": "원문: 가시마 5차전 원정 0-3 완패, 2승1무2패 승점7 동아시아 16개 구단 중 11위"
+  },
+  {
+   "id": "7d7c04c9db",
+   "where": "2면 timeline '11월을 만든 다섯 장면'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "11.29 티아고 두 골, 울산 원정 2-1 · 공식전 3연패를 끊었다. 올 시즌 울산과의 네 차례 맞대결을 모두 이겼다.",
+   "ref": {
+    "source_name": "국제뉴스",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815"
+   },
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815",
+   "verdict": "일치",
+   "memo": "원문: 공식전 3연패를 끊음, 올 시즌 울산과의 네 차례 맞대결 모두 승리. 2-1은 ctx"
+  },
+  {
+   "id": "c667cb4126",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "자료 사진 · 전주월드컵경기장 내부 전경. 12월 2일과 6일 전북의 두 경기가 이곳에서 열린다",
+   "ref": {
+    "image": "commons:전주월드컵경기장:13",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 내부 전경"
+   },
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "사진 desc '전주월드컵경기장 내부 전경'. 12.02·12.06 두 경기 장소 전주월드컵경기장(HOME) 구단 일정 확인"
+  },
+  {
+   "id": "d31d32bf22",
+   "where": "3면 table '전북의 12월'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12.02(수) 19:00 · ACLE 6차전 감바 오사카 · 전주",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "2026.12.02(수) 19:00 전주월드컵경기장 감바 오사카"
+  },
+  {
+   "id": "576e40282c",
+   "where": "3면 table '전북의 12월'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12.06(일) 14:00 · K리그1 38R 인천 · 전주",
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "2026.12.06(일) 14:00 전주월드컵경기장 38R 인천"
+  },
+  {
+   "id": "646b46efdd",
+   "where": "3면 table '전북의 12월'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12.07(월) 15:00 · K리그 대상 시상식 · 그랜드 워커힐 서울",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문: 내달 7일 오후 3시 그랜드 워커힐 서울 대상 시상식. 2026-12-07은 월요일"
+  },
+  {
+   "id": "44ec5d4799",
+   "where": "4면 article '다득점 한 골 차로 가져온'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "7년 전 오늘, 전북은 전주월드컵경기장에서 강원FC와 2019시즌 K리그1 최종전을 치렀다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/articleAmp/20191202698793",
+   "verdict": "일치",
+   "memo": "원문: 지난 1일 전주월드컵경기장 파이널A 최종라운드 강원FC전 손준호 결승골 1-0"
+  },
+  {
+   "id": "0e2a1defc2",
+   "where": "4면 article '다득점 한 골 차로 가져온'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "모라이스 감독은 시즌 뒤 K리그1 3연패 달성은 처음이라며 최강희 전 감독에게 고마움을 전했다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/articleAmp/20191202698793",
+   "verdict": "일치",
+   "memo": "원문 모라이스 발언: 'K리그1 3연패 달성은 처음이다', '최강희 전 감독이 좋은 팀을 만들어 놓았기 때문에... 감사하다'"
+  },
+  {
+   "id": "6f7b94bc66",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 전주월드컵경기장 관중석과 운동장",
+   "ref": {
+    "image": "commons:전주월드컵경기장:12",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 관중석과운동장"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc: 전주월드컵경기장 관중석과운동장"
+  },
+  {
+   "id": "60b59f2d33",
+   "where": "4면 article '목동 원정석을 채운 팬들,'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 서울 목동종합운동장에서 K리그2 서울이랜드를 2-1로 이겼다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112467079",
+   "verdict": "일치",
+   "memo": "원문: 1일 목동종합운동장 K리그2 서울이랜드와 승강PO 1차전 2-1 승리"
+  },
+  {
+   "id": "18a0390e25",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력",
+    "일정·장소"
+   ],
+   "text": "[공식] 6일 14:00 인천과 리그 최종전, 전주 · 구단 경기 일정에 38라운드 홈경기로 올라 있다.",
+   "ref": {
+    "source_name": "전북현대 경기 일정",
+    "source_url": "https://hyundai-motorsfc.com/match/schedule/list"
+   },
+   "grade": "공식",
+   "source_name": "전북현대 경기 일정",
+   "source_url": "https://hyundai-motorsfc.com/match/schedule/list",
+   "verdict": "일치",
+   "memo": "구단 일정 2026.12.06(일) 14:00 전주월드컵경기장(HOME) 38R 인천"
+  },
+  {
+   "id": "a5267e0f14",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "일정·장소"
+   ],
+   "text": "[보도] 감바 오사카전 2일 19:00 전주 · 2015년 AFC 챔피언스리그 8강 이후 약 11년 만의 공식 맞대결이다.",
+   "ref": {
+    "source_name": "이투데이",
+    "source_url": "https://www.etoday.co.kr/news/view/2654823"
+   },
+   "grade": "보도",
+   "source_name": "이투데이",
+   "source_url": "https://www.etoday.co.kr/news/view/2654823",
+   "verdict": "일치",
+   "memo": "원문: 12월 2일 오후 7시 전주, 2015년 ACL 8강전 이후 약 11년 만의 공식 맞대결"
+  },
+  {
+   "id": "90a6835117",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 정정용 감독, 남은 두 경기 모두 이기겠다 · 울산전 뒤 기자회견에서 승리 분위기를 다음 경기로 이어 가겠다고 했다.",
+   "ref": {
+    "source_name": "국제뉴스",
+    "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815"
+   },
+   "grade": "보도",
+   "source_name": "국제뉴스",
+   "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3767815",
+   "verdict": "일치",
+   "memo": "원문: 감바전·인천전 두 경기 모두 승리 의지, '오늘 승리 분위기를 그대로 가져와서'"
+  },
+  {
+   "id": "b95b29ba70",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 11월 전북의 리그 최다 득점자와 골 수는? / A. 티아고, 2골",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "https://data.kleague.com",
+   "verdict": "일치",
+   "memo": "ctx data.month.scorers 티아고 2골 최다"
+  }
+ ]
+}
