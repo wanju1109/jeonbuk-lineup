@@ -1,0 +1,398 @@
+{
+ "no": 41,
+ "date": "2026-12-02",
+ "rows": [
+  {
+   "id": "2a798c7df2",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 오늘 밤 7시 전주에서 감바 오사카전… 올해 마지막 ACLE 경기",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "AFC 프리뷰: 전주월드컵경기장 19:00(UTC+9). '올해 마지막 ACL 경기'는 OSEN 이동준 발언"
+  },
+  {
+   "id": "a8f8c0d21f",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 리그 스테이지 6차전. 승점 7의 전북이 무패 감바(승점 11)를 홈으로 부른다. 정정용 감독은 선제 실점을 막고 공격에 무게를 두겠다고 했다",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "전북 2승1무2패 승점7, 감바 3승2무 승점11, 선제 실점 방지·공격 무게중심 발언 대조. J리그 경기 페이지도 감바 3승2무0패"
+  },
+  {
+   "id": "efdede86e4",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "오늘 19:00 ACLE 6차전 감바 오사카 · 전주",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "AFC 프리뷰 킥오프 19:00 UTC+9, 전주월드컵경기장, Matchday 6"
+  },
+  {
+   "id": "3d89b64fe3",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52 · 리그 1경기 남음",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5 pts 52, upcoming_league 1경기"
+  },
+  {
+   "id": "6c6c1db1cc",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-4 · 6일(일) 14:00 인천 홈 (K리그1 38R)",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "'인천은 오는 6일 오후 2시 전북과 38라운드 원정 경기' 대조. ctx next 2026-12-06 전북 홈 38R, d_minus 4"
+  },
+  {
+   "id": "136b7a468f",
+   "where": "1면 hero '전북, 오늘 밤 7시 전주' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 정정용 감독",
+   "ref": {
+    "image": "commons:정정용:260411",
+    "desc": "정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "newspaper/img/library.json",
+   "verdict": "일치",
+   "memo": "desc: 정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "ea49a808be",
+   "where": "1면 hero '전북, 오늘 밤 7시 전주'",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 오늘 밤 7시 전주에서 감바 오사카전… 올해 마지막 ACLE 경기 / 전북은 2승 1무 2패 승점 7, 감바는 3승 2무 승점 11. 정정용 감독은 먼저 실점하지 않는 경기를 준비했다고 했다",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "전적·승점 및 '먼저 실점하지 않는 것이 중요' 발언 대조, 일시·장소는 AFC 프리뷰"
+  },
+  {
+   "id": "b95c4515fe",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 2일 오후 7시 전주월드컵경기장에서 감바 오사카(일본)와 2026-27 AFC 챔피언스리그 엘리트(ACLE) 리그 스테이지 6차전을 치른다.",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "2일(수) 19:00 전주월드컵경기장 ACLE 리그 스테이지 6차전. J리그 경기 페이지도 동일. '올해 마지막 ACL 경기'는 OSEN 이동준 발언"
+  },
+  {
+   "id": "b8a444f249",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "1일 전주월드컵경기장에서 열린 공식 기자회견에서 정정용 감독은 가시마 원정에서 세트피스로 두 골을 내준 장면을 돌아봤다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "결전 하루 앞두고 전주월드컵경기장에서 공식기자회견, 세트피스 상황에서 2골 실점, '먼저 실점하지않는 것이 중요하다' 대조"
+  },
+  {
+   "id": "a68a51cb46",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "홈경기인 만큼 무게 중심은 공격에 두겠다고 했다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "'홈이고 승점 3점이 중요하다. 무게 중심을 공격에 둬야 한다' 대조"
+  },
+  {
+   "id": "39e442f3f9",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북은 나흘 뒤인 6일 오후 2시 같은 경기장에서 인천과 K리그1 최종전을 치른다.",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "6일 오후 2시 38라운드, 인천 원정=전북 홈. ctx next is_home true"
+  },
+  {
+   "id": "ea2f720e94",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 올 시즌 ACLE 홈경기 · 2전 2승",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n33707",
+   "verdict": "일치",
+   "memo": "이동준 '홈경기서 2경기 다 이겼다'. AFC 프리뷰도 두 승리 모두 홈. 가시와 2-1·조호르 2-0은 지난 호 검수 기록"
+  },
+  {
+   "id": "9505b3776f",
+   "where": "2면 table '오늘의 경기'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "일시 · 12월 2일(수) 19:00",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "19:00(UTC+9), 수요일 경기. J리그 페이지 2 Dec 2026 19:00"
+  },
+  {
+   "id": "d5e2d8aab4",
+   "where": "2면 article '먼저 실점하지 않고, 공격'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "홈경기이고 승점 3이 필요한 경기라 무게 중심은 공격에 둔다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "'홈이고 승점 3점이 중요하다. 무게 중심을 공격에 둬야 한다' 대조"
+  },
+  {
+   "id": "2653c5b066",
+   "where": "2면 article '먼저 실점하지 않고, 공격'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "올 시즌 ACLE 홈경기는 모두 이겼다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n33707",
+   "verdict": "일치",
+   "memo": "이동준 '홈경기서 2경기 다 이겼다', AFC 프리뷰 'both wins at home'"
+  },
+  {
+   "id": "55698f429b",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정정용 · 전북 감독",
+   "ref": {
+    "image": "coach:c01",
+    "desc": "정정용 감독"
+   },
+   "grade": "사진정보",
+   "source_name": "photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "coach:c01 정정용 전북 현대 감독"
+  },
+  {
+   "id": "8ac92391bf",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이동준 · 전북 7번",
+   "ref": {
+    "image": "player:20170121",
+    "desc": "이동준"
+   },
+   "grade": "사진정보",
+   "source_name": "photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20170121 이동준 전북 7번"
+  },
+  {
+   "id": "b6698d44f3",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이승우 · 전북 10번",
+   "ref": {
+    "image": "player:20220042",
+    "desc": "이승우"
+   },
+   "grade": "사진정보",
+   "source_name": "photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20220042 이승우 전북 10번"
+  },
+  {
+   "id": "4f1daa675c",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "자료 사진 · 전주월드컵경기장 운동장. 오늘 감바전이 이곳에서 열린다",
+   "ref": {
+    "image": "commons:전주월드컵경기장:14",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 운동장"
+   },
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "desc: 전주월드컵경기장 운동장. 덧붙인 줄(오늘 경기 장소)은 AFC 프리뷰 Jeonju World Cup Stadium으로 확인"
+  },
+  {
+   "id": "0a575d0498",
+   "where": "3면 article '지난 시즌 ACL2 우승팀'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "5월 사우디아라비아 리야드에서 열린 결승에서 알나스르를 1-0으로 이겼다.",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/about_afc/about_afc/the_president.html/news/gamba-osaka%E2%80%99s-historic-triumph-draws-high-praise-from-afc-president",
+   "verdict": "일치",
+   "memo": "AFC: 2026년 5월 16일(토) 리야드 킹사우드대 경기장, 감바 1-0 알나스르. 득점자 Deniz Hümmet 30분은 J리그 기사 33905"
+  },
+  {
+   "id": "42ee4c5cfc",
+   "where": "3면 article '2015년엔 종료 직전 실'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 경기는 일류첸코와 구니모토가 골을 넣었지만 파트리크에게 두 골을 내줘 2-2로 비겼다.",
+   "grade": "보도",
+   "source_name": "GOAL",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/goal-%EB%A6%AC%EB%B7%B0-2%EA%B3%A8-%EB%A8%BC%EC%A0%80-%EB%84%A3%EA%B3%A0-2%EA%B3%A8-%EC%8B%A4%EC%A0%90-%EC%A0%84%EB%B6%81-%EA%B0%90%EB%B0%94%EC%99%80-%EC%95%84%EC%89%AC%EC%9A%B4-%EB%AC%B4%EC%8A%B9%EB%B6%80%EC%A1%B0-2%EC%9C%84/htrk02ty6h4lzbuhjn8pnjvw",
+   "verdict": "일치",
+   "memo": "2021 ACL H조 2차전 타슈켄트 로코모티브: 일류첸코 2분·쿠니모토 16분(전북), 파트릭 26·30분(감바) 2-2. J리그 공식 경기 기록 062804도 2-2, 같은 득점자"
+  },
+  {
+   "id": "5c420c1071",
+   "where": "3면 box",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "제40호 루머 데스크에서 오늘 경기를 '2015년 AFC 챔피언스리그 8강 이후 약 11년 만의 공식 맞대결'이라고 쓴 것은 틀렸습니다.",
+   "grade": "보도",
+   "source_name": "J리그 공식 경기 기록",
+   "source_url": "https://www.jleague.jp/en/match/acl/2021/071008/",
+   "verdict": "일치",
+   "memo": "40.json 루머 데스크 문구 확인(grep). 2021.07.10 전북 2-1 감바, 2021.06 2-2로 두 차례 맞대결 확인"
+  },
+  {
+   "id": "062fbf4f52",
+   "where": "3면 box",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "오늘 경기는 약 5년 만의 맞대결입니다.",
+   "grade": "보도",
+   "source_name": "J리그 공식 경기 기록",
+   "source_url": "https://www.jleague.jp/en/match/acl/2021/071008/",
+   "verdict": "일치",
+   "memo": "마지막 맞대결 2021년 7월 10일 → 2026년 12월 2일 약 5년"
+  },
+  {
+   "id": "b6b0b2157e",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이승우",
+   "ref": {
+    "image": "commons:이승우:260411",
+    "desc": "이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "newspaper/img/library.json",
+   "verdict": "일치",
+   "memo": "desc: 이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "1fbe135d1d",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[공식] ACLE 6차전 감바전 2일 19:00 전주 · AFC 경기 전망 기사에 전주월드컵경기장, 오후 7시로 나와 있다.",
+   "ref": {
+    "source_name": "AFC",
+    "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn"
+   },
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "Jeonju World Cup Stadium, 19:00 (UTC+9)"
+  },
+  {
+   "id": "0dbee1ddd1",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 정정용 감독, 이승우에게 존중 당부 · 1일 공식 기자회견에서 가시마전 충돌에 대해 감정보다 존중이 필요하다고 말했다.",
+   "ref": {
+    "source_name": "OSEN",
+    "source_url": "https://sports.news.nate.com/view/20261201n17827"
+   },
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://sports.news.nate.com/view/20261201n17827",
+   "verdict": "일치",
+   "memo": "'감정적인 것보다 서로간에 존중이 필요하다고 했다' 대조"
+  },
+  {
+   "id": "67ad06bfcf",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 인천전 결과에 다음 시즌 아시아 무대 걸려 · 결과에 따라 2027-28시즌 ACLE 플레이오프나 ACL2 출전권을 얻을 수 있다는 보도다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202612011552003/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202612011552003/",
+   "verdict": "일치",
+   "memo": "인천전 결과에 따라 2027~2028시즌 ACLE 플레이오프 또는 ACL2 티켓 대조"
+  }
+ ]
+}
