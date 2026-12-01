@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30 07:44:15",
+  "generated_at": "2026-12-01 13:18:07",
   "season": 2026,
   "current_round": {
     "K1": 38,
-    "K2": 34
+    "K2": 35
   },
   "method": {
     "model": "Archived WDL picks + legacy Poisson for new fixtures; research v2 tracked separately",
@@ -39906,6 +39906,136 @@
       },
       "confidence": "보통",
       "date_md": "12/06",
+      "stage": "league"
+    },
+    {
+      "id": "K2-35-서울 이랜드-부산 아이파크-2026-12-02",
+      "league": "K2",
+      "round": 35,
+      "date": "2026-12-02",
+      "time": "",
+      "home": "서울 이랜드",
+      "away": "부산 아이파크",
+      "venue": "",
+      "finished": false,
+      "score": null,
+      "form": {
+        "home": "WLWDW",
+        "away": "WWLDD",
+        "home_record": "18-7-7",
+        "away_record": "14-8-10",
+        "home_pts": 61,
+        "away_pts": 50,
+        "home_gf": 60.0,
+        "home_ga": 39.0,
+        "away_gf": 47.0,
+        "away_ga": 38.0
+      },
+      "picks": {
+        "wdl": {
+          "pick": "승",
+          "prob": 0.5182,
+          "dist": {
+            "승": 0.5182,
+            "무": 0.2218,
+            "패": 0.2599
+          },
+          "line": null
+        },
+        "ou25": {
+          "pick": "오버",
+          "prob": 0.6271,
+          "dist": {
+            "언더": 0.3729,
+            "오버": 0.6271
+          },
+          "line": "U/O 2.5"
+        }
+      },
+      "actual": null,
+      "hit": null,
+      "reason": {
+        "headline": "승무패 승 · U/O 2.5 오버 (신뢰 보통)",
+        "paragraphs": [
+          "킥오프 직전 K2 종료 경기만 사용한다. 파이널 라운드.",
+          "홈 서울 이랜드 최근 폼 WLWDW (18-7-7, 승점 61). 원정 부산 아이파크 최근 폼 WWLDD (14-8-10, 승점 50).",
+          "27R 이후 승무패와 U/O 2.5는 같은 포아송 스코어 행렬에서 뽑는다. 1–26R 승무패 픽은 기존 워크포워드를 유지한다.",
+          "포아송 기대득점은 홈 1.925골, 원정 1.309골이다.",
+          "승무패 추정은 홈승 51.8%, 무 22.2%, 원정승 26.0%. 픽 승.",
+          "언더오버 2.5: 언더 37.3% / 오버 62.7% → 픽 오버."
+        ]
+      },
+      "xg": {
+        "home": 1.925,
+        "away": 1.309
+      },
+      "confidence": "보통",
+      "date_md": "12/02",
+      "stage": "league"
+    },
+    {
+      "id": "K2-35-대구 FC-화성 FC-2026-12-02",
+      "league": "K2",
+      "round": 35,
+      "date": "2026-12-02",
+      "time": "",
+      "home": "대구 FC",
+      "away": "화성 FC",
+      "venue": "",
+      "finished": false,
+      "score": null,
+      "form": {
+        "home": "WDWWD",
+        "away": "LDLWW",
+        "home_record": "17-9-6",
+        "away_record": "14-9-9",
+        "home_pts": 60,
+        "away_pts": 51,
+        "home_gf": 62.0,
+        "home_ga": 41.0,
+        "away_gf": 46.0,
+        "away_ga": 33.0
+      },
+      "picks": {
+        "wdl": {
+          "pick": "승",
+          "prob": 0.4558,
+          "dist": {
+            "승": 0.4558,
+            "무": 0.2588,
+            "패": 0.2854
+          },
+          "line": null
+        },
+        "ou25": {
+          "pick": "언더",
+          "prob": 0.5187,
+          "dist": {
+            "언더": 0.5187,
+            "오버": 0.4813
+          },
+          "line": "U/O 2.5"
+        }
+      },
+      "actual": null,
+      "hit": null,
+      "reason": {
+        "headline": "승무패 승 · U/O 2.5 언더 (신뢰 보통)",
+        "paragraphs": [
+          "킥오프 직전 K2 종료 경기만 사용한다. 파이널 라운드.",
+          "홈 대구 FC 최근 폼 WDWWD (17-9-6, 승점 60). 원정 화성 FC 최근 폼 LDLWW (14-9-9, 승점 51).",
+          "27R 이후 승무패와 U/O 2.5는 같은 포아송 스코어 행렬에서 뽑는다. 1–26R 승무패 픽은 기존 워크포워드를 유지한다.",
+          "포아송 기대득점은 홈 1.482골, 원정 1.117골이다.",
+          "승무패 추정은 홈승 45.6%, 무 25.9%, 원정승 28.5%. 픽 승.",
+          "언더오버 2.5: 언더 51.9% / 오버 48.1% → 픽 언더."
+        ]
+      },
+      "xg": {
+        "home": 1.482,
+        "away": 1.117
+      },
+      "confidence": "보통",
+      "date_md": "12/02",
       "stage": "league"
     }
   ]
