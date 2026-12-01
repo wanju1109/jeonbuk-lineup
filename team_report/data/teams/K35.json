@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k35-sm.png",
   "home_url": "https://gimcheonfc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:37+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 10,
     "teams": 12,
@@ -175,21 +175,21 @@
     "history": [
       {
         "round": 1,
-        "rank": 4,
+        "rank": 5,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 7,
+        "rank": 8,
         "points": 2,
         "played": 2,
         "gd": 0
       },
       {
         "round": 3,
-        "rank": 7,
+        "rank": 8,
         "points": 3,
         "played": 3,
         "gd": 0
@@ -433,7 +433,7 @@
         "gd": -7
       }
     ],
-    "best_rank": 4,
+    "best_rank": 5,
     "worst_rank": 11,
     "first_half": {
       "played": 19,
@@ -832,9 +832,21 @@
   ],
   "squad": {
     "size": 37,
-    "avg_age": 24.9,
+    "avg_age": 25.0,
     "foreign": 0,
     "top_scorers": [
+      {
+        "player_id": "20230157",
+        "departed": false,
+        "name": "정재민",
+        "position": "FW",
+        "back_no": 57,
+        "age": 25,
+        "apps": 23,
+        "goals": 3,
+        "assists": 2,
+        "points": 5
+      },
       {
         "player_id": "20210175",
         "departed": false,
@@ -842,7 +854,7 @@
         "position": "FW",
         "back_no": 67,
         "age": 24,
-        "apps": 12,
+        "apps": 13,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -866,19 +878,7 @@
         "position": "FW",
         "back_no": 48,
         "age": 24,
-        "apps": 27,
-        "goals": 2,
-        "assists": 2,
-        "points": 4
-      },
-      {
-        "player_id": "20230157",
-        "departed": false,
-        "name": "정재민",
-        "position": "FW",
-        "back_no": 57,
-        "age": 25,
-        "apps": 22,
+        "apps": 28,
         "goals": 2,
         "assists": 2,
         "points": 4
@@ -890,7 +890,7 @@
         "position": "MF",
         "back_no": 66,
         "age": 24,
-        "apps": 17,
+        "apps": 18,
         "goals": 2,
         "assists": 2,
         "points": 4
@@ -904,7 +904,19 @@
         "position": "FW",
         "back_no": 67,
         "age": 24,
-        "apps": 12,
+        "apps": 13,
+        "goals": 3,
+        "assists": 2,
+        "points": 5
+      },
+      {
+        "player_id": "20230157",
+        "departed": false,
+        "name": "정재민",
+        "position": "FW",
+        "back_no": 57,
+        "age": 25,
+        "apps": 23,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -916,19 +928,7 @@
         "position": "MF",
         "back_no": 66,
         "age": 24,
-        "apps": 17,
-        "goals": 2,
-        "assists": 2,
-        "points": 4
-      },
-      {
-        "player_id": "20230157",
-        "departed": false,
-        "name": "정재민",
-        "position": "FW",
-        "back_no": 57,
-        "age": 25,
-        "apps": 22,
+        "apps": 18,
         "goals": 2,
         "assists": 2,
         "points": 4
@@ -940,7 +940,7 @@
         "position": "FW",
         "back_no": 48,
         "age": 24,
-        "apps": 27,
+        "apps": 28,
         "goals": 2,
         "assists": 2,
         "points": 4

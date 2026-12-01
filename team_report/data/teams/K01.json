@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k01-sm.png",
   "home_url": "https://www.uhdfc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:36+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 2,
     "teams": 12,
@@ -832,7 +832,7 @@
   ],
   "squad": {
     "size": 37,
-    "avg_age": 27.5,
+    "avg_age": 27.6,
     "foreign": 9,
     "top_scorers": [
       {
@@ -842,7 +842,7 @@
         "position": "FW",
         "back_no": 99,
         "age": 27,
-        "apps": 29,
+        "apps": 30,
         "goals": 17,
         "assists": 1,
         "points": 18
@@ -854,7 +854,7 @@
         "position": "MF",
         "back_no": 10,
         "age": 29,
-        "apps": 35,
+        "apps": 36,
         "goals": 13,
         "assists": 13,
         "points": 26
@@ -878,7 +878,7 @@
         "position": "DF",
         "back_no": 15,
         "age": 32,
-        "apps": 32,
+        "apps": 33,
         "goals": 4,
         "assists": 0,
         "points": 4
@@ -890,7 +890,7 @@
         "position": "DF",
         "back_no": 19,
         "age": 36,
-        "apps": 28,
+        "apps": 29,
         "goals": 4,
         "assists": 0,
         "points": 4
@@ -904,7 +904,7 @@
         "position": "MF",
         "back_no": 10,
         "age": 29,
-        "apps": 35,
+        "apps": 36,
         "goals": 13,
         "assists": 13,
         "points": 26
@@ -916,10 +916,22 @@
         "position": "MF",
         "back_no": 24,
         "age": 32,
-        "apps": 34,
+        "apps": 35,
         "goals": 0,
         "assists": 4,
         "points": 4
+      },
+      {
+        "player_id": "20230108",
+        "departed": false,
+        "name": "보야니치",
+        "position": "MF",
+        "back_no": 6,
+        "age": 31,
+        "apps": 35,
+        "goals": 0,
+        "assists": 3,
+        "points": 3
       },
       {
         "player_id": "20200055",
@@ -928,7 +940,7 @@
         "position": "DF",
         "back_no": 26,
         "age": 25,
-        "apps": 34,
+        "apps": 35,
         "goals": 0,
         "assists": 3,
         "points": 3
@@ -944,18 +956,6 @@
         "goals": 5,
         "assists": 2,
         "points": 7
-      },
-      {
-        "player_id": "20250292",
-        "departed": false,
-        "name": "에릭",
-        "position": "FW",
-        "back_no": 11,
-        "age": 29,
-        "apps": 17,
-        "goals": 3,
-        "assists": 2,
-        "points": 5
       }
     ],
     "goal_share": 0.293

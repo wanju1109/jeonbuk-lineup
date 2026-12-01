@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k07-sm.png",
   "home_url": "https://www.dragons.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:38+09:00",
+  "generated_at": "2026-12-01T16:40:20+09:00",
   "table": {
     "rank": 16,
     "teams": 17,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 1,
+        "rank": 2,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -407,7 +407,7 @@
         "gd": -19
       }
     ],
-    "best_rank": 1,
+    "best_rank": 2,
     "worst_rank": 16,
     "first_half": {
       "played": 16,
@@ -766,7 +766,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 32,
-        "apps": 31,
+        "apps": 32,
         "goals": 10,
         "assists": 7,
         "points": 17
@@ -790,10 +790,10 @@
         "position": "FW",
         "back_no": 19,
         "age": 31,
-        "apps": 15,
-        "goals": 4,
+        "apps": 16,
+        "goals": 5,
         "assists": 1,
-        "points": 5
+        "points": 6
       },
       {
         "player_id": "20210306",
@@ -814,10 +814,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 27,
-        "apps": 29,
+        "apps": 30,
         "goals": 3,
-        "assists": 3,
-        "points": 6
+        "assists": 4,
+        "points": 7
       }
     ],
     "top_assists": [
@@ -828,7 +828,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 32,
-        "apps": 31,
+        "apps": 32,
         "goals": 10,
         "assists": 7,
         "points": 17
@@ -840,7 +840,7 @@
         "position": "FW",
         "back_no": 17,
         "age": 26,
-        "apps": 28,
+        "apps": 29,
         "goals": 2,
         "assists": 5,
         "points": 7
@@ -852,10 +852,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 27,
-        "apps": 29,
+        "apps": 30,
         "goals": 3,
-        "assists": 3,
-        "points": 6
+        "assists": 4,
+        "points": 7
       },
       {
         "player_id": "20230271",
@@ -864,7 +864,7 @@
         "position": "FW",
         "back_no": 79,
         "age": 26,
-        "apps": 13,
+        "apps": 14,
         "goals": 0,
         "assists": 3,
         "points": 3

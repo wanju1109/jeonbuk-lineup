@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k37-sm.png",
   "home_url": "https://chfc.kr",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:38+09:00",
+  "generated_at": "2026-12-01T16:40:20+09:00",
   "table": {
     "rank": 13,
     "teams": 17,
@@ -766,10 +766,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 28,
-        "apps": 31,
-        "goals": 14,
+        "apps": 32,
+        "goals": 15,
         "assists": 1,
-        "points": 15
+        "points": 16
       },
       {
         "player_id": "20230162",
@@ -778,22 +778,10 @@
         "position": "FW",
         "back_no": 13,
         "age": 25,
-        "apps": 30,
+        "apps": 31,
         "goals": 7,
         "assists": 1,
         "points": 8
-      },
-      {
-        "player_id": "20230018",
-        "departed": false,
-        "name": "정진우",
-        "position": "MF",
-        "back_no": 42,
-        "age": 22,
-        "apps": 28,
-        "goals": 3,
-        "assists": 0,
-        "points": 3
       },
       {
         "player_id": "20140040",
@@ -802,9 +790,21 @@
         "position": "MF",
         "back_no": 5,
         "age": 34,
-        "apps": 31,
-        "goals": 2,
+        "apps": 32,
+        "goals": 3,
         "assists": 1,
+        "points": 4
+      },
+      {
+        "player_id": "20230018",
+        "departed": false,
+        "name": "정진우",
+        "position": "MF",
+        "back_no": 42,
+        "age": 22,
+        "apps": 29,
+        "goals": 3,
+        "assists": 0,
         "points": 3
       },
       {
@@ -814,7 +814,7 @@
         "position": "FW",
         "back_no": 14,
         "age": 23,
-        "apps": 28,
+        "apps": 29,
         "goals": 1,
         "assists": 2,
         "points": 3
@@ -828,10 +828,10 @@
         "position": "DF",
         "back_no": 25,
         "age": 25,
-        "apps": 25,
+        "apps": 26,
         "goals": 0,
-        "assists": 11,
-        "points": 11
+        "assists": 12,
+        "points": 12
       },
       {
         "player_id": "20220151",
@@ -840,7 +840,19 @@
         "position": "FW",
         "back_no": 14,
         "age": 23,
-        "apps": 28,
+        "apps": 29,
+        "goals": 1,
+        "assists": 2,
+        "points": 3
+      },
+      {
+        "player_id": "20210084",
+        "departed": false,
+        "name": "허승찬",
+        "position": "MF",
+        "back_no": 16,
+        "age": 23,
+        "apps": 29,
         "goals": 1,
         "assists": 2,
         "points": 3
@@ -852,10 +864,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 28,
-        "apps": 31,
-        "goals": 14,
+        "apps": 32,
+        "goals": 15,
         "assists": 1,
-        "points": 15
+        "points": 16
       },
       {
         "player_id": "20230162",
@@ -864,25 +876,13 @@
         "position": "FW",
         "back_no": 13,
         "age": 25,
-        "apps": 30,
+        "apps": 31,
         "goals": 7,
         "assists": 1,
         "points": 8
-      },
-      {
-        "player_id": "20140040",
-        "departed": false,
-        "name": "김선민",
-        "position": "MF",
-        "back_no": 5,
-        "age": 34,
-        "apps": 31,
-        "goals": 2,
-        "assists": 1,
-        "points": 3
       }
     ],
-    "goal_share": 0.359
+    "goal_share": 0.385
   },
   "attendance": null,
   "context": {

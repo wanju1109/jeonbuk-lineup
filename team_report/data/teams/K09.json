@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k09-sm.png",
   "home_url": "https://www.fcseoul.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:36+09:00",
+  "generated_at": "2026-12-01T16:40:18+09:00",
   "table": {
     "rank": 1,
     "teams": 12,
@@ -854,10 +854,10 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 36,
+        "apps": 37,
         "goals": 8,
-        "assists": 8,
-        "points": 16
+        "assists": 10,
+        "points": 18
       },
       {
         "player_id": "20170052",
@@ -878,7 +878,7 @@
         "position": "FW",
         "back_no": 27,
         "age": 34,
-        "apps": 34,
+        "apps": 35,
         "goals": 5,
         "assists": 8,
         "points": 13
@@ -904,10 +904,10 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 36,
+        "apps": 37,
         "goals": 8,
-        "assists": 8,
-        "points": 16
+        "assists": 10,
+        "points": 18
       },
       {
         "player_id": "20170229",
@@ -916,7 +916,7 @@
         "position": "FW",
         "back_no": 27,
         "age": 34,
-        "apps": 34,
+        "apps": 35,
         "goals": 5,
         "assists": 8,
         "points": 13
@@ -928,7 +928,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 28,
-        "apps": 30,
+        "apps": 31,
         "goals": 4,
         "assists": 6,
         "points": 10
@@ -952,7 +952,7 @@
         "position": "MF",
         "back_no": 6,
         "age": 27,
-        "apps": 35,
+        "apps": 36,
         "goals": 3,
         "assists": 3,
         "points": 6

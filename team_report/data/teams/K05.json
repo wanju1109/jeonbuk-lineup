@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k05-sm.png",
   "home_url": "https://www.hyundai-motorsfc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:36+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 5,
     "teams": 12,
@@ -196,7 +196,7 @@
       },
       {
         "round": 4,
-        "rank": 5,
+        "rank": 6,
         "points": 5,
         "played": 4,
         "gd": 0
@@ -842,10 +842,10 @@
         "position": "FW",
         "back_no": 9,
         "age": 33,
-        "apps": 28,
-        "goals": 11,
+        "apps": 29,
+        "goals": 13,
         "assists": 1,
-        "points": 12
+        "points": 14
       },
       {
         "player_id": "20220042",
@@ -854,7 +854,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 28,
-        "apps": 35,
+        "apps": 36,
         "goals": 8,
         "assists": 4,
         "points": 12
@@ -866,10 +866,10 @@
         "position": "FW",
         "back_no": 7,
         "age": 29,
-        "apps": 33,
+        "apps": 34,
         "goals": 4,
-        "assists": 5,
-        "points": 9
+        "assists": 7,
+        "points": 11
       },
       {
         "player_id": "20230224",
@@ -890,7 +890,7 @@
         "position": "DF",
         "back_no": 2,
         "age": 35,
-        "apps": 32,
+        "apps": 33,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -898,28 +898,28 @@
     ],
     "top_assists": [
       {
-        "player_id": "20150104",
-        "departed": false,
-        "name": "이영재",
-        "position": "MF",
-        "back_no": 28,
-        "age": 32,
-        "apps": 28,
-        "goals": 0,
-        "assists": 7,
-        "points": 7
-      },
-      {
         "player_id": "20170121",
         "departed": false,
         "name": "이동준",
         "position": "FW",
         "back_no": 7,
         "age": 29,
-        "apps": 33,
+        "apps": 34,
         "goals": 4,
-        "assists": 5,
-        "points": 9
+        "assists": 7,
+        "points": 11
+      },
+      {
+        "player_id": "20150104",
+        "departed": false,
+        "name": "이영재",
+        "position": "MF",
+        "back_no": 28,
+        "age": 32,
+        "apps": 29,
+        "goals": 0,
+        "assists": 7,
+        "points": 7
       },
       {
         "player_id": "20220042",
@@ -928,7 +928,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 28,
-        "apps": 35,
+        "apps": 36,
         "goals": 8,
         "assists": 4,
         "points": 12
@@ -940,7 +940,7 @@
         "position": "MF",
         "back_no": 97,
         "age": 29,
-        "apps": 32,
+        "apps": 33,
         "goals": 2,
         "assists": 3,
         "points": 5
@@ -958,7 +958,7 @@
         "points": 6
       }
     ],
-    "goal_share": 0.234
+    "goal_share": 0.277
   },
   "attendance": {
     "avg": 14974,

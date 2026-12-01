@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:37+09:00",
+  "generated_at": "2026-12-01T16:40:20+09:00",
   "table": {
     "rank": 5,
     "teams": 17,
@@ -21,8 +21,8 @@
     "gd": 13,
     "points": 51,
     "ppg": 1.59,
-    "remaining": 0,
-    "scheduled": 32,
+    "remaining": 1,
+    "scheduled": 33,
     "gap_to_leader": 19,
     "gap_to_cut": 0,
     "cut_rank": 6,
@@ -766,10 +766,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 30,
-        "apps": 31,
-        "goals": 11,
+        "apps": 32,
+        "goals": 12,
         "assists": 9,
-        "points": 20
+        "points": 21
       },
       {
         "player_id": "20260136",
@@ -778,7 +778,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 28,
-        "apps": 23,
+        "apps": 24,
         "goals": 9,
         "assists": 2,
         "points": 11
@@ -790,7 +790,7 @@
         "position": "FW",
         "back_no": 90,
         "age": 36,
-        "apps": 28,
+        "apps": 29,
         "goals": 5,
         "assists": 4,
         "points": 9
@@ -802,10 +802,10 @@
         "position": "FW",
         "back_no": 7,
         "age": 26,
-        "apps": 30,
+        "apps": 31,
         "goals": 4,
-        "assists": 5,
-        "points": 9
+        "assists": 6,
+        "points": 10
       },
       {
         "player_id": "20160128",
@@ -814,7 +814,7 @@
         "position": "MF",
         "back_no": 97,
         "age": 29,
-        "apps": 26,
+        "apps": 27,
         "goals": 4,
         "assists": 0,
         "points": 4
@@ -828,10 +828,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 30,
-        "apps": 31,
-        "goals": 11,
+        "apps": 32,
+        "goals": 12,
         "assists": 9,
-        "points": 20
+        "points": 21
       },
       {
         "player_id": "20210131",
@@ -840,10 +840,10 @@
         "position": "FW",
         "back_no": 7,
         "age": 26,
-        "apps": 30,
+        "apps": 31,
         "goals": 4,
-        "assists": 5,
-        "points": 9
+        "assists": 6,
+        "points": 10
       },
       {
         "player_id": "20250358",
@@ -864,7 +864,7 @@
         "position": "FW",
         "back_no": 90,
         "age": 36,
-        "apps": 28,
+        "apps": 29,
         "goals": 5,
         "assists": 4,
         "points": 9
@@ -882,7 +882,7 @@
         "points": 6
       }
     ],
-    "goal_share": 0.239
+    "goal_share": 0.261
   },
   "attendance": null,
   "context": {

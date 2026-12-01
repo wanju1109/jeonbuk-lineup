@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k22-sm.png",
   "home_url": "https://www.gwangjufc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:37+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 12,
     "teams": 12,
@@ -182,14 +182,14 @@
       },
       {
         "round": 2,
-        "rank": 3,
+        "rank": 4,
         "points": 4,
         "played": 2,
         "gd": 1
       },
       {
         "round": 3,
-        "rank": 4,
+        "rank": 5,
         "points": 5,
         "played": 3,
         "gd": 1
@@ -433,7 +433,7 @@
         "gd": -35
       }
     ],
-    "best_rank": 3,
+    "best_rank": 4,
     "worst_rank": 12,
     "first_half": {
       "played": 19,
@@ -842,34 +842,10 @@
         "position": "FW",
         "back_no": 18,
         "age": 27,
-        "apps": 24,
+        "apps": 25,
         "goals": 14,
         "assists": 2,
         "points": 16
-      },
-      {
-        "player_id": "20240210",
-        "departed": false,
-        "name": "문민서",
-        "position": "MF",
-        "back_no": 88,
-        "age": 22,
-        "apps": 32,
-        "goals": 6,
-        "assists": 1,
-        "points": 7
-      },
-      {
-        "player_id": "20140134",
-        "departed": false,
-        "name": "신창무",
-        "position": "FW",
-        "back_no": 40,
-        "age": 34,
-        "apps": 22,
-        "goals": 5,
-        "assists": 2,
-        "points": 7
       },
       {
         "player_id": "20260347",
@@ -878,10 +854,34 @@
         "position": "FW",
         "back_no": 50,
         "age": 30,
-        "apps": 20,
-        "goals": 4,
+        "apps": 21,
+        "goals": 6,
         "assists": 6,
-        "points": 10
+        "points": 12
+      },
+      {
+        "player_id": "20140134",
+        "departed": false,
+        "name": "신창무",
+        "position": "FW",
+        "back_no": 40,
+        "age": 34,
+        "apps": 23,
+        "goals": 6,
+        "assists": 2,
+        "points": 8
+      },
+      {
+        "player_id": "20240210",
+        "departed": false,
+        "name": "문민서",
+        "position": "MF",
+        "back_no": 88,
+        "age": 22,
+        "apps": 33,
+        "goals": 6,
+        "assists": 1,
+        "points": 7
       },
       {
         "player_id": "20250366",
@@ -890,7 +890,7 @@
         "position": "FW",
         "back_no": 11,
         "age": 33,
-        "apps": 25,
+        "apps": 26,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -904,10 +904,10 @@
         "position": "FW",
         "back_no": 50,
         "age": 30,
-        "apps": 20,
-        "goals": 4,
+        "apps": 21,
+        "goals": 6,
         "assists": 6,
-        "points": 10
+        "points": 12
       },
       {
         "player_id": "20190114",
@@ -916,7 +916,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 28,
-        "apps": 32,
+        "apps": 33,
         "goals": 1,
         "assists": 3,
         "points": 4
@@ -928,7 +928,7 @@
         "position": "FW",
         "back_no": 18,
         "age": 27,
-        "apps": 24,
+        "apps": 25,
         "goals": 14,
         "assists": 2,
         "points": 16
@@ -940,10 +940,10 @@
         "position": "FW",
         "back_no": 40,
         "age": 34,
-        "apps": 22,
-        "goals": 5,
+        "apps": 23,
+        "goals": 6,
         "assists": 2,
-        "points": 7
+        "points": 8
       },
       {
         "player_id": "20250366",
@@ -952,7 +952,7 @@
         "position": "FW",
         "back_no": 11,
         "age": 33,
-        "apps": 25,
+        "apps": 26,
         "goals": 3,
         "assists": 2,
         "points": 5

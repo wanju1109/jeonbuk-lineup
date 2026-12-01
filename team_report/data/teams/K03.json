@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k03-sm.png",
   "home_url": "https://www.steelers.co.kr",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:36+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 9,
     "teams": 12,
@@ -189,7 +189,7 @@
       },
       {
         "round": 3,
-        "rank": 5,
+        "rank": 4,
         "points": 5,
         "played": 3,
         "gd": 1
@@ -842,10 +842,22 @@
         "position": "DF",
         "back_no": 77,
         "age": 37,
-        "apps": 30,
+        "apps": 31,
         "goals": 6,
         "assists": 4,
         "points": 10
+      },
+      {
+        "player_id": "20260024",
+        "departed": false,
+        "name": "니시야 켄토",
+        "position": "MF",
+        "back_no": 31,
+        "age": 27,
+        "apps": 31,
+        "goals": 5,
+        "assists": 1,
+        "points": 6
       },
       {
         "player_id": "20180204",
@@ -878,22 +890,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 29,
-        "apps": 26,
+        "apps": 27,
         "goals": 4,
         "assists": 1,
         "points": 5
-      },
-      {
-        "player_id": "20260024",
-        "departed": false,
-        "name": "니시야 켄토",
-        "position": "MF",
-        "back_no": 31,
-        "age": 27,
-        "apps": 30,
-        "goals": 3,
-        "assists": 1,
-        "points": 4
       }
     ],
     "top_assists": [
@@ -904,7 +904,7 @@
         "position": "DF",
         "back_no": 77,
         "age": 37,
-        "apps": 30,
+        "apps": 31,
         "goals": 6,
         "assists": 4,
         "points": 10
@@ -928,7 +928,7 @@
         "position": "MF",
         "back_no": 16,
         "age": 23,
-        "apps": 35,
+        "apps": 36,
         "goals": 0,
         "assists": 4,
         "points": 4
@@ -946,16 +946,16 @@
         "points": 6
       },
       {
-        "player_id": "20230225",
+        "player_id": "20250022",
         "departed": false,
-        "name": "조르지",
+        "name": "조상혁",
         "position": "FW",
-        "back_no": 25,
-        "age": 27,
-        "apps": 18,
-        "goals": 1,
+        "back_no": 18,
+        "age": 22,
+        "apps": 22,
+        "goals": 2,
         "assists": 2,
-        "points": 3
+        "points": 4
       }
     ],
     "goal_share": 0.167

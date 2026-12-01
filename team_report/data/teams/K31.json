@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k31-sm.png",
   "home_url": "https://www.seoulelandfc.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:37+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 3,
     "teams": 17,
@@ -21,8 +21,8 @@
     "gd": 21,
     "points": 61,
     "ppg": 1.91,
-    "remaining": 0,
-    "scheduled": 32,
+    "remaining": 1,
+    "scheduled": 33,
     "gap_to_leader": 9,
     "gap_to_cut": 0,
     "cut_rank": 6,
@@ -184,7 +184,7 @@
       },
       {
         "round": 3,
-        "rank": 11,
+        "rank": 10,
         "points": 3,
         "played": 3,
         "gd": -1
@@ -790,10 +790,22 @@
         "position": "MF",
         "back_no": 6,
         "age": 22,
-        "apps": 30,
+        "apps": 31,
         "goals": 4,
         "assists": 2,
         "points": 6
+      },
+      {
+        "player_id": "20120011",
+        "departed": false,
+        "name": "김현",
+        "position": "FW",
+        "back_no": 8,
+        "age": 33,
+        "apps": 27,
+        "goals": 4,
+        "assists": 1,
+        "points": 5
       },
       {
         "player_id": "20250344",
@@ -802,22 +814,10 @@
         "position": "FW",
         "back_no": 10,
         "age": 29,
-        "apps": 19,
+        "apps": 20,
         "goals": 3,
         "assists": 4,
         "points": 7
-      },
-      {
-        "player_id": "20140067",
-        "departed": false,
-        "name": "오스마르",
-        "position": "MF",
-        "back_no": 5,
-        "age": 38,
-        "apps": 19,
-        "goals": 3,
-        "assists": 2,
-        "points": 5
       }
     ],
     "top_assists": [
@@ -852,7 +852,7 @@
         "position": "DF",
         "back_no": 13,
         "age": 29,
-        "apps": 28,
+        "apps": 29,
         "goals": 2,
         "assists": 5,
         "points": 7
@@ -864,7 +864,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 29,
-        "apps": 19,
+        "apps": 20,
         "goals": 3,
         "assists": 4,
         "points": 7
@@ -876,7 +876,7 @@
         "position": "MF",
         "back_no": 30,
         "age": 25,
-        "apps": 28,
+        "apps": 29,
         "goals": 2,
         "assists": 4,
         "points": 6

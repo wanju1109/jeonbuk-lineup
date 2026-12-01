@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k38-sm.png",
   "home_url": "https://cheonancityfc.kr",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:38+09:00",
+  "generated_at": "2026-12-01T16:40:20+09:00",
   "table": {
     "rank": 12,
     "teams": 17,
@@ -766,7 +766,7 @@
         "position": "FW",
         "back_no": 99,
         "age": 32,
-        "apps": 30,
+        "apps": 31,
         "goals": 9,
         "assists": 1,
         "points": 10
@@ -778,7 +778,7 @@
         "position": "FW",
         "back_no": 94,
         "age": 32,
-        "apps": 19,
+        "apps": 20,
         "goals": 8,
         "assists": 1,
         "points": 9
@@ -790,7 +790,7 @@
         "position": "MF",
         "back_no": 10,
         "age": 32,
-        "apps": 26,
+        "apps": 27,
         "goals": 7,
         "assists": 1,
         "points": 8
@@ -802,7 +802,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 24,
-        "apps": 28,
+        "apps": 29,
         "goals": 4,
         "assists": 4,
         "points": 8
@@ -828,7 +828,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 24,
-        "apps": 28,
+        "apps": 29,
         "goals": 4,
         "assists": 4,
         "points": 8
@@ -840,10 +840,22 @@
         "position": "DF",
         "back_no": 27,
         "age": 23,
-        "apps": 30,
+        "apps": 31,
         "goals": 1,
         "assists": 4,
         "points": 5
+      },
+      {
+        "player_id": "20250155",
+        "departed": false,
+        "name": "구종욱",
+        "position": "FW",
+        "back_no": 14,
+        "age": 30,
+        "apps": 20,
+        "goals": 0,
+        "assists": 2,
+        "points": 2
       },
       {
         "player_id": "20190040",
@@ -852,7 +864,7 @@
         "position": "MF",
         "back_no": 17,
         "age": 27,
-        "apps": 18,
+        "apps": 19,
         "goals": 0,
         "assists": 2,
         "points": 2
@@ -864,22 +876,10 @@
         "position": "FW",
         "back_no": 99,
         "age": 32,
-        "apps": 30,
+        "apps": 31,
         "goals": 9,
         "assists": 1,
         "points": 10
-      },
-      {
-        "player_id": "20190291",
-        "departed": false,
-        "name": "윌리안",
-        "position": "FW",
-        "back_no": 94,
-        "age": 32,
-        "apps": 19,
-        "goals": 8,
-        "assists": 1,
-        "points": 9
       }
     ],
     "goal_share": 0.22

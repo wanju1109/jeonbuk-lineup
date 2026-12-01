@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k27-sm.png",
   "home_url": "https://www.fc-anyang.com",
   "season": "2026",
-  "generated_at": "2026-11-30T08:03:36+09:00",
+  "generated_at": "2026-12-01T16:40:19+09:00",
   "table": {
     "rank": 8,
     "teams": 12,
@@ -175,14 +175,14 @@
     "history": [
       {
         "round": 1,
-        "rank": 5,
+        "rank": 7,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 4,
+        "rank": 3,
         "points": 4,
         "played": 2,
         "gd": 1
@@ -842,7 +842,7 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 34,
+        "apps": 35,
         "goals": 13,
         "assists": 7,
         "points": 20
@@ -866,7 +866,7 @@
         "position": "FW",
         "back_no": 27,
         "age": 27,
-        "apps": 35,
+        "apps": 36,
         "goals": 5,
         "assists": 0,
         "points": 5
@@ -890,7 +890,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 27,
-        "apps": 24,
+        "apps": 25,
         "goals": 3,
         "assists": 3,
         "points": 6
@@ -904,7 +904,7 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 34,
+        "apps": 35,
         "goals": 13,
         "assists": 7,
         "points": 20
@@ -940,7 +940,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 27,
-        "apps": 24,
+        "apps": 25,
         "goals": 3,
         "assists": 3,
         "points": 6
