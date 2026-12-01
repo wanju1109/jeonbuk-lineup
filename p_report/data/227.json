@@ -25,10 +25,10 @@
     "kickoff_label": "2026-12-06 19:00 KST",
     "date_md": "12/06",
     "label": "강원 VS 서울 (227, 12/06)",
-    "hours_to_kickoff": 139.9,
+    "hours_to_kickoff": 124.0,
     "within_48h": false,
     "published": false,
-    "generated_at": "2026-11-30T23:05:04.316881+09:00",
+    "generated_at": "2026-12-01T14:59:46.099570+09:00",
     "preview_hours": 48.0
   },
   "headline": "38R PREVIEW · 강원 vs 서울",
@@ -68,7 +68,7 @@
       },
       {
         "label": "경기당 xGA(허용 xG)",
-        "jeonbuk": 1.67,
+        "jeonbuk": 1.66,
         "opponent": 1.63,
         "better": "opponent"
       },
@@ -105,7 +105,7 @@
         "better": "opponent"
       }
     ],
-    "summary": "최근 5경기 기준 — 강원 xG 1.48 / xGA 1.67, 서울 xG 1.34 / xGA 1.63."
+    "summary": "최근 5경기 기준 — 강원 xG 1.48 / xGA 1.66, 서울 xG 1.34 / xGA 1.63."
   },
   "pulse": {
     "home": {
@@ -589,7 +589,7 @@
         "opponent": "인천",
         "ha": "A",
         "xg": 2.39,
-        "xga": 2.26,
+        "xga": 2.22,
         "shots": 12,
         "sot": 4,
         "goals_for": 4,
@@ -705,7 +705,7 @@
         "opponent": "대전",
         "ha": "H",
         "xg": 2.4,
-        "xga": 1.26,
+        "xga": 1.28,
         "shots": 18,
         "sot": 6,
         "goals_for": 4,
@@ -757,7 +757,7 @@
       "goals_against": 9,
       "goal_diff": 1,
       "avg_xg": 1.48,
-      "avg_xga": 1.67,
+      "avg_xga": 1.66,
       "avg_shots": 13.6,
       "avg_sot": 6.2,
       "avg_pass_pct": 69.9,
