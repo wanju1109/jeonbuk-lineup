@@ -1,0 +1,1641 @@
+{
+ "no": 42,
+ "date": "2026-12-03",
+ "matchday_after": false,
+ "headline": "모따 헤더 결승골, 전북 감바 오사카 1-0… ACLE 동아시아 8위",
+ "summary": "올해 마지막 ACLE 경기에서 김하준의 크로스를 모따가 머리로 넣었다. 전북은 승점 10으로 16강권인 8위에 올랐고 남은 두 경기는 내년 2월에 치른다",
+ "strip": [
+  "ACLE 동아시아 8위 · 승점 10 (3승 1무 2패)",
+  "K리그1 5위 · 승점 52",
+  "D-3 · 6일(일) 14:00 인천 홈 (K리그1 38R)"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제42호 · 2026.12.03",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Bruno Mota:260411",
+     "kicker": "ACLE 리그 스테이지 6차전 · 전북 1-0 감바 오사카",
+     "title": "모따 헤더 결승골, 전북 감바 오사카 1-0… ACLE 동아시아 8위",
+     "dek": "후반 4분 김하준의 왼쪽 크로스를 모따가 헤더로 마무리했다. 전북은 공식전 2연승을 거뒀다",
+     "caption": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 2일 전주월드컵경기장에서 열린 2026-27 AFC 챔피언스리그 엘리트(ACLE) 리그 스테이지 6차전에서 감바 오사카(일본)를 1-0으로 이겼다. 후반 4분 모따의 헤더가 결승골이 됐다.",
+      "왼쪽 수비수 김하준이 측면을 돌파해 올린 크로스를 모따가 반대편에서 머리로 꽂았다. 모따는 경기 뒤 이 장면을 경기 전에 김하준과 약속했던 것이라고 밝혔다.",
+      "전북은 3승 1무 2패, 승점 10으로 동아시아 8위에 올랐다. 16강에는 지역별 8위까지 오른다. 감바는 이 경기에서 대회 첫 패배를 당했지만 승점 11로 4위를 지켰다.",
+      "지난달 29일 울산 원정 승리에 이은 공식전 2연승이다. 전북의 올해 ACLE 일정은 이날로 끝났고, 남은 두 경기는 내년 2월 교토 상가 원정과 상하이 하이강 홈경기다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "오늘의 숫자",
+     "items": [
+      {
+       "value": "1-0",
+       "label": "전북-감바 오사카 (2일 전주)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "후반 4분",
+       "label": "모따 헤더 결승골 (도움 김하준)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "8위",
+       "label": "ACLE 동아시아 순위 · 승점 10",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "2연승",
+       "label": "울산전에 이은 공식전 연승",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "경기 리포트",
+   "teaser": "취소된 이동준의 골, 후반 4분 약속된 헤더, 막판 퇴장까지",
+   "folio": "경기 리포트 · ACLE 6차전 전북 1-0 감바 오사카",
+   "blocks": [
+    {
+     "type": "table",
+     "span": 5,
+     "title": "경기 정보",
+     "items": [
+      {
+       "label": "대회",
+       "value": "ACLE 리그 스테이지 6차전 (동아시아)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "일시·장소",
+       "value": "12월 2일(수) 19:00 · 전주월드컵경기장",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "결과",
+       "value": "전북 1-0 감바 오사카",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "득점",
+       "value": "모따 후반 4분 (도움 김하준)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "퇴장",
+       "value": "야마시타 료야 (감바) · 경기 막판",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "article",
+     "span": 7,
+     "kicker": "경기 리뷰",
+     "title": "무득점 전반, 후반 시작과 함께 터진 약속된 헤더",
+     "paragraphs": [
+      "전북은 전반 2분 먼저 골망을 흔들었다. 이동준이 수비와 경합을 이겨내고 슈팅해 골을 만들었지만, 앞선 공 다툼에서 조위제의 반칙이 선언돼 골로 인정되지 않았다.",
+      "이후 전반은 감바의 강한 전방 압박에 막혔다. 전북의 첫 슈팅은 전반 37분에야 나왔다. 이동준이 압박으로 공을 빼앗았고, 모따의 왼발 감아차기는 크로스바 위로 넘어갔다.",
+      "정정용 감독은 후반을 시작하며 도도를 빼고 강상윤을 넣었다. 후반이 시작되자마자 김하준이 왼쪽을 돌파해 크로스를 올렸고, 모따가 헤더로 결승골을 넣었다.",
+      "감바는 후반 13분 세 명을 한꺼번에 바꾸며 공세를 폈다. 전북은 모따까지 깊이 내려와 수비에 가담하며 버텼다. 경기 막판 교체로 들어온 감바의 야마시타 료야가 김태현의 얼굴을 가격해 레드카드를 받았다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "timeline",
+     "span": 7,
+     "rule_top": true,
+     "kicker": "경기 흐름",
+     "title": "전북 1-0 감바 오사카, 주요 장면",
+     "items": [
+      {
+       "date": "전반 2분",
+       "title": "이동준 골, 반칙으로 취소",
+       "text": "앞선 경합에서 조위제의 반칙이 선언됐다.",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "전반 37분",
+       "title": "전북 첫 슈팅",
+       "text": "이동준의 압박으로 얻은 공, 모따의 왼발 슛이 크로스바를 넘었다.",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "후반 시작",
+       "title": "도도 대신 강상윤",
+       "text": "정정용 감독이 후반을 앞두고 변화를 줬다.",
+       "source_name": "AFC",
+       "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "후반 4분",
+       "title": "모따 헤더 결승골",
+       "text": "김하준이 왼쪽을 돌파해 올린 크로스.",
+       "state": "hot",
+       "source_name": "뉴스핌",
+       "source_url": "https://www.newspim.com/news/view/20261202001339",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "후반 22분",
+       "title": "황승준 대신 김태현",
+       "text": "수비를 보강했다.",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "후반 중반",
+       "title": "김하준·모따 대신 최우진·티아고",
+       "text": "결승골을 합작한 두 선수가 함께 나왔다.",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "경기 막판",
+       "title": "감바 야마시타 퇴장",
+       "text": "김태현의 얼굴을 가격해 레드카드를 받았다.",
+       "source_name": "톱스타뉴스",
+       "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 5,
+     "rule_top": true,
+     "image": "player:20230250",
+     "big": "도움",
+     "paragraphs": [
+      "왼쪽 돌파 뒤 크로스",
+      "경기 전 모따와 약속",
+      "감독, 역할 100% 평가"
+     ],
+     "caption": "김하준 · 전북 15번",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "photo",
+     "span": 5,
+     "rule_top": true,
+     "image": "commons:이동준:260411",
+     "caption": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이동준",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 7,
+     "rule_top": true,
+     "kicker": "수비",
+     "title": "감바 전반 유효슈팅 1개, 송범근의 무실점",
+     "paragraphs": [
+      "감바는 전반 유효슈팅이 1개에 그쳤다. 전반 10분 도노 다이키의 중거리 슛은 송범근의 품에 안겼다.",
+      "후반 20분에는 코너킥 뒤 도시다 유세이의 헤더가 약하게 흘러 다시 송범근에게 잡혔다. 추가시간 5분 동안 전북은 한 골 차를 지켰다.",
+      "모따는 경기 뒤 가장 중요한 것은 실점이 없었다는 점이라고 말했다. 지난달 25일 가시마 원정에서 세 골을 내준 뒤 치른 ACLE 경기였다."
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "평점",
+   "teaser": "조간 선정 MOM 모따, BEST·WORST 3",
+   "folio": "평점 · 조간 선정",
+   "blocks": [
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20230224",
+     "big": "MOM",
+     "paragraphs": [
+      "후반 4분 헤더 결승골",
+      "전반 첫 슈팅도 모따",
+      "수비 가담까지"
+     ],
+     "caption": "모따 · 평점 8.0(조간 선정)",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "조간 선정 MOM",
+     "title": "모따, 약속한 헤더 한 번으로 경기를 끝냈다",
+     "paragraphs": [
+      "조간이 뽑은 이 경기 전북의 MOM은 모따다. 후반 4분 김하준의 크로스를 헤더로 넣어 결승골을 만들었다.",
+      "공격만 하지 않았다. 감바가 몰아친 후반에는 깊이 내려와 수비에 가담했다. 엑스포츠뉴스는 모따가 결승골로 경기 MVP가 됐다고 전했다.",
+      "평점은 조간 편집부가 경기 기사에 나온 장면을 근거로 매겼다. ACLE 경기는 K리그 데이터포털 기록이 없어 슈팅·패스 수는 쓰지 않았다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "list",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "BEST 3",
+     "title": "잘한 선수",
+     "items": [
+      {
+       "tag": "BEST",
+       "title": "김하준 · 평점 7.5",
+       "text": "왼쪽 돌파와 크로스로 결승골을 도왔다. 감독은 역할을 100% 해 줬다고 평가했다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "BEST",
+       "title": "송범근 · 평점 7.0",
+       "text": "도노의 중거리 슛과 도시다의 헤더를 잡아내며 무실점을 지켰다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "BEST",
+       "title": "이동준 · 평점 7.0",
+       "text": "전반 2분 골은 취소됐지만 전방 압박으로 첫 슈팅 기회를 만들었다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "list",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "WORST 3",
+     "title": "아쉬웠던 선수",
+     "items": [
+      {
+       "tag": "WORST",
+       "title": "도도 · 평점 5.5",
+       "text": "전반 45분만 뛰었다. 감독도 아쉬운 부분이 있었다고 말했다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "WORST",
+       "title": "조위제 · 평점 6.0",
+       "text": "전반 2분 반칙이 선언돼 이동준의 골이 취소됐다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "WORST",
+       "title": "이승우 · 평점 6.0",
+       "text": "풀타임을 뛰었다. 전반 10분 전진 드리블이 끊겨 역습을 허용했다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quote",
+     "span": 12,
+     "rule_top": true,
+     "title": "경기 시작 전에 김하준 선수와 이야기를 하고 약속했던 것이다",
+     "byline": "모따, 2일 감바전 뒤 결승골 장면을 두고",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "ACLE 판도",
+   "teaser": "승점 10 세 팀 중 8위, 남은 두 경기는 내년 2월",
+   "folio": "ACLE 판도 · 동아시아 리그 스테이지",
+   "blocks": [
+    {
+     "type": "bars",
+     "span": 6,
+     "title": "동아시아 6~8위 (6차전까지, 승점)",
+     "items": [
+      {
+       "label": "6위 상하이 하이강 (득실 +4)",
+       "value": 10,
+       "text": "10",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "7위 교토 상가 (득실 +3)",
+       "value": 10,
+       "text": "10",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "8위 전북 (득실 -1)",
+       "value": 10,
+       "text": "10",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "엑스포츠뉴스 보도 기준. 세 팀 모두 승점 10이고 골득실로 순위가 갈렸다",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "table",
+     "span": 6,
+     "title": "전북의 ACLE 리그 스테이지 6경기 (전북 점수 먼저)",
+     "items": [
+      {
+       "label": "1차전 · 9.16 가시와 레이솔 (홈)",
+       "value": "2-1 승",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "2차전 · 10.14 비셀 고베 (원정)",
+       "value": "0-2 패",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "3차전 · 베이징 궈안 (원정)",
+       "value": "2-2 무",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "4차전 · 11.03 조호르 (홈)",
+       "value": "2-0 승",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5차전 · 11.25 가시마 앤틀러스 (원정)",
+       "value": "0-3 패",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "6차전 · 12.02 감바 오사카 (홈)",
+       "value": "1-0 승",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "coach:c01",
+     "big": "16강",
+     "paragraphs": [
+      "팬들에게 감사",
+      "내년 더 잘 준비",
+      "인천전도 집중"
+     ],
+     "caption": "정정용 · 전북 감독",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "rule_top": true,
+     "kicker": "남은 일정",
+     "title": "내년 2월 교토 원정, 상하이 홈경기",
+     "paragraphs": [
+      "전북의 ACLE 리그 스테이지 7·8차전은 해를 넘겨 열린다. 내년 2월 9일 교토 상가 원정, 16일 상하이 하이강과의 홈경기다. 두 상대 모두 지금 승점 10으로 전북과 같다.",
+      "엑스포츠뉴스는 전북이 남은 두 경기를 이기면 최소 6위를 확보할 수 있다고 전했다.",
+      "정정용 감독은 올해 마지막 ACLE 경기에서 이겨 팬들에게 기쁨을 줄 수 있어 감사하다고 했다. 내년에 더 잘 준비해 16강까지 가겠다는 각오도 밝혔다."
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "table",
+     "span": 5,
+     "rule_top": true,
+     "title": "남은 ACLE 리그 스테이지",
+     "items": [
+      {
+       "label": "7차전 · 2027.02.09",
+       "value": "교토 상가 (원정)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "8차전 · 2027.02.16",
+       "value": "상하이 하이강 (홈)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "article",
+     "span": 7,
+     "rule_top": true,
+     "kicker": "다음 경기",
+     "title": "사흘 뒤 인천과 리그 최종전",
+     "paragraphs": [
+      "전북은 6일 오후 2시 전주에서 인천과 K리그1 38라운드 최종전을 치른다. 두 팀은 승점 52로 같고 전북이 5위, 인천이 6위다.",
+      "정 감독은 경고 누적으로 선수 변화가 예상된다는 질문에 컨디션이 가장 좋은 선수들을 확인하겠다고 답했다. 순위가 걸려 있어 집중해서 준비하겠다고 했다."
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "bars",
+     "span": 12,
+     "rule_top": true,
+     "title": "K리그1 4~7위 승점 (37라운드까지)",
+     "items": [
+      {
+       "label": "강원",
+       "value": 54,
+       "text": "54",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "전북",
+       "value": 52,
+       "text": "52",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "인천",
+       "value": 52,
+       "text": "52",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "제주",
+       "value": 51,
+       "text": "51",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그 데이터포털 기준",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "루머 데스크",
+   "teaser": "벤투 부임설, 해설 프로그램에서 다시 거론",
+   "folio": "루머 데스크 · 등급표",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 12,
+     "kicker": "등급표",
+     "title": "오늘의 루머 등급표",
+     "items": [
+      {
+       "tag": "공식",
+       "title": "전북 1-0 감바 오사카, 동아시아 8위",
+       "text": "AFC 경기 기사에 모따의 후반 헤더 결승골과 승점 10, 8위가 나와 있다.",
+       "source_name": "AFC",
+       "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "ACLE 7·8차전 내년 2월 9일 교토 원정, 16일 상하이 홈",
+       "text": "남은 두 경기를 이기면 최소 6위라는 보도다.",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "벤투 감독 부임설, 해설 프로그램에서 거론",
+       "text": "이영표 해설위원이 1일 유튜브 프로그램에서 전북과 벤투 감독을 둘러싼 이야기가 많다고 말했다. 조원희·이근호도 이 이야기에 의견을 보탰다.",
+       "source_name": "스포탈코리아",
+       "source_url": "https://sports.news.nate.com/view/20261202n30243",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "talk",
+     "span": 6,
+     "rule_top": true,
+     "title": "경기 뒤 들린 말",
+     "items": [
+      {
+       "text": "선수들이 원팀이 되어 끝까지 뛰어 준 것이 고맙다",
+       "label": "정정용 감독",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "가장 중요한 건 실점하지 않은 것",
+       "label": "모따",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "상대 오른쪽 윙어를 막으려고 김하준을 택했다",
+       "label": "정정용 감독",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "벤투 감독이 오면 전북이 살아날 것",
+       "label": "조원희 (해설 프로그램)",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quiz",
+     "span": 6,
+     "rule_top": true,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "감바전 결승골을 도운 전북 선수는?",
+       "text": "김하준",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "전반 2분 골망을 흔들었지만 취소된 전북 선수는?",
+       "text": "이동준",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "전북의 ACLE 7차전 상대는?",
+       "text": "교토 상가 (2월 9일 원정)",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "오늘의 질문",
+     "variant": "lime",
+     "paragraphs": [
+      "올해 전북 ACLE 여섯 경기 가운데 가장 기억에 남는 골은 무엇인가요. 댓글로 남겨 주세요."
+     ],
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "ACLE 6차전 경기 기사: 전북 1-0 감바 오사카",
+       "text": "AFC (2026.12.02)",
+       "source_name": "AFC",
+       "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북, 감바 오사카 1-0 꺾고 8위 (현장리뷰)",
+       "text": "엑스포츠뉴스 (2026.12.02)",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n37857",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "정정용 감독·모따 경기 뒤 인터뷰",
+       "text": "엑스포츠뉴스 (2026.12.02)",
+       "source_name": "엑스포츠뉴스",
+       "source_url": "https://sports.news.nate.com/view/20261202n38279",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북, 감바에 대회 첫 패배 안겨",
+       "text": "뉴스핌 (2026.12.02)",
+       "source_name": "뉴스핌",
+       "source_url": "https://www.newspim.com/news/view/20261202001339",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "모따 결승 헤더, 야마시타 퇴장",
+       "text": "톱스타뉴스 (2026.12.02)",
+       "source_name": "톱스타뉴스",
+       "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "이영표·조원희·이근호, 벤투 부임설 언급",
+       "text": "스포탈코리아 (2026.12.02)",
+       "source_name": "스포탈코리아",
+       "source_url": "https://sports.news.nate.com/view/20261202n30243",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "인천, 6일 오후 2시 전북 원정 최종전",
+       "text": "경인일보",
+       "source_name": "경인일보",
+       "source_url": "https://www.kyeongin.com/article/1775778",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "순위·리그 기록",
+       "text": "K리그 데이터포털",
+       "source_name": "K리그 데이터포털",
+       "source_url": "https://data.kleague.com",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20230250": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230250.png",
+   "alt": "김하준",
+   "back_no": 15,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20230224": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230224.png",
+   "alt": "모따",
+   "back_no": 99,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "coach:c01": {
+   "src": "../korea_coach/img/c01.jpg",
+   "alt": "정정용 감독",
+   "credit": "사진 Wikimedia Commons"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 5,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 6,
+    "gd": 5
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 37,
+    "w": 13,
+    "d": 12,
+    "l": 12,
+    "gf": 42,
+    "ga": 40,
+    "pts": 51,
+    "rank": 7,
+    "gd": 2
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 37,
+    "w": 12,
+    "d": 14,
+    "l": 11,
+    "gf": 44,
+    "ga": 51,
+    "pts": 50,
+    "rank": 8,
+    "gd": -7
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 37,
+    "w": 11,
+    "d": 12,
+    "l": 14,
+    "gf": 36,
+    "ga": 47,
+    "pts": 45,
+    "rank": 9,
+    "gd": -11
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 37,
+    "w": 7,
+    "d": 20,
+    "l": 10,
+    "gf": 37,
+    "ga": 44,
+    "pts": 41,
+    "rank": 10,
+    "gd": -7
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 37,
+    "w": 7,
+    "d": 12,
+    "l": 18,
+    "gf": 38,
+    "ga": 57,
+    "pts": 33,
+    "rank": 11,
+    "gd": -19
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 37,
+    "w": 5,
+    "d": 14,
+    "l": 18,
+    "gf": 40,
+    "ga": 75,
+    "pts": 29,
+    "rank": 12,
+    "gd": -35
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 5,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-12-06",
+   "time": "",
+   "home": "전북",
+   "away": "인천",
+   "opp": "인천 유나이티드",
+   "opp_short": "인천",
+   "is_home": true,
+   "round": 38,
+   "venue": "",
+   "comp": "K리그1 38R",
+   "home_note": "5위 · 승점 52",
+   "away_note": "6위 · 승점 52",
+   "when_label": "12월 6일(일)",
+   "d_minus": 3
+  },
+  "last": {
+   "game_id": "221",
+   "date": "2026-11-29",
+   "round": 37,
+   "home": "울산",
+   "away": "전북",
+   "venue": "울산 문수",
+   "attendance": 15120,
+   "comp": "K리그1 37R",
+   "score": [
+    1,
+    2
+   ],
+   "date_label": "11월 29일(일)",
+   "weather": "맑음",
+   "referee": "설태환",
+   "managers": {
+    "home": "김현석",
+    "away": "정정용"
+   },
+   "shots": [
+    [
+     "H",
+     1,
+     3,
+     "AST",
+     92.8,
+     34.2
+    ],
+    [
+     "H",
+     1,
+     5,
+     "AST",
+     92.9,
+     58.8
+    ],
+    [
+     "A",
+     1,
+     8,
+     "AST",
+     87.8,
+     72.4
+    ],
+    [
+     "H",
+     1,
+     16,
+     "MST",
+     85.3,
+     40.6
+    ],
+    [
+     "H",
+     1,
+     25,
+     "MST",
+     78.4,
+     69.5
+    ],
+    [
+     "A",
+     1,
+     36,
+     "MST",
+     94.2,
+     36.5
+    ],
+    [
+     "H",
+     2,
+     47,
+     "MST",
+     77.7,
+     25.6
+    ],
+    [
+     "H",
+     2,
+     51,
+     "MST",
+     87.0,
+     75.9
+    ],
+    [
+     "A",
+     2,
+     57,
+     "AST",
+     90.8,
+     49.3
+    ],
+    [
+     "H",
+     2,
+     59,
+     "AST",
+     96.7,
+     58.5
+    ],
+    [
+     "H",
+     2,
+     62,
+     "AST",
+     81.0,
+     61.8
+    ],
+    [
+     "H",
+     2,
+     63,
+     "AST",
+     90.4,
+     55.4
+    ],
+    [
+     "A",
+     2,
+     65,
+     "MST",
+     80.4,
+     68.2
+    ],
+    [
+     "A",
+     2,
+     67,
+     "GL",
+     95.3,
+     39.0
+    ],
+    [
+     "H",
+     2,
+     72,
+     "MST",
+     93.2,
+     46.3
+    ],
+    [
+     "H",
+     2,
+     74,
+     "AST",
+     69.8,
+     49.0
+    ],
+    [
+     "A",
+     2,
+     74,
+     "GL",
+     89.6,
+     42.6
+    ],
+    [
+     "H",
+     2,
+     81,
+     "GL",
+     88.9,
+     73.2
+    ],
+    [
+     "H",
+     2,
+     82,
+     "AST",
+     89.5,
+     33.9
+    ],
+    [
+     "H",
+     2,
+     88,
+     "AST",
+     90.1,
+     47.9
+    ],
+    [
+     "H",
+     2,
+     97,
+     "BT",
+     88.8,
+     36.1
+    ]
+   ],
+   "goals": [
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "68'",
+     "minute": 68,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "75'",
+     "minute": 75,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "이진현",
+     "label": "82'",
+     "minute": 82,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     6
+    ],
+    [
+     "유효슈팅",
+     9,
+     4
+    ],
+    [
+     "패스 성공",
+     334,
+     373
+    ],
+    [
+     "패스 성공률",
+     85.4,
+     84.4,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     4,
+     4
+    ],
+    [
+     "반칙",
+     10,
+     5
+    ],
+    [
+     "경고",
+     4,
+     3
+    ]
+   ]
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}

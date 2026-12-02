@@ -1,0 +1,450 @@
+{
+ "no": 42,
+ "date": "2026-12-03",
+ "rows": [
+  {
+   "id": "4eb6c70a63",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "모따 헤더 결승골, 전북 감바 오사카 1-0… ACLE 동아시아 8위",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "Mota 헤더, 1-0, 8th 대조. '후반 4분'은 뉴스핌·톱스타"
+  },
+  {
+   "id": "c5852433e7",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "올해 마지막 ACLE 경기에서 김하준의 크로스를 모따가 머리로 넣었다. 전북은 승점 10으로 16강권인 8위에 올랐고 남은 두 경기는 내년 2월에 치른다",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "올해 마지막 ACLE 경기, 승점 10 8위, 내년 2월 9·16일 남은 2경기 대조. 크로스 김하준은 AFC"
+  },
+  {
+   "id": "1889c7eeae",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 동아시아 8위 · 승점 10 (3승 1무 2패)",
+   "grade": "보도",
+   "source_name": "뉴스핌",
+   "source_url": "https://www.newspim.com/news/view/20261202001339",
+   "verdict": "일치",
+   "memo": "승점 10(3승 1무 2패) 8위 대조"
+  },
+  {
+   "id": "63d073b3d7",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5 pts 52"
+  },
+  {
+   "id": "cd3f63de63",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-3 · 6일(일) 14:00 인천 홈 (K리그1 38R)",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "'인천은 오는 6일 오후 2시 전북과 38라운드 원정' 대조. ctx next 12-06 is_home, d_minus 3"
+  },
+  {
+   "id": "388be72431",
+   "where": "1면 hero '모따 헤더 결승골, 전북 ' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc 'Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북'"
+  },
+  {
+   "id": "1dd026d9f1",
+   "where": "1면 hero '모따 헤더 결승골, 전북 '",
+   "kind": "제목",
+   "risk": [],
+   "text": "모따 헤더 결승골, 전북 감바 오사카 1-0… ACLE 동아시아 8위 / 후반 4분 김하준의 왼쪽 크로스를 모따가 헤더로 마무리했다. 전북은 공식전 2연승을 거뒀다",
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+   "verdict": "일치",
+   "memo": "후반 4분 김하준 크로스 모따 헤더 대조. 공식전 2연승은 엑스포츠뉴스 리뷰"
+  },
+  {
+   "id": "4fa61d0b31",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 2일 전주월드컵경기장에서 열린 2026-27 AFC 챔피언스리그 엘리트(ACLE) 리그 스테이지 6차전에서 감바 오사카(일본)를 1-0으로 이겼다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "2일 전주월드컵경기장 2026-2027 ACLE 리그 스테이지 6차전 모따 결승골 1-0 대조, 후반 4분은 뉴스핌"
+  },
+  {
+   "id": "0392c81811",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북의 올해 ACLE 일정은 이날로 끝났고, 남은 두 경기는 내년 2월 교토 상가 원정과 상하이 하이강 홈경기다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "'내년 2월 9일 교토 원정, 16일 상하이와 홈' 대조, 올해 마지막 경기는 인터뷰 기사"
+  },
+  {
+   "id": "e5c7cbab60",
+   "where": "2면 table '경기 정보'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "일시·장소 · 12월 2일(수) 19:00 · 전주월드컵경기장",
+   "grade": "공식",
+   "source_name": "AFC 경기 전망",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-jeonbuk-hyundai-motors-fc-kor-v-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "'Kick-off: Wednesday, 19:00 (UTC+9)', 'Venue: Jeonju World Cup Stadium' 대조"
+  },
+  {
+   "id": "91dcad4db5",
+   "where": "2면 table '경기 정보'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "퇴장 · 야마시타 료야 (감바) · 경기 막판",
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "Yamashita red card 88th minute 대조(국내 기사는 후반 44분이라 '경기 막판'으로 씀)"
+  },
+  {
+   "id": "ec8ea9eecc",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "전반 2분 이동준 골, 반칙으로 취소 · 앞선 경합에서 조위제의 반칙이 선언됐다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스",
+    "source_url": "https://sports.news.nate.com/view/20261202n37857"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "전반 2분 이동준 골, 조위제 파울 먼저 선언돼 불인정 대조. AFC도 2분 취소·VAR 확인"
+  },
+  {
+   "id": "5bccce502f",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "전반 37분 전북 첫 슈팅 · 이동준의 압박으로 얻은 공, 모따의 왼발 슛이 크로스바를 넘었다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스",
+    "source_url": "https://sports.news.nate.com/view/20261202n37857"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "전반 37분 이동준 압박 탈취, 모따 왼발 감아차기 크로스바 위, 전북 첫 슈팅 대조"
+  },
+  {
+   "id": "8c3689da56",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 시작 도도 대신 강상윤 · 정정용 감독이 후반을 앞두고 변화를 줬다.",
+   "ref": {
+    "source_name": "AFC",
+    "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "'후반을 앞두고 도도 대신 강상윤' 대조, AFC 'start of the second half'"
+  },
+  {
+   "id": "b2675cb252",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 4분 모따 헤더 결승골 · 김하준이 왼쪽을 돌파해 올린 크로스.",
+   "ref": {
+    "source_name": "뉴스핌",
+    "source_url": "https://www.newspim.com/news/view/20261202001339"
+   },
+   "grade": "보도",
+   "source_name": "뉴스핌",
+   "source_url": "https://www.newspim.com/news/view/20261202001339",
+   "verdict": "일치",
+   "memo": "후반 4분 김하준 왼쪽 측면 돌파 크로스, 모따 헤더 대조"
+  },
+  {
+   "id": "3b36cf61eb",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 22분 황승준 대신 김태현 · 수비를 보강했다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스",
+    "source_url": "https://sports.news.nate.com/view/20261202n37857"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "후반 22분 황승준 빼고 김태현 넣어 수비 보강 대조"
+  },
+  {
+   "id": "48ccc63765",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 중반 김하준·모따 대신 최우진·티아고 · 결승골을 합작한 두 선수가 함께 나왔다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스",
+    "source_url": "https://sports.news.nate.com/view/20261202n37857"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "김하준과 모따를 빼고 최우진, 티아고 투입(후반 26분 감바 교체 직후 문장) 대조. 분은 특정하지 않음"
+  },
+  {
+   "id": "810fbe2789",
+   "where": "2면 timeline '전북 1-0 감바 오사카,'",
+   "kind": "경과",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "경기 막판 감바 야마시타 퇴장 · 김태현의 얼굴을 가격해 레드카드를 받았다.",
+   "ref": {
+    "source_name": "톱스타뉴스",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+   "verdict": "일치",
+   "memo": "야마시타 료야 김태현 얼굴 가격 레드카드 대조. 시각은 AFC 88분/기사 44분이라 '경기 막판'"
+  },
+  {
+   "id": "ec402ec2fa",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김하준 · 전북 15번",
+   "ref": {
+    "image": "player:20230250",
+    "desc": "김하준"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20230250 김하준 15번"
+  },
+  {
+   "id": "afd1bf7c69",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이동준",
+   "ref": {
+    "image": "commons:이동준:260411",
+    "desc": "이동준 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc '이동준 경기 사진. 2026.04.11 FC 서울 vs 전북'"
+  },
+  {
+   "id": "4de992c0fd",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "모따 · 평점 8.0(조간 선정)",
+   "ref": {
+    "image": "player:20230224",
+    "desc": "모따"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20230224 모따 99번. 평점 근거 엑스포츠뉴스 리뷰의 후반 4분 결승골·수비 가담 장면 (조간 선정 표기)"
+  },
+  {
+   "id": "2f96848207",
+   "where": "3면 article '모따, 약속한 헤더 한 번'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "엑스포츠뉴스는 모따가 결승골로 경기 MVP가 됐다고 전했다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n38279",
+   "verdict": "일치",
+   "memo": "'결승골로 경기 MVP가 된 모따' 대조"
+  },
+  {
+   "id": "55698f429b",
+   "where": "4면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정정용 · 전북 감독",
+   "ref": {
+    "image": "coach:c01",
+    "desc": "정정용 감독"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "coach:c01 정정용 감독"
+  },
+  {
+   "id": "7c63358510",
+   "where": "4면 article '내년 2월 교토 원정, 상'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "내년 2월 교토 원정, 상하이 홈경기",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "내년 2월 9일 교토 원정, 16일 상하이 홈 대조"
+  },
+  {
+   "id": "050cb2d085",
+   "where": "4면 article '내년 2월 교토 원정, 상'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "내년 2월 9일 교토 상가 원정, 16일 상하이 하이강과의 홈경기다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "내년 2월 9일 교토 원정, 16일 상하이와 홈 경기 대조"
+  },
+  {
+   "id": "510309c937",
+   "where": "4면 article '내년 2월 교토 원정, 상'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "엑스포츠뉴스는 전북이 남은 두 경기를 이기면 최소 6위를 확보할 수 있다고 전했다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "'남은 2경기를 잡는다면 최소 6위까지 확보' 대조"
+  },
+  {
+   "id": "7680ff0cfc",
+   "where": "4면 article '사흘 뒤 인천과 리그 최종'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북은 6일 오후 2시 전주에서 인천과 K리그1 38라운드 최종전을 치른다.",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "6일 오후 2시 38라운드 인천 원정(전북 홈) 대조, ctx next is_home"
+  },
+  {
+   "id": "d0962bc7de",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공식] 전북 1-0 감바 오사카, 동아시아 8위 · AFC 경기 기사에 모따의 후반 헤더 결승골과 승점 10, 8위가 나와 있다.",
+   "ref": {
+    "source_name": "AFC",
+    "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn"
+   },
+   "grade": "공식",
+   "source_name": "AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "Mota header, 10 points, eighth 대조"
+  },
+  {
+   "id": "ad7a4cda67",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[보도] ACLE 7·8차전 내년 2월 9일 교토 원정, 16일 상하이 홈 · 남은 두 경기를 이기면 최소 6위라는 보도다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스",
+    "source_url": "https://sports.news.nate.com/view/20261202n37857"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://sports.news.nate.com/view/20261202n37857",
+   "verdict": "일치",
+   "memo": "2월 9일 교토 원정, 16일 상하이 홈, 최소 6위 대조"
+  },
+  {
+   "id": "db67659ee6",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 벤투 감독 부임설, 해설 프로그램에서 거론 · 이영표 해설위원이 1일 유튜브 프로그램에서 전북과 벤투 감독을 둘러싼 이야기가 많다고 말했다. 조원희·이근호도 이 이야기에 의견을 보탰다.",
+   "ref": {
+    "source_name": "스포탈코리아",
+    "source_url": "https://sports.news.nate.com/view/20261202n30243"
+   },
+   "grade": "보도",
+   "source_name": "스포탈코리아",
+   "source_url": "https://sports.news.nate.com/view/20261202n30243",
+   "verdict": "일치",
+   "memo": "이영표 1일 유튜브 'HOT다리영표'에서 '전북은 벤투 감독과의 루머가 시장에 많다', 조원희·이근호 의견 대조"
+  }
+ ]
+}
