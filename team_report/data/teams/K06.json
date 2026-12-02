@@ -8,26 +8,26 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k06-sm.png",
   "home_url": "https://www.busanipark.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 6,
     "teams": 17,
-    "played": 32,
+    "played": 33,
     "win": 14,
-    "draw": 8,
+    "draw": 9,
     "loss": 10,
-    "gf": 47,
-    "ga": 38,
+    "gf": 48,
+    "ga": 39,
     "gd": 9,
-    "points": 50,
-    "ppg": 1.56,
-    "remaining": 1,
+    "points": 51,
+    "ppg": 1.55,
+    "remaining": 0,
     "scheduled": 33,
-    "gap_to_leader": 20,
+    "gap_to_leader": 19,
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 1,
-    "gap_below": 5,
+    "gap_below": 6,
     "above": "화성",
     "below": "충남아산"
   },
@@ -44,15 +44,15 @@
       "ppg": 1.94
     },
     "away": {
-      "played": 16,
+      "played": 17,
       "win": 5,
-      "draw": 4,
+      "draw": 5,
       "loss": 7,
-      "gf": 21,
-      "ga": 23,
+      "gf": 22,
+      "ga": 24,
       "gd": -2,
-      "points": 19,
-      "ppg": 1.19
+      "points": 20,
+      "ppg": 1.18
     }
   },
   "form": {
@@ -88,50 +88,51 @@
       "W",
       "L",
       "D",
+      "D",
       "D"
     ],
     "last5": [
       "W",
-      "W",
       "L",
+      "D",
       "D",
       "D"
     ],
     "last10": [
       "L",
-      "L",
       "W",
       "L",
       "D",
       "W",
       "W",
       "L",
+      "D",
       "D",
       "D"
     ],
     "last5_record": {
       "played": 5,
-      "win": 2,
-      "draw": 2,
+      "win": 1,
+      "draw": 3,
       "loss": 1,
-      "gf": 5,
+      "gf": 4,
       "ga": 3,
-      "gd": 2,
-      "points": 8
+      "gd": 1,
+      "points": 6
     },
     "last10_record": {
       "played": 10,
       "win": 3,
-      "draw": 3,
-      "loss": 4,
+      "draw": 4,
+      "loss": 3,
       "gf": 9,
-      "ga": 8,
-      "gd": 1,
-      "points": 12
+      "ga": 7,
+      "gd": 2,
+      "points": 13
     },
     "streaks": {
       "current_type": "D",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 7,
       "longest_unbeaten": 8,
       "longest_winless": 8,
@@ -139,11 +140,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.47,
-    "ga_per_game": 1.19,
+    "gf_per_game": 1.45,
+    "ga_per_game": 1.18,
     "clean_sheets": 8,
     "failed_to_score": 8,
-    "both_scored": 19,
+    "both_scored": 20,
     "one_goal_games": 15,
     "biggest_win": {
       "round": 14,
@@ -170,7 +171,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 9,
+        "rank": 10,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -405,10 +406,17 @@
         "points": 50,
         "played": 32,
         "gd": 9
+      },
+      {
+        "round": 35,
+        "rank": 6,
+        "points": 51,
+        "played": 33,
+        "gd": 9
       }
     ],
     "best_rank": 1,
-    "worst_rank": 9,
+    "worst_rank": 10,
     "first_half": {
       "played": 16,
       "win": 11,
@@ -421,14 +429,14 @@
       "ppg": 2.25
     },
     "second_half": {
-      "played": 16,
+      "played": 17,
       "win": 3,
-      "draw": 5,
+      "draw": 6,
       "loss": 8,
-      "gf": 12,
-      "ga": 18,
+      "gf": 13,
+      "ga": 19,
       "gd": -6,
-      "points": 14,
+      "points": 15,
       "ppg": 0.88
     }
   },
@@ -752,6 +760,16 @@
       "gf": 0,
       "ga": 0,
       "result": "D"
+    },
+    {
+      "round": 35,
+      "date": "2026-12-02",
+      "venue": "A",
+      "opponent_id": "K31",
+      "opponent": "서울 이랜드",
+      "gf": 1,
+      "ga": 1,
+      "result": "D"
     }
   ],
   "squad": {
@@ -882,7 +900,7 @@
         "points": 5
       }
     ],
-    "goal_share": 0.191
+    "goal_share": 0.188
   },
   "attendance": null,
   "context": {

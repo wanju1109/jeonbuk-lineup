@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k36-sm.png",
   "home_url": "https://www.gimpofc.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 8,
     "teams": 17,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 31,
-    "gap_to_cut": 11,
+    "gap_to_cut": 12,
     "cut_rank": 6,
     "gap_above": 6,
     "gap_below": 1,
@@ -394,6 +394,13 @@
       },
       {
         "round": 34,
+        "rank": 8,
+        "points": 39,
+        "played": 32,
+        "gd": -4
+      },
+      {
+        "round": 35,
         "rank": 8,
         "points": 39,
         "played": 32,

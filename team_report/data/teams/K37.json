@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k37-sm.png",
   "home_url": "https://chfc.kr",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 13,
     "teams": 17,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 36,
-    "gap_to_cut": 16,
+    "gap_to_cut": 17,
     "cut_rank": 6,
     "gap_above": 3,
     "gap_below": 1,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 14,
+        "rank": 15,
         "points": 0,
         "played": 1,
         "gd": -3
@@ -401,6 +401,13 @@
       },
       {
         "round": 34,
+        "rank": 13,
+        "points": 34,
+        "played": 32,
+        "gd": -13
+      },
+      {
+        "round": 35,
         "rank": 13,
         "points": 34,
         "played": 32,

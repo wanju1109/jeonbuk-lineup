@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k32-sm.png",
   "home_url": "https://www.greenersfc.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 15,
     "teams": 17,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 41,
-    "gap_to_cut": 21,
+    "gap_to_cut": 22,
     "cut_rank": 6,
     "gap_above": 4,
     "gap_below": 3,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 1,
+        "rank": 2,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -405,9 +405,16 @@
         "points": 29,
         "played": 32,
         "gd": -23
+      },
+      {
+        "round": 35,
+        "rank": 15,
+        "points": 29,
+        "played": 32,
+        "gd": -23
       }
     ],
-    "best_rank": 1,
+    "best_rank": 2,
     "worst_rank": 16,
     "first_half": {
       "played": 16,

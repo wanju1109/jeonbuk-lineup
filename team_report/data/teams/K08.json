@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k08-sm.png",
   "home_url": "https://seongnamfc.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 9,
     "teams": 17,
@@ -24,7 +24,7 @@
     "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 32,
-    "gap_to_cut": 12,
+    "gap_to_cut": 13,
     "cut_rank": 6,
     "gap_above": 1,
     "gap_below": 0,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 10,
+        "rank": 9,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -401,6 +401,13 @@
       },
       {
         "round": 34,
+        "rank": 9,
+        "points": 38,
+        "played": 32,
+        "gd": -1
+      },
+      {
+        "round": 35,
         "rank": 9,
         "points": 38,
         "played": 32,

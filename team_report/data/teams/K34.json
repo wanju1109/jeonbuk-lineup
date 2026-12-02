@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k34-sm.png",
   "home_url": "https://www.asanfc.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:20+09:00",
+  "generated_at": "2026-12-02T23:24:01+09:00",
   "table": {
     "rank": 7,
     "teams": 17,
@@ -24,9 +24,9 @@
     "remaining": 0,
     "scheduled": 32,
     "gap_to_leader": 25,
-    "gap_to_cut": 5,
+    "gap_to_cut": 6,
     "cut_rank": 6,
-    "gap_above": 5,
+    "gap_above": 6,
     "gap_below": 6,
     "above": "부산",
     "below": "김포"
@@ -198,14 +198,14 @@
       },
       {
         "round": 5,
-        "rank": 7,
+        "rank": 8,
         "points": 6,
         "played": 4,
         "gd": 0
       },
       {
         "round": 6,
-        "rank": 6,
+        "rank": 7,
         "points": 9,
         "played": 5,
         "gd": 2
@@ -401,6 +401,13 @@
       },
       {
         "round": 34,
+        "rank": 7,
+        "points": 45,
+        "played": 32,
+        "gd": 8
+      },
+      {
+        "round": 35,
         "rank": 7,
         "points": 45,
         "played": 32,

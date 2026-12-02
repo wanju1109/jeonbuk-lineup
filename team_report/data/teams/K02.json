@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k02-sm.png",
   "home_url": "https://www.bluewings.kr",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:19+09:00",
+  "generated_at": "2026-12-02T23:24:00+09:00",
   "table": {
     "rank": 1,
     "teams": 17,
@@ -401,6 +401,13 @@
       },
       {
         "round": 34,
+        "rank": 1,
+        "points": 70,
+        "played": 32,
+        "gd": 29
+      },
+      {
+        "round": 35,
         "rank": 1,
         "points": 70,
         "played": 32,

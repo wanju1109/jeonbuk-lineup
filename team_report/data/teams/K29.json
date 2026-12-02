@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k29-sm.png",
   "home_url": "https://www.suwonfc.com",
   "season": "2026",
-  "generated_at": "2026-12-01T16:40:19+09:00",
+  "generated_at": "2026-12-02T23:24:00+09:00",
   "table": {
     "rank": 2,
     "teams": 17,
@@ -27,7 +27,7 @@
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 6,
-    "gap_below": 3,
+    "gap_below": 2,
     "above": "수원",
     "below": "서울E"
   },
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 3,
+        "rank": 1,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -401,6 +401,13 @@
       },
       {
         "round": 34,
+        "rank": 2,
+        "points": 64,
+        "played": 32,
+        "gd": 27
+      },
+      {
+        "round": 35,
         "rank": 2,
         "points": 64,
         "played": 32,
