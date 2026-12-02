@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 15:59:43",
+  "generated_at": "2026-12-02 21:02:54",
   "season": 2026,
   "current_round": {
     "K1": 38,
@@ -713,25 +713,25 @@
     },
     "K2": {
       "wdl_hit": 126,
-      "wdl_total": 272,
-      "wdl_rate": 46.32,
-      "ou_hit": 147,
-      "ou_total": 272,
-      "ou_rate": 54.04,
+      "wdl_total": 274,
+      "wdl_rate": 45.99,
+      "ou_hit": 148,
+      "ou_total": 274,
+      "ou_rate": 54.01,
       "rates": {
-        "wdl": 46.32,
-        "ou25": 54.04
+        "wdl": 45.99,
+        "ou25": 54.01
       },
       "hits": {
         "wdl": {
           "hit": 126,
-          "total": 272,
-          "rate": 46.32
+          "total": 274,
+          "rate": 45.99
         },
         "ou25": {
-          "hit": 147,
-          "total": 272,
-          "rate": 54.04
+          "hit": 148,
+          "total": 274,
+          "rate": 54.01
         }
       },
       "by_round": {
@@ -1344,6 +1344,24 @@
             "ou25": [
               5,
               8
+            ]
+          }
+        },
+        "35": {
+          "wdl_rate": 0.0,
+          "ou_rate": 50.0,
+          "rates": {
+            "wdl": 0.0,
+            "ou25": 50.0
+          },
+          "raw": {
+            "wdl": [
+              0,
+              2
+            ],
+            "ou25": [
+              1,
+              2
             ]
           }
         }
@@ -39917,8 +39935,11 @@
       "home": "서울 이랜드",
       "away": "부산 아이파크",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        1
+      ],
       "form": {
         "home": "WLWDW",
         "away": "WWLDD",
@@ -39952,8 +39973,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 승 · U/O 2.5 오버 (신뢰 보통)",
         "paragraphs": [
@@ -39982,8 +40009,11 @@
       "home": "대구 FC",
       "away": "화성 FC",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        1
+      ],
       "form": {
         "home": "WDWWD",
         "away": "LDLWW",
@@ -40017,8 +40047,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 승 · U/O 2.5 언더 (신뢰 보통)",
         "paragraphs": [
