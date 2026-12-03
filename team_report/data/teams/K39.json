@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 5,
     "teams": 17,
@@ -418,26 +418,26 @@
     "best_rank": 4,
     "worst_rank": 17,
     "first_half": {
-      "played": 16,
-      "win": 7,
+      "played": 17,
+      "win": 8,
       "draw": 4,
       "loss": 5,
-      "gf": 23,
+      "gf": 26,
       "ga": 19,
-      "gd": 4,
-      "points": 25,
-      "ppg": 1.56
+      "gd": 7,
+      "points": 28,
+      "ppg": 1.65
     },
     "second_half": {
-      "played": 17,
-      "win": 7,
+      "played": 16,
+      "win": 6,
       "draw": 6,
       "loss": 4,
-      "gf": 24,
+      "gf": 21,
       "ga": 15,
-      "gd": 9,
-      "points": 27,
-      "ppg": 1.59
+      "gd": 6,
+      "points": 24,
+      "ppg": 1.5
     }
   },
   "fixtures": [

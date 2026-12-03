@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k34-sm.png",
   "home_url": "https://www.asanfc.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 7,
     "teams": 17,
@@ -417,26 +417,26 @@
     "best_rank": 4,
     "worst_rank": 12,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 6,
       "draw": 6,
-      "loss": 4,
+      "loss": 5,
       "gf": 24,
-      "ga": 19,
-      "gd": 5,
+      "ga": 20,
+      "gd": 4,
       "points": 24,
-      "ppg": 1.5
+      "ppg": 1.41
     },
     "second_half": {
-      "played": 16,
+      "played": 15,
       "win": 5,
       "draw": 6,
-      "loss": 5,
+      "loss": 4,
       "gf": 19,
-      "ga": 16,
-      "gd": 3,
+      "ga": 15,
+      "gd": 4,
       "points": 21,
-      "ppg": 1.31
+      "ppg": 1.4
     }
   },
   "fixtures": [

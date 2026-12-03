@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k40-sm.png",
   "home_url": "https://www.pajufrontier.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 11,
     "teams": 17,
@@ -184,7 +184,7 @@
       },
       {
         "round": 3,
-        "rank": 11,
+        "rank": 10,
         "points": 3,
         "played": 3,
         "gd": -1
@@ -417,26 +417,26 @@
     "best_rank": 5,
     "worst_rank": 15,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 5,
-      "draw": 2,
+      "draw": 3,
       "loss": 9,
       "gf": 17,
       "ga": 22,
       "gd": -5,
-      "points": 17,
+      "points": 18,
       "ppg": 1.06
     },
     "second_half": {
-      "played": 16,
+      "played": 15,
       "win": 5,
-      "draw": 6,
+      "draw": 5,
       "loss": 5,
       "gf": 16,
       "ga": 17,
       "gd": -1,
-      "points": 21,
-      "ppg": 1.31
+      "points": 20,
+      "ppg": 1.33
     }
   },
   "fixtures": [

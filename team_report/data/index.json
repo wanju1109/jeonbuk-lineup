@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:24:01+09:00",
+  "updated_at": "2026-12-04T03:45:29+09:00",
   "season": "2026",
   "as_of": "2026-12-02",
   "source": "proto/data/league.json · player_report · c_report",
@@ -329,7 +329,7 @@
       "id": "K2",
       "name": "K리그2",
       "teams": 17,
-      "total_rounds": 35,
+      "total_rounds": 36,
       "played_rounds": 35,
       "table": [
         {

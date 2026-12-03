@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k36-sm.png",
   "home_url": "https://www.gimpofc.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 8,
     "teams": 17,
@@ -410,26 +410,26 @@
     "best_rank": 5,
     "worst_rank": 10,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 6,
-      "draw": 6,
+      "draw": 7,
       "loss": 4,
-      "gf": 19,
-      "ga": 18,
+      "gf": 20,
+      "ga": 19,
       "gd": 1,
-      "points": 24,
-      "ppg": 1.5
+      "points": 25,
+      "ppg": 1.47
     },
     "second_half": {
-      "played": 16,
+      "played": 15,
       "win": 3,
-      "draw": 6,
+      "draw": 5,
       "loss": 7,
-      "gf": 20,
-      "ga": 25,
+      "gf": 19,
+      "ga": 24,
       "gd": -5,
-      "points": 15,
-      "ppg": 0.94
+      "points": 14,
+      "ppg": 0.93
     }
   },
   "fixtures": [

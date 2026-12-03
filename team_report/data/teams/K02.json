@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k02-sm.png",
   "home_url": "https://www.bluewings.kr",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:00+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 1,
     "teams": 17,
@@ -417,26 +417,26 @@
     "best_rank": 1,
     "worst_rank": 5,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 10,
-      "draw": 2,
+      "draw": 3,
       "loss": 4,
       "gf": 22,
       "ga": 14,
       "gd": 8,
-      "points": 32,
-      "ppg": 2.0
+      "points": 33,
+      "ppg": 1.94
     },
     "second_half": {
-      "played": 16,
+      "played": 15,
       "win": 11,
-      "draw": 5,
+      "draw": 4,
       "loss": 0,
       "gf": 35,
       "ga": 14,
       "gd": 21,
-      "points": 38,
-      "ppg": 2.38
+      "points": 37,
+      "ppg": 2.47
     }
   },
   "fixtures": [

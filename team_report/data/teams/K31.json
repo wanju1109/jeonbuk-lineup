@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k31-sm.png",
   "home_url": "https://www.seoulelandfc.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:00+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 3,
     "teams": 17,
@@ -21,8 +21,8 @@
     "gd": 21,
     "points": 62,
     "ppg": 1.88,
-    "remaining": 0,
-    "scheduled": 33,
+    "remaining": 1,
+    "scheduled": 34,
     "gap_to_leader": 8,
     "gap_to_cut": 0,
     "cut_rank": 6,
@@ -185,7 +185,7 @@
       },
       {
         "round": 3,
-        "rank": 10,
+        "rank": 11,
         "points": 3,
         "played": 3,
         "gd": -1
@@ -418,26 +418,26 @@
     "best_rank": 2,
     "worst_rank": 12,
     "first_half": {
-      "played": 16,
-      "win": 9,
-      "draw": 2,
-      "loss": 5,
-      "gf": 28,
-      "ga": 19,
-      "gd": 9,
-      "points": 29,
-      "ppg": 1.81
-    },
-    "second_half": {
       "played": 17,
       "win": 9,
-      "draw": 6,
-      "loss": 2,
-      "gf": 33,
+      "draw": 3,
+      "loss": 5,
+      "gf": 30,
       "ga": 21,
+      "gd": 9,
+      "points": 30,
+      "ppg": 1.76
+    },
+    "second_half": {
+      "played": 16,
+      "win": 9,
+      "draw": 5,
+      "loss": 2,
+      "gf": 31,
+      "ga": 19,
       "gd": 12,
-      "points": 33,
-      "ppg": 1.94
+      "points": 32,
+      "ppg": 2.0
     }
   },
   "fixtures": [

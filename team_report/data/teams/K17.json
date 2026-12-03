@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k17-sm.png",
   "home_url": "https://daegufc.co.kr",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:00+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 4,
     "teams": 17,
@@ -21,8 +21,8 @@
     "gd": 21,
     "points": 61,
     "ppg": 1.85,
-    "remaining": 0,
-    "scheduled": 33,
+    "remaining": 1,
+    "scheduled": 34,
     "gap_to_leader": 9,
     "gap_to_cut": 0,
     "cut_rank": 6,
@@ -418,26 +418,26 @@
     "best_rank": 2,
     "worst_rank": 9,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 9,
-      "draw": 4,
+      "draw": 5,
       "loss": 3,
-      "gf": 35,
-      "ga": 22,
+      "gf": 36,
+      "ga": 23,
       "gd": 13,
-      "points": 31,
-      "ppg": 1.94
+      "points": 32,
+      "ppg": 1.88
     },
     "second_half": {
-      "played": 17,
+      "played": 16,
       "win": 8,
-      "draw": 6,
+      "draw": 5,
       "loss": 3,
-      "gf": 28,
-      "ga": 20,
+      "gf": 27,
+      "ga": 19,
       "gd": 8,
-      "points": 30,
-      "ppg": 1.76
+      "points": 29,
+      "ppg": 1.81
     }
   },
   "fixtures": [

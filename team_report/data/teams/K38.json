@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k38-sm.png",
   "home_url": "https://cheonancityfc.kr",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 12,
     "teams": 17,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 7,
+        "rank": 8,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -254,7 +254,7 @@
       },
       {
         "round": 13,
-        "rank": 11,
+        "rank": 10,
         "points": 15,
         "played": 12,
         "gd": 0
@@ -417,26 +417,26 @@
     "best_rank": 7,
     "worst_rank": 15,
     "first_half": {
-      "played": 16,
+      "played": 17,
       "win": 4,
       "draw": 7,
-      "loss": 5,
+      "loss": 6,
       "gf": 19,
-      "ga": 19,
-      "gd": 0,
+      "ga": 20,
+      "gd": -1,
       "points": 19,
-      "ppg": 1.19
+      "ppg": 1.12
     },
     "second_half": {
-      "played": 16,
+      "played": 15,
       "win": 4,
       "draw": 6,
-      "loss": 6,
+      "loss": 5,
       "gf": 22,
-      "ga": 24,
-      "gd": -2,
+      "ga": 23,
+      "gd": -1,
       "points": 18,
-      "ppg": 1.12
+      "ppg": 1.2
     }
   },
   "fixtures": [

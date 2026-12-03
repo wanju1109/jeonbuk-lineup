@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k20-sm.png",
   "home_url": "http://www.gyeongnamfc.com",
   "season": "2026",
-  "generated_at": "2026-12-02T23:24:01+09:00",
+  "generated_at": "2026-12-04T03:45:29+09:00",
   "table": {
     "rank": 10,
     "teams": 17,
@@ -417,26 +417,26 @@
     "best_rank": 7,
     "worst_rank": 16,
     "first_half": {
-      "played": 16,
-      "win": 5,
+      "played": 17,
+      "win": 6,
       "draw": 5,
       "loss": 6,
-      "gf": 20,
+      "gf": 25,
       "ga": 25,
-      "gd": -5,
-      "points": 20,
-      "ppg": 1.25
+      "gd": 0,
+      "points": 23,
+      "ppg": 1.35
     },
     "second_half": {
-      "played": 16,
-      "win": 4,
+      "played": 15,
+      "win": 3,
       "draw": 6,
       "loss": 6,
-      "gf": 14,
+      "gf": 9,
       "ga": 17,
-      "gd": -3,
-      "points": 18,
-      "ppg": 1.12
+      "gd": -8,
+      "points": 15,
+      "ppg": 1.0
     }
   },
   "fixtures": [
