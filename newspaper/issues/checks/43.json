@@ -1,0 +1,220 @@
+{
+ "no": 43,
+ "date": "2026-12-04",
+ "rows": [
+  {
+   "id": "3bf8814bd1",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 16강권 K리그 팀은 전북뿐… 한일전은 3승 1무 6패",
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216",
+   "verdict": "일치",
+   "memo": "'전북 8위(승점10)로 턱걸이, 대전 10위·포항 15위', 'J리그 상대 3승1무6패' 원문 대조"
+  },
+  {
+   "id": "592abc519f",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 동아시아 6차전까지 8위 안에 든 K리그 팀은 전북 하나다. 1~4위는 일본 팀이 차지했다",
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216",
+   "verdict": "일치",
+   "memo": "8위 안 K리그 팀 전북뿐, 1~4위 비셀 고베·가시마·가시와·감바(일본) 대조. J리그 순위표로 재확인"
+  },
+  {
+   "id": "63d073b3d7",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 52"
+  },
+  {
+   "id": "331a586710",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-2 · 6일(일) 14:00 인천 홈 (K리그1 38R 최종전)",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "'6일 오후 2시 전북과 38라운드 원정' 대조, ctx next 2026-12-06 전북 홈·인천·38R·d_minus 2"
+  },
+  {
+   "id": "1ab7cb0324",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 동아시아 8위 · 승점 10",
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216",
+   "verdict": "일치",
+   "memo": "'전북 현대가 8위(승점 10)' 대조"
+  },
+  {
+   "id": "9d83949a84",
+   "where": "1면 hero 'ACLE 16강권 K리그 ' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2010 AFC 챔피언스리그 애들레이드 유나이티드-전북현대 경기",
+   "ref": {
+    "image": "commons:전북현대:1",
+    "desc": "전북현대: 2010 AFC Champions League Adelaide United vs Jeonbuk Hyundai Motors"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 2010 AFC Champions League Adelaide United vs Jeonbuk Hyundai Motors"
+  },
+  {
+   "id": "a417391eb0",
+   "where": "1면 hero 'ACLE 16강권 K리그 '",
+   "kind": "제목",
+   "risk": [],
+   "text": "ACLE 16강권 K리그 팀은 전북뿐… 한일전은 3승 1무 6패 / 비셀 고베·가시마·가시와·감바가 1~4위. 대전은 10위, 포항은 15위다",
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216",
+   "verdict": "일치",
+   "memo": "비셀 고베15·가시마14·가시와13·감바11 1~4위, 대전 10위·포항 15위 대조"
+  },
+  {
+   "id": "2f27877adc",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "6일(일) 14:00 인천과 리그 최종전 · D-2",
+   "grade": "보도",
+   "source_name": "경인일보",
+   "source_url": "https://www.kyeongin.com/article/1775778",
+   "verdict": "일치",
+   "memo": "'6일 오후 2시' 대조, ctx next 12-06 인천 홈 d_minus 2"
+  },
+  {
+   "id": "1ed1fc7b7e",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 9월 12일 전북-FC 서울 경기의 송범근",
+   "ref": {
+    "image": "commons:송범근:260912",
+    "desc": "송범근 경기 사진. 2026.09.12 전북 vs FC 서울"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 송범근 경기 사진 2026.09.12 전북 vs FC 서울"
+  },
+  {
+   "id": "ec402ec2fa",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김하준 · 전북 15번",
+   "ref": {
+    "image": "player:20230250",
+    "desc": "김하준"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx photo_catalog player:20230250 김하준 no 15"
+  },
+  {
+   "id": "0c8ad66751",
+   "where": "3면 article '선발로 돌아온 왼발, 김하'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024년 여름 이적시장에서 FC 안양을 떠나 전북에 왔다.",
+   "grade": "보도",
+   "source_name": "오마이뉴스",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003290735",
+   "verdict": "일치",
+   "memo": "'2024시즌 여름 이적시장을 통해 안양을 떠나 전주성에 입성' 대조. 골닷컴 2024-07-24 영입 오피셜 기사로도 확인"
+  },
+  {
+   "id": "f13d4a909a",
+   "where": "3면 article '선발로 돌아온 왼발, 김하'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "오마이뉴스에 따르면 2025년에는 포옛 감독 체제에서 2경기 출전에 그친 뒤 후반기 서울 이랜드로 임대됐다.",
+   "grade": "보도",
+   "source_name": "오마이뉴스",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003290735",
+   "verdict": "일치",
+   "memo": "'포옛 감독 체제 아래서 단 2경기 출격에 그치며 후반기 서울 이랜드로 임대' 대조"
+  },
+  {
+   "id": "3d0cf11d31",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 김영빈",
+   "ref": {
+    "image": "commons:김영빈:260411",
+    "desc": "김영빈 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 김영빈 경기 사진 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "139c6b49cc",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] K리그 ACLE 한일전 3승 1무 6패 · 8위 안의 K리그 팀은 전북 하나라는 분석이다.",
+   "ref": {
+    "source_name": "서울신문",
+    "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216"
+   },
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://seoul.co.kr/news/sport/soccer/2026/12/03/20261203500216",
+   "verdict": "일치",
+   "memo": "3승1무6패, 전북만 8위 안 대조"
+  },
+  {
+   "id": "8496ac7059",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 벤투 감독설, 외국인 감독 경쟁 기사에 다시 등장 · EPN엔피나우는 3일 여러 구단이 외국인 감독을 찾는다며 전북 후보로 벤투 전 대표팀 감독을 거론했다. 정정용 감독은 내년까지 계약이 남아 있다고 전했다. 기사는 협상설이 나온다고만 썼고, 구단 입장은 담기지 않았다.",
+   "ref": {
+    "source_name": "EPN엔피나우",
+    "source_url": "https://www.enpnow.com/news/articleView.html?idxno=110346"
+   },
+   "grade": "보도",
+   "source_name": "EPN엔피나우",
+   "source_url": "https://www.enpnow.com/news/articleView.html?idxno=110346",
+   "verdict": "일치",
+   "memo": "입력 2026.12.03, '차기 감독 후보로 벤투 거론', '정정용 감독과 내년까지 계약', '협상설이 나오고 있다', 전북 구단 반응 없음 대조"
+  }
+ ]
+}
