@@ -113,6 +113,32 @@ class Evergreen:
         cats |= {_text(n): v for v, n in re.findall(r'<option value="(\d+)"[^>]*>(.*?)</option>', page, re.S)}
         return {"csrf": self._csrf(page), "hidden": hidden, "categories": cats}
 
+    def delete(self, document_srl: str) -> None:
+        """내 글을 지운다. 남의 글이면 삭제 화면이 열리지 않아 EvergreenError."""
+        if not self.logged_in:
+            raise EvergreenError("로그인하지 않았습니다")
+        try:
+            page = self.get("/index.php", mid="free", act="dispBoardDelete", document_srl=str(document_srl))
+        except requests.HTTPError as e:
+            raise EvergreenError(f"글 {document_srl}의 삭제 화면을 열 수 없습니다(내 글인지 확인)") from e
+        if f'name="document_srl" value="{document_srl}"' not in page:
+            raise EvergreenError(f"글 {document_srl}의 삭제 화면을 열 수 없습니다(내 글인지 확인)")
+        token = self._csrf(page)
+        r = self.s.post(
+            BASE + "/",
+            data={"module": "board", "act": "procBoardDeleteDocument", "mid": "free", "document_srl": str(document_srl), "_rx_csrf_token": token},
+            headers={"Referer": BASE + f"/index.php?mid=free&act=dispBoardDelete&document_srl={document_srl}",
+                     "X-CSRF-Token": token, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json, text/javascript, */*; q=0.01"},
+            timeout=60,
+        )
+        r.raise_for_status()
+        try:
+            res = r.json()
+        except ValueError as e:
+            raise EvergreenError(f"삭제 응답을 해석하지 못했습니다: {r.text[:300]}") from e
+        if str(res.get("error", "0")) != "0":
+            raise EvergreenError(f"삭제 실패: {res.get('message')}")
+
     def post(self, title: str, content_html: str, category: int, dry_run: bool = False, document_srl: str | None = None) -> str:
         """새 글을 쓴다. document_srl을 주면 그 글을 고친다(내 글만 가능)."""
         if not self.logged_in:
