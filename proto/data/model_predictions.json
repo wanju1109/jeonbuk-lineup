@@ -31446,8 +31446,8 @@
     "K1-38-대전 하나-울산 HD-2026-12-06": {
       "version": "chronological-v2",
       "model": "poisson",
-      "generated_at": "2026-12-02T22:58:35.836432+09:00",
-      "data_through": "2026-11-29",
+      "generated_at": "2026-12-04T01:09:48.206520+09:00",
+      "data_through": "2026-12-02",
       "kickoff": "2026-12-06T00:00:00+09:00",
       "pick": "승",
       "prob": 0.46027621068959435,
@@ -31925,14 +31925,37 @@
             "away_form": 1.371,
             "elo_difference": 67.4
           }
+        },
+        {
+          "version": "chronological-v2",
+          "model": "poisson",
+          "generated_at": "2026-12-02T22:58:35.836432+09:00",
+          "data_through": "2026-11-29",
+          "kickoff": "2026-12-06T00:00:00+09:00",
+          "pick": "승",
+          "prob": 0.46027621068959435,
+          "dist": {
+            "승": 0.46027621068959435,
+            "무": 0.23085812362806613,
+            "패": 0.30886566568233953
+          },
+          "evidence": {
+            "home_games": 149,
+            "away_games": 148,
+            "home_ppg": 1.591,
+            "away_ppg": 1.419,
+            "home_form": 1.8,
+            "away_form": 1.371,
+            "elo_difference": 67.4
+          }
         }
       ]
     },
     "K1-38-강원 FC-FC 서울-2026-12-06": {
       "version": "chronological-v2",
       "model": "poisson",
-      "generated_at": "2026-12-02T22:58:35.836432+09:00",
-      "data_through": "2026-11-29",
+      "generated_at": "2026-12-04T01:09:48.206520+09:00",
+      "data_through": "2026-12-02",
       "kickoff": "2026-12-06T00:00:00+09:00",
       "pick": "패",
       "prob": 0.4439333038772539,
@@ -32410,14 +32433,37 @@
             "away_form": 1.371,
             "elo_difference": -47.8
           }
+        },
+        {
+          "version": "chronological-v2",
+          "model": "poisson",
+          "generated_at": "2026-12-02T22:58:35.836432+09:00",
+          "data_through": "2026-11-29",
+          "kickoff": "2026-12-06T00:00:00+09:00",
+          "pick": "패",
+          "prob": 0.4439333038772539,
+          "dist": {
+            "승": 0.2928935680494211,
+            "무": 0.263173128073325,
+            "패": 0.4439333038772539
+          },
+          "evidence": {
+            "home_games": 153,
+            "away_games": 148,
+            "home_ppg": 1.423,
+            "away_ppg": 1.696,
+            "home_form": 1.371,
+            "away_form": 1.371,
+            "elo_difference": -47.8
+          }
         }
       ]
     },
     "K1-38-전북 현대-인천 유나이티드-2026-12-06": {
       "version": "chronological-v2",
       "model": "poisson",
-      "generated_at": "2026-12-02T22:58:35.836432+09:00",
-      "data_through": "2026-11-29",
+      "generated_at": "2026-12-04T01:09:48.206520+09:00",
+      "data_through": "2026-12-02",
       "kickoff": "2026-12-06T00:00:00+09:00",
       "pick": "승",
       "prob": 0.4027275860198871,
@@ -32895,6 +32941,29 @@
             "away_form": 1.657,
             "elo_difference": 34.6
           }
+        },
+        {
+          "version": "chronological-v2",
+          "model": "poisson",
+          "generated_at": "2026-12-02T22:58:35.836432+09:00",
+          "data_through": "2026-11-29",
+          "kickoff": "2026-12-06T00:00:00+09:00",
+          "pick": "승",
+          "prob": 0.4027275860198871,
+          "dist": {
+            "승": 0.4027275860198871,
+            "무": 0.2845177841117429,
+            "패": 0.31275462986837
+          },
+          "evidence": {
+            "home_games": 151,
+            "away_games": 111,
+            "home_ppg": 1.448,
+            "away_ppg": 1.396,
+            "home_form": 1.086,
+            "away_form": 1.657,
+            "elo_difference": 34.6
+          }
         }
       ]
     },
@@ -32943,10 +33012,33 @@
         "away_form": 1.371,
         "elo_difference": 65.0
       }
+    },
+    "K2-36-서울 이랜드-대구 FC-2026-12-05": {
+      "version": "chronological-v2",
+      "model": "poisson",
+      "generated_at": "2026-12-04T01:09:48.206520+09:00",
+      "data_through": "2026-12-02",
+      "kickoff": "2026-12-05T00:00:00+09:00",
+      "pick": "승",
+      "prob": 0.4201960249046337,
+      "dist": {
+        "승": 0.4201960249046337,
+        "무": 0.23442444528137552,
+        "패": 0.3453795298139908
+      },
+      "evidence": {
+        "home_games": 146,
+        "away_games": 33,
+        "home_ppg": 1.74,
+        "away_ppg": 1.759,
+        "home_form": 1.514,
+        "away_form": 1.657,
+        "elo_difference": 14.6
+      }
     }
   },
   "version": "chronological-v2",
   "mode": "shadow",
-  "updated_at": "2026-12-02T22:58:35.836432+09:00",
+  "updated_at": "2026-12-04T01:09:48.206520+09:00",
   "explanation": "Research forecasts, separate from saved picks. Daily refresh up to 24h before kickoff; past forecasts preserved."
 }
