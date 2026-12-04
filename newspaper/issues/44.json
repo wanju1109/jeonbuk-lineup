@@ -1,0 +1,1414 @@
+{
+ "no": 44,
+ "date": "2026-12-05",
+ "matchday_after": false,
+ "headline": "포르투갈 매체 '벤투, 전북과 3년 계약' 보도… 구단은 확인 안 해",
+ "summary": "포르투갈 매체들이 4일 벤투 감독의 전북행 계약을 보도했다. 구단은 시즌이 끝나지 않았다며 언급을 미뤘고, 전북은 6일 인천과 리그 최종전을 치른다.",
+ "strip": [
+  "K리그1 5위 · 승점 52",
+  "D-1 · 6일(일) 오후 2시 전주 인천전 (리그 최종전)",
+  "홈 최종전 그린카드 새 에디션 출시"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제44호 · 2026.12.05",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "bento",
+     "kicker": "감독설 새 보도",
+     "title": "포르투갈 매체 '벤투, 전북과 3년 계약' 보도… 구단은 확인 안 해",
+     "dek": "현지 매체들이 계약 기간과 연봉까지 전했다. 전북은 시즌이 끝나지 않았다며 언급을 미뤘다.",
+     "caption": "자료 사진 · 파울루 벤투 감독",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "포르투갈 매체들이 4일(한국시간) 파울루 벤투 감독이 전북 현대와 계약을 마쳤다고 보도했다. 헤럴드경제는 벤투 감독이 그동안 전북의 영입 후보로 꾸준히 거론돼 왔다고 전했다. 이번에는 계약 조건까지 붙은 현지 보도가 나왔다.",
+      "스포츠경향에 따르면 '볼라 나 헤드'는 벤투 감독이 최근 계약을 마무리했다고 전했다. '우 조구'는 전북이 협상을 위해 구단 관계자를 포르투갈에 보냈고, 세후 연봉 약 250만 유로에 3년 계약으로 합의했다고 보도했다.",
+      "전북은 공식 발표를 하지 않았다. 구단 측은 \"아직 시즌이 끝나지 않은 상황이라 공식적인 언급이 어렵다\"며 입장을 미뤘다. 전북일보는 구단 관계자가 현 감독에 대한 예우를 고려하면 발표는 시즌 종료 뒤가 될 것으로 본다고 전했다.",
+      "정정용 감독은 사의를 표명하지 않았고, 계약은 2027년 말까지라고 전북일보는 전했다. 정 감독이 이끄는 전북은 6일 오후 2시 전주월드컵경기장에서 인천 유나이티드와 리그 최종전을 치른다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "오늘의 숫자",
+     "items": [
+      {
+       "value": "3년",
+       "label": "포르투갈 매체가 전한 계약 기간",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "250만 유로",
+       "label": "보도된 세후 연봉(약)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "5위",
+       "label": "37라운드까지 전북 순위 · 승점 52",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "D-1",
+       "label": "6일 오후 2시 인천과 리그 최종전",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "특집",
+   "teaser": "현지 보도부터 구단 입장까지, 벤투 감독설 하루의 경과",
+   "folio": "특집 · 감독설",
+   "blocks": [
+    {
+     "type": "timeline",
+     "span": 7,
+     "kicker": "경과",
+     "title": "벤투 감독설, 12월 4일 하루",
+     "items": [
+      {
+       "date": "12.4",
+       "title": "포르투갈 매체 '계약 마무리' 보도",
+       "text": "볼라 나 헤드가 벤투 감독이 최근 전북과 계약을 마쳤고 구단 발표가 곧 나올 것이라고 전했다.",
+       "state": "hot",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "12.4",
+       "title": "'3년, 세후 약 250만 유로' 조건 보도",
+       "text": "우 조구는 전북이 협상을 위해 구단 관계자를 포르투갈에 보냈다고 전했다.",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "12.4",
+       "title": "구단, 입장 표명 미뤄",
+       "text": "구단 측은 시즌이 끝나지 않아 공식 언급이 어렵다고 했다.",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "12.6",
+       "title": "리그 최종전 인천전",
+       "text": "오후 2시 전주월드컵경기장. 정정용 감독이 지휘한다.",
+       "source_name": "현대자동차그룹 뉴스룸",
+       "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "signal",
+     "span": 5,
+     "title": "루머 신호등",
+     "items": [
+      {
+       "state": "yes",
+       "title": "현지 매체 여러 곳이 보도",
+       "text": "포르투갈 매체들이 계약 기간과 연봉 조건을 전했다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "state": "maybe",
+       "title": "구단 확인은 아직",
+       "text": "전북은 긍정도 부정도 하지 않았다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "state": "no",
+       "title": "정정용 감독 사의 표명 없음",
+       "text": "계약은 2027년 말까지라고 보도됐다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "big": "보도 단계, 구단 발표는 아직",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "coach:c01",
+     "big": "D-1",
+     "paragraphs": [
+      "계약 2027년 말까지",
+      "사의 표명 없음",
+      "6일 최종전 지휘"
+     ],
+     "caption": "정정용 감독",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "table",
+     "span": 8,
+     "rule_top": true,
+     "title": "보도로 본 벤투 감독의 길",
+     "items": [
+      {
+       "label": "2017~2018년",
+       "value": "중국 충칭 리판 감독, 마지막 클럽 경력",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "2018~2022년",
+       "value": "한국 대표팀 감독, 2022 카타르 월드컵 16강",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "2023~2025년 3월",
+       "value": "UAE 대표팀 감독",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "2026년 12월 4일",
+       "value": "포르투갈 매체, 전북과 3년 계약 보도",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "article",
+     "span": 12,
+     "rule_top": true,
+     "variant": "green",
+     "kicker": "기자 수첩",
+     "title": "발표는 시즌 뒤에, 오늘은 90분이 먼저다",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "현지 보도는 구체적이다. 계약 기간, 연봉, 협상 방식까지 나왔다. 그래도 구단이 확인하기 전까지는 보도다. 조간은 공식 발표가 나오는 날 그 내용을 그대로 전한다.",
+      "그 사이 경기장에는 아직 정정용 감독과 선수들이 있다. 6일 인천전은 순위가 걸린 리그 마지막 경기다. 감독 이야기와 별개로, 선수들이 마지막 90분을 어떻게 뛰는지가 이번 주말 전주성의 진짜 기사다."
+     ],
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "선수단",
+   "teaser": "모따·기티스 원소속팀 복귀, 콤파뇨와 결별 보도",
+   "folio": "선수단 · 시즌 뒤 정리",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "선수단 소식",
+     "title": "모따·기티스 원소속팀 복귀, 콤파뇨와 결별 보도",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북일보는 4일 전북이 콤파뇨와 결별하기로 했고, 임대로 뛰던 모따와 기티스는 원소속팀 FC안양과 제주SK로 돌아간다고 보도했다. 구단의 공식 발표는 아직 나오지 않았다.",
+      "모따는 1월 FC안양에서 임대로 왔다. 2일 감바 오사카와의 ACLE 6차전에서 결승골을 넣은 선수다. 기티스는 7월 제주에서 6개월 임대로 합류한 196cm 공격수다.",
+      "6일 인천전에는 이승우와 조위제가 경고 누적으로 나서지 못한다고 전북일보는 전했다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20230224",
+     "big": "복귀",
+     "paragraphs": [
+      "1월 안양서 임대",
+      "감바전 결승골",
+      "원소속팀 복귀 보도"
+     ],
+     "caption": "모따",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20260224",
+     "big": "196cm",
+     "paragraphs": [
+      "7월 제주서 합류",
+      "6개월 임대",
+      "원소속팀 복귀 보도"
+     ],
+     "caption": "기티스",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20250061",
+     "big": "결별",
+     "paragraphs": [
+      "결별 확정 보도",
+      "구단 발표 전"
+     ],
+     "caption": "콤파뇨",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "table",
+     "span": 4,
+     "rule_top": true,
+     "title": "인천전 결장 (보도)",
+     "items": [
+      {
+       "label": "이승우",
+       "value": "경고 누적",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "조위제",
+       "value": "경고 누적",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "홈 최종전",
+   "teaser": "그린카드 'Moments of Victory' 12종, 6일 전주성에서 출시",
+   "folio": "구단 · 홈 최종전",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 7,
+     "kicker": "구단 소식",
+     "title": "올해 승리 12장면, 카드로 나온다",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북이 6일 홈 최종전에 맞춰 '2026 그린카드 Moments of Victory'를 내놓는다. 올 시즌 K리그1 정규 시즌 승리의 순간을 12종에 담았고, OTT 화면을 본뜬 디자인이다.",
+      "1팩(3장)은 7,500원이다. 경기 당일 동측광장 판매부스와 동측 2층 포토카드존에서 판다. 출시일인 6일에는 2팩을 사면 빼빼로 1팩과 럭키드로우 응모 기회를 준다.",
+      "이도현 단장은 \"홈 승리라는 가장 좋은 선물로 보답하고 싶다\"고 말했다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "photo",
+     "span": 5,
+     "image": "commons:전주월드컵경기장:13",
+     "caption": "자료 사진 · 전주월드컵경기장 내부 전경. 6일 오후 2시 이곳에서 리그 최종전이 열린다.",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "그린카드 새 에디션",
+     "items": [
+      {
+       "value": "12종",
+       "label": "올 시즌 승리의 순간",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "3장",
+       "label": "1팩 구성",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "7,500원",
+       "label": "1팩 가격",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "2팩",
+       "label": "6일 사면 빼빼로·럭키드로우",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "chart",
+     "span": 7,
+     "rule_top": true,
+     "title": "K리그1 순위 (37라운드까지)",
+     "chart": "standings",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "box",
+     "span": 5,
+     "rule_top": true,
+     "variant": "lime",
+     "kicker": "오늘의 질문",
+     "title": "카드 12장 가운데 꼭 갖고 싶은 승리는?",
+     "paragraphs": [
+      "올 시즌 리그 승리 가운데 다시 보고 싶은 한 경기를 댓글로 알려 달라. 37라운드 울산 원정 2-1 승리일 수도, 다른 경기일 수도 있다."
+     ],
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "quote",
+     "span": 12,
+     "rule_top": true,
+     "title": "감독 소식은 포르투갈에서 먼저 오고, 승점은 전주성에서 정해진다",
+     "byline": "한 줄 만평 · 전주성 조간",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "루머 데스크",
+   "teaser": "벤투 계약 보도, 구단은 확인 미뤄",
+   "folio": "루머 데스크",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 12,
+     "kicker": "등급표",
+     "title": "오늘의 루머 등급표",
+     "items": [
+      {
+       "tag": "보도",
+       "title": "벤투 감독, 전북과 3년 계약 보도",
+       "text": "포르투갈 매체들이 4일 계약 마무리와 세후 약 250만 유로 조건을 전했다. 구단은 확인하지 않았다.",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "감독 발표는 시즌 종료 뒤 전망",
+       "text": "구단 관계자가 현 감독 예우를 고려해 발표가 시즌 뒤가 될 것으로 봤다고 전북일보가 전했다.",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261204500056",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "콤파뇨 결별, 모따·기티스 원소속팀 복귀",
+       "text": "전북일보 보도. 구단 공식 발표는 아직 없다.",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261204500056",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "바람",
+       "title": "인천 꺾고 홈에서 시즌 마무리",
+       "text": "팬들의 바람이다. 4위 여부는 같은 시각 강원-서울 경기 결과에도 달려 있다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "talk",
+     "span": 6,
+     "rule_top": true,
+     "title": "언론이 전한 팬 반응",
+     "items": [
+      {
+       "text": "현 감독 사임 발표도 없는데 계약 보도가 먼저 나왔다며 시점을 문제 삼는 목소리",
+       "label": "전북일보가 전한 팬 커뮤니티 반응",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "현 감독을 배려하지 않는 것 같다는 아쉬움",
+       "label": "전북일보가 전한 팬 커뮤니티 반응",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "동계 훈련과 영입 일정을 생각하면 새 감독을 빨리 정하는 편이 낫다는 분석",
+       "label": "전북일보 분석",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quiz",
+     "span": 6,
+     "rule_top": true,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "포르투갈 매체가 전한 벤투 감독의 계약 기간은?",
+       "text": "3년",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "홈 최종전에서 출시되는 그린카드 새 에디션의 이름은?",
+       "text": "Moments of Victory",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "인천전에 경고 누적으로 나서지 못하는 두 선수는?",
+       "text": "이승우, 조위제",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "벤투, 전북과 3년 계약 포르투갈 보도·구단 반응",
+       "text": "스포츠경향 (2026.12.04)",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "최종전 앞둔 전북 사령탑 교체설, 선수단 소식",
+       "text": "전북일보 (2026.12.04)",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261204500056",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "벤투, 전북 영입 후보로 꾸준히 거론",
+       "text": "헤럴드경제 (2026.12.04)",
+       "source_name": "헤럴드경제",
+       "source_url": "https://biz.heraldcorp.com/article/10959276",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "포르투갈 매체 잇따라 보도, 벤투 이력",
+       "text": "스마트비즈 (2026.12.04)",
+       "source_name": "스마트비즈",
+       "source_url": "https://www.smartbizn.com/news/articleView.html?idxno=161623",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "6일 인천과 홈 최종전, 그린카드 출시",
+       "text": "현대자동차그룹 뉴스룸 (2026.12.04)",
+       "source_name": "현대자동차그룹 뉴스룸",
+       "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "모따 임대 영입 (2026년 1월)",
+       "text": "네이트 스포츠",
+       "source_name": "네이트 스포츠",
+       "source_url": "https://sports.news.nate.com/view/20260109n30101",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "기티스 임대 영입 (2026년 7월)",
+       "text": "스타뉴스",
+       "source_name": "스타뉴스",
+       "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "순위·기록",
+       "text": "K리그 데이터포털",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "coach:c01": {
+   "src": "../korea_coach/img/c01.jpg",
+   "alt": "정정용 감독",
+   "credit": "사진 Wikimedia Commons"
+  },
+  "player:20230224": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230224.png",
+   "alt": "모따",
+   "back_no": 99,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20260224": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20260224.png",
+   "alt": "기티스",
+   "back_no": 81,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20250061": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20250061.png",
+   "alt": "콤파뇨",
+   "back_no": 96,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 5,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 6,
+    "gd": 5
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 37,
+    "w": 13,
+    "d": 12,
+    "l": 12,
+    "gf": 42,
+    "ga": 40,
+    "pts": 51,
+    "rank": 7,
+    "gd": 2
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 37,
+    "w": 12,
+    "d": 14,
+    "l": 11,
+    "gf": 44,
+    "ga": 51,
+    "pts": 50,
+    "rank": 8,
+    "gd": -7
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 37,
+    "w": 11,
+    "d": 12,
+    "l": 14,
+    "gf": 36,
+    "ga": 47,
+    "pts": 45,
+    "rank": 9,
+    "gd": -11
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 37,
+    "w": 7,
+    "d": 20,
+    "l": 10,
+    "gf": 37,
+    "ga": 44,
+    "pts": 41,
+    "rank": 10,
+    "gd": -7
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 37,
+    "w": 7,
+    "d": 12,
+    "l": 18,
+    "gf": 38,
+    "ga": 57,
+    "pts": 33,
+    "rank": 11,
+    "gd": -19
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 37,
+    "w": 5,
+    "d": 14,
+    "l": 18,
+    "gf": 40,
+    "ga": 75,
+    "pts": 29,
+    "rank": 12,
+    "gd": -35
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 5,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-12-06",
+   "time": "",
+   "home": "전북",
+   "away": "인천",
+   "opp": "인천 유나이티드",
+   "opp_short": "인천",
+   "is_home": true,
+   "round": 38,
+   "venue": "",
+   "comp": "K리그1 38R",
+   "home_note": "5위 · 승점 52",
+   "away_note": "6위 · 승점 52",
+   "when_label": "12월 6일(일)",
+   "d_minus": 1
+  },
+  "last": {
+   "game_id": "221",
+   "date": "2026-11-29",
+   "round": 37,
+   "home": "울산",
+   "away": "전북",
+   "venue": "울산 문수",
+   "attendance": 15120,
+   "comp": "K리그1 37R",
+   "score": [
+    1,
+    2
+   ],
+   "date_label": "11월 29일(일)",
+   "weather": "맑음",
+   "referee": "설태환",
+   "managers": {
+    "home": "김현석",
+    "away": "정정용"
+   },
+   "shots": [
+    [
+     "H",
+     1,
+     3,
+     "AST",
+     92.8,
+     34.2
+    ],
+    [
+     "H",
+     1,
+     5,
+     "AST",
+     92.9,
+     58.8
+    ],
+    [
+     "A",
+     1,
+     8,
+     "AST",
+     87.8,
+     72.4
+    ],
+    [
+     "H",
+     1,
+     16,
+     "MST",
+     85.3,
+     40.6
+    ],
+    [
+     "H",
+     1,
+     25,
+     "MST",
+     78.4,
+     69.5
+    ],
+    [
+     "A",
+     1,
+     36,
+     "MST",
+     94.2,
+     36.5
+    ],
+    [
+     "H",
+     2,
+     47,
+     "MST",
+     77.7,
+     25.6
+    ],
+    [
+     "H",
+     2,
+     51,
+     "MST",
+     87.0,
+     75.9
+    ],
+    [
+     "A",
+     2,
+     57,
+     "AST",
+     90.8,
+     49.3
+    ],
+    [
+     "H",
+     2,
+     59,
+     "AST",
+     96.7,
+     58.5
+    ],
+    [
+     "H",
+     2,
+     62,
+     "AST",
+     81.0,
+     61.8
+    ],
+    [
+     "H",
+     2,
+     63,
+     "AST",
+     90.4,
+     55.4
+    ],
+    [
+     "A",
+     2,
+     65,
+     "MST",
+     80.4,
+     68.2
+    ],
+    [
+     "A",
+     2,
+     67,
+     "GL",
+     95.3,
+     39.0
+    ],
+    [
+     "H",
+     2,
+     72,
+     "MST",
+     93.2,
+     46.3
+    ],
+    [
+     "H",
+     2,
+     74,
+     "AST",
+     69.8,
+     49.0
+    ],
+    [
+     "A",
+     2,
+     74,
+     "GL",
+     89.6,
+     42.6
+    ],
+    [
+     "H",
+     2,
+     81,
+     "GL",
+     88.9,
+     73.2
+    ],
+    [
+     "H",
+     2,
+     82,
+     "AST",
+     89.5,
+     33.9
+    ],
+    [
+     "H",
+     2,
+     88,
+     "AST",
+     90.1,
+     47.9
+    ],
+    [
+     "H",
+     2,
+     97,
+     "BT",
+     88.8,
+     36.1
+    ]
+   ],
+   "goals": [
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "68'",
+     "minute": 68,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "75'",
+     "minute": 75,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "이진현",
+     "label": "82'",
+     "minute": 82,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     6
+    ],
+    [
+     "유효슈팅",
+     9,
+     4
+    ],
+    [
+     "패스 성공",
+     334,
+     373
+    ],
+    [
+     "패스 성공률",
+     85.4,
+     84.4,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     4,
+     4
+    ],
+    [
+     "반칙",
+     10,
+     5
+    ],
+    [
+     "경고",
+     4,
+     3
+    ]
+   ]
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}

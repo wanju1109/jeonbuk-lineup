@@ -1,0 +1,578 @@
+{
+ "no": 44,
+ "date": "2026-12-05",
+ "rows": [
+  {
+   "id": "d9b13594de",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 매체 '벤투, 전북과 3년 계약' 보도… 구단은 확인 안 해",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "볼라 나 헤드 계약 마무리, 우 조구 3년 계약 보도, 구단 '공식 언급 어렵다'"
+  },
+  {
+   "id": "b8663d590c",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 매체들이 4일 벤투 감독의 전북행 계약을 보도했다. 구단은 시즌이 끝나지 않았다며 언급을 미뤘고, 전북은 6일 인천과 리그 최종전을 치른다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "4일 보도·구단 언급 유보 확인. 6일 인천 최종전은 현대차그룹 뉴스룸 원문"
+  },
+  {
+   "id": "63d073b3d7",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 52"
+  },
+  {
+   "id": "a97ad7cab5",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "D-1 · 6일(일) 오후 2시 전주 인천전 (리그 최종전)",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일(일) 오후 2시 전주월드컵경기장 38라운드 홈 최종전, D-1은 ctx next d_minus 1"
+  },
+  {
+   "id": "0d7d2f698a",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "홈 최종전 그린카드 새 에디션 출시",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "그린카드 신규 에디션 'Moments of Victory' 출시"
+  },
+  {
+   "id": "8fa0b6dddc",
+   "where": "1면 hero '포르투갈 매체 '벤투, 전' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 파울루 벤투 감독",
+   "ref": {
+    "image": "bento",
+    "desc": "파울루 벤투 감독 상반신. 세로에 가까움"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library.json bento desc '파울루 벤투 감독 상반신'"
+  },
+  {
+   "id": "aa50927524",
+   "where": "1면 hero '포르투갈 매체 '벤투, 전'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 매체 '벤투, 전북과 3년 계약' 보도… 구단은 확인 안 해 / 현지 매체들이 계약 기간과 연봉까지 전했다. 전북은 시즌이 끝나지 않았다며 언급을 미뤘다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "계약 기간 3년·세후 연봉 보도, 구단 '시즌 안 끝나 언급 어렵다'"
+  },
+  {
+   "id": "94d712b79b",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 매체들이 4일(한국시간) 파울루 벤투 감독이 전북 현대와 계약을 마쳤다고 보도했다.",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'볼라 나 헤드는 4일(한국시간) 벤투 감독이 최근 전북과 계약을 마쳤으며' 원문"
+  },
+  {
+   "id": "1eb7031ce2",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "헤럴드경제는 벤투 감독이 그동안 전북의 영입 후보로 꾸준히 거론돼 왔다고 전했다.",
+   "grade": "보도",
+   "source_name": "헤럴드경제 12.4",
+   "source_url": "https://biz.heraldcorp.com/article/10959276",
+   "verdict": "일치",
+   "memo": "'벤투 감독은 영입 후보로 꾸준히 거론돼왔다는 후문이다' 원문"
+  },
+  {
+   "id": "f460093564",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이번에는 계약 조건까지 붙은 현지 보도가 나왔다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "우 조구가 연봉·계약 기간 조건 보도"
+  },
+  {
+   "id": "42cdb12892",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "스포츠경향에 따르면 '볼라 나 헤드'는 벤투 감독이 최근 계약을 마무리했다고 전했다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "'최근 계약을 마무리했으며' 원문"
+  },
+  {
+   "id": "d6a8c8d435",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "'우 조구'는 전북이 협상을 위해 구단 관계자를 포르투갈에 보냈고, 세후 연봉 약 250만 유로에 3년 계약으로 합의했다고 보도했다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "'구단 관계자를 현지에 파견', '세후 약 250만 유로…3년 계약으로 합의' 원문"
+  },
+  {
+   "id": "b464886559",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "정정용 감독은 사의를 표명하지 않았고, 계약은 2027년 말까지라고 전북일보는 전했다.",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'정 감독은 사의를 표명하지 않았다', '계약 기간은 2027년 말까지로 알려져' 원문"
+  },
+  {
+   "id": "8b4b5c9785",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "정 감독이 이끄는 전북은 6일 오후 2시 전주월드컵경기장에서 인천 유나이티드와 리그 최종전을 치른다.",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "'6일(일) 오후 2시 전주월드컵경기장에서 인천 유나이티드와…38라운드 홈 최종전' 원문"
+  },
+  {
+   "id": "828003a934",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 매체가 전한 계약 기간 · 3년",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "3년 계약 보도"
+  },
+  {
+   "id": "2aca1575cb",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "6일 오후 2시 인천과 리그 최종전 · D-1",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일 오후 2시 인천전 원문, D-1은 ctx next d_minus"
+  },
+  {
+   "id": "1b2da5d85b",
+   "where": "2면 timeline '벤투 감독설, 12월 4일'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.4 포르투갈 매체 '계약 마무리' 보도 · 볼라 나 헤드가 벤투 감독이 최근 전북과 계약을 마쳤고 구단 발표가 곧 나올 것이라고 전했다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202612041152003/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "'최근 계약을 마무리했으며, 조만간 전북 구단의 공식 발표가 이어질 예정' 원문"
+  },
+  {
+   "id": "9ad16f6d16",
+   "where": "2면 timeline '벤투 감독설, 12월 4일'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.4 '3년, 세후 약 250만 유로' 조건 보도 · 우 조구는 전북이 협상을 위해 구단 관계자를 포르투갈에 보냈다고 전했다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202612041152003/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "우 조구: 관계자 파견, 세후 약 250만 유로 3년 원문"
+  },
+  {
+   "id": "785ce12923",
+   "where": "2면 timeline '벤투 감독설, 12월 4일'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.4 구단, 입장 표명 미뤄 · 구단 측은 시즌이 끝나지 않아 공식 언급이 어렵다고 했다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202612041152003/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "'아직 시즌이 끝나지 않은 상황이라 공식적인 언급이 어렵다' 원문"
+  },
+  {
+   "id": "0de43f3400",
+   "where": "2면 timeline '벤투 감독설, 12월 4일'",
+   "kind": "경과",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12.6 리그 최종전 인천전 · 오후 2시 전주월드컵경기장. 정정용 감독이 지휘한다.",
+   "ref": {
+    "source_name": "현대자동차그룹 뉴스룸",
+    "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory"
+   },
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "오후 2시 전주월드컵경기장 원문. 정 감독 지휘 중은 전북일보 구단 관계자 발언"
+  },
+  {
+   "id": "5f02dcc6db",
+   "where": "2면 signal '루머 신호등'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "현지 매체 여러 곳이 보도 · 포르투갈 매체들이 계약 기간과 연봉 조건을 전했다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "볼라 나 헤드·우 조구 두 매체가 계약·연봉 조건 보도"
+  },
+  {
+   "id": "d9d3c3af3c",
+   "where": "2면 signal '루머 신호등'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "정정용 감독 사의 표명 없음 · 계약은 2027년 말까지라고 보도됐다.",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "사의 표명 안 함, 계약 2027년 말까지 원문"
+  },
+  {
+   "id": "fe98f3968f",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정정용 감독",
+   "ref": {
+    "image": "coach:c01",
+    "desc": "정정용 감독"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "coach:c01 정정용 감독 (photo_catalog)"
+  },
+  {
+   "id": "851493795e",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 2027년 말까지",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "계약 기간 2027년 말까지 원문"
+  },
+  {
+   "id": "3bab4cef85",
+   "where": "2면 table '보도로 본 벤투 감독의 길'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026년 12월 4일 · 포르투갈 매체, 전북과 3년 계약 보도",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "12월 4일 포르투갈 매체 3년 계약 보도"
+  },
+  {
+   "id": "110443fef9",
+   "where": "2면 article '발표는 시즌 뒤에, 오늘은'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간, 연봉, 협상 방식까지 나왔다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "계약 기간 3년, 연봉, 관계자 파견 협상 원문"
+  },
+  {
+   "id": "b4c7088f9b",
+   "where": "3면 article '모따·기티스 원소속팀 복귀'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "모따·기티스 원소속팀 복귀, 콤파뇨와 결별 보도",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'콤파뇨와는 결별이 확정됐고, 모따와 기티스는 원소속팀…돌아간다' 원문"
+  },
+  {
+   "id": "65bae6213e",
+   "where": "3면 article '모따·기티스 원소속팀 복귀'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북일보는 4일 전북이 콤파뇨와 결별하기로 했고, 임대로 뛰던 모따와 기티스는 원소속팀 FC안양과 제주SK로 돌아간다고 보도했다.",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'원소속팀인 FC안양과 제주SK FC로 돌아간다' 원문"
+  },
+  {
+   "id": "c820dd3317",
+   "where": "3면 article '모따·기티스 원소속팀 복귀'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "모따는 1월 FC안양에서 임대로 왔다.",
+   "grade": "보도",
+   "source_name": "네이트 스포츠 2026.1.9",
+   "source_url": "https://sports.news.nate.com/view/20260109n30101",
+   "verdict": "일치",
+   "memo": "'모따를 FC안양으로부터 임대 영입', 2026-01-09"
+  },
+  {
+   "id": "d238c865eb",
+   "where": "3면 article '모따·기티스 원소속팀 복귀'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "기티스는 7월 제주에서 6개월 임대로 합류한 196cm 공격수다.",
+   "grade": "보도",
+   "source_name": "스타뉴스 2026.7.2",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "2026.07.02, 196cm, 6개월 임대, 제주 SK, 최전방 공격수"
+  },
+  {
+   "id": "b08d8e0957",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "1월 안양서 임대",
+   "grade": "보도",
+   "source_name": "네이트 스포츠 2026.1.9",
+   "source_url": "https://sports.news.nate.com/view/20260109n30101",
+   "verdict": "일치",
+   "memo": "1월 9일 FC안양으로부터 임대 영입"
+  },
+  {
+   "id": "6558957650",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "원소속팀 복귀 보도",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "모따·기티스 원소속팀 복귀 원문"
+  },
+  {
+   "id": "6ed933e246",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "6개월 임대",
+   "grade": "보도",
+   "source_name": "스타뉴스 2026.7.2",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "6개월 임대 원문"
+  },
+  {
+   "id": "560acf27e4",
+   "where": "3면 table '인천전 결장 (보도)'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "인천전 결장 (보도)",
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'이승우와 조위제가 경고 누적으로 인천전에 나서지 못한다' 원문"
+  },
+  {
+   "id": "abf2bdd754",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "자료 사진 · 전주월드컵경기장 내부 전경. 6일 오후 2시 이곳에서 리그 최종전이 열린다.",
+   "ref": {
+    "image": "commons:전주월드컵경기장:13",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 내부 전경"
+   },
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸 12.4 (전북 홈 최종전 안내)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "사진 desc '전주월드컵경기장 내부 전경' + 6일 오후 2시 전주월드컵경기장 최종전 원문"
+  },
+  {
+   "id": "d638ed08c2",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 벤투 감독, 전북과 3년 계약 보도 · 포르투갈 매체들이 4일 계약 마무리와 세후 약 250만 유로 조건을 전했다. 구단은 확인하지 않았다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202612041152003/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "계약 마무리·세후 약 250만 유로, 구단 언급 유보 원문"
+  },
+  {
+   "id": "c384f1608a",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 감독 발표는 시즌 종료 뒤 전망 · 구단 관계자가 현 감독 예우를 고려해 발표가 시즌 뒤가 될 것으로 봤다고 전북일보가 전했다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20261204500056"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "'감독님에 대한 예우를 고려해서라도 (발표는) 시즌 종료 후가 되지 않을까' 원문"
+  },
+  {
+   "id": "b805c74356",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "[보도] 콤파뇨 결별, 모따·기티스 원소속팀 복귀 · 전북일보 보도. 구단 공식 발표는 아직 없다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20261204500056"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 12.4",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "콤파뇨 결별 확정, 모따·기티스 복귀 원문. 구단 공식 발표는 검색에서 찾지 못함"
+  },
+  {
+   "id": "51d932d700",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 포르투갈 매체가 전한 벤투 감독의 계약 기간은? / A. 3년",
+   "grade": "보도",
+   "source_name": "스포츠경향 12.4",
+   "source_url": "https://sports.khan.co.kr/article/202612041152003/",
+   "verdict": "일치",
+   "memo": "3년 계약 보도"
+  }
+ ]
+}
