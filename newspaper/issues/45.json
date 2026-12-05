@@ -1,0 +1,1455 @@
+{
+ "no": 45,
+ "date": "2026-12-06",
+ "matchday_after": false,
+ "headline": "전북, 오늘 오후 2시 인천과 리그 최종전… 비기기만 해도 5위",
+ "summary": "승점 52 동률의 5·6위 맞대결. 이기면 강원-서울 결과에 따라 4위까지 오르고, 지면 6위로 시즌을 마친다.",
+ "strip": [
+  "K리그1 5위 · 승점 52",
+  "오늘 14:00 인천전 · 전주월드컵경기장",
+  "전북 5~30mm 비 예보",
+  "이승우·조위제 경고 누적 결장"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제45호 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Tiago Orobó:250702",
+     "kicker": "K리그1 38라운드 · 오늘 14:00",
+     "title": "전북, 오늘 오후 2시 인천과 리그 최종전… 비기기만 해도 5위",
+     "dek": "승점 52로 같은 5·6위가 전주성에서 만난다. 같은 시각 강원-서울 경기 결과가 4위를 가른다.",
+     "caption": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 티아고",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북 현대가 6일 오후 2시 전주월드컵경기장에서 인천 유나이티드와 하나은행 K리그1 2026 38라운드 최종전을 치른다. 두 팀은 승점 52, 득점 47로 같고 골득실에서 전북(+9)이 인천(+5)을 앞선다.",
+      "전북은 이기면 승점 55로 5위를 확정한다. 같은 시각 열리는 4위 강원(승점 54)과 선두 서울의 경기에서 강원이 지면 4위로 올라선다. 비겨도 골득실 차이로 5위를 지키고, 지면 인천에 밀려 6위로 끝난다.",
+      "구단은 최종 4~5위 확보가 코리아컵 결과 등에 따라 다음 시즌 아시아 챔피언스리그 진출 가능성을 높이는 발판이 된다고 밝혔다. 이승우와 조위제는 경고 누적으로 이 경기에 나서지 못한다고 전북일보는 전했다.",
+      "변수는 하늘이다. 기상청은 이날 전북에 5~30mm의 비를 예보했고, 오후에는 천둥·번개를 동반한 강한 비가 내릴 수 있다고 내다봤다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "오늘의 숫자",
+     "items": [
+      {
+       "value": "14:00",
+       "label": "킥오프 · 전주월드컵경기장",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "52",
+       "label": "전북·인천 같은 승점 (5·6위)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "+9 / +5",
+       "label": "골득실 전북 / 인천",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "5~30mm",
+       "label": "기상청 예보 전북 강수량",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "오늘의 경기",
+   "teaser": "최종전 관전 포인트와 결장자, 상대 인천의 무기",
+   "folio": "K리그1 38라운드 프리뷰",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 7,
+     "title": "오늘의 경기",
+     "chart": "next",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "table",
+     "span": 5,
+     "title": "경기 정보",
+     "items": [
+      {
+       "label": "일시",
+       "value": "12월 6일(일) 오후 2시",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "장소",
+       "value": "전주월드컵경기장",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "대회",
+       "value": "하나은행 K리그1 2026 38라운드 (파이널A)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "같은 시각",
+       "value": "강원-서울",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "전북 결장 (보도)",
+       "value": "이승우·조위제 (경고 누적)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "날씨 (기상청)",
+       "value": "비 5~30mm, 오후 천둥·번개 동반 강한 비",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "rule_top": true,
+     "kicker": "관전 포인트",
+     "title": "티아고의 발끝, 무고사를 막을 뒷문",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북의 최근 리그 경기는 11월 29일 울산 원정이었다. 티아고가 후반 23분과 30분에 연속 골을 넣어 2-1로 이겼다. 인천일보는 티아고의 올 시즌 리그 기록을 13골 1도움으로 전했다.",
+      "인천은 무고사가 16골 2도움으로 공격을 이끈다고 인천일보는 전했다. 페리어(7골), 제르소(6골)도 위협적이다. 인천은 37라운드에서 강원에 1-4로 졌다.",
+      "전북은 37경기에서 38골만 내줘 서울(33실점) 다음으로 실점이 적다. 경고 누적으로 빠지는 조위제의 자리를 누가 메우는지가 수비의 첫 과제다.",
+      "올 시즌 리그 맞대결은 인천이 2승 1무로 앞섰다. 전북이 올해 마지막 맞대결에서 인천을 상대로 첫 승을 거둘지도 관심사다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20220244",
+     "big": "2골",
+     "paragraphs": [
+      "37R 울산전 멀티골",
+      "후반 23·30분 득점",
+      "올 시즌 13골 (보도)"
+     ],
+     "caption": "티아고 · 전북 공격수",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 4,
+     "rule_top": true,
+     "title": "전북 최근 리그 8경기",
+     "chart": "form",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "coach:c06",
+     "big": "인천",
+     "paragraphs": [
+      "인천 감독",
+      "오늘 원정 지휘"
+     ],
+     "caption": "윤정환 감독",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20180196",
+     "big": "16골",
+     "paragraphs": [
+      "인천의 주포",
+      "16골 2도움 (보도)"
+     ],
+     "caption": "무고사 · 인천 공격수",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "만약에",
+   "teaser": "이기면, 비기면, 지면… 최종 순위 시나리오",
+   "folio": "최종전 경우의 수",
+   "blocks": [
+    {
+     "type": "table",
+     "span": 7,
+     "title": "만약에 · 오늘 결과에 따른 전북 최종 순위",
+     "items": [
+      {
+       "label": "이기면 (승점 55)",
+       "value": "5위 확정. 강원이 서울에 지면 4위",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "이기고 강원이 비기면",
+       "value": "승점 55 동률, 다득점으로 4·5위 결정",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "비기면 (승점 53)",
+       "value": "인천과 동률이지만 골득실 앞서 5위",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "지면 (승점 52)",
+       "value": "인천(55)에 밀려 6위",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "chart",
+     "span": 5,
+     "title": "K리그1 순위 (37라운드까지)",
+     "chart": "standings",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "bars",
+     "span": 6,
+     "rule_top": true,
+     "title": "4~6위 승점 (37라운드까지)",
+     "items": [
+      {
+       "label": "4 강원",
+       "value": 54,
+       "text": "54",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5 전북",
+       "value": 52,
+       "text": "52",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "6 인천",
+       "value": 52,
+       "text": "52",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그 데이터포털 기록. 다득점은 강원 49, 전북·인천 47.",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "table",
+     "span": 6,
+     "rule_top": true,
+     "title": "상대 전적 · 올 시즌 리그 맞대결 (전북 기준)",
+     "items": [
+      {
+       "label": "4월 21일 · 전주",
+       "value": "전북 1-2 인천",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "7월 18일 · 인천",
+       "value": "인천 1-0 전북",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "8월 30일",
+       "value": "1-1 무승부",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "합계",
+       "value": "전북 1무 2패",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "photo",
+     "span": 6,
+     "rule_top": true,
+     "image": "commons:전주월드컵경기장:13",
+     "caption": "자료 사진 · 전주월드컵경기장 내부 전경",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "날씨",
+     "title": "기상청, 전북에 오후 강한 비 예보",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "기상청은 6일 오전 5시 발표에서 전북에 하루 종일 흐리고 비가 오겠다고 예보했다. 예상 강수량은 5~30mm다.",
+      "오전에는 비가 잠시 그치는 곳이 있겠지만, 오후에는 천둥·번개를 동반한 강한 비가 내릴 수 있다. 경기장을 찾는 팬은 우비를 챙기는 편이 좋다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "구단 소식",
+   "teaser": "시각장애 학생 미술전 후원",
+   "folio": "구단·지역",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "지역 나눔",
+     "title": "전북현대, 전북맹아학교 미술전 '도마뱀이 된 코끼리' 후원",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 전북맹아학교 미술전시회 '도마뱀이 된 코끼리 열두 번째 이야기'를 후원했다. 전시는 11월 24일부터 29일까지 전주공예품전시관에서 열렸다.",
+      "재학생 100여 명이 참여해 작품 140여 점을 선보였다. 전시 이름은 2014년 학생들이 코끼리를 빚으려 했는데 완성된 작품이 도마뱀을 닮았던 일화에서 나왔다.",
+      "이도현 단장은 학생들의 작품에서 세상을 향한 순수한 열정을 느꼈다고 밝혔다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 4,
+     "title": "숫자로 본 전시",
+     "items": [
+      {
+       "value": "12번째",
+       "label": "'도마뱀이 된 코끼리' 전시",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "100여 명",
+       "label": "참여 재학생",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "140여 점",
+       "label": "전시 작품",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "6일",
+       "label": "11월 24~29일 전시 기간",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "photo",
+     "span": 6,
+     "rule_top": true,
+     "image": "commons:이영재:250702-1",
+     "caption": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 이영재",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "선수 TMI",
+     "title": "도움 7개, 이영재",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "인천일보는 이영재의 올 시즌 리그 도움을 7개로 전했다. 이동준도 4골 7도움을 기록했다고 이 매체는 덧붙였다.",
+      "이영재는 37라운드 울산 원정에서 선발로 나서 후반 34분까지 뛰었다. 이승우가 빠지는 최종전에서 공격을 풀어 줄 선수다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "루머 데스크",
+   "teaser": "오늘의 등급표와 퀴즈",
+   "folio": "루머 데스크",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 12,
+     "kicker": "등급표",
+     "title": "오늘의 루머 등급표",
+     "items": [
+      {
+       "tag": "보도",
+       "title": "이승우·조위제 경고 누적으로 인천전 결장",
+       "text": "전북일보가 4일 전했다.",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261204500056",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "인천, 올 시즌 전북전 2승 1무",
+       "text": "인천일보가 최종전 프리뷰에서 맞대결 기록을 정리했다.",
+       "source_name": "인천일보",
+       "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338505",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "바람",
+       "title": "최종전 승리로 4위 마무리",
+       "text": "팬들의 바람이다. 전북이 이기고 강원이 서울에 져야 한다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "talk",
+     "span": 6,
+     "rule_top": true,
+     "title": "언론이 본 최종전",
+     "items": [
+      {
+       "text": "이기면 자력 5위, 강원-서울 결과에 따라 4위도 가능",
+       "label": "구단 프리뷰",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "인천은 전주 원정에서 이기고 서울의 승전보를 기다린다",
+       "label": "인천일보",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "8일 동안 3경기, 선수단 관리가 승부수",
+       "label": "스포츠경향 (1일)",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "37라운드 강원전 1-4 대패로 6위까지 내려앉았지만 승리를 노린다",
+       "label": "인천일보",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quiz",
+     "span": 6,
+     "rule_top": true,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "전북과 인천의 37라운드까지 골득실은?",
+       "text": "전북 +9, 인천 +5",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "37라운드 울산 원정에서 두 골을 넣은 전북 선수는?",
+       "text": "티아고",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "전북현대가 후원한 전북맹아학교 미술전의 이름은?",
+       "text": "도마뱀이 된 코끼리 (열두 번째 이야기)",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "인천전 홈 최종전 프리뷰·순위 시나리오",
+       "text": "현대자동차그룹 뉴스룸 (전북현대, 12.4)",
+       "source_name": "현대자동차그룹",
+       "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "인천 시점 최종전 프리뷰·맞대결·득점 기록",
+       "text": "인천일보",
+       "source_name": "인천일보",
+       "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338505",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "이승우·조위제 경고 누적 결장",
+       "text": "전북일보 (12.4)",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261204500056",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북 단기예보 (6일 05시 발표)",
+       "text": "기상청",
+       "source_name": "기상청",
+       "source_url": "https://www.weather.go.kr/w/forecast/overall/short-term.do?stnId=146",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북맹아학교 미술전 후원",
+       "text": "현대자동차그룹 뉴스룸·전북도민일보",
+       "source_name": "현대자동차그룹",
+       "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-blind-school-art-exhibition-sponsor",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북의 마지막 1주일",
+       "text": "스포츠경향 (12.1)",
+       "source_name": "스포츠경향",
+       "source_url": "https://sports.khan.co.kr/article/202612011552003/",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "순위·경기 기록",
+       "text": "K리그 데이터포털",
+       "source_name": "K리그 데이터포털",
+       "source_url": "https://data.kleague.com",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20220244": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20220244.png",
+   "alt": "티아고",
+   "back_no": 9,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "coach:c06": {
+   "src": "../korea_coach/img/c06.png",
+   "alt": "윤정환 감독",
+   "credit": "사진 Wikimedia Commons"
+  },
+  "player:20180196": {
+   "src": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20180196.png",
+   "alt": "무고사",
+   "back_no": 9,
+   "credit": "사진 K리그 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 5,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 6,
+    "gd": 5
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 37,
+    "w": 13,
+    "d": 12,
+    "l": 12,
+    "gf": 42,
+    "ga": 40,
+    "pts": 51,
+    "rank": 7,
+    "gd": 2
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 37,
+    "w": 12,
+    "d": 14,
+    "l": 11,
+    "gf": 44,
+    "ga": 51,
+    "pts": 50,
+    "rank": 8,
+    "gd": -7
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 37,
+    "w": 11,
+    "d": 12,
+    "l": 14,
+    "gf": 36,
+    "ga": 47,
+    "pts": 45,
+    "rank": 9,
+    "gd": -11
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 37,
+    "w": 7,
+    "d": 20,
+    "l": 10,
+    "gf": 37,
+    "ga": 44,
+    "pts": 41,
+    "rank": 10,
+    "gd": -7
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 37,
+    "w": 7,
+    "d": 12,
+    "l": 18,
+    "gf": 38,
+    "ga": 57,
+    "pts": 33,
+    "rank": 11,
+    "gd": -19
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 37,
+    "w": 5,
+    "d": 14,
+    "l": 18,
+    "gf": 40,
+    "ga": 75,
+    "pts": 29,
+    "rank": 12,
+    "gd": -35
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 5,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-12-06",
+   "time": "",
+   "home": "전북",
+   "away": "인천",
+   "opp": "인천 유나이티드",
+   "opp_short": "인천",
+   "is_home": true,
+   "round": 38,
+   "venue": "",
+   "comp": "K리그1 38R",
+   "home_note": "5위 · 승점 52",
+   "away_note": "6위 · 승점 52",
+   "when_label": "12월 6일(일)",
+   "d_minus": 0
+  },
+  "last": {
+   "game_id": "221",
+   "date": "2026-11-29",
+   "round": 37,
+   "home": "울산",
+   "away": "전북",
+   "venue": "울산 문수",
+   "attendance": 15120,
+   "comp": "K리그1 37R",
+   "score": [
+    1,
+    2
+   ],
+   "date_label": "11월 29일(일)",
+   "weather": "맑음",
+   "referee": "설태환",
+   "managers": {
+    "home": "김현석",
+    "away": "정정용"
+   },
+   "shots": [
+    [
+     "H",
+     1,
+     3,
+     "AST",
+     92.8,
+     34.2
+    ],
+    [
+     "H",
+     1,
+     5,
+     "AST",
+     92.9,
+     58.8
+    ],
+    [
+     "A",
+     1,
+     8,
+     "AST",
+     87.8,
+     72.4
+    ],
+    [
+     "H",
+     1,
+     16,
+     "MST",
+     85.3,
+     40.6
+    ],
+    [
+     "H",
+     1,
+     25,
+     "MST",
+     78.4,
+     69.5
+    ],
+    [
+     "A",
+     1,
+     36,
+     "MST",
+     94.2,
+     36.5
+    ],
+    [
+     "H",
+     2,
+     47,
+     "MST",
+     77.7,
+     25.6
+    ],
+    [
+     "H",
+     2,
+     51,
+     "MST",
+     87.0,
+     75.9
+    ],
+    [
+     "A",
+     2,
+     57,
+     "AST",
+     90.8,
+     49.3
+    ],
+    [
+     "H",
+     2,
+     59,
+     "AST",
+     96.7,
+     58.5
+    ],
+    [
+     "H",
+     2,
+     62,
+     "AST",
+     81.0,
+     61.8
+    ],
+    [
+     "H",
+     2,
+     63,
+     "AST",
+     90.4,
+     55.4
+    ],
+    [
+     "A",
+     2,
+     65,
+     "MST",
+     80.4,
+     68.2
+    ],
+    [
+     "A",
+     2,
+     67,
+     "GL",
+     95.3,
+     39.0
+    ],
+    [
+     "H",
+     2,
+     72,
+     "MST",
+     93.2,
+     46.3
+    ],
+    [
+     "H",
+     2,
+     74,
+     "AST",
+     69.8,
+     49.0
+    ],
+    [
+     "A",
+     2,
+     74,
+     "GL",
+     89.6,
+     42.6
+    ],
+    [
+     "H",
+     2,
+     81,
+     "GL",
+     88.9,
+     73.2
+    ],
+    [
+     "H",
+     2,
+     82,
+     "AST",
+     89.5,
+     33.9
+    ],
+    [
+     "H",
+     2,
+     88,
+     "AST",
+     90.1,
+     47.9
+    ],
+    [
+     "H",
+     2,
+     97,
+     "BT",
+     88.8,
+     36.1
+    ]
+   ],
+   "goals": [
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "68'",
+     "minute": 68,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "티아고",
+     "label": "75'",
+     "minute": 75,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "이진현",
+     "label": "82'",
+     "minute": 82,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     6
+    ],
+    [
+     "유효슈팅",
+     9,
+     4
+    ],
+    [
+     "패스 성공",
+     334,
+     373
+    ],
+    [
+     "패스 성공률",
+     85.4,
+     84.4,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     4,
+     4
+    ],
+    [
+     "반칙",
+     10,
+     5
+    ],
+    [
+     "경고",
+     4,
+     3
+    ]
+   ]
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}

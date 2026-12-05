@@ -1,0 +1,340 @@
+{
+ "no": 45,
+ "date": "2026-12-06",
+ "rows": [
+  {
+   "id": "b7be03c586",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북, 오늘 오후 2시 인천과 리그 최종전… 비기기만 해도 5위",
+   "grade": "기록",
+   "source_name": "ctx data.standings + 구단 프리뷰",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "전북 52(+9,47득점) 인천 52(+5,47) 강원 54. 이기면 자력 5위·강원-서울 결과로 4위(구단). 비기면 53 동률·다득점 같고 골득실 앞서 5위, 지면 인천 55로 6위(인천일보: 비기거나 지면 인천 6위)"
+  },
+  {
+   "id": "3bfff1b49c",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "승점 52 동률의 5·6위 맞대결. 이기면 강원-서울 결과에 따라 4위까지 오르고, 지면 6위로 시즌을 마친다.",
+   "grade": "기록",
+   "source_name": "ctx data.standings + 구단 프리뷰",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "전북 52(+9,47득점) 인천 52(+5,47) 강원 54. 이기면 자력 5위·강원-서울 결과로 4위(구단). 비기면 53 동률·다득점 같고 골득실 앞서 5위, 지면 인천 55로 6위(인천일보: 비기거나 지면 인천 6위)"
+  },
+  {
+   "id": "63d073b3d7",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 5위 · 승점 52",
+   "grade": "기록",
+   "source_name": "ctx data.standings + 구단 프리뷰",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "전북 52(+9,47득점) 인천 52(+5,47) 강원 54. 이기면 자력 5위·강원-서울 결과로 4위(구단). 비기면 53 동률·다득점 같고 골득실 앞서 5위, 지면 인천 55로 6위(인천일보: 비기거나 지면 인천 6위)"
+  },
+  {
+   "id": "922f0e0833",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "오늘 14:00 인천전 · 전주월드컵경기장",
+   "grade": "보도",
+   "source_name": "구단 프리뷰(현대자동차그룹 뉴스룸)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일(일) 오후 2시 전주월드컵경기장 38라운드 인천전 · 인천일보 동일"
+  },
+  {
+   "id": "9d0a9bae24",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북 5~30mm 비 예보",
+   "grade": "보도",
+   "source_name": "기상청 단기예보",
+   "source_url": "https://www.weather.go.kr/w/forecast/overall/short-term.do?stnId=146",
+   "verdict": "일치",
+   "memo": "12.6 05:00 발표, 전북 5~30mm, 오후 천둥·번개 동반 강한 비 (기상청 원문 직접 확인)"
+  },
+  {
+   "id": "d65ede97f9",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "이승우·조위제 경고 누적 결장",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "이승우와 조위제가 경고 누적으로 인천전에 나서지 못한다 문장 대조"
+  },
+  {
+   "id": "6330b6ea38",
+   "where": "1면 hero '전북, 오늘 오후 2시 인' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 티아고",
+   "ref": {
+    "image": "commons:Tiago Orobó:250702",
+    "desc": "Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:Tiago Orobó:250702 desc 2025.07.02 FC 서울 vs 전북, people[티아고]"
+  },
+  {
+   "id": "ff585f16c1",
+   "where": "1면 hero '전북, 오늘 오후 2시 인'",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북, 오늘 오후 2시 인천과 리그 최종전… 비기기만 해도 5위 / 승점 52로 같은 5·6위가 전주성에서 만난다. 같은 시각 강원-서울 경기 결과가 4위를 가른다.",
+   "grade": "기록",
+   "source_name": "ctx data.standings + 구단 프리뷰",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "전북 52(+9,47득점) 인천 52(+5,47) 강원 54. 이기면 자력 5위·강원-서울 결과로 4위(구단). 비기면 53 동률·다득점 같고 골득실 앞서 5위, 지면 인천 55로 6위(인천일보: 비기거나 지면 인천 6위)"
+  },
+  {
+   "id": "9e31bd055d",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북 현대가 6일 오후 2시 전주월드컵경기장에서 인천 유나이티드와 하나은행 K리그1 2026 38라운드 최종전을 치른다.",
+   "grade": "보도",
+   "source_name": "구단 프리뷰(현대자동차그룹 뉴스룸)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일(일) 오후 2시 전주월드컵경기장 38라운드 인천전 · 인천일보 동일"
+  },
+  {
+   "id": "afd281c5f5",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "킥오프 · 전주월드컵경기장 · 14:00",
+   "grade": "보도",
+   "source_name": "구단 프리뷰(현대자동차그룹 뉴스룸)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일(일) 오후 2시 전주월드컵경기장 38라운드 인천전 · 인천일보 동일"
+  },
+  {
+   "id": "2ed938f6e6",
+   "where": "2면 table '경기 정보'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "일시 · 12월 6일(일) 오후 2시",
+   "grade": "보도",
+   "source_name": "구단 프리뷰(현대자동차그룹 뉴스룸)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-motors-fc-incheon-k-league-1-home-finale-2026-season-victory",
+   "verdict": "일치",
+   "memo": "6일(일) 오후 2시 전주월드컵경기장 38라운드 인천전 · 인천일보 동일"
+  },
+  {
+   "id": "0a5a7849d9",
+   "where": "2면 table '경기 정보'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "전북 결장 (보도) · 이승우·조위제 (경고 누적)",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "이승우와 조위제가 경고 누적으로 인천전에 나서지 못한다 문장 대조"
+  },
+  {
+   "id": "1eeb2c0bd9",
+   "where": "2면 article '티아고의 발끝, 무고사를 '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "티아고가 후반 23분과 30분에 연속 골을 넣어 2-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "ctx data.last.goals",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "티아고 68', 75', 울산 1-2 전북"
+  },
+  {
+   "id": "fd41f2c9f8",
+   "where": "2면 article '티아고의 발끝, 무고사를 '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북이 올해 마지막 맞대결에서 인천을 상대로 첫 승을 거둘지도 관심사다.",
+   "grade": "보도",
+   "source_name": "인천일보",
+   "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338505",
+   "verdict": "일치",
+   "memo": "4.21 인천 2-1, 7.18 인천 1-0, 8.30 1-1 → 전북 올 시즌 인천전 무승"
+  },
+  {
+   "id": "46183e8f75",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "티아고 · 전북 공격수",
+   "ref": {
+    "image": "player:20220244",
+    "desc": "티아고"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20220244 티아고 전북 FW"
+  },
+  {
+   "id": "a6a635bf9b",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "윤정환 감독",
+   "ref": {
+    "image": "coach:c06",
+    "desc": "윤정환 감독"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "coach:c06 윤정환 인천 유나이티드"
+  },
+  {
+   "id": "d321eff2d0",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "무고사 · 인천 공격수",
+   "ref": {
+    "image": "player:20180196",
+    "desc": "무고사"
+   },
+   "grade": "기록",
+   "source_name": "ctx photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20180196 무고사 인천, 공격수는 인천일보 주포 표현"
+  },
+  {
+   "id": "5b89532e2c",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 전주월드컵경기장 내부 전경",
+   "ref": {
+    "image": "commons:전주월드컵경기장:13",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 내부 전경"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:전주월드컵경기장:13 desc 내부 전경"
+  },
+  {
+   "id": "0f937b5aaf",
+   "where": "3면 article '기상청, 전북에 오후 강한'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "기상청은 6일 오전 5시 발표에서 전북에 하루 종일 흐리고 비가 오겠다고 예보했다.",
+   "grade": "보도",
+   "source_name": "기상청 단기예보",
+   "source_url": "https://www.weather.go.kr/w/forecast/overall/short-term.do?stnId=146",
+   "verdict": "일치",
+   "memo": "12.6 05:00 발표, 전북 5~30mm, 오후 천둥·번개 동반 강한 비 (기상청 원문 직접 확인)"
+  },
+  {
+   "id": "33db436b77",
+   "where": "4면 article '전북현대, 전북맹아학교 미'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전시는 11월 24일부터 29일까지 전주공예품전시관에서 열렸다.",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스룸(전북현대 소식)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-blind-school-art-exhibition-sponsor",
+   "verdict": "일치",
+   "memo": "11월 24~29일 전주공예품전시관 대조"
+  },
+  {
+   "id": "fd8fd8779d",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 이영재",
+   "ref": {
+    "image": "commons:이영재:250702-1",
+    "desc": "이영재 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:이영재:250702-1 desc 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "2ae5e119de",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "[보도] 이승우·조위제 경고 누적으로 인천전 결장 · 전북일보가 4일 전했다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20261204500056"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "이승우와 조위제가 경고 누적으로 인천전에 나서지 못한다 문장 대조"
+  },
+  {
+   "id": "db89e590b0",
+   "where": "5면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 인천, 올 시즌 전북전 2승 1무 · 인천일보가 최종전 프리뷰에서 맞대결 기록을 정리했다.",
+   "ref": {
+    "source_name": "인천일보",
+    "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338505"
+   },
+   "grade": "보도",
+   "source_name": "인천일보",
+   "source_url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338505",
+   "verdict": "일치",
+   "memo": "제목 올 시즌 전북전 무패(2승 1무)"
+  }
+ ]
+}
