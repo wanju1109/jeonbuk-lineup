@@ -8,9 +8,9 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k18-sm.png",
   "home_url": "https://www.incheonutd.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
-    "rank": 6,
+    "rank": 8,
     "teams": 12,
     "played": 37,
     "win": 14,
@@ -24,12 +24,12 @@
     "remaining": 6,
     "scheduled": 43,
     "gap_to_leader": 21,
-    "gap_to_cut": 0,
+    "gap_to_cut": 1,
     "cut_rank": 6,
     "gap_above": 0,
-    "gap_below": 1,
+    "gap_below": 7,
     "above": "전북",
-    "below": "제주"
+    "below": "포항"
   },
   "splits": {
     "home": {
@@ -428,6 +428,13 @@
       {
         "round": 37,
         "rank": 6,
+        "points": 52,
+        "played": 37,
+        "gd": 5
+      },
+      {
+        "round": 38,
+        "rank": 8,
         "points": 52,
         "played": 37,
         "gd": 5
@@ -968,8 +975,8 @@
     "away_fans_avg": 1468
   },
   "context": {
-    "band": "파이널A 경쟁",
-    "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
+    "band": "파이널A 추격",
+    "detail": "6위와 1점 차. 상위 스플릿이 아직 사정권입니다.",
     "tags": [
       "실리 축구",
       "한 골 승부사"

@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:40+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
     "rank": 5,
     "teams": 17,
@@ -26,9 +26,9 @@
     "gap_to_leader": 18,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 9,
+    "gap_above": 10,
     "gap_below": 1,
-    "above": "대구",
+    "above": "서울E",
     "below": "부산"
   },
   "splits": {
@@ -409,6 +409,13 @@
       },
       {
         "round": 35,
+        "rank": 5,
+        "points": 52,
+        "played": 33,
+        "gd": 13
+      },
+      {
+        "round": 36,
         "rank": 5,
         "points": 52,
         "played": 33,

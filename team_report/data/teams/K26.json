@@ -8,25 +8,25 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k26-sm.png",
   "home_url": "https://www.bfc1995.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
     "rank": 11,
     "teams": 12,
-    "played": 37,
+    "played": 38,
     "win": 7,
     "draw": 12,
-    "loss": 18,
+    "loss": 19,
     "gf": 38,
-    "ga": 57,
-    "gd": -19,
+    "ga": 60,
+    "gd": -22,
     "points": 33,
-    "ppg": 0.89,
-    "remaining": 6,
+    "ppg": 0.87,
+    "remaining": 5,
     "scheduled": 43,
     "gap_to_leader": 40,
-    "gap_to_cut": 19,
+    "gap_to_cut": 20,
     "cut_rank": 6,
-    "gap_above": 8,
+    "gap_above": 11,
     "gap_below": 4,
     "above": "김천",
     "below": "광주"
@@ -44,15 +44,15 @@
       "ppg": 0.85
     },
     "away": {
-      "played": 17,
+      "played": 18,
       "win": 4,
       "draw": 4,
-      "loss": 9,
+      "loss": 10,
       "gf": 17,
-      "ga": 24,
-      "gd": -7,
+      "ga": 27,
+      "gd": -10,
       "points": 16,
-      "ppg": 0.94
+      "ppg": 0.89
     }
   },
   "form": {
@@ -93,17 +93,17 @@
       "L",
       "D",
       "L",
+      "L",
       "L"
     ],
     "last5": [
       "L",
-      "L",
       "D",
+      "L",
       "L",
       "L"
     ],
     "last10": [
-      "L",
       "D",
       "L",
       "L",
@@ -111,6 +111,7 @@
       "L",
       "L",
       "D",
+      "L",
       "L",
       "L"
     ],
@@ -129,25 +130,25 @@
       "win": 0,
       "draw": 2,
       "loss": 8,
-      "gf": 10,
-      "ga": 23,
-      "gd": -13,
+      "gf": 9,
+      "ga": 24,
+      "gd": -15,
       "points": 2
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 2,
       "longest_unbeaten": 5,
-      "longest_winless": 13,
+      "longest_winless": 14,
       "longest_loss": 5
     }
   },
   "scoring": {
-    "gf_per_game": 1.03,
-    "ga_per_game": 1.54,
+    "gf_per_game": 1.0,
+    "ga_per_game": 1.58,
     "clean_sheets": 9,
-    "failed_to_score": 14,
+    "failed_to_score": 15,
     "both_scored": 18,
     "one_goal_games": 14,
     "biggest_win": {
@@ -431,6 +432,13 @@
         "points": 33,
         "played": 37,
         "gd": -19
+      },
+      {
+        "round": 38,
+        "rank": 11,
+        "points": 33,
+        "played": 38,
+        "gd": -22
       }
     ],
     "best_rank": 2,
@@ -447,15 +455,15 @@
       "ppg": 1.0
     },
     "second_half": {
-      "played": 18,
+      "played": 19,
       "win": 3,
       "draw": 5,
-      "loss": 10,
+      "loss": 11,
       "gf": 21,
-      "ga": 33,
-      "gd": -12,
+      "ga": 36,
+      "gd": -15,
       "points": 14,
-      "ppg": 0.78
+      "ppg": 0.74
     }
   },
   "fixtures": [
@@ -827,6 +835,16 @@
       "opponent": "김천 상무",
       "gf": 1,
       "ga": 2,
+      "result": "L"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "A",
+      "opponent_id": "K04",
+      "opponent": "제주 SK",
+      "gf": 0,
+      "ga": 3,
       "result": "L"
     }
   ],

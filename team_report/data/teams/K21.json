@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k21-sm.png",
   "home_url": "https://www.gangwon-fc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:38+09:00",
+  "generated_at": "2026-12-06T08:07:06+09:00",
   "table": {
     "rank": 4,
     "teams": 12,
@@ -27,9 +27,9 @@
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 2,
-    "gap_below": 2,
+    "gap_below": 0,
     "above": "대전",
-    "below": "전북"
+    "below": "제주"
   },
   "splits": {
     "home": {
@@ -427,6 +427,13 @@
       },
       {
         "round": 37,
+        "rank": 4,
+        "points": 54,
+        "played": 37,
+        "gd": 11
+      },
+      {
+        "round": 38,
         "rank": 4,
         "points": 54,
         "played": 37,

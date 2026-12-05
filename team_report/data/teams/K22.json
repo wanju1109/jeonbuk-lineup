@@ -8,23 +8,23 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k22-sm.png",
   "home_url": "https://www.gwangjufc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
     "rank": 12,
     "teams": 12,
-    "played": 37,
+    "played": 38,
     "win": 5,
     "draw": 14,
-    "loss": 18,
+    "loss": 19,
     "gf": 40,
-    "ga": 75,
-    "gd": -35,
+    "ga": 76,
+    "gd": -36,
     "points": 29,
-    "ppg": 0.78,
-    "remaining": 6,
+    "ppg": 0.76,
+    "remaining": 5,
     "scheduled": 43,
     "gap_to_leader": 44,
-    "gap_to_cut": 23,
+    "gap_to_cut": 24,
     "cut_rank": 6,
     "gap_above": 4,
     "gap_below": null,
@@ -44,15 +44,15 @@
       "ppg": 0.79
     },
     "away": {
-      "played": 18,
+      "played": 19,
       "win": 2,
       "draw": 8,
-      "loss": 8,
+      "loss": 9,
       "gf": 19,
-      "ga": 38,
-      "gd": -19,
+      "ga": 39,
+      "gd": -20,
       "points": 14,
-      "ppg": 0.78
+      "ppg": 0.74
     }
   },
   "form": {
@@ -93,17 +93,17 @@
       "D",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last5": [
-      "W",
       "D",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last10": [
-      "L",
       "D",
       "D",
       "W",
@@ -112,17 +112,18 @@
       "D",
       "D",
       "W",
-      "W"
+      "W",
+      "L"
     ],
     "last5_record": {
       "played": 5,
-      "win": 3,
+      "win": 2,
       "draw": 2,
-      "loss": 0,
-      "gf": 13,
-      "ga": 6,
-      "gd": 7,
-      "points": 11
+      "loss": 1,
+      "gf": 10,
+      "ga": 7,
+      "gd": 3,
+      "points": 8
     },
     "last10_record": {
       "played": 10,
@@ -135,8 +136,8 @@
       "points": 16
     },
     "streaks": {
-      "current_type": "W",
-      "current_len": 2,
+      "current_type": "L",
+      "current_len": 1,
       "longest_win": 2,
       "longest_unbeaten": 5,
       "longest_winless": 28,
@@ -144,12 +145,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.08,
-    "ga_per_game": 2.03,
+    "gf_per_game": 1.05,
+    "ga_per_game": 2.0,
     "clean_sheets": 5,
-    "failed_to_score": 16,
+    "failed_to_score": 17,
     "both_scored": 20,
-    "one_goal_games": 10,
+    "one_goal_games": 11,
     "biggest_win": {
       "round": 33,
       "date": "2026-10-24",
@@ -175,14 +176,14 @@
     "history": [
       {
         "round": 1,
-        "rank": 8,
+        "rank": 9,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 4,
+        "rank": 3,
         "points": 4,
         "played": 2,
         "gd": 1
@@ -431,9 +432,16 @@
         "points": 29,
         "played": 37,
         "gd": -35
+      },
+      {
+        "round": 38,
+        "rank": 12,
+        "points": 29,
+        "played": 38,
+        "gd": -36
       }
     ],
-    "best_rank": 4,
+    "best_rank": 3,
     "worst_rank": 12,
     "first_half": {
       "played": 19,
@@ -447,15 +455,15 @@
       "ppg": 0.53
     },
     "second_half": {
-      "played": 18,
+      "played": 19,
       "win": 4,
       "draw": 7,
-      "loss": 7,
+      "loss": 8,
       "gf": 30,
-      "ga": 32,
-      "gd": -2,
+      "ga": 33,
+      "gd": -3,
       "points": 19,
-      "ppg": 1.06
+      "ppg": 1.0
     }
   },
   "fixtures": [
@@ -828,6 +836,16 @@
       "gf": 4,
       "ga": 2,
       "result": "W"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "A",
+      "opponent_id": "K27",
+      "opponent": "FC 안양",
+      "gf": 0,
+      "ga": 1,
+      "result": "L"
     }
   ],
   "squad": {
@@ -965,12 +983,13 @@
     "total": 62083,
     "games": 19,
     "home_fans_avg": 2747,
-    "away_fans_avg": 293
+    "away_fans_avg": 287
   },
   "context": {
     "band": "승강 플레이오프권",
     "detail": "순위표의 맨 아래입니다. 다만 올해 강등은 김천 상무의 최종 순위에 달려 있습니다. 김천이 11위 안에 들면 이 자리의 팀이 K리그2 승격 PO 준우승팀과 승강 플레이오프를 치르고, 김천이 12위로 마치면 승강 플레이오프 자체가 열리지 않습니다.",
     "tags": [
+      "득점 빈곤",
       "수비 불안",
       "침묵하는 공격",
       "무승부 체질"

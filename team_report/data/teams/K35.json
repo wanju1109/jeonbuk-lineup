@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k35-sm.png",
   "home_url": "https://gimcheonfc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
     "rank": 10,
     "teams": 12,
-    "played": 37,
-    "win": 7,
+    "played": 38,
+    "win": 8,
     "draw": 20,
     "loss": 10,
-    "gf": 37,
-    "ga": 44,
-    "gd": -7,
-    "points": 41,
-    "ppg": 1.11,
-    "remaining": 6,
+    "gf": 41,
+    "ga": 45,
+    "gd": -4,
+    "points": 44,
+    "ppg": 1.16,
+    "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 32,
-    "gap_to_cut": 11,
+    "gap_to_leader": 29,
+    "gap_to_cut": 9,
     "cut_rank": 6,
-    "gap_above": 4,
-    "gap_below": 8,
+    "gap_above": 1,
+    "gap_below": 11,
     "above": "포항",
     "below": "부천"
   },
   "splits": {
     "home": {
-      "played": 18,
-      "win": 2,
+      "played": 19,
+      "win": 3,
       "draw": 10,
       "loss": 6,
-      "gf": 16,
-      "ga": 24,
-      "gd": -8,
-      "points": 16,
-      "ppg": 0.89
+      "gf": 20,
+      "ga": 25,
+      "gd": -5,
+      "points": 19,
+      "ppg": 1.0
     },
     "away": {
       "played": 19,
@@ -93,18 +93,18 @@
       "D",
       "W",
       "L",
+      "W",
       "W"
     ],
     "last5": [
-      "L",
       "D",
       "W",
       "L",
+      "W",
       "W"
     ],
     "last10": [
       "D",
-      "D",
       "W",
       "L",
       "D",
@@ -112,31 +112,32 @@
       "D",
       "W",
       "L",
+      "W",
       "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 2,
+      "win": 3,
       "draw": 1,
-      "loss": 2,
-      "gf": 5,
-      "ga": 5,
-      "gd": 0,
-      "points": 7
+      "loss": 1,
+      "gf": 8,
+      "ga": 4,
+      "gd": 4,
+      "points": 10
     },
     "last10_record": {
       "played": 10,
-      "win": 3,
-      "draw": 4,
+      "win": 4,
+      "draw": 3,
       "loss": 3,
-      "gf": 11,
-      "ga": 10,
-      "gd": 1,
-      "points": 13
+      "gf": 15,
+      "ga": 11,
+      "gd": 4,
+      "points": 15
     },
     "streaks": {
       "current_type": "W",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 2,
       "longest_unbeaten": 7,
       "longest_winless": 9,
@@ -144,20 +145,20 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.0,
-    "ga_per_game": 1.19,
+    "gf_per_game": 1.08,
+    "ga_per_game": 1.18,
     "clean_sheets": 9,
     "failed_to_score": 11,
-    "both_scored": 22,
+    "both_scored": 23,
     "one_goal_games": 11,
     "biggest_win": {
-      "round": 30,
-      "date": "2026-09-19",
-      "venue": "A",
-      "opponent_id": "K26",
-      "opponent": "부천 FC",
-      "gf": 2,
-      "ga": 0,
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "H",
+      "opponent_id": "K03",
+      "opponent": "포항 스틸러스",
+      "gf": 4,
+      "ga": 1,
       "result": "W"
     },
     "biggest_loss": {
@@ -175,21 +176,21 @@
     "history": [
       {
         "round": 1,
-        "rank": 6,
+        "rank": 4,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 8,
+        "rank": 7,
         "points": 2,
         "played": 2,
         "gd": 0
       },
       {
         "round": 3,
-        "rank": 8,
+        "rank": 7,
         "points": 3,
         "played": 3,
         "gd": 0
@@ -431,9 +432,16 @@
         "points": 41,
         "played": 37,
         "gd": -7
+      },
+      {
+        "round": 38,
+        "rank": 10,
+        "points": 44,
+        "played": 38,
+        "gd": -4
       }
     ],
-    "best_rank": 6,
+    "best_rank": 4,
     "worst_rank": 11,
     "first_half": {
       "played": 19,
@@ -447,15 +455,15 @@
       "ppg": 0.89
     },
     "second_half": {
-      "played": 18,
-      "win": 5,
+      "played": 19,
+      "win": 6,
       "draw": 9,
       "loss": 4,
-      "gf": 19,
-      "ga": 18,
-      "gd": 1,
-      "points": 24,
-      "ppg": 1.33
+      "gf": 23,
+      "ga": 19,
+      "gd": 4,
+      "points": 27,
+      "ppg": 1.42
     }
   },
   "fixtures": [
@@ -828,6 +836,16 @@
       "gf": 2,
       "ga": 1,
       "result": "W"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "H",
+      "opponent_id": "K03",
+      "opponent": "포항 스틸러스",
+      "gf": 4,
+      "ga": 1,
+      "result": "W"
     }
   ],
   "squad": {
@@ -958,20 +976,19 @@
         "points": 3
       }
     ],
-    "goal_share": 0.081
+    "goal_share": 0.073
   },
   "attendance": {
-    "avg": 2041,
-    "total": 36734,
-    "games": 18,
-    "home_fans_avg": 1399,
+    "avg": 1993,
+    "total": 37871,
+    "games": 19,
+    "home_fans_avg": 1367,
     "away_fans_avg": 209
   },
   "context": {
     "band": "강등 확정",
     "detail": "순위와 무관하게 2027시즌을 K리그2에서 시작합니다. 남은 경기는 승점이 아니라 선수 개개인의 가치를 증명하는 무대입니다. 다만 김천이 11위 안에 들면 12위 팀이 승강 플레이오프를 치르고, 김천이 12위로 마치면 그마저 열리지 않습니다. 순위표 맨 아래 두 자리의 의미가 김천의 최종 순위에 걸려 있습니다.",
     "tags": [
-      "득점 빈곤",
       "무승부 체질"
     ]
   },

@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k31-sm.png",
   "home_url": "https://www.seoulelandfc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
-    "rank": 3,
+    "rank": 4,
     "teams": 17,
-    "played": 33,
+    "played": 34,
     "win": 18,
     "draw": 8,
-    "loss": 7,
+    "loss": 8,
     "gf": 61,
-    "ga": 40,
-    "gd": 21,
+    "ga": 42,
+    "gd": 19,
     "points": 62,
-    "ppg": 1.88,
-    "remaining": 1,
+    "ppg": 1.82,
+    "remaining": 0,
     "scheduled": 34,
     "gap_to_leader": 8,
     "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 2,
-    "gap_below": 1,
+    "gap_below": 10,
     "above": "수원FC",
-    "below": "대구"
+    "below": "화성"
   },
   "splits": {
     "home": {
-      "played": 17,
+      "played": 18,
       "win": 9,
       "draw": 4,
-      "loss": 4,
+      "loss": 5,
       "gf": 36,
-      "ga": 24,
-      "gd": 12,
+      "ga": 26,
+      "gd": 10,
       "points": 31,
-      "ppg": 1.82
+      "ppg": 1.72
     },
     "away": {
       "played": 16,
@@ -89,17 +89,17 @@
       "W",
       "D",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "last5": [
-      "L",
       "W",
       "D",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "last10": [
-      "W",
       "L",
       "W",
       "W",
@@ -108,30 +108,31 @@
       "W",
       "D",
       "W",
-      "D"
+      "D",
+      "L"
     ],
     "last5_record": {
       "played": 5,
       "win": 2,
       "draw": 2,
       "loss": 1,
-      "gf": 9,
-      "ga": 8,
+      "gf": 7,
+      "ga": 6,
       "gd": 1,
       "points": 8
     },
     "last10_record": {
       "played": 10,
-      "win": 6,
+      "win": 5,
       "draw": 2,
-      "loss": 2,
-      "gf": 20,
-      "ga": 12,
-      "gd": 8,
-      "points": 20
+      "loss": 3,
+      "gf": 18,
+      "ga": 14,
+      "gd": 4,
+      "points": 17
     },
     "streaks": {
-      "current_type": "D",
+      "current_type": "L",
       "current_len": 1,
       "longest_win": 4,
       "longest_unbeaten": 9,
@@ -140,10 +141,10 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.85,
-    "ga_per_game": 1.21,
+    "gf_per_game": 1.79,
+    "ga_per_game": 1.24,
     "clean_sheets": 9,
-    "failed_to_score": 4,
+    "failed_to_score": 5,
     "both_scored": 22,
     "one_goal_games": 13,
     "biggest_win": {
@@ -185,7 +186,7 @@
       },
       {
         "round": 3,
-        "rank": 10,
+        "rank": 11,
         "points": 3,
         "played": 3,
         "gd": -1
@@ -413,6 +414,13 @@
         "points": 62,
         "played": 33,
         "gd": 21
+      },
+      {
+        "round": 36,
+        "rank": 4,
+        "points": 62,
+        "played": 34,
+        "gd": 19
       }
     ],
     "best_rank": 2,
@@ -429,15 +437,15 @@
       "ppg": 1.76
     },
     "second_half": {
-      "played": 16,
+      "played": 17,
       "win": 9,
       "draw": 5,
-      "loss": 2,
+      "loss": 3,
       "gf": 31,
-      "ga": 19,
-      "gd": 12,
+      "ga": 21,
+      "gd": 10,
       "points": 32,
-      "ppg": 2.0
+      "ppg": 1.88
     }
   },
   "fixtures": [
@@ -770,6 +778,16 @@
       "gf": 1,
       "ga": 1,
       "result": "D"
+    },
+    {
+      "round": 36,
+      "date": "2026-12-05",
+      "venue": "H",
+      "opponent_id": "K17",
+      "opponent": "대구 FC",
+      "gf": 0,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {

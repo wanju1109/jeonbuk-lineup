@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k01-sm.png",
   "home_url": "https://www.uhdfc.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:38+09:00",
+  "generated_at": "2026-12-06T08:07:06+09:00",
   "table": {
     "rank": 2,
     "teams": 12,
@@ -427,6 +427,13 @@
       },
       {
         "round": 37,
+        "rank": 2,
+        "points": 57,
+        "played": 37,
+        "gd": 5
+      },
+      {
+        "round": 38,
         "rank": 2,
         "points": 57,
         "played": 37,

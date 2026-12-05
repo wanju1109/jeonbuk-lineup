@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k27-sm.png",
   "home_url": "https://www.fc-anyang.com",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
-    "rank": 8,
+    "rank": 6,
     "teams": 12,
-    "played": 37,
-    "win": 12,
+    "played": 38,
+    "win": 13,
     "draw": 14,
     "loss": 11,
-    "gf": 44,
+    "gf": 45,
     "ga": 51,
-    "gd": -7,
-    "points": 50,
-    "ppg": 1.35,
-    "remaining": 6,
+    "gd": -6,
+    "points": 53,
+    "ppg": 1.39,
+    "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 23,
-    "gap_to_cut": 2,
+    "gap_to_leader": 20,
+    "gap_to_cut": 0,
     "cut_rank": 6,
     "gap_above": 1,
-    "gap_below": 5,
+    "gap_below": 1,
     "above": "제주",
-    "below": "포항"
+    "below": "전북"
   },
   "splits": {
     "home": {
-      "played": 18,
-      "win": 6,
+      "played": 19,
+      "win": 7,
       "draw": 6,
       "loss": 6,
-      "gf": 21,
+      "gf": 22,
       "ga": 29,
-      "gd": -8,
-      "points": 24,
-      "ppg": 1.33
+      "gd": -7,
+      "points": 27,
+      "ppg": 1.42
     },
     "away": {
       "played": 19,
@@ -93,17 +93,17 @@
       "W",
       "L",
       "D",
+      "W",
       "W"
     ],
     "last5": [
-      "D",
       "W",
       "L",
       "D",
+      "W",
       "W"
     ],
     "last10": [
-      "L",
       "D",
       "W",
       "W",
@@ -112,31 +112,32 @@
       "W",
       "L",
       "D",
+      "W",
       "W"
     ],
     "last5_record": {
       "played": 5,
-      "win": 2,
-      "draw": 2,
+      "win": 3,
+      "draw": 1,
       "loss": 1,
       "gf": 5,
-      "ga": 4,
-      "gd": 1,
-      "points": 8
+      "ga": 3,
+      "gd": 2,
+      "points": 10
     },
     "last10_record": {
       "played": 10,
-      "win": 4,
+      "win": 5,
       "draw": 4,
-      "loss": 2,
-      "gf": 11,
-      "ga": 9,
-      "gd": 2,
-      "points": 16
+      "loss": 1,
+      "gf": 10,
+      "ga": 6,
+      "gd": 4,
+      "points": 19
     },
     "streaks": {
       "current_type": "W",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 2,
       "longest_unbeaten": 6,
       "longest_winless": 5,
@@ -144,12 +145,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.19,
-    "ga_per_game": 1.38,
-    "clean_sheets": 6,
+    "gf_per_game": 1.18,
+    "ga_per_game": 1.34,
+    "clean_sheets": 7,
     "failed_to_score": 8,
     "both_scored": 25,
-    "one_goal_games": 18,
+    "one_goal_games": 19,
     "biggest_win": {
       "round": 10,
       "date": "2026-04-26",
@@ -175,14 +176,14 @@
     "history": [
       {
         "round": 1,
-        "rank": 5,
+        "rank": 6,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 3,
+        "rank": 4,
         "points": 4,
         "played": 2,
         "gd": 1
@@ -196,7 +197,7 @@
       },
       {
         "round": 4,
-        "rank": 7,
+        "rank": 6,
         "points": 5,
         "played": 4,
         "gd": 0
@@ -431,6 +432,13 @@
         "points": 50,
         "played": 37,
         "gd": -7
+      },
+      {
+        "round": 38,
+        "rank": 6,
+        "points": 53,
+        "played": 38,
+        "gd": -6
       }
     ],
     "best_rank": 3,
@@ -447,15 +455,15 @@
       "ppg": 1.42
     },
     "second_half": {
-      "played": 18,
-      "win": 6,
+      "played": 19,
+      "win": 7,
       "draw": 5,
       "loss": 7,
-      "gf": 18,
+      "gf": 19,
       "ga": 29,
-      "gd": -11,
-      "points": 23,
-      "ppg": 1.28
+      "gd": -10,
+      "points": 26,
+      "ppg": 1.37
     }
   },
   "fixtures": [
@@ -828,6 +836,16 @@
       "gf": 1,
       "ga": 0,
       "result": "W"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "H",
+      "opponent_id": "K22",
+      "opponent": "광주 FC",
+      "gf": 1,
+      "ga": 0,
+      "result": "W"
     }
   ],
   "squad": {
@@ -958,18 +976,18 @@
         "points": 2
       }
     ],
-    "goal_share": 0.295
+    "goal_share": 0.289
   },
   "attendance": {
-    "avg": 7138,
-    "total": 128491,
-    "games": 18,
-    "home_fans_avg": 6264,
+    "avg": 6941,
+    "total": 131878,
+    "games": 19,
+    "home_fans_avg": 6104,
     "away_fans_avg": 894
   },
   "context": {
-    "band": "파이널A 추격",
-    "detail": "6위와 2점 차. 상위 스플릿이 아직 사정권입니다.",
+    "band": "파이널A 경쟁",
+    "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
     "tags": [
       "무승부 체질",
       "한 골 승부사"

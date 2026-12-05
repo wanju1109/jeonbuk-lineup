@@ -8,27 +8,27 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k03-sm.png",
   "home_url": "https://www.steelers.co.kr",
   "season": "2026",
-  "generated_at": "2026-12-05T08:49:39+09:00",
+  "generated_at": "2026-12-06T08:07:07+09:00",
   "table": {
     "rank": 9,
     "teams": 12,
-    "played": 37,
+    "played": 38,
     "win": 11,
     "draw": 12,
-    "loss": 14,
-    "gf": 36,
-    "ga": 47,
-    "gd": -11,
+    "loss": 15,
+    "gf": 37,
+    "ga": 51,
+    "gd": -14,
     "points": 45,
-    "ppg": 1.22,
-    "remaining": 6,
+    "ppg": 1.18,
+    "remaining": 5,
     "scheduled": 43,
     "gap_to_leader": 28,
-    "gap_to_cut": 7,
+    "gap_to_cut": 8,
     "cut_rank": 6,
-    "gap_above": 5,
-    "gap_below": 4,
-    "above": "안양",
+    "gap_above": 7,
+    "gap_below": 1,
+    "above": "인천",
     "below": "김천"
   },
   "splits": {
@@ -44,15 +44,15 @@
       "ppg": 1.06
     },
     "away": {
-      "played": 20,
+      "played": 21,
       "win": 7,
       "draw": 6,
-      "loss": 7,
-      "gf": 26,
-      "ga": 30,
-      "gd": -4,
+      "loss": 8,
+      "gf": 27,
+      "ga": 34,
+      "gd": -7,
       "points": 27,
-      "ppg": 1.35
+      "ppg": 1.29
     }
   },
   "form": {
@@ -93,17 +93,17 @@
       "D",
       "D",
       "D",
+      "L",
       "L"
     ],
     "last5": [
       "D",
       "D",
       "D",
-      "D",
+      "L",
       "L"
     ],
     "last10": [
-      "D",
       "D",
       "W",
       "L",
@@ -112,43 +112,44 @@
       "D",
       "D",
       "D",
+      "L",
       "L"
     ],
     "last5_record": {
       "played": 5,
       "win": 0,
-      "draw": 4,
-      "loss": 1,
-      "gf": 8,
-      "ga": 10,
-      "gd": -2,
-      "points": 4
+      "draw": 3,
+      "loss": 2,
+      "gf": 7,
+      "ga": 12,
+      "gd": -5,
+      "points": 3
     },
     "last10_record": {
       "played": 10,
       "win": 1,
-      "draw": 7,
-      "loss": 2,
-      "gf": 12,
-      "ga": 16,
-      "gd": -4,
-      "points": 10
+      "draw": 6,
+      "loss": 3,
+      "gf": 13,
+      "ga": 20,
+      "gd": -7,
+      "points": 9
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 2,
       "longest_unbeaten": 5,
-      "longest_winless": 7,
+      "longest_winless": 8,
       "longest_loss": 5
     }
   },
   "scoring": {
     "gf_per_game": 0.97,
-    "ga_per_game": 1.27,
+    "ga_per_game": 1.34,
     "clean_sheets": 11,
     "failed_to_score": 14,
-    "both_scored": 16,
+    "both_scored": 17,
     "one_goal_games": 14,
     "biggest_win": {
       "round": 17,
@@ -431,6 +432,13 @@
         "points": 45,
         "played": 37,
         "gd": -11
+      },
+      {
+        "round": 38,
+        "rank": 9,
+        "points": 45,
+        "played": 38,
+        "gd": -14
       }
     ],
     "best_rank": 4,
@@ -447,15 +455,15 @@
       "ppg": 1.47
     },
     "second_half": {
-      "played": 18,
+      "played": 19,
       "win": 3,
       "draw": 8,
-      "loss": 7,
-      "gf": 16,
-      "ga": 28,
-      "gd": -12,
+      "loss": 8,
+      "gf": 17,
+      "ga": 32,
+      "gd": -15,
       "points": 17,
-      "ppg": 0.94
+      "ppg": 0.89
     }
   },
   "fixtures": [
@@ -828,6 +836,16 @@
       "gf": 2,
       "ga": 4,
       "result": "L"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-05",
+      "venue": "A",
+      "opponent_id": "K35",
+      "opponent": "김천 상무",
+      "gf": 1,
+      "ga": 4,
+      "result": "L"
     }
   ],
   "squad": {
@@ -958,18 +976,18 @@
         "points": 4
       }
     ],
-    "goal_share": 0.167
+    "goal_share": 0.162
   },
   "attendance": {
     "avg": 7076,
     "total": 120294,
     "games": 17,
     "home_fans_avg": 6562,
-    "away_fans_avg": 950
+    "away_fans_avg": 921
   },
   "context": {
-    "band": "파이널A 추격",
-    "detail": "6위와 7점 차. 상위 스플릿이 아직 사정권입니다.",
+    "band": "중위권",
+    "detail": "위도 아래도 멀어진 자리. 시즌의 방향을 스스로 정해야 합니다.",
     "tags": [
       "득점 빈곤",
       "침묵하는 공격"
