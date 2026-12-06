@@ -1,0 +1,1921 @@
+{
+ "no": 46,
+ "date": "2026-12-07",
+ "matchday_after": true,
+ "headline": "모따 추가시간 결승골, 전북 인천에 2-1 승리… 리그 5위로 마감",
+ "summary": "전병관이 시즌 첫 골을 넣고 모따가 후반 추가시간에 결승골을 넣었다. 전북은 승점 55로 강원과 같았지만 다득점에서 밀려 5위로 리그를 마쳤다.",
+ "strip": [
+  "38R 전북 2-1 인천",
+  "최종 5위 · 승점 55 · 14승 13무 11패",
+  "오늘 오후 3시 K리그 대상 시상식"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제46호 · 2026.12.07",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Bruno Mota:260411",
+     "kicker": "K리그1 38라운드 · 최종전",
+     "title": "모따 추가시간 결승골, 전북 인천에 2-1 승리… 리그 5위로 마감",
+     "dek": "전병관 시즌 첫 골, 페리어 동점골, 그리고 90+5분. 승점 55로 강원과 같았지만 다득점에서 밀렸다",
+     "caption": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 6일 전주월드컵경기장에서 열린 K리그1 38라운드 최종전에서 인천 유나이티드를 2-1로 이겼다. 전반 12분 전병관이 선제골을 넣었고, 후반 42분 인천 페리어에게 동점골을 내줬다. 승부는 후반 추가시간 5분 모따의 발끝에서 갈렸다. 관중은 8,008명이었다.",
+      "결승골은 교체로 들어간 두 선수가 만들었다. 오른쪽을 돌파한 이동준이 땅볼 크로스를 보냈고, 모따가 골문 앞에서 밀어 넣었다. 둘은 후반 14분 전병관·티아고와 함께 바뀌어 들어왔다.",
+      "전북은 14승 13무 11패, 승점 55로 리그를 마쳤다. 같은 시각 강원이 서울과 비기며 승점 55로 같아졌지만, 다득점에서 밀린 전북이 5위가 됐다. 인천은 승점 52로 6위다.",
+      "4위 안에 들지 못해 다음 시즌 아시아 무대 출전권은 기다려야 한다. 내년 코리아컵에서 올 시즌 리그 4위 안의 팀이 우승하면 전북에 AFC 챔피언스리그2 출전권이 돌아간다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "오늘의 숫자",
+     "items": [
+      {
+       "value": "90+5'",
+       "label": "모따 결승골 시각",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "승점 55",
+       "label": "리그 최종 5위",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "8연승",
+       "label": "홈 최종전 (2019년부터, 전북일보)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "8,008명",
+       "label": "최종전 관중",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "경기 리포트",
+   "teaser": "슈팅 15개에 PK까지, 골은 두 번 들어갔다",
+   "folio": "경기 리포트 · 전북 2-1 인천",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 12,
+     "chart": "scoreboard",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "rule_top": true,
+     "kicker": "리뷰",
+     "title": "앞서고도 달아나지 못했고, 마지막에 웃었다",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "정정용 감독은 4-3-3을 꺼냈다. 티아고·이탈로·전병관이 앞에 섰고 강상윤·이영재·김진규가 중원을 맡았다. 이승우와 조위제는 경고 누적으로 빠졌다.",
+      "선제골은 일찍 나왔다. 전반 12분 티아고가 측면에서 낮게 올린 크로스를 전병관이 달려들어 마무리했다. 전반에는 티아고의 골이 비디오 판독 끝에 오프사이드로 취소됐고, 전병관이 얻어낸 페널티킥은 티아고의 킥이 김동헌에게 막혔다.",
+      "후반 중반 투입된 모따는 헤더로 골대를 맞혔다. 인천 서재민의 골은 오프사이드로 취소됐다. 후반 42분 교체로 들어온 페리어가 동점골을 넣었지만, 추가시간 이동준의 크로스를 모따가 받아 넣으며 경기가 끝났다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20210124",
+     "big": "시즌 1호",
+     "paragraphs": [
+      "전반 12분 선제골",
+      "PK 유도",
+      "65분 뛰고 교체"
+     ],
+     "caption": "전병관 · 전북 14번",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 7,
+     "rule_top": true,
+     "chart": "goal_timeline",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "photo",
+     "span": 5,
+     "rule_top": true,
+     "image": "commons:이동준:260411",
+     "caption": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이동준",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20230250",
+     "big": "88일 만",
+     "paragraphs": [
+      "후반 38분 투입",
+      "15분 출전",
+      "리그 경기 복귀"
+     ],
+     "caption": "김하준 · 전북 15번",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "rule_top": true,
+     "kicker": "복귀",
+     "title": "김하준, 88일 만에 리그 경기 출전",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "김하준이 최종전 후반 38분 최우진 대신 들어가 15분을 뛰었다. K리그 데이터포털 기록으로 리그 경기 출전은 88일 만이다.",
+      "2002년생 수비수 김하준은 전북이 1-0으로 앞선 상황에서 들어갔다. 4분 뒤 동점골을 내줬지만, 추가시간 모따의 결승골로 팀은 승리를 지켰다.",
+      "모따 역시 K리그 데이터포털 기록으로 49일 만에 리그 경기에 나서 결승골을 넣었다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "데이터 분석",
+   "teaser": "슈팅 15개 중 유효 7개, 골은 2개",
+   "folio": "데이터 분석 · K리그 데이터포털",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 7,
+     "chart": "shotmap",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 5,
+     "chart": "compare",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20150104",
+     "big": "숨은 MVP",
+     "paragraphs": [
+      "수비 기여 12회",
+      "패스 41개 중 34개",
+      "풀타임 출전"
+     ],
+     "caption": "이영재 · 조간 선정 숨은 MVP",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "rule_top": true,
+     "kicker": "기록",
+     "title": "공은 인천이 돌렸고, 골문은 전북이 더 두드렸다",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "슈팅은 전북 15개, 인천 14개였다. 유효슈팅은 7개 대 6개로 전북이 하나 많았다. 성공한 패스는 인천이 361개로 전북(251개)보다 110개 많았다.",
+      "전북의 유효슈팅 7개 가운데 골은 2개였다. 모따는 39분 동안 슈팅 4개를 때렸고, 그중 하나가 결승골이 됐다.",
+      "조간이 고른 숨은 MVP는 이영재다. 풀타임을 뛰며 수비 기여 12회로 전북에서 가장 많았고, 패스 41개 중 34개를 성공했다. 박지수도 수비 기여 11회로 뒤를 받쳤다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "숫자 놀이",
+     "items": [
+      {
+       "value": "15개 → 2골",
+       "label": "전북 슈팅과 골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "2골 취소",
+       "label": "티아고·서재민, 둘 다 오프사이드",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "4개",
+       "label": "모따 슈팅 (39분 출전)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "28개월",
+       "label": "인천전 승리, 2024년 8월 이후 처음 (전북일보)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "평점",
+   "teaser": "조간 선정 MOM 모따, BEST 3와 WORST 3",
+   "folio": "평점 · 조간 선정",
+   "blocks": [
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20230224",
+     "big": "MOM",
+     "paragraphs": [
+      "후반 14분 투입",
+      "슈팅 4개 · 결승골",
+      "헤더는 골대 강타"
+     ],
+     "caption": "모따 · 평점 8.0(조간 선정)",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "조간 선정 MOM",
+     "title": "39분 동안 슈팅 4개, 마지막 하나가 승점 3",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "조간이 뽑은 이 경기 전북의 MOM은 모따다. 후반 14분 들어가 슈팅 4개를 때렸다. 헤더는 골대를 맞혔고, 추가시간 5분 이동준의 크로스를 골로 바꿨다.",
+      "전북일보는 모따가 감바 오사카전에 이어 두 경기 연속 결승골을 넣었다고 전했다.",
+      "평점은 조간 편집부가 K리그 데이터포털 기록과 경기 리뷰를 근거로 매겼다. 연맹이나 구단이 발표하는 공식 MOM과는 다르다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "list",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "BEST 3",
+     "title": "잘한 선수",
+     "items": [
+      {
+       "tag": "BEST",
+       "title": "전병관 · 평점 7.5",
+       "text": "전반 12분 선제골, 시즌 첫 골이다. 돌파로 페널티킥도 얻어냈다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "BEST",
+       "title": "이동준 · 평점 7.5",
+       "text": "후반 14분 투입. 오른쪽 돌파 뒤 땅볼 크로스로 결승골을 도왔다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "BEST",
+       "title": "이영재 · 평점 7.0",
+       "text": "수비 기여 12회로 팀 최다. 패스 41개 중 34개 성공.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "list",
+     "span": 6,
+     "rule_top": true,
+     "kicker": "WORST 3",
+     "title": "아쉬웠던 선수",
+     "items": [
+      {
+       "tag": "WORST",
+       "title": "김진규 · 평점 5.5",
+       "text": "선발로 나섰지만 슈팅 없이 전반만 뛰고 맹성웅과 바뀌었다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "WORST",
+       "title": "티아고 · 평점 6.0",
+       "text": "선제골을 도왔지만 전반 페널티킥이 김동헌에게 막혔다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "WORST",
+       "title": "이탈로 · 평점 6.0",
+       "text": "슈팅 3개 중 2개가 유효슈팅이었지만 골은 없었다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "table",
+     "span": 12,
+     "rule_top": true,
+     "title": "전북 출전 선수 평점 (조간 선정, 20분 이상 출전)",
+     "items": [
+      {
+       "label": "모따 (FW, 39분)",
+       "value": "8.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "전병관 (FW, 65분)",
+       "value": "7.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "이동준 (FW, 39분)",
+       "value": "7.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "이영재 (MF, 풀타임)",
+       "value": "7.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "송범근 (GK, 풀타임)",
+       "value": "7.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "박지수 (DF, 풀타임)",
+       "value": "6.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "김영빈 (DF, 풀타임)",
+       "value": "6.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "최우진 (DF, 89분)",
+       "value": "6.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "강상윤 (MF, 풀타임)",
+       "value": "6.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "김태현 (DF, 풀타임)",
+       "value": "6.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "맹성웅 (MF, 53분)",
+       "value": "6.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "티아고 (FW, 65분)",
+       "value": "6.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "이탈로 (FW, 95분)",
+       "value": "6.0",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "김진규 (MF, 51분)",
+       "value": "5.5",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  },
+  {
+   "tab": "리그 마감",
+   "teaser": "승점 55 동률, 다득점 2골에 갈린 4위",
+   "folio": "리그 마감 · 2026 K리그1",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "리그 마감",
+     "title": "강원과 승점 55 동률, 4위는 다득점에서 갈렸다",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북은 6일 최종전 승리로 승점 55를 채웠다. 같은 날 강원이 서울과 비겨 두 팀의 승점이 같아졌다. 오마이스타는 전북이 다득점에서 2골 뒤져 4위를 내줬다고 전했다.",
+      "올 시즌 전북은 38경기에서 49골을 넣고 39골을 내줬다. 오마이스타는 전북의 경기당 빗나간 슈팅이 6.27개로 K리그1 팀 가운데 가장 많았다고 짚었다.",
+      "아시아 무대 출전권은 아직 정해지지 않았다. 내년 코리아컵에서 올 시즌 리그 4위 안의 팀이 우승하면 5위 전북이 AFC 챔피언스리그2에 나간다.",
+      "이미 나가 있는 ACLE는 해를 넘겨 이어진다. 전북은 2027년 2월 9일 교토 상가와 리그 스테이지 7차전을 치른다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "coach:c01",
+     "big": "3연승",
+     "paragraphs": [
+      "공식전 3연승",
+      "전북 첫 시즌 마감",
+      "조직력 강조"
+     ],
+     "caption": "정정용 · 전북현대 감독",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "bars",
+     "span": 6,
+     "rule_top": true,
+     "title": "4~6위 최종 승점",
+     "items": [
+      {
+       "label": "강원 (4위)",
+       "value": 55,
+       "text": "55",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "전북 (5위)",
+       "value": 55,
+       "text": "55",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "인천 (6위)",
+       "value": 52,
+       "text": "52",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "강원과 전북은 다득점으로 순위가 갈렸다 (전북일보·오마이스타)",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "figs",
+     "span": 6,
+     "rule_top": true,
+     "title": "2026 리그 성적표",
+     "items": [
+      {
+       "value": "14승",
+       "label": "13무 11패",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "49골",
+       "label": "38경기 득점",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "39실점",
+       "label": "38경기 실점",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "5위",
+       "label": "승점 55",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quote",
+     "span": 12,
+     "rule_top": true,
+     "title": "팀이 빌딩되고 있다는 점은 고무적이라고 생각한다",
+     "byline": "정정용 감독, 6일 인천전 뒤 기자회견 (OSEN)",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "감독의 말",
+     "title": "정정용 감독 \"팬분들께 감사하고 죄송하다\"",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "정정용 감독은 경기 뒤 끝까지 지지해 준 팬들에게 고마움과 미안함을 함께 전했다. 오마이스타는 그가 부족했지만 지지해 준 팬들에게 감사하고 죄송하다고 말했다고 보도했다.",
+      "OSEN에 따르면 정 감독은 선수들이 수비와 공격 조직을 익혀 가는 과정을 긍정적으로 봤다. 티아고를 측면과 2선까지 넓게 움직이게 한 것은 인천의 밀집 수비를 풀기 위한 주문이었다고 설명했다.",
+      "OSEN은 자력으로 아시아 무대 출전권을 얻지 못한 점이 아쉬움으로 남았다고 썼다. 정 감독은 선수들이 자신감을 갖고 최선을 다하면 전북이 품격 있는 팀이 될 수 있다고 말했다."
+     ],
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "시상식·TMI",
+   "teaser": "오늘 대상 시상식, 송범근·김영빈이 후보",
+   "folio": "시상식 · 선수 TMI",
+   "blocks": [
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20180025",
+     "big": "GK 후보",
+     "paragraphs": [
+      "베스트11 골키퍼",
+      "3배수 후보",
+      "최종전 풀타임"
+     ],
+     "caption": "송범근 · 전북 31번",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "오늘 시상식",
+     "title": "송범근·김영빈, K리그1 베스트11 후보로 시상식에",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "하나은행 K리그 2026 대상 시상식이 오늘 오후 3시 그랜드 워커힐 서울에서 열린다. 수상자는 구단 감독·주장·미디어 투표를 합산해 정한다.",
+      "전북에서는 두 명이 베스트11 후보에 올랐다. 골키퍼 부문에서 송범근이 구성윤(서울), 박청효(강원)와 경쟁한다. 김영빈은 중앙 수비수 부문 후보 6명에 들었다.",
+      "K리그1 MVP 후보는 김대원(강원), 김진수(서울), 이동경(울산)이다. 전북 선수는 MVP와 영플레이어상 후보에 없다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "rule_top": true,
+     "image": "player:20140143",
+     "big": "DF 후보",
+     "paragraphs": [
+      "베스트11 중앙 수비",
+      "후보 6명 중 1명",
+      "최종전 풀타임"
+     ],
+     "caption": "김영빈 · 전북 2번",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "photo",
+     "span": 4,
+     "rule_top": true,
+     "image": "commons:송범근:260912",
+     "caption": "자료 사진 · 2026년 9월 12일 전북-FC 서울 경기의 송범근",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "table",
+     "span": 4,
+     "rule_top": true,
+     "title": "선수 TMI · 모따",
+     "items": [
+      {
+       "label": "생년월일",
+       "value": "1996년 2월 10일",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "등번호",
+       "value": "99번",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "최근 두 경기",
+       "value": "감바전·인천전 결승골 (전북일보)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "인천전",
+       "value": "후반 14분 투입, 슈팅 4개",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "오늘의 질문",
+     "title": "올 시즌 전주성에서 본 가장 짜릿한 골은?",
+     "paragraphs": [
+      "모따의 90+5분 결승골, 티아고의 울산 원정 두 골, 김하준이 도운 감바전 헤더. 독자 여러분이 꼽는 올해의 한 골을 댓글로 남겨 주세요."
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "루머 데스크",
+   "teaser": "",
+   "folio": "루머 데스크 · 등급표",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 7,
+     "kicker": "등급표",
+     "title": "오늘의 루머 등급표",
+     "items": [
+      {
+       "tag": "보도",
+       "title": "리그 5위 마감, ACL2는 코리아컵 결과 대기",
+       "text": "리그 4위 안 팀이 내년 코리아컵을 우승하면 전북이 ACL2에 나간다.",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261206500380",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "송범근·김영빈 베스트11 후보, 오늘 발표",
+       "text": "시상식은 오후 3시 그랜드 워커힐 서울.",
+       "source_name": "아시아뉴스통신",
+       "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "보도",
+       "title": "ACLE, 2월 9일 교토 상가전으로 재개",
+       "text": "리그 스테이지 7차전.",
+       "source_name": "오마이스타",
+       "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291830",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "talk",
+     "span": 5,
+     "title": "언론의 한 줄 평",
+     "items": [
+      {
+       "text": "최악의 결정력에 울다가 막판에 웃었다.",
+       "label": "SPOTV뉴스",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "골 결정력이 4위 수성의 발목을 잡았다.",
+       "label": "오마이스타",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "홈 최종전 8연승으로 유종의 미를 거뒀다.",
+       "label": "전북일보",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "text": "정 감독은 팀이 만들어지는 과정을 고무적이라 했다.",
+       "label": "OSEN",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "quote",
+     "span": 12,
+     "rule_top": true,
+     "title": "골대와 골키퍼와 오프사이드를 다 지나서야 공이 들어갔다",
+     "byline": "한 줄 만평 · 전주성 조간",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "quiz",
+     "span": 12,
+     "rule_top": true,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "전병관의 선제골을 만든 크로스는 누가 올렸나?",
+       "text": "티아고",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "모따의 결승골을 도운 선수는?",
+       "text": "이동준",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "전북은 강원과 승점이 같았다. 무엇에서 밀려 5위가 됐나?",
+       "text": "다득점",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "경기 기록",
+       "text": "K리그 데이터포털 38라운드 전북-인천, K리그 경기 기록",
+       "source_name": "K리그",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "경기 리뷰",
+       "text": "SPOTV뉴스 현장 리뷰",
+       "source_name": "SPOTV뉴스",
+       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023742",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "최종 순위·홈 최종전 연승·ACL2 조건",
+       "text": "전북일보",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20261206500380",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "4위 경쟁·감독 발언·ACLE 일정",
+       "text": "오마이스타",
+       "source_name": "오마이스타",
+       "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291830",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "정정용 감독 인터뷰",
+       "text": "OSEN",
+       "source_name": "OSEN",
+       "source_url": "https://www.osen.co.kr/article/G1112919858",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "대상 시상식 후보",
+       "text": "아시아뉴스통신",
+       "source_name": "아시아뉴스통신",
+       "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20210124": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20210124.png",
+   "alt": "전병관",
+   "back_no": 14,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20230250": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230250.png",
+   "alt": "김하준",
+   "back_no": 15,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20150104": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20150104.png",
+   "alt": "이영재",
+   "back_no": 28,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20230224": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230224.png",
+   "alt": "모따",
+   "back_no": 99,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "coach:c01": {
+   "src": "../korea_coach/img/c01.jpg",
+   "alt": "정정용 감독",
+   "credit": "사진 Wikimedia Commons"
+  },
+  "player:20180025": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20180025.png",
+   "alt": "송범근",
+   "back_no": 31,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20140143": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20140143.png",
+   "alt": "김영빈",
+   "back_no": 2,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 38,
+    "w": 14,
+    "d": 12,
+    "l": 12,
+    "gf": 45,
+    "ga": 40,
+    "pts": 54,
+    "rank": 5,
+    "gd": 5
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 38,
+    "w": 13,
+    "d": 14,
+    "l": 11,
+    "gf": 45,
+    "ga": 51,
+    "pts": 53,
+    "rank": 6,
+    "gd": -6
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 7,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 8,
+    "gd": 5
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 38,
+    "w": 11,
+    "d": 12,
+    "l": 15,
+    "gf": 37,
+    "ga": 51,
+    "pts": 45,
+    "rank": 9,
+    "gd": -14
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 38,
+    "w": 8,
+    "d": 20,
+    "l": 10,
+    "gf": 41,
+    "ga": 45,
+    "pts": 44,
+    "rank": 10,
+    "gd": -4
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 38,
+    "w": 7,
+    "d": 12,
+    "l": 19,
+    "gf": 38,
+    "ga": 60,
+    "pts": 33,
+    "rank": 11,
+    "gd": -22
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 38,
+    "w": 5,
+    "d": 14,
+    "l": 19,
+    "gf": 40,
+    "ga": 76,
+    "pts": 29,
+    "rank": 12,
+    "gd": -36
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 7,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": null,
+  "last": {
+   "game_id": "228",
+   "date": "2026-12-06",
+   "round": 38,
+   "home": "전북",
+   "away": "인천",
+   "venue": "전주 월드컵",
+   "attendance": 8008,
+   "comp": "K리그1 38R",
+   "score": [
+    2,
+    1
+   ],
+   "date_label": "12월 6일(일)",
+   "weather": "흐리고 비",
+   "referee": "김종혁",
+   "managers": {
+    "home": "정정용",
+    "away": "윤정환"
+   },
+   "shots": [
+    [
+     "A",
+     1,
+     6,
+     "MST",
+     94.3,
+     50.0
+    ],
+    [
+     "H",
+     1,
+     11,
+     "GL",
+     93.7,
+     55.2
+    ],
+    [
+     "H",
+     1,
+     18,
+     "MST",
+     80.6,
+     27.3
+    ],
+    [
+     "A",
+     1,
+     29,
+     "MST",
+     89.6,
+     46.3
+    ],
+    [
+     "H",
+     1,
+     34,
+     "AST",
+     88.2,
+     34.7
+    ],
+    [
+     "H",
+     1,
+     36,
+     "BT",
+     87.1,
+     59.3
+    ],
+    [
+     "H",
+     1,
+     38,
+     "AST",
+     89.7,
+     49.6
+    ],
+    [
+     "H",
+     1,
+     39,
+     "AST",
+     77.2,
+     47.3
+    ],
+    [
+     "H",
+     1,
+     40,
+     "MST",
+     83.4,
+     55.2
+    ],
+    [
+     "A",
+     1,
+     41,
+     "BT",
+     90.2,
+     32.7
+    ],
+    [
+     "A",
+     1,
+     44,
+     "MST",
+     94.4,
+     42.9
+    ],
+    [
+     "A",
+     2,
+     53,
+     "MST",
+     90.3,
+     58.7
+    ],
+    [
+     "A",
+     2,
+     55,
+     "MST",
+     85.4,
+     36.2
+    ],
+    [
+     "A",
+     2,
+     56,
+     "AST",
+     84.6,
+     68.1
+    ],
+    [
+     "H",
+     2,
+     64,
+     "MST",
+     90.7,
+     48.7
+    ],
+    [
+     "H",
+     2,
+     70,
+     "MST",
+     91.9,
+     72.2
+    ],
+    [
+     "H",
+     2,
+     71,
+     "MST",
+     88.3,
+     27.8
+    ],
+    [
+     "A",
+     2,
+     73,
+     "AST",
+     79.5,
+     62.2
+    ],
+    [
+     "H",
+     2,
+     76,
+     "MST",
+     93.0,
+     47.8
+    ],
+    [
+     "A",
+     2,
+     77,
+     "AST",
+     90.4,
+     28.0
+    ],
+    [
+     "A",
+     2,
+     78,
+     "BT",
+     76.2,
+     64.3
+    ],
+    [
+     "A",
+     2,
+     78,
+     "AST",
+     78.7,
+     24.7
+    ],
+    [
+     "A",
+     2,
+     86,
+     "GL",
+     93.4,
+     41.2
+    ],
+    [
+     "H",
+     2,
+     87,
+     "AST",
+     89.2,
+     54.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "AST",
+     83.6,
+     49.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "MST",
+     93.7,
+     51.7
+    ],
+    [
+     "A",
+     2,
+     92,
+     "AST",
+     94.3,
+     30.3
+    ],
+    [
+     "A",
+     2,
+     93,
+     "MST",
+     82.9,
+     40.2
+    ],
+    [
+     "H",
+     2,
+     94,
+     "GL",
+     89.7,
+     46.6
+    ]
+   ],
+   "goals": [
+    {
+     "side": "H",
+     "player": "전병관",
+     "label": "12'",
+     "minute": 12,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "페리어",
+     "label": "87'",
+     "minute": 87,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "모따",
+     "label": "90+5'",
+     "minute": 94,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     14
+    ],
+    [
+     "유효슈팅",
+     7,
+     6
+    ],
+    [
+     "패스 성공",
+     251,
+     361
+    ],
+    [
+     "패스 성공률",
+     79.9,
+     87.6,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     6,
+     8
+    ],
+    [
+     "반칙",
+     6,
+     7
+    ],
+    [
+     "경고",
+     4,
+     1
+    ]
+   ]
+  },
+  "upcoming_league": []
+ }
+}

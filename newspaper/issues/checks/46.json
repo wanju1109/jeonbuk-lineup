@@ -1,0 +1,436 @@
+{
+ "no": 46,
+ "date": "2026-12-07",
+ "rows": [
+  {
+   "id": "1d6e6f44bf",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "모따 추가시간 결승골, 전북 인천에 2-1 승리… 리그 5위로 마감",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 모따 결승골, 2-1, 최종 5위, 전병관 시즌 첫 골. 득점 시각 90+5·페리어는 K리그 경기 기록 확인"
+  },
+  {
+   "id": "a5738d8237",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전병관이 시즌 첫 골을 넣고 모따가 후반 추가시간에 결승골을 넣었다. 전북은 승점 55로 강원과 같았지만 다득점에서 밀려 5위로 리그를 마쳤다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 전병관 올 시즌 첫 골, 강원과 승점 동률·다득점에서 밀려 5위"
+  },
+  {
+   "id": "dabc1f05c1",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "38R 전북 2-1 인천",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx last round 38, score 2-1"
+  },
+  {
+   "id": "59f6ce1ed6",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "최종 5위 · 승점 55 · 14승 13무 11패",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 다득점에서 밀린 전북은 최종 5위. 승점 55·14승13무11패는 ctx 13-13-11 승점52 + 승리로 계산, OSEN도 동일"
+  },
+  {
+   "id": "6880f8042b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "오늘 오후 3시 K리그 대상 시상식",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문: 12월 7일 오후 3시 그랜드 워커힐 서울"
+  },
+  {
+   "id": "388be72431",
+   "where": "1면 hero '모따 추가시간 결승골, 전' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc의 날짜·경기·선수와 일치"
+  },
+  {
+   "id": "c035cf00e9",
+   "where": "1면 hero '모따 추가시간 결승골, 전'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "모따 추가시간 결승골, 전북 인천에 2-1 승리… 리그 5위로 마감 / 전병관 시즌 첫 골, 페리어 동점골, 그리고 90+5분. 승점 55로 강원과 같았지만 다득점에서 밀렸다",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 모따 결승골, 2-1, 최종 5위, 전병관 시즌 첫 골. 득점 시각 90+5·페리어는 K리그 경기 기록 확인"
+  },
+  {
+   "id": "1f014a3de8",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 6일 전주월드컵경기장에서 열린 K리그1 38라운드 최종전에서 인천 유나이티드를 2-1로 이겼다.",
+   "grade": "공식",
+   "source_name": "K리그 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "2026.12.06 14:00 전주월드컵경기장 38R 전북 승, 득점 전병관12·페리어87·모따90+5"
+  },
+  {
+   "id": "9c8f5e61a8",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "전병관 · 전북 14번",
+   "ref": {
+    "image": "player:20210124",
+    "desc": "전병관"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx lineup/photo_catalog 등번호 일치"
+  },
+  {
+   "id": "afd1bf7c69",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이동준",
+   "ref": {
+    "image": "commons:이동준:260411",
+    "desc": "이동준 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc의 날짜·경기·선수와 일치"
+  },
+  {
+   "id": "ec402ec2fa",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김하준 · 전북 15번",
+   "ref": {
+    "image": "player:20230250",
+    "desc": "김하준"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx lineup/photo_catalog 등번호 일치"
+  },
+  {
+   "id": "be4ae4ba42",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "리그 경기 복귀",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx notables 김하준 88일 만의 출전, 후반 38분 투입 15분"
+  },
+  {
+   "id": "162797e242",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "이영재 · 조간 선정 숨은 MVP",
+   "ref": {
+    "image": "player:20150104",
+    "desc": "이영재"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "사진 키 player:20150104 이영재 photo_catalog 이름 일치. 평가 부분은 조간 선정으로 명시"
+  },
+  {
+   "id": "c5d28c5773",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "숨은 MVP",
+   "grade": "의견",
+   "source_name": "전주성 조간",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "조간 자체 평가(근거: ctx players 이영재 def_actions 12, pass 34/41)"
+  },
+  {
+   "id": "dcf450b590",
+   "where": "3면 article '공은 인천이 돌렸고, 골문'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "조간이 고른 숨은 MVP는 이영재다.",
+   "grade": "의견",
+   "source_name": "전주성 조간",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "조간 자체 평가(근거: ctx players 이영재 def_actions 12, pass 34/41)"
+  },
+  {
+   "id": "0e57aaeb80",
+   "where": "3면 figs '숫자 놀이'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "인천전 승리, 2024년 8월 이후 처음 (전북일보) · 28개월",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 지난 2024년 8월 이후 처음으로 인천을 꺾으며"
+  },
+  {
+   "id": "4de992c0fd",
+   "where": "4면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "모따 · 평점 8.0(조간 선정)",
+   "ref": {
+    "image": "player:20230224",
+    "desc": "모따"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "사진 키 player:20230224 모따 photo_catalog 이름 일치. 평가 부분은 조간 선정으로 명시"
+  },
+  {
+   "id": "b297dbed2b",
+   "where": "4면 article '39분 동안 슈팅 4개, '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북일보는 모따가 감바 오사카전에 이어 두 경기 연속 결승골을 넣었다고 전했다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 감바 오사카전에 이어 두 경기 연속 결승골을 기록한 모따"
+  },
+  {
+   "id": "c9a7665a7e",
+   "where": "5면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정정용 · 전북현대 감독",
+   "ref": {
+    "image": "coach:c01",
+    "desc": "정정용 감독"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog coach:c01 정정용 감독, ctx managers.home"
+  },
+  {
+   "id": "1f1f2ab35e",
+   "where": "6면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "송범근 · 전북 31번",
+   "ref": {
+    "image": "player:20180025",
+    "desc": "송범근"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx lineup/photo_catalog 등번호 일치"
+  },
+  {
+   "id": "3037353403",
+   "where": "6면 article '송범근·김영빈, K리그1 '",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "하나은행 K리그 2026 대상 시상식이 오늘 오후 3시 그랜드 워커힐 서울에서 열린다.",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문 후보 명단·감독30/주장30/미디어40 합산·12월7일 15시 그랜드워커힐. 영플 후보 문민서·서재민·손정범으로 전북 없음"
+  },
+  {
+   "id": "1c439848e2",
+   "where": "6면 article '송범근·김영빈, K리그1 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "수상자는 구단 감독·주장·미디어 투표를 합산해 정한다.",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문 후보 명단·감독30/주장30/미디어40 합산·12월7일 15시 그랜드워커힐. 영플 후보 문민서·서재민·손정범으로 전북 없음"
+  },
+  {
+   "id": "56cbc79fdb",
+   "where": "6면 article '송범근·김영빈, K리그1 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "K리그1 MVP 후보는 김대원(강원), 김진수(서울), 이동경(울산)이다.",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문 후보 명단·감독30/주장30/미디어40 합산·12월7일 15시 그랜드워커힐. 영플 후보 문민서·서재민·손정범으로 전북 없음"
+  },
+  {
+   "id": "0e95a706ce",
+   "where": "6면 article '송범근·김영빈, K리그1 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "전북 선수는 MVP와 영플레이어상 후보에 없다.",
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문 후보 명단·감독30/주장30/미디어40 합산·12월7일 15시 그랜드워커힐. 영플 후보 문민서·서재민·손정범으로 전북 없음"
+  },
+  {
+   "id": "e30fd6eff1",
+   "where": "6면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김영빈 · 전북 2번",
+   "ref": {
+    "image": "player:20140143",
+    "desc": "김영빈"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx lineup/photo_catalog 등번호 일치"
+  },
+  {
+   "id": "1ed1fc7b7e",
+   "where": "6면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 9월 12일 전북-FC 서울 경기의 송범근",
+   "ref": {
+    "image": "commons:송범근:260912",
+    "desc": "송범근 경기 사진. 2026.09.12 전북 vs FC 서울"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc의 날짜·경기·선수와 일치"
+  },
+  {
+   "id": "faa38dafba",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 리그 5위 마감, ACL2는 코리아컵 결과 대기 · 리그 4위 안 팀이 내년 코리아컵을 우승하면 전북이 ACL2에 나간다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20261206500380"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261206500380",
+   "verdict": "일치",
+   "memo": "원문: 내년 5월 코리아컵에서 K리그1 4위 이내 팀 우승 시 전북 ACLT 출전"
+  },
+  {
+   "id": "2615f61a72",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[보도] 송범근·김영빈 베스트11 후보, 오늘 발표 · 시상식은 오후 3시 그랜드 워커힐 서울.",
+   "ref": {
+    "source_name": "아시아뉴스통신",
+    "source_url": "https://www.anewsa.com/detail.php?number=3222083"
+   },
+   "grade": "보도",
+   "source_name": "아시아뉴스통신",
+   "source_url": "https://www.anewsa.com/detail.php?number=3222083",
+   "verdict": "일치",
+   "memo": "원문 후보 명단·감독30/주장30/미디어40 합산·12월7일 15시 그랜드워커힐. 영플 후보 문민서·서재민·손정범으로 전북 없음"
+  },
+  {
+   "id": "0f8b855a57",
+   "where": "7면 list '오늘의 루머 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] ACLE, 2월 9일 교토 상가전으로 재개 · 리그 스테이지 7차전.",
+   "ref": {
+    "source_name": "오마이스타",
+    "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291830"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003291830",
+   "verdict": "일치",
+   "memo": "원문: 내년 2월 9일 교토 상가와 ACLE 리그 스테이지 7차전"
+  }
+ ]
+}
