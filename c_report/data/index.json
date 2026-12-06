@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:16:45.160900+00:00",
+  "updated_at": "2026-12-06T07:51:22.188972+00:00",
   "matches": [
     {
       "game_id": "4",
@@ -555,6 +555,19 @@
       "label": "울산 VS 전북 (221, 11/29)",
       "attendance_home": 14266,
       "attendance_away": 854
+    },
+    {
+      "game_id": "228",
+      "year": "2026",
+      "round": 38,
+      "home": "전북",
+      "away": "인천",
+      "score": "2:1",
+      "date": "2026-12-06",
+      "venue": "전주 월드컵",
+      "attendance": 8008,
+      "file": "./data/228.json",
+      "label": "전북 VS 인천 (228, 12/06)"
     }
   ]
 }
