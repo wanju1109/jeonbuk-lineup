@@ -1,0 +1,745 @@
+{
+ "no": "228-full",
+ "live": "228-full",
+ "date": "2026-12-06",
+ "matchday_after": false,
+ "headline": "전북, 인천에 2-1 승리… 모따 95분 결승골",
+ "summary": "전북이 38라운드 홈 최종전에서 인천을 2-1로 이겼다. 전병관이 12분 선제골을 넣었고, 87분 페리어에게 동점골을 내준 뒤 95분 모따가 이동준의 도움으로 결승골을 넣었다.",
+ "strip": [
+  "K리그1 38R 전북 2-1 인천 (경기 종료)",
+  "전병관 12' · 페리어 87' · 모따 95'",
+  "전북 14승 13무 11패 · 승점 55"
+ ],
+ "pages": [
+  {
+   "tab": "결과",
+   "teaser": "",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Bruno Mota:260411",
+     "kicker": "38R 인천전 · 후반 총정리",
+     "title": "전북, 인천에 2-1 승리… 모따 95분 결승골",
+     "dek": "전병관의 12분 선제골, 87분 페리어의 동점골, 그리고 95분 모따의 결승골. 교체로 들어간 이동준이 도왔다.",
+     "caption": "자료 사진 · Bruno Mota 경기 사진(2026.04.11 FC 서울 vs 전북)",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 6일 오후 2시 전주월드컵경기장에서 열린 K리그1 38라운드 인천 유나이티드전에서 2-1로 이겼다. 1-1로 맞선 후반 추가시간 95분 모따가 이동준의 도움을 받아 결승골을 넣었다.",
+      "전북은 12분 전병관이 티아고의 도움으로 선제골을 넣고 전반을 1-0으로 마쳤다. 인천은 87분 교체로 들어온 페리어가 이청용의 도움으로 동점골을 넣었다.",
+      "K리그 매치센터 기록으로 슈팅은 15개씩 같았다. 유효슈팅은 전북 7개, 인천 6개였다. 점유율은 인천이 58%로 높았고 코너킥도 인천이 7개로 전북(3개)보다 많았다.",
+      "양 팀 골키퍼는 선방 5개씩을 기록했다. 송범근은 인천의 후반 유효슈팅 6개 가운데 5개를 막았다.",
+      "이 승리로 전북의 리그 기록은 14승 13무 11패, 승점 55가 됐다. 이 경기는 전북의 38라운드 홈 최종전이었다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 4,
+     "title": "경기 기록 (전북-인천)",
+     "items": [
+      {
+       "value": "2-1",
+       "label": "최종 스코어",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "15-15",
+       "label": "슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "7-6",
+       "label": "유효슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "42-58",
+       "label": "점유율(%)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "후반",
+   "teaser": "59분 두 장의 교체 카드가 만든 결승골",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "최종 스코어",
+     "chart": "scoreboard",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "팀 기록 비교",
+     "chart": "compare",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "timeline",
+     "span": 8,
+     "kicker": "후반 장면",
+     "title": "후반의 기록",
+     "items": [
+      {
+       "date": "후반 시작",
+       "title": "김진규 → 맹성웅",
+       "text": "전북의 첫 교체. 인천은 김명순·레안드로 대신 민경현·김성민을 넣었다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "47분",
+       "title": "이주용 경고",
+       "text": "인천의 이날 유일한 경고.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "59분",
+       "title": "티아고 → 모따, 전병관 → 이동준",
+       "text": "전북이 공격진 두 자리를 한꺼번에 바꿨다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "65분·70분",
+       "title": "인천 교체",
+       "text": "무고사 대신 페리어, 이동률 대신 제르소가 들어갔다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "83분",
+       "title": "최우진 → 김하준",
+       "text": "전북의 네 번째 교체.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "87분",
+       "title": "페리어 동점골",
+       "text": "이청용의 도움. 1-1.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "89분",
+       "title": "이탈로 → 김승섭",
+       "text": "전북의 마지막 교체.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "95분",
+       "title": "모따 결승골",
+       "text": "이동준의 도움. 2-1.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "96분",
+       "title": "모따 경고",
+       "text": "전북은 이날 경고 4장을 받았다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20230224",
+     "big": "95분 골",
+     "paragraphs": [
+      "59분 교체 투입",
+      "슈팅 4개, 결승골",
+      "이동준 도움"
+     ],
+     "caption": "후반의 선수 · 모따",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 12,
+     "kicker": "조간 분석",
+     "title": "밀린 후반, 교체 두 명이 끝냈다",
+     "paragraphs": [
+      "K리그 매치센터 기록으로 보면 후반은 인천의 시간이었다는 것이 조간 분석이다. 후반 슈팅은 인천 11개(유효 6개), 전북 8개(유효 3개)였다. 인천은 후반에 코너킥 7개를 얻었고 전북은 1개였다.",
+      "전반 슈팅 4개, 유효슈팅 0개였던 인천은 후반 시작과 함께 두 명을 바꿨고, 65분 투입된 페리어가 87분 동점골을 넣었다. 그 사이 전북은 송범근의 선방으로 버텼다.",
+      "결승골은 59분 같은 시각에 들어간 두 교체 선수에게서 나왔다. 이동준이 돕고 모따가 마무리했다. 모따는 교체로 들어가 슈팅 4개를 기록했다.",
+      "중원에서는 이영재가 패스 46개 중 38개를 성공하고 볼 회복 13개, 키패스 3개를 기록했다. 볼 회복 13개는 팀에서 가장 많았다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "인터뷰",
+   "teaser": "정정용 감독 \"팬분들에게 감사드린다\"",
+   "folio": "전주성 조간 · 후반 총정리 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "quote",
+     "span": 12,
+     "title": "부족한 감독을 끝까지 지지해주신 팬분들에게 감사드린다",
+     "byline": "정정용 감독, 6일 인천전 뒤 공식 기자회견 (스포티비뉴스)",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "감독 인터뷰",
+     "title": "정정용 감독, 존중과 원팀을 말했다",
+     "image": "commons:정정용:260411",
+     "caption": "자료 사진 · 정정용 경기 사진(2026.04.11 FC 서울 vs 전북)",
+     "paragraphs": [
+      "정정용 감독은 경기 뒤 공식 기자회견에서 한 해 동안 감독을 믿어 준 선수들에게 고맙다고 말했다고 스포티비뉴스가 전했다. 마지막 경기에서 아쉬운 점이 여럿 있었지만 이 분위기를 이어 내년 출발을 잘하고 싶다고 했다.",
+      "전술에 대해서는 내려서는 팀이 많아 수비 사이로 움직이는 역할을 줬고, 활동량이 좋은 티아고에게 그 지시를 했다고 설명했다. 티아고는 이날 12분 전병관의 선제골을 도왔다.",
+      "정 감독은 지도자와 선수, 선수와 선수 사이의 존중과 배려, 원팀이 되려는 준비가 있어야 건강한 팀이 된다고 말했다. 결과로 보면 아쉬운 부분이 많았다며, 선수들이 자신감을 갖고 뛰면 내년에는 더 좋은 팀이 될 것이라고 했다.",
+      "스포티비뉴스는 같은 시각 열린 강원과 서울의 경기가 1-1로 끝나 전북의 다음 시즌 ACLE 진출은 이뤄지지 않았다고 전했다.",
+      "정 감독은 경기 전 스포츠경향과의 인터뷰에서 그동안 점유하며 공격을 만드는 빈도는 높았지만 마무리가 아쉬웠다고 말했다. 스포츠경향은 전북이 올해 앞선 인천과의 세 차례 맞대결에서 1무 2패였다고 전했다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "list",
+     "span": 4,
+     "kicker": "조간 분석",
+     "title": "다음에 볼 것",
+     "items": [
+      {
+       "tag": "교체",
+       "title": "모따·이동준 조합",
+       "text": "59분 함께 들어간 두 선수가 결승골을 합작했다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "수비",
+       "title": "후반 유효슈팅 6개",
+       "text": "인천은 후반에만 유효슈팅 6개를 기록했다. 리드 뒤 상대 슈팅을 줄이는 것이 숙제로 남았다는 것이 조간 분석이다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "카드",
+       "title": "경고 4장",
+       "text": "김영빈·김태현·박지수가 전반에, 모따가 96분에 경고를 받았다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20230224": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230224.png",
+   "alt": "모따",
+   "back_no": 99,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 38,
+    "w": 14,
+    "d": 12,
+    "l": 12,
+    "gf": 45,
+    "ga": 40,
+    "pts": 54,
+    "rank": 5,
+    "gd": 5
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 38,
+    "w": 13,
+    "d": 14,
+    "l": 11,
+    "gf": 45,
+    "ga": 51,
+    "pts": 53,
+    "rank": 6,
+    "gd": -6
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 7,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 8,
+    "gd": 5
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 38,
+    "w": 11,
+    "d": 12,
+    "l": 15,
+    "gf": 37,
+    "ga": 51,
+    "pts": 45,
+    "rank": 9,
+    "gd": -14
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 38,
+    "w": 8,
+    "d": 20,
+    "l": 10,
+    "gf": 41,
+    "ga": 45,
+    "pts": 44,
+    "rank": 10,
+    "gd": -4
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 38,
+    "w": 7,
+    "d": 12,
+    "l": 19,
+    "gf": 38,
+    "ga": 60,
+    "pts": 33,
+    "rank": 11,
+    "gd": -22
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 38,
+    "w": 5,
+    "d": 14,
+    "l": 19,
+    "gf": 40,
+    "ga": 76,
+    "pts": 29,
+    "rank": 12,
+    "gd": -36
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 7,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-12-06",
+   "time": "",
+   "home": "전북",
+   "away": "인천",
+   "opp": "인천 유나이티드",
+   "opp_short": "인천",
+   "is_home": true,
+   "round": 38,
+   "venue": "",
+   "comp": "K리그1 38R",
+   "home_note": "7위 · 승점 52",
+   "away_note": "8위 · 승점 52",
+   "when_label": "12월 6일(일)",
+   "d_minus": 0
+  },
+  "last": {
+   "game_id": "228",
+   "date": "2026-12-06",
+   "round": 38,
+   "home": "전북",
+   "away": "인천",
+   "venue": "전주 월드컵 경기장",
+   "comp": "K리그1 38R",
+   "score": [
+    2,
+    1
+   ],
+   "date_label": "12월 6일 14:00 킥오프",
+   "goals": [
+    {
+     "side": "H",
+     "player": "전병관",
+     "label": "12'",
+     "minute": 12,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "페리어",
+     "label": "87'",
+     "minute": 87,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "모따",
+     "label": "95'",
+     "minute": 95,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     15
+    ],
+    [
+     "유효슈팅",
+     7,
+     6
+    ],
+    [
+     "점유율",
+     42.0,
+     58.0,
+     "%"
+    ],
+    [
+     "코너킥",
+     3,
+     7
+    ],
+    [
+     "파울",
+     8,
+     10
+    ],
+    [
+     "경고",
+     4,
+     1
+    ],
+    [
+     "오프사이드",
+     2,
+     2
+    ]
+   ],
+   "partial": true,
+   "live": "full"
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "key": "228-full",
+ "date": "2026-12-06",
+ "rows": [
+  {
+   "id": "0840e99086",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 인천에 2-1 승리… 모따 95분 결승골",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "FE 전북 2-1 인천, timeline 득점 모따 95(half 2) (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "9583bf3dc3",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북이 38라운드 홈 최종전에서 인천을 2-1로 이겼다. 전병관이 12분 선제골을 넣었고, 87분 페리어에게 동점골을 내준 뒤 95분 모따가 이동준의 도움으로 결승골을 넣었다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 득점 전병관 12, 페리어 87, 모따 95 / 도움 이동준 95; data.upcoming_league 38R 홈. '홈 최종전'은 스포츠경향 경기 전 기사 '38라운드 홈 최종전' 원문 확인 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "cd95bede67",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 38R 전북 2-1 인천 (경기 종료)",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "gameStatus=FE, round 38, 전북 홈, 2-1 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "707184ebef",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전병관 12' · 페리어 87' · 모따 95'",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 득점 전병관 12(half1), 페리어 87, 모따 95(half2) (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "e6eab6b69d",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북 14승 13무 11패 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.jeonbuk 경기 전 13승13무11패 승점52 + 이날 승리 = 14승13무11패 승점55 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "51463bd493",
+   "where": "1면 hero '전북, 인천에 2-1 승리' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · Bruno Mota 경기 사진(2026.04.11 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:Bruno Mota:260411 desc: Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "2bbb259efb",
+   "where": "1면 hero '전북, 인천에 2-1 승리'",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 인천에 2-1 승리… 모따 95분 결승골 / 전병관의 12분 선제골, 87분 페리어의 동점골, 그리고 95분 모따의 결승골. 교체로 들어간 이동준이 도왔다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 득점 전병관 12, 페리어 87, 모따 95; 교체 59 전병관→이동준, 도움 이동준 95 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "ef807a61a5",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 6일 오후 2시 전주월드컵경기장에서 열린 K리그1 38라운드 인천 유나이티드전에서 2-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "plan kickoff 2026-12-06T14:00+09:00, venue 전주 월드컵 경기장, round 38, 상대 인천, 최종 2-1 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "99111e2081",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "후반 시작 김진규 → 맹성웅 · 전북의 첫 교체. 인천은 김명순·레안드로 대신 민경현·김성민을 넣었다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline half2 45 교체 전북 김진규→맹성웅, 인천 김명순→민경현, 레안드로→김성민 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "8a628e37cb",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "47분 이주용 경고 · 인천의 이날 유일한 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 47 경고 인천 이주용, record.away.yellowCards=1 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "8d5d74d029",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "59분 티아고 → 모따, 전병관 → 이동준 · 전북이 공격진 두 자리를 한꺼번에 바꿨다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 59 교체 티아고→모따, 전병관→이동준 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "03cad55ed0",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "65분·70분 인천 교체 · 무고사 대신 페리어, 이동률 대신 제르소가 들어갔다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 65 무고사→페리어, 70 이동률→제르소 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "cd789fd0f0",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "83분 최우진 → 김하준 · 전북의 네 번째 교체.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 83 최우진→김하준 (전북 교체 45·59·59·83 → 네 번째) (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "44da3b1a96",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "87분 페리어 동점골 · 이청용의 도움. 1-1.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 87 득점 인천 페리어, 도움 이청용, 스코어 1-1 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "c182958973",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "89분 이탈로 → 김승섭 · 전북의 마지막 교체.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 89 이탈로→김승섭, 이후 전북 교체 없음 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "81700356df",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "95분 모따 결승골 · 이동준의 도움. 2-1.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 95 득점 모따, 도움 이동준, 2-1 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "b22f33ace7",
+   "where": "2면 timeline '후반의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "96분 모따 경고 · 전북은 이날 경고 4장을 받았다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 96 경고 모따, record.home.yellowCards=4 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "7065c20900",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "후반의 선수 · 모따",
+   "ref": {
+    "image": "player:20230224",
+    "desc": "모따"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20230224 desc: 모따"
+  },
+  {
+   "id": "3f16ef7bca",
+   "where": "3면 article '정정용 감독, 존중과 원팀' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 정정용 경기 사진(2026.04.11 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:정정용:260411",
+    "desc": "정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:정정용:260411 desc: 정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "09fe26fe89",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[교체] 모따·이동준 조합 · 59분 함께 들어간 두 선수가 결승골을 합작했다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 59 티아고→모따·전병관→이동준, 95 득점 모따 도움 이동준 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "b38bccf023",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[수비] 후반 유효슈팅 6개 · 인천은 후반에만 유효슈팅 6개를 기록했다. 리드 뒤 상대 슈팅을 줄이는 것이 숙제로 남았다는 것이 조간 분석이다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "second_half_record.away.onTarget=6 (숙제 판단은 조간 분석으로 명시) (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  },
+  {
+   "id": "e0223a1f96",
+   "where": "3면 list '다음에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[카드] 경고 4장 · 김영빈·김태현·박지수가 전반에, 모따가 96분에 경고를 받았다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 경고 김영빈 3, 김태현 8, 박지수 43, 모따 96 (snapshot 재조회 live·live2 동일 확인 후 대조)"
+  }
+ ]
+}
