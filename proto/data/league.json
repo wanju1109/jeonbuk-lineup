@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 07:44:11",
+  "generated_at": "2026-12-07 06:33:53",
   "season": 2026,
   "current_round": {
     "K1": 38,
@@ -20,26 +20,26 @@
   },
   "summary": {
     "K1": {
-      "wdl_hit": 94,
-      "wdl_total": 225,
-      "wdl_rate": 41.78,
-      "ou_hit": 116,
-      "ou_total": 225,
-      "ou_rate": 51.56,
+      "wdl_hit": 95,
+      "wdl_total": 228,
+      "wdl_rate": 41.67,
+      "ou_hit": 118,
+      "ou_total": 228,
+      "ou_rate": 51.75,
       "rates": {
-        "wdl": 41.78,
-        "ou25": 51.56
+        "wdl": 41.67,
+        "ou25": 51.75
       },
       "hits": {
         "wdl": {
-          "hit": 94,
-          "total": 225,
-          "rate": 41.78
+          "hit": 95,
+          "total": 228,
+          "rate": 41.67
         },
         "ou25": {
-          "hit": 116,
-          "total": 225,
-          "rate": 51.56
+          "hit": 118,
+          "total": 228,
+          "rate": 51.75
         }
       },
       "by_round": {
@@ -710,20 +710,20 @@
           }
         },
         "38": {
-          "wdl_rate": 66.67,
-          "ou_rate": 0.0,
+          "wdl_rate": 50.0,
+          "ou_rate": 33.33,
           "rates": {
-            "wdl": 66.67,
-            "ou25": 0.0
+            "wdl": 50.0,
+            "ou25": 33.33
           },
           "raw": {
             "wdl": [
-              2,
-              3
+              3,
+              6
             ],
             "ou25": [
-              0,
-              3
+              2,
+              6
             ]
           }
         }
@@ -39803,8 +39803,11 @@
       "home": "대전 하나",
       "away": "울산 HD",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        3,
+        1
+      ],
       "form": {
         "home": "DDWWW",
         "away": "WLLWD",
@@ -39838,8 +39841,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "승",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 오버 (신뢰 보통)",
         "paragraphs": [
@@ -39868,8 +39877,11 @@
       "home": "강원 FC",
       "away": "FC 서울",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        1,
+        1
+      ],
       "form": {
         "home": "DLWDD",
         "away": "WLWDD",
@@ -39903,8 +39915,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "무",
+        "ou25": "언더"
+      },
+      "hit": {
+        "wdl": false,
+        "ou25": true
+      },
       "reason": {
         "headline": "승무패 패 · U/O 2.5 언더 (신뢰 보통)",
         "paragraphs": [
@@ -39933,8 +39951,11 @@
       "home": "전북 현대",
       "away": "인천 유나이티드",
       "venue": "",
-      "finished": false,
-      "score": null,
+      "finished": true,
+      "score": [
+        2,
+        1
+      ],
       "form": {
         "home": "LDLWD",
         "away": "LDWDW",
@@ -39968,8 +39989,14 @@
           "line": "U/O 2.5"
         }
       },
-      "actual": null,
-      "hit": null,
+      "actual": {
+        "wdl": "승",
+        "ou25": "오버"
+      },
+      "hit": {
+        "wdl": true,
+        "ou25": false
+      },
       "reason": {
         "headline": "승무패 승 · U/O 2.5 언더 (신뢰 보통)",
         "paragraphs": [
