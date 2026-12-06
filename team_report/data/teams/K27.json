@@ -8,9 +8,9 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k27-sm.png",
   "home_url": "https://www.fc-anyang.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:12+09:00",
   "table": {
-    "rank": 6,
+    "rank": 7,
     "teams": 12,
     "played": 38,
     "win": 13,
@@ -23,13 +23,13 @@
     "ppg": 1.39,
     "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 20,
-    "gap_to_cut": 0,
+    "gap_to_leader": 21,
+    "gap_to_cut": 1,
     "cut_rank": 6,
     "gap_above": 1,
     "gap_below": 1,
     "above": "제주",
-    "below": "전북"
+    "below": "인천"
   },
   "splits": {
     "home": {
@@ -176,14 +176,14 @@
     "history": [
       {
         "round": 1,
-        "rank": 6,
+        "rank": 4,
         "points": 1,
         "played": 1,
         "gd": 0
       },
       {
         "round": 2,
-        "rank": 4,
+        "rank": 3,
         "points": 4,
         "played": 2,
         "gd": 1
@@ -435,7 +435,7 @@
       },
       {
         "round": 38,
-        "rank": 6,
+        "rank": 7,
         "points": 53,
         "played": 38,
         "gd": -6
@@ -860,10 +860,10 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 35,
-        "goals": 13,
+        "apps": 36,
+        "goals": 14,
         "assists": 7,
-        "points": 20
+        "points": 21
       },
       {
         "player_id": "20260091",
@@ -884,7 +884,7 @@
         "position": "FW",
         "back_no": 27,
         "age": 27,
-        "apps": 36,
+        "apps": 37,
         "goals": 5,
         "assists": 0,
         "points": 5
@@ -908,7 +908,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 27,
-        "apps": 25,
+        "apps": 26,
         "goals": 3,
         "assists": 3,
         "points": 6
@@ -922,10 +922,10 @@
         "position": "MF",
         "back_no": 7,
         "age": 29,
-        "apps": 35,
-        "goals": 13,
+        "apps": 36,
+        "goals": 14,
         "assists": 7,
-        "points": 20
+        "points": 21
       },
       {
         "player_id": "20250365",
@@ -958,7 +958,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 27,
-        "apps": 25,
+        "apps": 26,
         "goals": 3,
         "assists": 3,
         "points": 6
@@ -970,13 +970,13 @@
         "position": "MF",
         "back_no": 17,
         "age": 29,
-        "apps": 27,
+        "apps": 28,
         "goals": 1,
         "assists": 1,
         "points": 2
       }
     ],
-    "goal_share": 0.289
+    "goal_share": 0.311
   },
   "attendance": {
     "avg": 6941,
@@ -986,8 +986,8 @@
     "away_fans_avg": 894
   },
   "context": {
-    "band": "파이널A 경쟁",
-    "detail": "상위 스플릿 진입권. 여기서 밀리면 시즌의 성격이 통째로 바뀝니다.",
+    "band": "파이널A 추격",
+    "detail": "6위와 1점 차. 상위 스플릿이 아직 사정권입니다.",
     "tags": [
       "무승부 체질",
       "한 골 승부사"

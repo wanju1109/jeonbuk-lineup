@@ -8,27 +8,27 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k18-sm.png",
   "home_url": "https://www.incheonutd.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:12+09:00",
   "table": {
     "rank": 8,
     "teams": 12,
-    "played": 37,
+    "played": 38,
     "win": 14,
     "draw": 10,
-    "loss": 13,
-    "gf": 47,
-    "ga": 42,
-    "gd": 5,
+    "loss": 14,
+    "gf": 48,
+    "ga": 44,
+    "gd": 4,
     "points": 52,
-    "ppg": 1.41,
-    "remaining": 6,
+    "ppg": 1.37,
+    "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 21,
-    "gap_to_cut": 1,
+    "gap_to_leader": 22,
+    "gap_to_cut": 2,
     "cut_rank": 6,
-    "gap_above": 0,
+    "gap_above": 1,
     "gap_below": 7,
-    "above": "전북",
+    "above": "안양",
     "below": "포항"
   },
   "splits": {
@@ -44,15 +44,15 @@
       "ppg": 1.47
     },
     "away": {
-      "played": 18,
+      "played": 19,
       "win": 6,
       "draw": 6,
-      "loss": 6,
-      "gf": 21,
-      "ga": 20,
-      "gd": 1,
+      "loss": 7,
+      "gf": 22,
+      "ga": 22,
+      "gd": 0,
       "points": 24,
-      "ppg": 1.33
+      "ppg": 1.26
     }
   },
   "form": {
@@ -93,17 +93,17 @@
       "W",
       "L",
       "W",
+      "L",
       "L"
     ],
     "last5": [
       "W",
-      "W",
       "L",
       "W",
+      "L",
       "L"
     ],
     "last10": [
-      "L",
       "D",
       "D",
       "W",
@@ -112,17 +112,18 @@
       "W",
       "L",
       "W",
+      "L",
       "L"
     ],
     "last5_record": {
       "played": 5,
-      "win": 3,
+      "win": 2,
       "draw": 0,
-      "loss": 2,
-      "gf": 7,
-      "ga": 8,
-      "gd": -1,
-      "points": 9
+      "loss": 3,
+      "gf": 5,
+      "ga": 9,
+      "gd": -4,
+      "points": 6
     },
     "last10_record": {
       "played": 10,
@@ -136,7 +137,7 @@
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 1,
+      "current_len": 2,
       "longest_win": 2,
       "longest_unbeaten": 6,
       "longest_winless": 4,
@@ -144,12 +145,12 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.27,
-    "ga_per_game": 1.14,
+    "gf_per_game": 1.26,
+    "ga_per_game": 1.16,
     "clean_sheets": 10,
     "failed_to_score": 8,
-    "both_scored": 21,
-    "one_goal_games": 20,
+    "both_scored": 22,
+    "one_goal_games": 21,
     "biggest_win": {
       "round": 15,
       "date": "2026-05-16",
@@ -436,8 +437,8 @@
         "round": 38,
         "rank": 8,
         "points": 52,
-        "played": 37,
-        "gd": 5
+        "played": 38,
+        "gd": 4
       }
     ],
     "best_rank": 4,
@@ -454,15 +455,15 @@
       "ppg": 1.42
     },
     "second_half": {
-      "played": 18,
+      "played": 19,
       "win": 6,
       "draw": 7,
-      "loss": 5,
-      "gf": 23,
-      "ga": 22,
-      "gd": 1,
+      "loss": 6,
+      "gf": 24,
+      "ga": 24,
+      "gd": 0,
       "points": 25,
-      "ppg": 1.39
+      "ppg": 1.32
     }
   },
   "fixtures": [
@@ -835,11 +836,21 @@
       "gf": 1,
       "ga": 4,
       "result": "L"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-06",
+      "venue": "A",
+      "opponent_id": "K05",
+      "opponent": "전북 현대",
+      "gf": 1,
+      "ga": 2,
+      "result": "L"
     }
   ],
   "squad": {
-    "size": 37,
-    "avg_age": 27.3,
+    "size": 38,
+    "avg_age": 27.2,
     "foreign": 7,
     "top_scorers": [
       {
@@ -849,7 +860,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 34,
-        "apps": 34,
+        "apps": 35,
         "goals": 16,
         "assists": 2,
         "points": 18
@@ -861,10 +872,10 @@
         "position": "FW",
         "back_no": 99,
         "age": 32,
-        "apps": 33,
-        "goals": 7,
+        "apps": 34,
+        "goals": 8,
         "assists": 2,
-        "points": 9
+        "points": 10
       },
       {
         "player_id": "20210223",
@@ -873,7 +884,7 @@
         "position": "MF",
         "back_no": 11,
         "age": 35,
-        "apps": 37,
+        "apps": 38,
         "goals": 6,
         "assists": 0,
         "points": 6
@@ -885,7 +896,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 26,
-        "apps": 33,
+        "apps": 34,
         "goals": 4,
         "assists": 2,
         "points": 6
@@ -897,10 +908,10 @@
         "position": "MF",
         "back_no": 72,
         "age": 38,
-        "apps": 37,
+        "apps": 38,
         "goals": 3,
-        "assists": 2,
-        "points": 5
+        "assists": 3,
+        "points": 6
       }
     ],
     "top_assists": [
@@ -911,9 +922,21 @@
         "position": "DF",
         "back_no": 32,
         "age": 34,
-        "apps": 36,
+        "apps": 37,
         "goals": 1,
         "assists": 5,
+        "points": 6
+      },
+      {
+        "player_id": "20040081",
+        "departed": false,
+        "name": "이청용",
+        "position": "MF",
+        "back_no": 72,
+        "age": 38,
+        "apps": 38,
+        "goals": 3,
+        "assists": 3,
         "points": 6
       },
       {
@@ -935,7 +958,7 @@
         "position": "MF",
         "back_no": 26,
         "age": 24,
-        "apps": 23,
+        "apps": 24,
         "goals": 1,
         "assists": 3,
         "points": 4
@@ -947,38 +970,25 @@
         "position": "FW",
         "back_no": 9,
         "age": 34,
-        "apps": 34,
+        "apps": 35,
         "goals": 16,
         "assists": 2,
         "points": 18
-      },
-      {
-        "player_id": "20260168",
-        "departed": false,
-        "name": "페리어",
-        "position": "FW",
-        "back_no": 99,
-        "age": 32,
-        "apps": 33,
-        "goals": 7,
-        "assists": 2,
-        "points": 9
       }
     ],
-    "goal_share": 0.34
+    "goal_share": 0.333
   },
   "attendance": {
     "avg": 10048,
     "total": 190917,
     "games": 19,
     "home_fans_avg": 8924,
-    "away_fans_avg": 1468
+    "away_fans_avg": 1467
   },
   "context": {
     "band": "파이널A 추격",
-    "detail": "6위와 1점 차. 상위 스플릿이 아직 사정권입니다.",
+    "detail": "6위와 2점 차. 상위 스플릿이 아직 사정권입니다.",
     "tags": [
-      "실리 축구",
       "한 골 승부사"
     ]
   },

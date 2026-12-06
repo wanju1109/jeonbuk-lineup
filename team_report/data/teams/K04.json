@@ -8,9 +8,9 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k04-sm.png",
   "home_url": "https://www.jejuskfc.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:12+09:00",
   "table": {
-    "rank": 5,
+    "rank": 6,
     "teams": 12,
     "played": 38,
     "win": 14,
@@ -23,12 +23,12 @@
     "ppg": 1.42,
     "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 19,
+    "gap_to_leader": 20,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 0,
+    "gap_above": 1,
     "gap_below": 1,
-    "above": "강원",
+    "above": "전북",
     "below": "안양"
   },
   "splits": {
@@ -176,7 +176,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 8,
+        "rank": 9,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -435,7 +435,7 @@
       },
       {
         "round": 38,
-        "rank": 5,
+        "rank": 6,
         "points": 54,
         "played": 38,
         "gd": 5
@@ -860,10 +860,10 @@
         "position": "FW",
         "back_no": 94,
         "age": 26,
-        "apps": 34,
-        "goals": 10,
-        "assists": 3,
-        "points": 13
+        "apps": 35,
+        "goals": 11,
+        "assists": 4,
+        "points": 15
       },
       {
         "player_id": "20200164",
@@ -872,10 +872,10 @@
         "position": "FW",
         "back_no": 10,
         "age": 28,
-        "apps": 33,
-        "goals": 6,
-        "assists": 2,
-        "points": 8
+        "apps": 34,
+        "goals": 7,
+        "assists": 3,
+        "points": 10
       },
       {
         "player_id": "20260359",
@@ -916,6 +916,18 @@
     ],
     "top_assists": [
       {
+        "player_id": "20260228",
+        "departed": false,
+        "name": "네게바",
+        "position": "FW",
+        "back_no": 94,
+        "age": 26,
+        "apps": 35,
+        "goals": 11,
+        "assists": 4,
+        "points": 15
+      },
+      {
         "player_id": "20260359",
         "departed": false,
         "name": "아이아스",
@@ -928,16 +940,16 @@
         "points": 8
       },
       {
-        "player_id": "20260228",
+        "player_id": "20200164",
         "departed": false,
-        "name": "네게바",
+        "name": "이건희",
         "position": "FW",
-        "back_no": 94,
-        "age": 26,
+        "back_no": 10,
+        "age": 28,
         "apps": 34,
-        "goals": 10,
+        "goals": 7,
         "assists": 3,
-        "points": 13
+        "points": 10
       },
       {
         "player_id": "20240126",
@@ -958,31 +970,19 @@
         "position": "DF",
         "back_no": 40,
         "age": 24,
-        "apps": 28,
-        "goals": 1,
-        "assists": 3,
-        "points": 4
-      },
-      {
-        "player_id": "20250094",
-        "departed": false,
-        "name": "최병욱",
-        "position": "FW",
-        "back_no": 24,
-        "age": 21,
-        "apps": 30,
+        "apps": 29,
         "goals": 1,
         "assists": 3,
         "points": 4
       }
     ],
-    "goal_share": 0.222
+    "goal_share": 0.244
   },
   "attendance": {
     "avg": 5009,
     "total": 95162,
     "games": 19,
-    "home_fans_avg": 4508,
+    "home_fans_avg": 4499,
     "away_fans_avg": 292
   },
   "context": {

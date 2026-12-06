@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k26-sm.png",
   "home_url": "https://www.bfc1995.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:12+09:00",
   "table": {
     "rank": 11,
     "teams": 12,
@@ -23,8 +23,8 @@
     "ppg": 0.87,
     "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 40,
-    "gap_to_cut": 20,
+    "gap_to_leader": 41,
+    "gap_to_cut": 21,
     "cut_rank": 6,
     "gap_above": 11,
     "gap_below": 4,
@@ -884,7 +884,7 @@
         "position": "FW",
         "back_no": 13,
         "age": 26,
-        "apps": 29,
+        "apps": 30,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -946,7 +946,7 @@
         "position": "DF",
         "back_no": 7,
         "age": 26,
-        "apps": 30,
+        "apps": 31,
         "goals": 1,
         "assists": 4,
         "points": 5
@@ -958,7 +958,7 @@
         "position": "FW",
         "back_no": 13,
         "age": 26,
-        "apps": 29,
+        "apps": 30,
         "goals": 3,
         "assists": 2,
         "points": 5
@@ -983,7 +983,7 @@
     "total": 125473,
     "games": 20,
     "home_fans_avg": 5332,
-    "away_fans_avg": 546
+    "away_fans_avg": 526
   },
   "context": {
     "band": "잔류 경쟁",

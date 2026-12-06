@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k39-sm.png",
   "home_url": "https://www.hwaseongfc.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:13+09:00",
   "table": {
     "rank": 5,
     "teams": 17,
@@ -791,10 +791,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 30,
-        "apps": 32,
-        "goals": 12,
+        "apps": 33,
+        "goals": 13,
         "assists": 9,
-        "points": 21
+        "points": 22
       },
       {
         "player_id": "20260136",
@@ -803,7 +803,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 28,
-        "apps": 24,
+        "apps": 25,
         "goals": 9,
         "assists": 2,
         "points": 11
@@ -815,7 +815,7 @@
         "position": "FW",
         "back_no": 90,
         "age": 36,
-        "apps": 29,
+        "apps": 30,
         "goals": 5,
         "assists": 4,
         "points": 9
@@ -827,7 +827,7 @@
         "position": "FW",
         "back_no": 7,
         "age": 26,
-        "apps": 31,
+        "apps": 32,
         "goals": 4,
         "assists": 6,
         "points": 10
@@ -839,7 +839,7 @@
         "position": "MF",
         "back_no": 97,
         "age": 29,
-        "apps": 27,
+        "apps": 28,
         "goals": 4,
         "assists": 0,
         "points": 4
@@ -853,10 +853,10 @@
         "position": "FW",
         "back_no": 11,
         "age": 30,
-        "apps": 32,
-        "goals": 12,
+        "apps": 33,
+        "goals": 13,
         "assists": 9,
-        "points": 21
+        "points": 22
       },
       {
         "player_id": "20210131",
@@ -865,7 +865,7 @@
         "position": "FW",
         "back_no": 7,
         "age": 26,
-        "apps": 31,
+        "apps": 32,
         "goals": 4,
         "assists": 6,
         "points": 10
@@ -889,7 +889,7 @@
         "position": "FW",
         "back_no": 90,
         "age": 36,
-        "apps": 29,
+        "apps": 30,
         "goals": 5,
         "assists": 4,
         "points": 9
@@ -901,13 +901,13 @@
         "position": "DF",
         "back_no": 22,
         "age": 22,
-        "apps": 30,
+        "apps": 31,
         "goals": 2,
         "assists": 4,
         "points": 6
       }
     ],
-    "goal_share": 0.255
+    "goal_share": 0.277
   },
   "attendance": null,
   "context": {

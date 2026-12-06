@@ -8,40 +8,40 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k10-sm.png",
   "home_url": "https://www.dhcfc.kr",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:06+09:00",
+  "generated_at": "2026-12-07T08:15:11+09:00",
   "table": {
-    "rank": 3,
+    "rank": 2,
     "teams": 12,
-    "played": 37,
-    "win": 15,
+    "played": 38,
+    "win": 16,
     "draw": 11,
     "loss": 11,
-    "gf": 59,
-    "ga": 46,
-    "gd": 13,
-    "points": 56,
-    "ppg": 1.51,
-    "remaining": 6,
+    "gf": 62,
+    "ga": 47,
+    "gd": 15,
+    "points": 59,
+    "ppg": 1.55,
+    "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 17,
+    "gap_to_leader": 15,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 1,
+    "gap_above": 15,
     "gap_below": 2,
-    "above": "울산",
-    "below": "강원"
+    "above": "서울",
+    "below": "울산"
   },
   "splits": {
     "home": {
-      "played": 18,
-      "win": 7,
+      "played": 19,
+      "win": 8,
       "draw": 6,
       "loss": 5,
-      "gf": 26,
-      "ga": 22,
-      "gd": 4,
-      "points": 27,
-      "ppg": 1.5
+      "gf": 29,
+      "ga": 23,
+      "gd": 6,
+      "points": 30,
+      "ppg": 1.58
     },
     "away": {
       "played": 19,
@@ -93,17 +93,17 @@
       "D",
       "W",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5": [
-      "W",
       "D",
       "W",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last10": [
-      "W",
       "D",
       "D",
       "W",
@@ -112,16 +112,17 @@
       "D",
       "W",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "last5_record": {
       "played": 5,
       "win": 3,
       "draw": 1,
       "loss": 1,
-      "gf": 8,
+      "gf": 9,
       "ga": 6,
-      "gd": 2,
+      "gd": 3,
       "points": 10
     },
     "last10_record": {
@@ -130,12 +131,12 @@
       "draw": 3,
       "loss": 1,
       "gf": 19,
-      "ga": 14,
-      "gd": 5,
+      "ga": 13,
+      "gd": 6,
       "points": 21
     },
     "streaks": {
-      "current_type": "L",
+      "current_type": "W",
       "current_len": 1,
       "longest_win": 3,
       "longest_unbeaten": 10,
@@ -144,11 +145,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.59,
+    "gf_per_game": 1.63,
     "ga_per_game": 1.24,
     "clean_sheets": 10,
     "failed_to_score": 10,
-    "both_scored": 21,
+    "both_scored": 22,
     "one_goal_games": 12,
     "biggest_win": {
       "round": 27,
@@ -175,7 +176,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 5,
+        "rank": 7,
         "points": 1,
         "played": 1,
         "gd": 0
@@ -210,7 +211,7 @@
       },
       {
         "round": 6,
-        "rank": 6,
+        "rank": 7,
         "points": 6,
         "played": 6,
         "gd": 0
@@ -434,13 +435,13 @@
       },
       {
         "round": 38,
-        "rank": 3,
-        "points": 56,
-        "played": 37,
-        "gd": 13
+        "rank": 2,
+        "points": 59,
+        "played": 38,
+        "gd": 15
       }
     ],
-    "best_rank": 3,
+    "best_rank": 2,
     "worst_rank": 11,
     "first_half": {
       "played": 19,
@@ -454,15 +455,15 @@
       "ppg": 1.05
     },
     "second_half": {
-      "played": 18,
-      "win": 11,
+      "played": 19,
+      "win": 12,
       "draw": 3,
       "loss": 4,
-      "gf": 38,
-      "ga": 26,
-      "gd": 12,
-      "points": 36,
-      "ppg": 2.0
+      "gf": 41,
+      "ga": 27,
+      "gd": 14,
+      "points": 39,
+      "ppg": 2.05
     }
   },
   "fixtures": [
@@ -835,11 +836,21 @@
       "gf": 1,
       "ga": 4,
       "result": "L"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-06",
+      "venue": "H",
+      "opponent_id": "K01",
+      "opponent": "울산 HD",
+      "gf": 3,
+      "ga": 1,
+      "result": "W"
     }
   ],
   "squad": {
-    "size": 42,
-    "avg_age": 27.6,
+    "size": 45,
+    "avg_age": 27.5,
     "foreign": 6,
     "top_scorers": [
       {
@@ -848,11 +859,23 @@
         "name": "디오고",
         "position": "FW",
         "back_no": 9,
-        "age": 29,
+        "age": 30,
         "apps": 32,
         "goals": 9,
         "assists": 5,
         "points": 14
+      },
+      {
+        "player_id": "20130248",
+        "departed": false,
+        "name": "주민규",
+        "position": "FW",
+        "back_no": 10,
+        "age": 36,
+        "apps": 37,
+        "goals": 8,
+        "assists": 2,
+        "points": 10
       },
       {
         "player_id": "20160178",
@@ -873,34 +896,22 @@
         "position": "MF",
         "back_no": 17,
         "age": 33,
-        "apps": 37,
+        "apps": 38,
         "goals": 7,
         "assists": 6,
         "points": 13
       },
       {
-        "player_id": "20130248",
+        "player_id": "20190209",
         "departed": false,
-        "name": "주민규",
-        "position": "FW",
-        "back_no": 10,
-        "age": 36,
-        "apps": 36,
+        "name": "마사",
+        "position": "MF",
+        "back_no": 7,
+        "age": 31,
+        "apps": 26,
         "goals": 7,
         "assists": 2,
         "points": 9
-      },
-      {
-        "player_id": "20190130",
-        "departed": false,
-        "name": "서진수",
-        "position": "FW",
-        "back_no": 19,
-        "age": 26,
-        "apps": 32,
-        "goals": 6,
-        "assists": 5,
-        "points": 11
       }
     ],
     "top_assists": [
@@ -911,10 +922,10 @@
         "position": "DF",
         "back_no": 16,
         "age": 33,
-        "apps": 29,
+        "apps": 30,
         "goals": 2,
-        "assists": 8,
-        "points": 10
+        "assists": 10,
+        "points": 12
       },
       {
         "player_id": "20230105",
@@ -923,7 +934,7 @@
         "position": "MF",
         "back_no": 17,
         "age": 33,
-        "apps": 37,
+        "apps": 38,
         "goals": 7,
         "assists": 6,
         "points": 13
@@ -934,7 +945,7 @@
         "name": "디오고",
         "position": "FW",
         "back_no": 9,
-        "age": 29,
+        "age": 30,
         "apps": 32,
         "goals": 9,
         "assists": 5,
@@ -947,7 +958,7 @@
         "position": "FW",
         "back_no": 19,
         "age": 26,
-        "apps": 32,
+        "apps": 33,
         "goals": 6,
         "assists": 5,
         "points": 11
@@ -965,13 +976,13 @@
         "points": 4
       }
     ],
-    "goal_share": 0.153
+    "goal_share": 0.145
   },
   "attendance": {
-    "avg": 7911,
-    "total": 142402,
-    "games": 18,
-    "home_fans_avg": 6644,
+    "avg": 7920,
+    "total": 150476,
+    "games": 19,
+    "home_fans_avg": 6658,
     "away_fans_avg": 849
   },
   "context": {

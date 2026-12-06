@@ -8,28 +8,28 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k01-sm.png",
   "home_url": "https://www.uhdfc.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:06+09:00",
+  "generated_at": "2026-12-07T08:15:11+09:00",
   "table": {
-    "rank": 2,
+    "rank": 3,
     "teams": 12,
-    "played": 37,
+    "played": 38,
     "win": 17,
     "draw": 6,
-    "loss": 14,
-    "gf": 58,
-    "ga": 53,
-    "gd": 5,
+    "loss": 15,
+    "gf": 59,
+    "ga": 56,
+    "gd": 3,
     "points": 57,
-    "ppg": 1.54,
-    "remaining": 6,
+    "ppg": 1.5,
+    "remaining": 5,
     "scheduled": 43,
-    "gap_to_leader": 16,
+    "gap_to_leader": 17,
     "gap_to_cut": 0,
     "cut_rank": 6,
-    "gap_above": 16,
-    "gap_below": 1,
-    "above": "서울",
-    "below": "대전"
+    "gap_above": 2,
+    "gap_below": 2,
+    "above": "대전",
+    "below": "강원"
   },
   "splits": {
     "home": {
@@ -44,15 +44,15 @@
       "ppg": 1.68
     },
     "away": {
-      "played": 18,
+      "played": 19,
       "win": 7,
       "draw": 4,
-      "loss": 7,
-      "gf": 25,
-      "ga": 24,
-      "gd": 1,
+      "loss": 8,
+      "gf": 26,
+      "ga": 27,
+      "gd": -1,
       "points": 25,
-      "ppg": 1.39
+      "ppg": 1.32
     }
   },
   "form": {
@@ -93,50 +93,51 @@
       "W",
       "W",
       "L",
+      "L",
       "L"
     ],
     "last5": [
-      "D",
       "W",
       "W",
+      "L",
       "L",
       "L"
     ],
     "last10": [
       "W",
-      "W",
       "L",
       "L",
       "W",
       "D",
       "W",
       "W",
+      "L",
       "L",
       "L"
     ],
     "last5_record": {
       "played": 5,
       "win": 2,
-      "draw": 1,
-      "loss": 2,
-      "gf": 8,
-      "ga": 8,
-      "gd": 0,
-      "points": 7
+      "draw": 0,
+      "loss": 3,
+      "gf": 7,
+      "ga": 9,
+      "gd": -2,
+      "points": 6
     },
     "last10_record": {
       "played": 10,
-      "win": 5,
+      "win": 4,
       "draw": 1,
-      "loss": 4,
+      "loss": 5,
       "gf": 17,
-      "ga": 16,
-      "gd": 1,
-      "points": 16
+      "ga": 19,
+      "gd": -2,
+      "points": 13
     },
     "streaks": {
       "current_type": "L",
-      "current_len": 2,
+      "current_len": 3,
       "longest_win": 3,
       "longest_unbeaten": 4,
       "longest_winless": 5,
@@ -144,11 +145,11 @@
     }
   },
   "scoring": {
-    "gf_per_game": 1.57,
-    "ga_per_game": 1.43,
+    "gf_per_game": 1.55,
+    "ga_per_game": 1.47,
     "clean_sheets": 6,
     "failed_to_score": 6,
-    "both_scored": 27,
+    "both_scored": 28,
     "one_goal_games": 19,
     "biggest_win": {
       "round": 8,
@@ -434,10 +435,10 @@
       },
       {
         "round": 38,
-        "rank": 2,
+        "rank": 3,
         "points": 57,
-        "played": 37,
-        "gd": 5
+        "played": 38,
+        "gd": 3
       }
     ],
     "best_rank": 1,
@@ -454,15 +455,15 @@
       "ppg": 1.47
     },
     "second_half": {
-      "played": 18,
+      "played": 19,
       "win": 9,
       "draw": 2,
-      "loss": 7,
-      "gf": 31,
-      "ga": 25,
-      "gd": 6,
+      "loss": 8,
+      "gf": 32,
+      "ga": 28,
+      "gd": 4,
       "points": 29,
-      "ppg": 1.61
+      "ppg": 1.53
     }
   },
   "fixtures": [
@@ -835,6 +836,16 @@
       "gf": 1,
       "ga": 2,
       "result": "L"
+    },
+    {
+      "round": 38,
+      "date": "2026-12-06",
+      "venue": "A",
+      "opponent_id": "K10",
+      "opponent": "대전 하나",
+      "gf": 1,
+      "ga": 3,
+      "result": "L"
     }
   ],
   "squad": {
@@ -849,7 +860,7 @@
         "position": "FW",
         "back_no": 99,
         "age": 27,
-        "apps": 30,
+        "apps": 31,
         "goals": 17,
         "assists": 1,
         "points": 18
@@ -861,7 +872,7 @@
         "position": "MF",
         "back_no": 10,
         "age": 29,
-        "apps": 36,
+        "apps": 37,
         "goals": 13,
         "assists": 13,
         "points": 26
@@ -885,7 +896,7 @@
         "position": "DF",
         "back_no": 15,
         "age": 32,
-        "apps": 33,
+        "apps": 34,
         "goals": 4,
         "assists": 0,
         "points": 4
@@ -911,7 +922,7 @@
         "position": "MF",
         "back_no": 10,
         "age": 29,
-        "apps": 36,
+        "apps": 37,
         "goals": 13,
         "assists": 13,
         "points": 26
@@ -923,7 +934,7 @@
         "position": "MF",
         "back_no": 24,
         "age": 32,
-        "apps": 35,
+        "apps": 36,
         "goals": 0,
         "assists": 4,
         "points": 4
@@ -935,7 +946,7 @@
         "position": "MF",
         "back_no": 6,
         "age": 31,
-        "apps": 35,
+        "apps": 36,
         "goals": 0,
         "assists": 3,
         "points": 3
@@ -947,7 +958,7 @@
         "position": "DF",
         "back_no": 26,
         "age": 25,
-        "apps": 35,
+        "apps": 36,
         "goals": 0,
         "assists": 3,
         "points": 3
@@ -965,14 +976,14 @@
         "points": 7
       }
     ],
-    "goal_share": 0.293
+    "goal_share": 0.288
   },
   "attendance": {
     "avg": 11675,
     "total": 221816,
     "games": 19,
     "home_fans_avg": 10955,
-    "away_fans_avg": 1363
+    "away_fans_avg": 1352
   },
   "context": {
     "band": "ACL 진출권",

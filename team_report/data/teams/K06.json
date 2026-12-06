@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k06-sm.png",
   "home_url": "https://www.busanipark.com",
   "season": "2026",
-  "generated_at": "2026-12-06T08:07:07+09:00",
+  "generated_at": "2026-12-07T08:15:13+09:00",
   "table": {
     "rank": 6,
     "teams": 17,
@@ -791,7 +791,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 30,
-        "apps": 30,
+        "apps": 31,
         "goals": 9,
         "assists": 5,
         "points": 14
@@ -815,10 +815,22 @@
         "position": "FW",
         "back_no": 18,
         "age": 20,
-        "apps": 28,
+        "apps": 29,
         "goals": 5,
         "assists": 3,
         "points": 8
+      },
+      {
+        "player_id": "20150030",
+        "departed": false,
+        "name": "김진혁",
+        "position": "DF",
+        "back_no": 4,
+        "age": 33,
+        "apps": 27,
+        "goals": 4,
+        "assists": 1,
+        "points": 5
       },
       {
         "player_id": "20150157",
@@ -827,21 +839,9 @@
         "position": "MF",
         "back_no": 8,
         "age": 34,
-        "apps": 29,
+        "apps": 30,
         "goals": 4,
         "assists": 0,
-        "points": 4
-      },
-      {
-        "player_id": "20230033",
-        "departed": false,
-        "name": "김세훈",
-        "position": "DF",
-        "back_no": 66,
-        "age": 22,
-        "apps": 27,
-        "goals": 3,
-        "assists": 1,
         "points": 4
       }
     ],
@@ -853,7 +853,7 @@
         "position": "FW",
         "back_no": 10,
         "age": 30,
-        "apps": 30,
+        "apps": 31,
         "goals": 9,
         "assists": 5,
         "points": 14
@@ -877,7 +877,7 @@
         "position": "FW",
         "back_no": 18,
         "age": 20,
-        "apps": 28,
+        "apps": 29,
         "goals": 5,
         "assists": 3,
         "points": 8
@@ -889,7 +889,7 @@
         "position": "FW",
         "back_no": 9,
         "age": 26,
-        "apps": 16,
+        "apps": 17,
         "goals": 2,
         "assists": 3,
         "points": 5
