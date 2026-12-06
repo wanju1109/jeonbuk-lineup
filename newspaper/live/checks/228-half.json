@@ -1,0 +1,286 @@
+{
+ "key": "228-half",
+ "date": "2026-12-06",
+ "rows": [
+  {
+   "id": "1ea68a0064",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전반 1-0, 전병관 12분 선제골로 전북이 앞섰다",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 12분 득점 전병관, 전반종료 1-0(gameStatus 1E) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "e9c55caaea",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "인천과의 38라운드 홈경기 전반은 전북이 1-0으로 앞섰다. 전병관이 12분 티아고의 도움으로 골을 넣었고, 슈팅은 전북 7개(유효 4개), 인천 4개(유효 0개)였다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 12분 전병관 득점·티아고 도움, record home attempts 7 onTarget 4, away attempts 4 onTarget 0 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "85c4f96a67",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 38R 전북 1-0 인천 (전반 종료)",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "round 38, 전북 홈, 1-0, gameStatus 1E (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "0971e7d29c",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "경기 전 7위 · 승점 52",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank=7 pts=52 (경기 전 순위표) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "92bf05bacc",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "인천도 경기 전 승점 52 · 8위",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.standings 인천 rank=8 pts=52 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "7ff9712c1a",
+   "where": "1면 hero '전반 1-0, 전병관 12' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 티아고 경기 사진(2025.07.02 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:Tiago Orobó:250702",
+    "desc": "Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json / photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "commons:Tiago Orobó:250702 desc: Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "998c495fd0",
+   "where": "1면 hero '전반 1-0, 전병관 12'",
+   "kind": "제목",
+   "risk": [],
+   "text": "전반 1-0, 전병관 12분 선제골로 전북이 앞섰다 / 점유율은 인천 56%, 슈팅은 전북 7-4. 인천 유효슈팅은 0개였다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record possession away 56, attempts 7-4, away onTarget 0, timeline 12분 전병관 득점 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "5f41f8f5fe",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "전북현대가 6일 오후 2시 전주월드컵경기장에서 열린 K리그1 38라운드 인천 유나이티드전 전반을 1-0으로 앞선 채 마쳤다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "plan kickoff 2026-12-06T14:00+09:00, venue 전주 월드컵 경기장, round 38, 1-0 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "b800c5dee1",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "3분 김영빈 경고 · 전북의 첫 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 3분 경고 전북 김영빈 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "f912523f6e",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "8분 김태현 경고 · 전북 두 번째 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 8분 경고 전북 김태현 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "b5fe60cdd0",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12분 전병관 골 · 티아고의 도움. 전북이 1-0으로 앞섰다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 12분 득점 전병관, 도움 티아고 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "b28fa7f619",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "35분 이탈로 유효슈팅 · 이탈로의 첫 유효슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 35분 유효슈팅 이탈로 (전반 첫 번째) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "98b8f43ebd",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "39분 티아고 유효슈팅 · 도움에 이어 직접 골문을 노렸다.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 39분 유효슈팅 티아고, 12분 도움 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "1611b2f011",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "40분 이탈로 유효슈팅 · 이탈로의 전반 두 번째 유효슈팅.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 40분 유효슈팅 이탈로, players 이탈로 유효 2 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "8f49688786",
+   "where": "2면 timeline '45분의 기록'",
+   "kind": "경과",
+   "risk": [],
+   "text": "43분 박지수 경고 · 전북 전반 세 번째 경고.",
+   "ref": {
+    "source_name": "K리그 매치센터",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 43분 경고 전북 박지수 (전북 전반 경고 3장) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "d1e8798091",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "전반의 선수 · 전병관",
+   "ref": {
+    "image": "player:20210124",
+    "desc": "전병관"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json / photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20210124 desc: 전병관"
+  },
+  {
+   "id": "c39b7e40c5",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[카드] 경고 3장을 안은 전북 · 김영빈·김태현·박지수가 전반에 경고를 받았다. 인천은 경고가 없었다. 후반 수비 대응에서 카드 관리가 과제라는 것이 조간 분석이다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "timeline 경고 김영빈(3분)·김태현(8분)·박지수(43분), record away yellowCards 0. 마지막 문장은 조간 분석(의견) (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "90b2066272",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[점유] 공을 더 오래 가진 인천 · 인천은 점유율 56%를 기록했지만 유효슈팅은 없었다. 인천 슈팅 4개는 이청용·무고사·레안드로·후안 이비자가 1개씩 때렸다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "record away possession 56 onTarget 0, players.away 슈팅 이청용·무고사·레안드로·후안 이비자 각 1 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "a6637a7404",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[추가골] 이탈로의 유효슈팅 2개 · 이탈로는 전반 슈팅 3개 중 2개를 골문 안으로 보냈다. 김동헌은 선방 3개를 기록했다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "players 이탈로 슈팅 3 유효 2, 김동헌 선방 3 (snapshot 재조회 2회로 대조)"
+  },
+  {
+   "id": "0f19f15ca5",
+   "where": "2면 list '후반에 볼 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[순위] 승점 52 동률 맞대결 · 전북은 경기 전 7위, 인천은 8위로 두 팀 모두 승점 52였다.",
+   "grade": "기록",
+   "source_name": "K리그 매치센터",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "data.standings 전북 7위 52, 인천 8위 52 (snapshot 재조회 2회로 대조)"
+  }
+ ]
+}

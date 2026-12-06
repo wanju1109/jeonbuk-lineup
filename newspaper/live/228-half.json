@@ -1,0 +1,652 @@
+{
+ "no": "228-half",
+ "live": "228-half",
+ "date": "2026-12-06",
+ "matchday_after": false,
+ "headline": "전반 1-0, 전병관 12분 선제골로 전북이 앞섰다",
+ "summary": "인천과의 38라운드 홈경기 전반은 전북이 1-0으로 앞섰다. 전병관이 12분 티아고의 도움으로 골을 넣었고, 슈팅은 전북 7개(유효 4개), 인천 4개(유효 0개)였다.",
+ "strip": [
+  "K리그1 38R 전북 1-0 인천 (전반 종료)",
+  "경기 전 7위 · 승점 52",
+  "인천도 경기 전 승점 52 · 8위"
+ ],
+ "pages": [
+  {
+   "tab": "전반",
+   "teaser": "",
+   "folio": "전주성 조간 · 전반 총정리 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "commons:Tiago Orobó:250702",
+     "kicker": "38R 인천전 · 전반 총정리",
+     "title": "전반 1-0, 전병관 12분 선제골로 전북이 앞섰다",
+     "dek": "점유율은 인천 56%, 슈팅은 전북 7-4. 인천 유효슈팅은 0개였다.",
+     "caption": "자료 사진 · 티아고 경기 사진(2025.07.02 FC 서울 vs 전북)",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 6일 오후 2시 전주월드컵경기장에서 열린 K리그1 38라운드 인천 유나이티드전 전반을 1-0으로 앞선 채 마쳤다. 12분 전병관이 티아고의 도움을 받아 선제골을 넣었다.",
+      "K리그 매치센터 기록으로 점유율은 인천이 56%로 높았다. 슈팅은 전북이 7개(유효 4개)로 인천(4개, 유효 0개)보다 많았다. 인천 골키퍼 김동헌은 선방 3개를 기록했다.",
+      "전북의 슈팅 7개 가운데 6개를 이탈로(3개), 전병관(2개), 티아고(1개)가 때렸다. 유효슈팅은 12분 골 장면을 포함해 35분 이탈로, 39분 티아고, 40분 이탈로로 이어졌다. 나머지 1개는 최우진의 슈팅이었다.",
+      "전북은 경고 3장을 받았다. 3분 김영빈, 8분 김태현, 43분 박지수다. 인천은 경고가 없었다. 파울은 양 팀 5개씩, 코너킥은 전북 2개, 인천 0개였다.",
+      "선발은 조간 프리뷰 예상과 한 자리가 달랐다. 프리뷰는 맹성웅의 선발을 예상했지만 실제로는 김진규가 먼저 나섰다. 김진규는 전반 패스 12개를 모두 성공했다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "figs",
+     "span": 4,
+     "title": "전반 기록 (전북-인천)",
+     "items": [
+      {
+       "value": "7-4",
+       "label": "슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "4-0",
+       "label": "유효슈팅",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "44-56",
+       "label": "점유율(%)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "3-0",
+       "label": "경고",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null
+    }
+   ]
+  },
+  {
+   "tab": "기록",
+   "teaser": "전반 장면과 숫자, 후반에 볼 것",
+   "folio": "전주성 조간 · 전반 총정리 · 2026.12.06",
+   "blocks": [
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "전반 스코어",
+     "chart": "scoreboard",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "chart",
+     "span": 6,
+     "title": "전반 팀 기록 비교",
+     "chart": "compare",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "items": null
+    },
+    {
+     "type": "timeline",
+     "span": 8,
+     "kicker": "전반 장면",
+     "title": "45분의 기록",
+     "items": [
+      {
+       "date": "3분",
+       "title": "김영빈 경고",
+       "text": "전북의 첫 경고.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "8분",
+       "title": "김태현 경고",
+       "text": "전북 두 번째 경고.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "12분",
+       "title": "전병관 골",
+       "text": "티아고의 도움. 전북이 1-0으로 앞섰다.",
+       "state": "hot",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "35분",
+       "title": "이탈로 유효슈팅",
+       "text": "이탈로의 첫 유효슈팅.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "39분",
+       "title": "티아고 유효슈팅",
+       "text": "도움에 이어 직접 골문을 노렸다.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "40분",
+       "title": "이탈로 유효슈팅",
+       "text": "이탈로의 전반 두 번째 유효슈팅.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "43분",
+       "title": "박지수 경고",
+       "text": "전북 전반 세 번째 경고.",
+       "source_name": "K리그 매치센터",
+       "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20210124",
+     "big": "선제골",
+     "paragraphs": [
+      "전병관 12분 골",
+      "슈팅 2개 · 유효 1개",
+      "키패스 1개 기록"
+     ],
+     "caption": "전반의 선수 · 전병관",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null
+    },
+    {
+     "type": "list",
+     "span": 12,
+     "kicker": "조간 분석",
+     "title": "후반에 볼 것",
+     "items": [
+      {
+       "tag": "카드",
+       "title": "경고 3장을 안은 전북",
+       "text": "김영빈·김태현·박지수가 전반에 경고를 받았다. 인천은 경고가 없었다. 후반 수비 대응에서 카드 관리가 과제라는 것이 조간 분석이다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "점유",
+       "title": "공을 더 오래 가진 인천",
+       "text": "인천은 점유율 56%를 기록했지만 유효슈팅은 없었다. 인천 슈팅 4개는 이청용·무고사·레안드로·후안 이비자가 1개씩 때렸다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "추가골",
+       "title": "이탈로의 유효슈팅 2개",
+       "text": "이탈로는 전반 슈팅 3개 중 2개를 골문 안으로 보냈다. 김동헌은 선방 3개를 기록했다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "tag": "순위",
+       "title": "승점 52 동률 맞대결",
+       "text": "전북은 경기 전 7위, 인천은 8위로 두 팀 모두 승점 52였다.",
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20210124": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20210124.png",
+   "alt": "전병관",
+   "back_no": 14,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 37,
+    "w": 22,
+    "d": 7,
+    "l": 8,
+    "gf": 67,
+    "ga": 33,
+    "pts": 73,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 37,
+    "w": 17,
+    "d": 6,
+    "l": 14,
+    "gf": 58,
+    "ga": 53,
+    "pts": 57,
+    "rank": 2,
+    "gd": 5
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 37,
+    "w": 15,
+    "d": 11,
+    "l": 11,
+    "gf": 59,
+    "ga": 46,
+    "pts": 56,
+    "rank": 3,
+    "gd": 13
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 37,
+    "w": 13,
+    "d": 15,
+    "l": 9,
+    "gf": 49,
+    "ga": 38,
+    "pts": 54,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 38,
+    "w": 14,
+    "d": 12,
+    "l": 12,
+    "gf": 45,
+    "ga": 40,
+    "pts": 54,
+    "rank": 5,
+    "gd": 5
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 38,
+    "w": 13,
+    "d": 14,
+    "l": 11,
+    "gf": 45,
+    "ga": 51,
+    "pts": 53,
+    "rank": 6,
+    "gd": -6
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 37,
+    "w": 13,
+    "d": 13,
+    "l": 11,
+    "gf": 47,
+    "ga": 38,
+    "pts": 52,
+    "rank": 7,
+    "gd": 9
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 37,
+    "w": 14,
+    "d": 10,
+    "l": 13,
+    "gf": 47,
+    "ga": 42,
+    "pts": 52,
+    "rank": 8,
+    "gd": 5
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 38,
+    "w": 11,
+    "d": 12,
+    "l": 15,
+    "gf": 37,
+    "ga": 51,
+    "pts": 45,
+    "rank": 9,
+    "gd": -14
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 38,
+    "w": 8,
+    "d": 20,
+    "l": 10,
+    "gf": 41,
+    "ga": 45,
+    "pts": 44,
+    "rank": 10,
+    "gd": -4
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 38,
+    "w": 7,
+    "d": 12,
+    "l": 19,
+    "gf": 38,
+    "ga": 60,
+    "pts": 33,
+    "rank": 11,
+    "gd": -22
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 38,
+    "w": 5,
+    "d": 14,
+    "l": 19,
+    "gf": 40,
+    "ga": 76,
+    "pts": 29,
+    "rank": 12,
+    "gd": -36
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 7,
+   "pts": 52,
+   "w": 13,
+   "d": 13,
+   "l": 11,
+   "gf": 47,
+   "ga": 38
+  },
+  "form": [
+   {
+    "r": "D",
+    "label": "광주 2-2"
+   },
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": {
+   "date": "2026-12-06",
+   "time": "",
+   "home": "전북",
+   "away": "인천",
+   "opp": "인천 유나이티드",
+   "opp_short": "인천",
+   "is_home": true,
+   "round": 38,
+   "venue": "",
+   "comp": "K리그1 38R",
+   "home_note": "7위 · 승점 52",
+   "away_note": "8위 · 승점 52",
+   "when_label": "12월 6일(일)",
+   "d_minus": 0
+  },
+  "last": {
+   "game_id": "228",
+   "date": "2026-12-06",
+   "round": 38,
+   "home": "전북",
+   "away": "인천",
+   "venue": "전주 월드컵 경기장",
+   "comp": "K리그1 38R",
+   "score": [
+    1,
+    0
+   ],
+   "date_label": "12월 6일 14:00 킥오프",
+   "goals": [
+    {
+     "side": "H",
+     "player": "전병관",
+     "label": "12'",
+     "minute": 12,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     7,
+     4
+    ],
+    [
+     "유효슈팅",
+     4,
+     0
+    ],
+    [
+     "점유율",
+     44.0,
+     56.0,
+     "%"
+    ],
+    [
+     "코너킥",
+     2,
+     0
+    ],
+    [
+     "파울",
+     5,
+     5
+    ],
+    [
+     "경고",
+     3,
+     0
+    ],
+    [
+     "오프사이드",
+     1,
+     0
+    ]
+   ],
+   "partial": true,
+   "live": "half"
+  },
+  "upcoming_league": [
+   {
+    "date": "2026-12-06",
+    "home": "전북",
+    "away": "인천",
+    "round": 38
+   }
+  ]
+ }
+}
