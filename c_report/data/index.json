@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:00:27.355050+00:00",
+  "updated_at": "2026-12-06T22:10:00.665706+00:00",
   "matches": [
     {
       "game_id": "4",
@@ -567,7 +567,9 @@
       "venue": "전주 월드컵",
       "attendance": 8008,
       "file": "./data/228.json",
-      "label": "전북 VS 인천 (228, 12/06)"
+      "label": "전북 VS 인천 (228, 12/06)",
+      "attendance_home": 6559,
+      "attendance_away": 1449
     }
   ]
 }
