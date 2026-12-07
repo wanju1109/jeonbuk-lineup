@@ -74,7 +74,8 @@
       `<iframe src="${url}" title="전주성 조간 제${issue.no}호" width="100%" height="${height}" ` +
       `style="width:100%;max-width:1100px;height:${height}px;border:0;border-radius:12px;overflow:hidden;background:#e9efe6;display:block;" ` +
       `loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>`;
-    document.getElementById("title").value = `[전주성 조간 제${issue.no}호] ${issue.headline}`;
+    const s = issue.series, head = `[전주성 조간 제${issue.no}호]`, tag = s ? `시즌결산 ${s.seq}/${s.total} ${s.player}` : "";
+    document.getElementById("title").value = !s ? `${head} ${issue.headline}` : s.lead ? `${head} ${tag} — ${issue.headline}` : `${head} ${issue.headline} | ${tag}`;
     document.getElementById("body").value = body;
     document.getElementById("who").textContent = `제${issue.no}호 · ${issue.date}`;
     try {

@@ -407,10 +407,23 @@ def main() -> None:
         extra["season"] = period_summary(played, played[0]["date"], played[-1]["date"])
     if not played and nxt and nxt["d_minus"] in (7, 1):
         specials.append("season_preview")
+    # 2026 시즌결산 연재(newspaper/season_review.json): 하루 한 명, 출전 시간이 짧은 선수부터
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from season_player import today_info
+    series = today_info(today)
+    if series:
+        specials.append("season_series")
+        key = f"player:{series['player_id']}"
+        ph = (series["dossier"].get("profile") or {}).get("photos") or {}
+        if key not in a and (ph.get("club") or ph.get("kleague")):
+            a[key] = {"src": ph.get("club") or ph.get("kleague"), "alt": series["player"], "back_no": series["dossier"]["profile"].get("back_no"),
+                      "credit": "사진 전북현대 공식 선수 프로필" if ph.get("club") else "사진 K리그 선수 프로필"}
+            catalog.append({"key": key, "name": series["player"], "team": "전북", "no": series["dossier"]["profile"].get("back_no"), "pos": series["dossier"]["profile"].get("position")})
 
     ctx = {
         "date": today.isoformat(),
         "specials": specials,
+        "season_series": series,
         "notables": notables(lm) if (lm and lm["date"] == yesterday) else [],
         "recent_issues": recent_issues(issue_no(today)),
         "weekday": WD[today.weekday()],

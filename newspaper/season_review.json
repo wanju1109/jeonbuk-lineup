@@ -1,0 +1,263 @@
+{
+ "note": "2026 시즌결산 연재 순서. 출전 시간이 짧은 선수부터. start 날짜에 #total, 하루에 한 명씩.",
+ "start": "2026-12-08",
+ "total": 32,
+ "order": [
+  {
+   "n": 32,
+   "player_id": "20250335",
+   "name": "츄마시",
+   "back_no": 21,
+   "minutes": 14,
+   "apps": 1
+  },
+  {
+   "n": 31,
+   "player_id": "20240275",
+   "name": "한석진",
+   "back_no": 33,
+   "minutes": 30,
+   "apps": 1
+  },
+  {
+   "n": 30,
+   "player_id": "20250079",
+   "name": "황승준",
+   "back_no": 27,
+   "minutes": 38,
+   "apps": 1
+  },
+  {
+   "n": 29,
+   "player_id": "20240273",
+   "name": "진태호",
+   "back_no": 17,
+   "minutes": 73,
+   "apps": 3
+  },
+  {
+   "n": 28,
+   "player_id": "20190057",
+   "name": "이주현",
+   "back_no": 1,
+   "minutes": 101,
+   "apps": 1
+  },
+  {
+   "n": 27,
+   "player_id": "20210124",
+   "name": "전병관",
+   "back_no": 14,
+   "minutes": 126,
+   "apps": 3
+  },
+  {
+   "n": 26,
+   "player_id": "20260374",
+   "name": "도도",
+   "back_no": 30,
+   "minutes": 198,
+   "apps": 7
+  },
+  {
+   "n": 25,
+   "player_id": "20250061",
+   "name": "콤파뇨",
+   "back_no": 96,
+   "minutes": 226,
+   "apps": 6
+  },
+  {
+   "n": 24,
+   "player_id": "20160157",
+   "name": "연제운",
+   "back_no": 3,
+   "minutes": 254,
+   "apps": 9
+  },
+  {
+   "n": 23,
+   "player_id": "20250159",
+   "name": "이상명",
+   "back_no": 24,
+   "minutes": 321,
+   "apps": 7
+  },
+  {
+   "n": 22,
+   "player_id": "20260293",
+   "name": "김예건",
+   "back_no": 73,
+   "minutes": 330,
+   "apps": 8
+  },
+  {
+   "n": 21,
+   "player_id": "20260224",
+   "name": "기티스",
+   "back_no": 81,
+   "minutes": 370,
+   "apps": 7
+  },
+  {
+   "n": 20,
+   "player_id": "20230250",
+   "name": "김하준",
+   "back_no": 15,
+   "minutes": 763,
+   "apps": 14
+  },
+  {
+   "n": 19,
+   "player_id": "20190084",
+   "name": "맹성웅",
+   "back_no": 6,
+   "minutes": 932,
+   "apps": 22
+  },
+  {
+   "n": 18,
+   "player_id": "20260365",
+   "name": "이탈로",
+   "back_no": 95,
+   "minutes": 1009,
+   "apps": 18
+  },
+  {
+   "n": 17,
+   "player_id": "20250353",
+   "name": "감보아",
+   "back_no": 16,
+   "minutes": 1076,
+   "apps": 21
+  },
+  {
+   "n": 16,
+   "player_id": "20150104",
+   "name": "이영재",
+   "back_no": 28,
+   "minutes": 1273,
+   "apps": 30
+  },
+  {
+   "n": 15,
+   "player_id": "20130142",
+   "name": "박지수",
+   "back_no": 5,
+   "minutes": 1434,
+   "apps": 17
+  },
+  {
+   "n": 14,
+   "player_id": "20180212",
+   "name": "김승섭",
+   "back_no": 11,
+   "minutes": 1544,
+   "apps": 33
+  },
+  {
+   "n": 13,
+   "player_id": "20220244",
+   "name": "티아고",
+   "back_no": 9,
+   "minutes": 1634,
+   "apps": 29
+  },
+  {
+   "n": 12,
+   "player_id": "20230224",
+   "name": "모따",
+   "back_no": 99,
+   "minutes": 1712,
+   "apps": 29
+  },
+  {
+   "n": 11,
+   "player_id": "20180185",
+   "name": "김태현",
+   "back_no": 77,
+   "minutes": 1949,
+   "apps": 24
+  },
+  {
+   "n": 10,
+   "player_id": "20230043",
+   "name": "오베르단",
+   "back_no": 8,
+   "minutes": 1982,
+   "apps": 21
+  },
+  {
+   "n": 9,
+   "player_id": "20230029",
+   "name": "최우진",
+   "back_no": 66,
+   "minutes": 2205,
+   "apps": 31
+  },
+  {
+   "n": 8,
+   "player_id": "20220042",
+   "name": "이승우",
+   "back_no": 10,
+   "minutes": 2238,
+   "apps": 34
+  },
+  {
+   "n": 7,
+   "player_id": "20100052",
+   "name": "김태환",
+   "back_no": 23,
+   "minutes": 2332,
+   "apps": 24
+  },
+  {
+   "n": 6,
+   "player_id": "20170121",
+   "name": "이동준",
+   "back_no": 7,
+   "minutes": 2379,
+   "apps": 34
+  },
+  {
+   "n": 5,
+   "player_id": "20150052",
+   "name": "김진규",
+   "back_no": 97,
+   "minutes": 2533,
+   "apps": 33
+  },
+  {
+   "n": 4,
+   "player_id": "20220174",
+   "name": "조위제",
+   "back_no": 4,
+   "minutes": 2595,
+   "apps": 29
+  },
+  {
+   "n": 3,
+   "player_id": "20220276",
+   "name": "강상윤",
+   "back_no": 13,
+   "minutes": 2735,
+   "apps": 30
+  },
+  {
+   "n": 2,
+   "player_id": "20140143",
+   "name": "김영빈",
+   "back_no": 2,
+   "minutes": 3105,
+   "apps": 33
+  },
+  {
+   "n": 1,
+   "player_id": "20180025",
+   "name": "송범근",
+   "back_no": 31,
+   "minutes": 3640,
+   "apps": 37
+  }
+ ]
+}

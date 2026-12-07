@@ -113,6 +113,31 @@
   - 면마다 그래픽(chart, bars, figs, timeline, signal, table) 1개 이상. 선수는 cutout이 가장 보기 좋다.
 - 마지막 면 '루머 데스크': list(등급표, tag 공식/보도/설/바람), talk(커뮤니티 온도 4~5개), quiz(3문항), 맨 끝 box(span 12)로 출처 모음.
 
+## 2026 시즌결산 연재 (ctx `season_series`가 있는 날)
+
+2026-12-08부터 하루 한 명, 올 시즌 K리그1에서 전북 1군으로 1분이라도 뛴 선수를 **출전 시간이 짧은 선수부터** 다룬다(순서는 `newspaper/season_review.json`).
+ctx `season_series`: `seq`/`total`(오늘이 몇 번째, 예 1/32), `player`, `player_id`, `dossier`(그 선수의 시즌 기록), `prev`(어제 선수 = 어제 퀴즈 정답), `next`(내일 선수와 힌트용 사실).
+목표는 독자가 **"아, 이 선수가 이랬구나"** 하고 몰랐던 것을 알게 되고, **다음 날 조간을 기다리게** 만드는 것이다.
+
+- **면 구성(2~3면, tab은 '시즌결산'으로 시작):**
+  1. 선수 카드 + 리드 기사 + figs(올 시즌 숫자 4개). 뉴스가 없는 날은 이 면이 1면이다.
+     1면 hero는 `image: "player:선수ID"`, `title`은 선수 이름만, `kicker`는 "시즌결산 1/32 · 영문 이름", `dek`은 오늘의 이야기 한 줄,
+     `profile`: `[{"label":"POSITION","value":"FW"},{"label":"NATION","value":"가나"},{"label":"BORN","value":"1994"},{"label":"2026 LEAGUE","value":"1경기 14분"}]`(4개 안팎, 값은 dossier·공식 프로필 그대로).
+  2. **몰랐던 사실 3가지**(list) + 그래픽(bars·timeline·table·cutout). 경력, 데뷔, 기록, 팀에서의 역할 등에서 고른다.
+  3. 시즌 장면·기록 해설 + **다음 시즌**(box) + **내일의 선수 퀴즈**(quiz, title "내일의 선수 2/32 · 누구일까요?", 힌트 3개 + 정답 칸 "내일 아침 조간에서. 에버그린 댓글로 먼저 맞혀 보세요").
+     힌트는 `next.hint_facts`(포지션·국적·출생연도·등번호·첫 출전 경기)에서, 이름을 바로 알 수 있는 힌트는 피한다. 마지막 날(seq == total)은 퀴즈 대신 연재를 닫는 글.
+  - 1면이나 시즌결산 첫 면 리드 첫머리에 **어제의 정답**(prev)을 한 줄로 밝힌다(첫날 제외).
+- **뉴스가 있는 날:** 그날 새 뉴스가 1면, 시즌결산은 2면부터. 1면 목차·strip에 "시즌결산 2/32 오늘의 선수 ○○"를 넣는다.
+- **headline:** 이야기 한 줄만(예 "개막전 14분, 그리고 9개국을 돈 윙어"). '시즌결산 1/32 이름'은 게시 스크립트가 제목 앞(선수 1면) 또는 뒤(뉴스 1면)에 붙이므로 쓰지 않는다.
+- **재료와 사실:**
+  - 올 시즌 숫자는 `dossier`만 쓴다(리그 경기만, 출처 K리그 공식 기록·부가기록). 도움은 dossier에 없으니 `profile.summary/seasons`나 kleague.com 선수 기록으로 확인한다.
+  - `team_when_played` / `team_when_not_played`(뛴 경기와 안 뛴 경기의 팀 성적), `pass_to_top`/`pass_from_top`(가장 많이 패스를 주고받은 동료), `events_by_15min`(시간대별 플레이), `shots`, `best_match_guess`는 흥미로운 사실의 재료다. 표본이 작으면(5경기 미만 등) 그렇다고 밝히고 과장하지 않는다.
+  - 좌표는 공격 방향 보정이 확인되지 않았으므로 위치(어느 쪽, 박스 안 등)를 해석해 쓰지 않는다. 슈퍼컵·코리아컵·ACL 기록은 dossier에 없으니 공식 기록에서 확인해서만 쓴다.
+  - 경력·국가대표·이적·학교·유스 이력은 구단 발표, K리그·KFA 기록, 기사로 확인한다. 위키백과·나무위키는 단서로만 쓰고, 두 출처가 엇갈리면 쓰지 않는다. 출처는 list 항목 source_name/source_url에 남긴다.
+  - 계약·거취는 공식 발표나 기사로 확인된 것만. 없으면 "구단 발표가 나오면 전한다"고만 쓴다. 루머는 루머 데스크 규칙대로.
+  - 출전이 짧은 선수를 깎아내리지 않는다. 짧은 출전은 담담하게, 그 선수의 이력·데뷔·성장 이야기를 중심으로 쓴다. FM 등 게임 데이터는 쓰지 않는다.
+- 이 연재 날의 신문은 뷰어가 자동으로 시즌결산 디자인(어두운 금색 지면, 1/32 진행 띠)으로 보여 준다. 따로 지정할 것은 없다.
+
 ## 재미 (매 호 체크리스트)
 
 신문 같지만 딱딱하지 않게. 매 호 아래에서 **3가지 이상**을 골라 넣는다. 같은 코너를 이틀 연속 쓰지 않는다.
@@ -234,7 +259,7 @@
 
 | type | 필드 |
 |---|---|
-| hero | image, kicker, title, dek, caption |
+| hero | image, kicker, title, dek, caption, profile(시즌결산 선수 카드: [{label, value}]) |
 | article | kicker, title, dek, byline, paragraphs(3~6문단), image(선택), caption, variant("lead"/"green") |
 | photo | image, caption |
 | cutout | image(player:/coach: 키), big(6자 이내 큰 글자), paragraphs(2~3줄, 각 20자 이내), caption |

@@ -186,7 +186,7 @@
       // 세로 사진(선수 경기 사진)이나 선수·감독 프로필이면 왼쪽 글, 오른쪽 사진으로 나눈 1면
       const cutout = /^player:/.test(b.image), portrait = cutout || a.shape === "세로" || /^coach:/.test(b.image);
       if (portrait)
-        return `<figure class="hero split${cutout ? " cutout" : ""}"><div class="over">${b.kicker ? `<div class="kicker">${esc(b.kicker)}</div>` : ""}<h2>${esc(b.title)}</h2>${b.dek ? `<p>${esc(b.dek)}</p>` : ""}</div>${imgTag(a)}</figure>${credit(a, b.caption)}`;
+        return `<figure class="hero split${cutout ? " cutout" : ""}${b.profile ? " card" : ""}">${b.profile && cutout && a.back_no != null ? `<span class="bigno" aria-hidden="true">${esc(a.back_no)}</span>` : ""}<div class="over">${b.kicker ? `<div class="kicker">${esc(b.kicker)}</div>` : ""}<h2>${esc(b.title)}</h2>${b.dek ? `<p>${esc(b.dek)}</p>` : ""}${b.profile ? `<ul class="prof">${b.profile.map((x) => `<li><small>${esc(x.label)}</small>${esc(x.value)}</li>`).join("")}</ul>` : ""}</div>${imgTag(a)}</figure>${credit(a, b.caption)}`;
       return `<figure class="hero">${imgTag(a)}<div class="over">${b.kicker ? `<div class="kicker">${esc(b.kicker)}</div>` : ""}<h2>${esc(b.title)}</h2>${b.dek ? `<p>${esc(b.dek)}</p>` : ""}</div></figure>${credit(a, b.caption)}`;
     },
     article(b) {
@@ -271,6 +271,21 @@
       $(".ear.l").innerHTML = `${esc(m.comp ? m.comp.replace("K리그1", "하나은행 K리그1") : "")}<br>${esc(vs)}`;
       $("#ear-r").textContent = NOLABEL;
       $(".dateline span:last-child").textContent = m.comp ? m.comp.replace(/(\d+)R$/, "$1라운드") : "";
+    }
+    if (ISSUE.series && ISSUE.series.kind === "season") {
+      // 2026 시즌결산 연재: 어두운 금색 지면 + 1/32 진행 띠
+      const s = ISSUE.series, seq = s.seq || s.total - s.n + 1;
+      document.documentElement.classList.add("season");
+      document.documentElement.dataset.theme = "dark";
+      document.title = `2026 시즌결산 ${seq}/${s.total} ${s.player || ""} · 전주성 조간 ${NOLABEL}`;
+      $("#ear-r").innerHTML = `2026 SEASON REVIEW<br>${esc(seq)} / ${esc(s.total)}`;
+      $(".dateline span:last-child").textContent = "2026 SEASON REVIEW";
+      const dots = Array.from({ length: s.total }, (_, i) => `<i class="${i < seq ? "on" : ""}${i === seq - 1 ? " now" : ""}"></i>`).join("");
+      let band = $("#season-band");
+      if (!band) { band = document.createElement("div"); band.id = "season-band"; $("#strip").before(band); }
+      band.innerHTML = `<div class="sb-l"><span class="sb-k">2026 SEASON REVIEW</span><span class="sb-t">올 시즌 1군 무대를 밟은 ${esc(s.total)}명, 출전 시간이 짧은 선수부터 하루 한 명</span></div>` +
+        `<div class="sb-n">${esc(seq)}<span>/ ${esc(s.total)}</span></div>` +
+        `<div class="sb-dots" style="grid-template-columns:repeat(${s.total},1fr)" aria-label="${s.total}명 중 ${seq}번째">${dots}</div>`;
     }
     $("#dl-date").textContent = dateLabel;
     if (ISSUE.edition_note) $("#ear-r").innerHTML = `<span class="proto">${esc(ISSUE.edition_note)}</span><br>매일 07:00 발행`;

@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 NP = ROOT / "newspaper"
 
 BLOCK_TYPES = {"hero", "article", "photo", "cutout", "figs", "list", "timeline", "signal", "talk", "quiz", "table", "quote", "box", "bars", "chart", "index"}
-BLOCK_FIELDS = ("type", "span", "rule_top", "variant", "kicker", "title", "dek", "byline", "paragraphs", "image", "caption", "big", "chart", "items")
+BLOCK_FIELDS = ("type", "span", "rule_top", "variant", "kicker", "title", "dek", "byline", "paragraphs", "image", "caption", "big", "chart", "items", "profile")
 ITEM_FIELDS = ("tag", "title", "text", "label", "date", "state", "source_name", "source_url", "value")
 CHARTS = {"standings", "next", "form", "scoreboard", "goal_timeline", "shotmap", "compare"}
 MATCH_CHARTS = {"scoreboard", "goal_timeline", "shotmap", "compare"}
@@ -134,6 +134,23 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
                         for page in issue["pages"] for b in page.get("blocks", []))
         if not has_story:
             errs.append(f"{n['name']}({n['kind']})를 다룬 기사가 없습니다. 제목에 이름이 들어간 기사나 사진(cutout)으로 비중 있게 써 주세요(지금 언급 {mentioned}곳)")
+    # 2026 시즌결산 연재: 그날의 선수 면(사진 포함)과 내일의 선수 힌트가 있어야 한다. 제목 머리는 게시할 때 붙는다.
+    ss = ctx.get("season_series")
+    if ss and not live:
+        pkey = f"player:{ss['player_id']}"
+        blocks = [b for page in issue["pages"] for b in page.get("blocks", [])]
+        if not any(page.get("tab", "").startswith("시즌결산") for page in issue["pages"]):
+            errs.append(f"시즌결산 {ss['seq']}/{ss['total']} {ss['player']} 면이 없습니다(tab을 '시즌결산'으로 시작)")
+        if not any(b.get("image") == pkey for b in blocks):
+            errs.append(f"시즌결산 면에 {ss['player']} 사진({pkey})이 없습니다")
+        if ss.get("next") and not any(b.get("type") == "quiz" and "내일의 선수" in (b.get("title") or "") for b in blocks):
+            errs.append(f"'내일의 선수 {ss['next']['seq']}/{ss['total']}' 힌트 quiz가 없습니다")
+        if "시즌결산" in issue["headline"] or ss["player"] in issue["headline"]:
+            errs.append("headline에는 '시즌결산 1/32 이름'을 넣지 않습니다(게시할 때 자동으로 붙습니다). 그 선수의 이야기 한 줄만 쓰세요")
+        for b in blocks:
+            for x in b.get("profile") or []:
+                if set(x) - {"label", "value"}:
+                    errs.append("hero profile 항목은 label, value만 씁니다")
     first = issue["pages"][0].get("blocks", []) if issue["pages"] else []
     if not first or first[0].get("type") != "hero":
         errs.append("1면 첫 블록은 hero여야 합니다")
@@ -174,6 +191,12 @@ def finalize(ctx: dict, issue: dict, lib: dict, rows: list[dict]) -> Path:
         data["last"].pop("players", None)
         data["last"]["shots"] = [s[:6] for s in data["last"].get("shots", [])]
     out = {"no": ctx["no"], "date": ctx["date"], "matchday_after": ctx["matchday_after"], **issue, "assets": used, "data": data}
+    ss = ctx.get("season_series")
+    if ss:
+        # 뷰어가 시즌결산 디자인(어두운 지면, 1/32 띠)을 쓰고, 게시 스크립트가 제목에 '시즌결산 1/32 이름'을 붙인다
+        first = issue["pages"][0]["blocks"][0] if issue["pages"] and issue["pages"][0].get("blocks") else {}
+        out["series"] = {"kind": "season", "seq": ss["seq"], "n": ss["n"], "total": ss["total"], "player": ss["player"], "player_id": ss["player_id"],
+                         "lead": first.get("image") == f"player:{ss['player_id']}"}
     path = NP / "issues" / f"{ctx['no']}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 

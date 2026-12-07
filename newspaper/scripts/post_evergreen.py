@@ -54,6 +54,16 @@ def wait_for_pages(no, timeout: int = 900) -> None:
     raise SystemExit(f"{timeout}초 동안 Pages에 제{no}호가 올라오지 않았습니다")
 
 
+def post_title(no, issue: dict) -> str:
+    """에버그린 글 제목. 시즌결산 연재 날은 '시즌결산 1/32 이름'을 붙인다(선수가 1면이면 앞에, 뉴스가 1면이면 뒤에)."""
+    head = f"[전주성 조간 제{no}호]"
+    s = issue.get("series")
+    if not s:
+        return f"{head} {issue['headline']}"
+    tag = f"시즌결산 {s['seq']}/{s['total']} {s['player']}"
+    return f"{head} {tag} — {issue['headline']}" if s.get("lead") else f"{head} {issue['headline']} | {tag}"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no", required=True, help="호수. 특별호는 4-1처럼")
@@ -72,7 +82,7 @@ def main() -> None:
     issue = json.loads((ROOT / "newspaper" / "issues" / f"{args.no}.json").read_text(encoding="utf-8"))
     cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES["칼럼/분석"])
     d = issue["date"]
-    title = f"[전주성 조간 제{args.no}호] {issue['headline']}"
+    title = post_title(args.no, issue)
     url = f"{PAGES}?no={args.no}"
 
     if args.wait_pages and not args.dry_run:
