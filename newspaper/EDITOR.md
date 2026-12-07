@@ -111,7 +111,7 @@
   - 숫자가 3개 이상 나오면 글로 늘어놓지 말고 figs·bars·table·chart로 바꾼다. 경과가 있으면 timeline, 판단이 있으면 signal.
   - article 한 블록은 3~4문단이 적당하다. 5문단을 넘기면 둘로 나누고 사이에 사진이나 그래픽을 둔다.
   - 면마다 그래픽(chart, bars, figs, timeline, signal, table) 1개 이상. 선수는 cutout이 가장 보기 좋다.
-- 마지막 면 '루머 데스크': list(등급표, tag 공식/보도/설/바람), talk(커뮤니티 온도 4~5개), quiz(3문항), 맨 끝 box(span 12)로 출처 모음.
+- 마지막 면 '루머 데스크': list(title은 **'오늘의 이야기 등급표'**. 공식·보도도 함께 있으니 '루머 등급표'라고 쓰지 않는다. tag 공식/보도/설/바람), talk(커뮤니티 온도 4~5개), quiz(3문항), 맨 끝 box(span 12)로 출처 모음.
 
 ## 2026 시즌결산 연재 (ctx `season_series`가 있는 날)
 

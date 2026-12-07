@@ -746,7 +746,7 @@
   },
   {
    "tab": "루머 데스크",
-   "teaser": "루머 등급표 · 커뮤니티 온도 · 퀴즈",
+   "teaser": "이야기 등급표 · 커뮤니티 온도 · 퀴즈",
    "folio": "에버그린 · 에펨코리아 · 루리웹 · 언론",
    "blocks": [
     {
@@ -755,7 +755,7 @@
      "rule_top": false,
      "variant": null,
      "kicker": "루머 데스크",
-     "title": "오늘의 루머 등급표",
+     "title": "오늘의 이야기 등급표",
      "dek": null,
      "byline": null,
      "paragraphs": null,

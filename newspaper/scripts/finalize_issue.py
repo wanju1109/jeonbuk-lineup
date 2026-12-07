@@ -151,6 +151,8 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
             for x in b.get("profile") or []:
                 if set(x) - {"label", "value"}:
                     errs.append("hero profile 항목은 label, value만 씁니다")
+    if "루머 등급표" in text:
+        errs.append("등급표 제목은 '오늘의 이야기 등급표'로 씁니다(공식·보도·설·바람이 함께 있어 '루머 등급표'가 아니다)")
     first = issue["pages"][0].get("blocks", []) if issue["pages"] else []
     if not first or first[0].get("type") != "hero":
         errs.append("1면 첫 블록은 hero여야 합니다")

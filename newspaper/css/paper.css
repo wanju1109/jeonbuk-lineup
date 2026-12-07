@@ -225,16 +225,16 @@ svg text{font-family:var(--f-body)}
 @media (max-width:760px){.hero.split{grid-template-columns:1fr}.hero.split img{max-height:380px;order:-1}}
 .hero.split .over h2{font-size:clamp(30px,4.6vw,56px)}
 
-/* ===== 2026 시즌결산 연재 (issue.series.kind == "season") ===== */
-:root.season{
+/* ===== 조간 기본 지면: 어두운 바탕 + 금색 (2026-12 시즌결산 때 만들어 계속 쓴다). 시즌결산 띠는 #season-band ===== */
+:root.gold{
   --paper:#0a0f0c; --sheet:#111814; --ink:#ece8dc; --muted:#9aa59c; --rule:#26332b;
   --green:#d9b45a; --green-2:#e8c977; --lime:#d9b45a; --lime-ink:#1a1405; --gold:#d9b45a;
-  --warn:#d9b45a; --away:#d9b45a; color-scheme:dark }
-.season body{background:radial-gradient(1200px 600px at 50% -200px,#16251c 0,#0a0f0c 70%) fixed}
-.season .mast{border-top-color:var(--gold);border-bottom-color:var(--gold)}
-.season .mast h1{font-size:clamp(32px,5.6vw,58px);color:var(--ink)}
-.season .ear{border-color:#3a3220;color:var(--gold);font-family:var(--f-data);letter-spacing:.06em}
-.season .dateline{border-bottom-color:var(--gold);color:var(--gold)}
+  --warn:#d9b45a; --away:#7fb0e0; color-scheme:dark }
+.gold body{background:radial-gradient(1200px 600px at 50% -200px,#16251c 0,#0a0f0c 70%) fixed}
+.gold .mast{border-top-color:var(--gold);border-bottom-color:var(--gold)}
+.gold .mast h1{font-size:clamp(32px,5.6vw,58px);color:var(--ink)}
+.gold .ear{border-color:#3a3220;color:var(--gold);font-family:var(--f-data);letter-spacing:.06em}
+.gold .dateline{border-bottom-color:var(--gold);color:var(--gold)}
 #season-band{display:grid;grid-template-columns:1fr auto;grid-template-areas:"l n" "d d";gap:10px 18px;align-items:end;padding:18px 0 14px;border-bottom:1px solid var(--rule)}
 #season-band .sb-l{grid-area:l}
 #season-band .sb-k{display:block;font-family:var(--f-display);font-size:clamp(26px,4.4vw,44px);line-height:1;letter-spacing:.02em;color:var(--gold)}
@@ -245,19 +245,19 @@ svg text{font-family:var(--f-body)}
 #season-band .sb-dots i{height:6px;background:#26332b;border-radius:1px}
 #season-band .sb-dots i.on{background:var(--gold)}
 #season-band .sb-dots i.now{box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--gold)}
-.season .tabs{background:var(--paper)}
-.season .tabs button{background:#111814;border-color:var(--rule);color:var(--ink)}
-.season .tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#1a1405}
-.season .sheet{border-color:#2b2618;box-shadow:0 0 0 1px rgba(217,180,90,.06),0 20px 60px rgba(0,0,0,.35)}
-.season .folio b{color:var(--gold)}
-.season .figs{border-top-color:var(--gold)}
-.season .figs b{color:var(--gold)}
-.season .cut{background:linear-gradient(160deg,#1b2a1f,#0f1712);border:1px solid #3a3220}
-.season .cut .tx b{color:var(--gold)}
-.season .box.dark{background:#1b1710;color:var(--ink);border-color:var(--gold)}
-.season .quiz{background:linear-gradient(135deg,#1b1710,#111814);border:1px solid var(--gold);padding:18px 20px}
-.season .quiz h3{color:var(--gold)}
-.season .archive{opacity:.75}
+.gold .tabs{background:var(--paper)}
+.gold .tabs button{background:#111814;border-color:var(--rule);color:var(--ink)}
+.gold .tabs button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#1a1405}
+.gold .sheet{border-color:#2b2618;box-shadow:0 0 0 1px rgba(217,180,90,.06),0 20px 60px rgba(0,0,0,.35)}
+.gold .folio b{color:var(--gold)}
+.gold .figs{border-top-color:var(--gold)}
+.gold .figs b{color:var(--gold)}
+.gold .cut{background:linear-gradient(160deg,#1b2a1f,#0f1712);border:1px solid #3a3220}
+.gold .cut .tx b{color:var(--gold)}
+.gold .box.dark{background:#1b1710;color:var(--ink);border-color:var(--gold)}
+.gold .quiz{background:linear-gradient(135deg,#1b1710,#111814);border:1px solid var(--gold);padding:18px 20px}
+.gold .quiz h3{color:var(--gold)}
+.gold .archive{opacity:.75}
 /* 선수 카드 hero (hero에 profile이 있을 때) */
 .hero.split.card{background:linear-gradient(120deg,#0f1a14 0,#13261b 55%,#1d2a16 100%);border-bottom:3px solid var(--gold,#d9b45a)}
 .hero.card .bigno{position:absolute;right:2%;top:-6%;z-index:0;font-family:var(--f-display);font-size:clamp(220px,38vw,440px);line-height:1;color:transparent;-webkit-text-stroke:2px rgba(217,180,90,.35);pointer-events:none}
@@ -270,3 +270,5 @@ svg text{font-family:var(--f-body)}
 .hero.card .prof li:last-child{border-right:0;margin-right:0}
 .hero.card .prof small{display:block;font-family:var(--f-data);font-size:11px;letter-spacing:.08em;color:var(--gold,#d9b45a);margin-bottom:4px}
 @media (max-width:760px){#season-band .sb-k{font-size:26px}.hero.card .prof li{font-size:18px}}
+.gold .hero.split{background:linear-gradient(120deg,#0f1a14 0,#13261b 55%,#1d2a16 100%);border-bottom:3px solid var(--gold)}
+.gold .hero .over .kicker{color:var(--gold)}

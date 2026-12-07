@@ -256,6 +256,9 @@
   function render() {
     const d = new Date(ISSUE.date + "T00:00:00+09:00");
     const dateLabel = `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일 ${WD[d.getDay()]}요일`;
+    // 조간 기본 지면은 어두운 바탕 + 금색(사용자 결정 2026-12-08)
+    document.documentElement.classList.add("gold");
+    document.documentElement.dataset.theme = "dark";
     const NOLABEL = ISSUE.live ? (/-half$/.test(ISSUE.live) ? "전반 총정리" : "후반 총정리") : `제${ISSUE.no}호`;
     document.title = `전주성 조간 ${NOLABEL}`;
     $("#dl-no").textContent = NOLABEL;
@@ -275,8 +278,6 @@
     if (ISSUE.series && ISSUE.series.kind === "season") {
       // 2026 시즌결산 연재: 어두운 금색 지면 + 1/32 진행 띠
       const s = ISSUE.series, seq = s.seq || s.total - s.n + 1;
-      document.documentElement.classList.add("season");
-      document.documentElement.dataset.theme = "dark";
       document.title = `2026 시즌결산 ${seq}/${s.total} ${s.player || ""} · 전주성 조간 ${NOLABEL}`;
       $("#ear-r").innerHTML = `2026 SEASON REVIEW<br>${esc(seq)} / ${esc(s.total)}`;
       $(".dateline span:last-child").textContent = "2026 SEASON REVIEW";
