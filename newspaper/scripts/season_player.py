@@ -172,6 +172,13 @@ def today_info(day: dt.date) -> dict | None:
     # seq: 연재 몇 번째 날(1/32, 2/32 …). 제목·탭·힌트에 쓴다. n은 출전 시간 순위(32가 가장 짧음).
     info = {"kind": "season", "seq": k + 1, "n": cur["n"], "total": s["total"], "player_id": cur["player_id"], "player": cur["name"],
             "dossier": dossier(cur["player_id"]), "prev": prev, "next": None}
+    oc = s.get("other_competitions") or {}
+    nm = cur["name"]
+    info["other_competitions"] = {
+        "note": oc.get("note"),
+        "matches": [m for m in oc.get("matches", []) if any(x.split(" ")[0] == nm for x in m.get("starters", []) + m.get("subs", []))],
+        "in_acle_squad_minutes": nm in oc.get("acle_players", []),
+    }
     if nxt:
         nd = dossier(nxt["player_id"])
         info["next"] = {**nxt, "seq": k + 2, "hint_facts": {"profile": {k: (nd.get("profile") or {}).get(k) for k in ("position", "nation", "birth", "height", "back_no")},

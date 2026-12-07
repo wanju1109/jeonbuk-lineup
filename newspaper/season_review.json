@@ -259,5 +259,156 @@
    "minutes": 3640,
    "apps": 37
   }
- ]
+ ],
+ "other_competitions": {
+  "note": "리그 밖 대회 출전(2026-12-07 조사). 순서에는 넣지 않는다(리그 밖에서만 뛴 선수 없음). 기사에 쓰기 전 공식 기록(kleague.com, 구단, the-afc.com)으로 다시 확인한다. ACLE 3·4차전 명단은 Opta 집계 사이트 두 곳 일치, 10-14 고베전 스코어 미확인.",
+  "matches": [
+   {
+    "date": "2026-02-21",
+    "comp": "K리그 슈퍼컵",
+    "opp": "대전",
+    "ha": "홈",
+    "score": "2-0 승",
+    "source": "https://www.kleague.com/match.do?year=2026&meetSeq=4&gameId=1&leagueId=4&startTabNum=2",
+    "starters": [
+     "송범근",
+     "김태환",
+     "김영빈",
+     "박지수",
+     "김태현",
+     "오베르단",
+     "맹성웅",
+     "이동준",
+     "김진규",
+     "김승섭",
+     "모따"
+    ],
+    "subs": [
+     "티아고 57'",
+     "츄마시 69'",
+     "이승우 69'",
+     "이영재 88'",
+     "진태호 88'"
+    ],
+    "scorers": [
+     "모따",
+     "티아고"
+    ]
+   },
+   {
+    "date": "2026-08-19",
+    "comp": "코리아컵 16강",
+    "opp": "당진시민축구단(K3)",
+    "ha": "홈",
+    "score": "2-2 (승부차기 3-5 패, 탈락)",
+    "source": "https://www.fotmob.com/matches/jeonbuk-hyundai-motors-fc-vs-dangjin-citizen/c69n11mf",
+    "starters": [
+     "이주현",
+     "연제운",
+     "박지수",
+     "이상명",
+     "김태현",
+     "감보아",
+     "이영재",
+     "김예건",
+     "티아고",
+     "기티스",
+     "이탈로"
+    ],
+    "subs": [
+     "강상윤 46'",
+     "한석진 58'",
+     "맹성웅 67'",
+     "콤파뇨 67'",
+     "김하준 73'",
+     "조위제 111'"
+    ],
+    "scorers": [
+     "이탈로",
+     "한석진"
+    ],
+    "note": "승부차기 김하준 실축"
+   },
+   {
+    "date": "2026-09-16",
+    "comp": "ACLE 1차전",
+    "opp": "가시와",
+    "ha": "홈",
+    "score": "2-1 승",
+    "source": "https://www.jleague.jp/match/acle/2026/091603/live/"
+   },
+   {
+    "date": "2026-10-14",
+    "comp": "ACLE 2차전",
+    "opp": "고베",
+    "ha": "원정",
+    "score": "미확인",
+    "source": "https://www.jleague.jp/match/acle/2026/101409/live/"
+   },
+   {
+    "date": "2026-10-27",
+    "comp": "ACLE 3차전",
+    "opp": "베이징 궈안",
+    "ha": "원정",
+    "score": "2-2",
+    "scorers": [
+     "모따",
+     "이영재"
+    ],
+    "source": "https://www.fotmob.com/matches/beijing-guoan-vs-jeonbuk-hyundai-motors-fc/kuo9nm"
+   },
+   {
+    "date": "2026-11-03",
+    "comp": "ACLE 4차전",
+    "opp": "조호르",
+    "ha": "홈",
+    "score": "2-0 승",
+    "source": "https://sportscafe.in/football/live/international/afc-champions-league/jeo-vs-joh-6717612/lineups"
+   },
+   {
+    "date": "2026-11-25",
+    "comp": "ACLE 5차전",
+    "opp": "가시마",
+    "ha": "원정",
+    "score": "0-3 패",
+    "source": "https://www.jleague.jp/match/acle/2026/112528/live/"
+   },
+   {
+    "date": "2026-12-02",
+    "comp": "ACLE 6차전",
+    "opp": "감바 오사카",
+    "ha": "홈",
+    "score": "1-0 승",
+    "scorers": [
+     "모따"
+    ],
+    "source": "https://www.jleague.jp/match/acle/2026/120201/live/"
+   }
+  ],
+  "acle_players": [
+   "송범근",
+   "김영빈",
+   "조위제",
+   "김태환",
+   "김태현",
+   "감보아",
+   "이영재",
+   "김진규",
+   "이동준",
+   "티아고",
+   "이승우",
+   "박지수",
+   "맹성웅",
+   "도도",
+   "이탈로",
+   "모따",
+   "최우진",
+   "강상윤",
+   "김승섭",
+   "황승준",
+   "연제운",
+   "콤파뇨",
+   "김하준"
+  ]
+ }
 }

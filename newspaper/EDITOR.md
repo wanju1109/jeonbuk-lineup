@@ -132,6 +132,7 @@ ctx `season_series`: `seq`/`total`(오늘이 몇 번째, 예 1/32), `player`, `p
 - **재료와 사실:**
   - 올 시즌 숫자는 `dossier`만 쓴다(리그 경기만, 출처 K리그 공식 기록·부가기록). 도움은 dossier에 없으니 `profile.summary/seasons`나 kleague.com 선수 기록으로 확인한다.
   - `team_when_played` / `team_when_not_played`(뛴 경기와 안 뛴 경기의 팀 성적), `pass_to_top`/`pass_from_top`(가장 많이 패스를 주고받은 동료), `events_by_15min`(시간대별 플레이), `shots`, `best_match_guess`는 흥미로운 사실의 재료다. 표본이 작으면(5경기 미만 등) 그렇다고 밝히고 과장하지 않는다.
+  - `season_series.other_competitions`: 그 선수의 슈퍼컵·코리아컵 출전(선발·교체 시각·득점)과 ACLE 출전 여부. 조사 단서이므로 공식 기록으로 다시 확인해 쓴다.
   - 좌표는 공격 방향 보정이 확인되지 않았으므로 위치(어느 쪽, 박스 안 등)를 해석해 쓰지 않는다. 슈퍼컵·코리아컵·ACL 기록은 dossier에 없으니 공식 기록에서 확인해서만 쓴다.
   - 경력·국가대표·이적·학교·유스 이력은 구단 발표, K리그·KFA 기록, 기사로 확인한다. 위키백과·나무위키는 단서로만 쓰고, 두 출처가 엇갈리면 쓰지 않는다. 출처는 list 항목 source_name/source_url에 남긴다.
   - 계약·거취는 공식 발표나 기사로 확인된 것만. 없으면 "구단 발표가 나오면 전한다"고만 쓴다. 루머는 루머 데스크 규칙대로.
