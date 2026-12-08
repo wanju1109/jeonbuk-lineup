@@ -1,0 +1,485 @@
+{
+ "no": 48,
+ "date": "2026-12-09",
+ "rows": [
+  {
+   "id": "664a57a90a",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북, 정정용 감독과 1년 만에 결별… 후임은 아직 발표 안 해",
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "8일 상호 합의 결별 발표(풋볼리스트), 차기 미발표(톱스타뉴스). 1년=2026시즌 한 시즌"
+  },
+  {
+   "id": "8b2c1a946f",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북현대가 8일 정정용 감독과 상호 합의로 동행을 마무리한다고 발표했다. 차기 감독은 발표하지 않았다. 시즌결산 2/32는 유스 출신 공격수 한석진.",
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "8일 발표·상호 합의·후임 미정 확인. 시즌결산 2/32 한석진은 ctx season_series"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "30ebc60294",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 2/32 오늘의 선수 한석진",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 2/32 player 한석진"
+  },
+  {
+   "id": "4c5186b14e",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "차기 감독 구단 발표 전",
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16296692",
+   "verdict": "일치",
+   "memo": "'전북 구단은 아직 차기 사령탑을 공식 발표하지 않은 상태다'"
+  },
+  {
+   "id": "136b7a468f",
+   "where": "1면 hero '전북, 정정용 감독과 1년' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 정정용 감독",
+   "ref": {
+    "image": "commons:정정용:260411",
+    "desc": "정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "d862f60827",
+   "where": "1면 hero '전북, 정정용 감독과 1년'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북, 정정용 감독과 1년 만에 결별… 후임은 아직 발표 안 해 / 구단은 시즌 뒤 충분한 협의 끝에 새로운 변화를 위해 동행을 마무리하기로 했다고 밝혔다",
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "보도자료: 시즌 종료 후 논의, 새로운 변화 위해 동행 마무리"
+  },
+  {
+   "id": "a3a69b1660",
+   "where": "1면 timeline '정정용 감독과 전북의 1년'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025.12 제10대 감독 선임 발표 · 김천상무를 이끌던 정 감독이 포옛 감독의 후임으로 왔다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8B%E1%85%AD%E1%86%BC-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8%2B%E1%84%89%E1%85%A1%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%8E%E1%85%A2%E1%86%B7%E1%84%91%E1%85%B5%E1%84%8B%E1%85%A5%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC--%E1%84%8C%E1%85%A610%E1%84%83%E1%85%A2-%E1%84%89%E1%85%A1%E1%84%85%E1%85%A7%E1%86%BC%E1%84%90%E1%85%A1%E1%86%B8-%E1%84%87%E1%85%AE%E1%84%8B%E1%85%B5%E1%86%B7/blt5c19e28821678027"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2025.12 선임 기사)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%8B%E1%85%AD%E1%86%BC-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8%2B%E1%84%89%E1%85%A1%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%8E%E1%85%A2%E1%86%B7%E1%84%91%E1%85%B5%E1%84%8B%E1%85%A5%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC--%E1%84%8C%E1%85%A610%E1%84%83%E1%85%A2-%E1%84%89%E1%85%A1%E1%84%85%E1%85%A7%E1%86%BC%E1%84%90%E1%85%A1%E1%86%B8-%E1%84%87%E1%85%AE%E1%84%8B%E1%85%B5%E1%86%B7/blt5c19e28821678027",
+   "verdict": "일치",
+   "memo": "제10대 사령탑 선임(2025.12.23), 김천상무 2024~2025 지휘. 포옛 후임은 톱스타뉴스"
+  },
+  {
+   "id": "d4d25bc8ff",
+   "where": "1면 timeline '정정용 감독과 전북의 1년'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.02 슈퍼컵 우승 · 첫 공식전에서 대전을 2-0으로 꺾었다.",
+   "ref": {
+    "source_name": "톱스타뉴스",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16296692"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16296692",
+   "verdict": "일치",
+   "memo": "첫 공식 대회 2월 슈퍼컵 대전 2-0 우승"
+  },
+  {
+   "id": "c448842630",
+   "where": "1면 timeline '정정용 감독과 전북의 1년'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.08.19 코리아컵 16강 탈락 · 전주에서 K3 당진시민축구단과 2-2로 비긴 뒤 승부차기에서 졌다.",
+   "ref": {
+    "source_name": "일간스포츠",
+    "source_url": "https://isplus.com/article/view/isp202608200016"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠",
+   "source_url": "https://isplus.com/article/view/isp202608200016",
+   "verdict": "일치",
+   "memo": "19일 전주월드컵경기장, K3 당진, 연장 2-2 승부차기 3-5"
+  },
+  {
+   "id": "cb07488f85",
+   "where": "1면 timeline '정정용 감독과 전북의 1년'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.12.06 리그 최종전 승리, 5위 마감 · 인천을 2-1로 꺾고 승점 55로 시즌을 마쳤다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.last 2026-12-06 전북 2-1 인천, jeonbuk pts 55 rank 5"
+  },
+  {
+   "id": "bcd2eadf5d",
+   "where": "1면 timeline '정정용 감독과 전북의 1년'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.12.08 상호 합의로 결별 발표 · 구단은 차기 감독을 발표하지 않았다.",
+   "ref": {
+    "source_name": "풋볼리스트",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "8일 보도자료 발표, 후임 선임 작업 진행 중"
+  },
+  {
+   "id": "fe98f3968f",
+   "where": "1면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "정정용 감독",
+   "ref": {
+    "image": "coach:c01",
+    "desc": "정정용 감독"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog coach:c01 = 정정용 전북 감독"
+  },
+  {
+   "id": "0fde89af74",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "한석진 (Seokjin HAN)",
+   "ref": {
+    "image": "player:20240275",
+    "desc": "한석진"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier profile name 한석진, name_en Seokjin HAN, player:20240275"
+  },
+  {
+   "id": "0d0a10ca30",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 유스 출신 공격수",
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "전주영생고(U18) 소속 준프로 계약; 포지션 FW는 dossier·뉴스서울"
+  },
+  {
+   "id": "4e7b0f5c0c",
+   "where": "2면 article '감독이 바뀌어도 유스는 남'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "감독 결별 소식이 나온 다음 날, 연재 순서가 유스 출신 공격수에게 왔다.",
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "영생고 U18 출신 준프로 → 유스 출신. 결별 발표 8일, 오늘 9일"
+  },
+  {
+   "id": "ca4c25edc8",
+   "where": "2면 article '감독이 바뀌어도 유스는 남'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "한석진은 열여섯 살에 준프로 계약을 맺었고, 지난 1월 정식 프로가 됐다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260113500322",
+   "verdict": "일치",
+   "memo": "골닷컴 한석진(16) 준프로, 전북일보 2026.1.13 정식 프로 계약"
+  },
+  {
+   "id": "de1ed627a8",
+   "where": "3면 list '한석진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[1] 전북 역대 최연소 준프로 · 2024년 5월 전주영생고(전북 U18) 2학년 때 준프로 계약을 맺었다. 당시 준프로 선수 가운데 유일한 고교 2학년이었다.",
+   "ref": {
+    "source_name": "골닷컴 (2024년 준프로 계약 기사)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "2024.5.19 기사: 역대 최연소 준프로, 유일하게 고교 2학년, 전주영생고"
+  },
+  {
+   "id": "01213d38fa",
+   "where": "3면 list '한석진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] U-17 월드컵 명단의 유일한 2007년생 · 2023년 10월 발표된 U-17 월드컵 최종 명단 21명 가운데 20명이 2006년생이었고, 한석진만 2007년생이었다. 포지션은 공격수로 올랐다.",
+   "ref": {
+    "source_name": "뉴스서울 (2023년 U-17 월드컵 명단)",
+    "source_url": "https://newsseoul.co.kr/news/view/1065597613447583"
+   },
+   "grade": "보도",
+   "source_name": "뉴스서울",
+   "source_url": "https://newsseoul.co.kr/news/view/1065597613447583",
+   "verdict": "일치",
+   "memo": "2023.10.24 최종 명단 21명, 20명 2006년생, 한석진 유일한 2007년생, FW"
+  },
+  {
+   "id": "177e695a69",
+   "where": "3면 list '한석진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[3] 코리아컵 16강에서 골 · 8월 19일 전주에서 열린 당진시민축구단과의 코리아컵 16강에서 이탈로와 함께 골을 넣었다. 전북은 2-2로 비긴 뒤 승부차기에서 졌다.",
+   "ref": {
+    "source_name": "일간스포츠",
+    "source_url": "https://isplus.com/article/view/isp202608200016"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠",
+   "source_url": "https://isplus.com/article/view/isp202608200016",
+   "verdict": "일치",
+   "memo": "19일 전주 코리아컵 16강, 이탈로와 한석진 득점, 2-2 후 승부차기 패"
+  },
+  {
+   "id": "871cd8486a",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024년 준프로 계약",
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "2024년 5월 준프로 계약"
+  },
+  {
+   "id": "c7e479bb7b",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "구단 역대 최연소",
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "전북현대 역대 최연소 준프로 선수"
+  },
+  {
+   "id": "64d9224639",
+   "where": "3면 timeline '영생고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2023.10 U-17 월드컵 최종 명단 · 전북현대U18 소속으로 발탁됐다.",
+   "ref": {
+    "source_name": "뉴스서울",
+    "source_url": "https://newsseoul.co.kr/news/view/1065597613447583"
+   },
+   "grade": "보도",
+   "source_name": "뉴스서울",
+   "source_url": "https://newsseoul.co.kr/news/view/1065597613447583",
+   "verdict": "일치",
+   "memo": "한석진(전북현대U18) 발탁, 2023.10.24 발표"
+  },
+  {
+   "id": "dec312ee12",
+   "where": "3면 timeline '영생고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024.05 준프로 계약 · 서정혁, 진태호와 함께 계약했다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.05 준프로 계약)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "서정혁(18), 진태호(18), 한석진(16) 준프로 계약"
+  },
+  {
+   "id": "89dd851f27",
+   "where": "3면 timeline '영생고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01 정식 프로 계약 · 김수형, 이한결과 함께 준프로에서 정식 프로로 계약했다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20260113500322"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260113500322",
+   "verdict": "일치",
+   "memo": "김수형, 이한결, 한석진과 정식 프로 계약 (2026.1.13)"
+  },
+  {
+   "id": "4593cab57c",
+   "where": "3면 timeline '영생고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.07.18 K리그1 데뷔 · 인천 원정, 후반 22분 교체 투입.",
+   "ref": {
+    "source_name": "서울신문",
+    "source_url": "https://m.seoul.co.kr/news/2026/07/19/20260719500092"
+   },
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://m.seoul.co.kr/news/2026/07/19/20260719500092",
+   "verdict": "일치",
+   "memo": "지난 18일 18R 인천 원정, 후반 22분 교체, K리그1 데뷔전; ctx match 2026-07-18 원정 in 후반 22'"
+  },
+  {
+   "id": "174f82deee",
+   "where": "3면 timeline '영생고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.08.19 코리아컵 16강 골 · 당진시민축구단전.",
+   "ref": {
+    "source_name": "일간스포츠",
+    "source_url": "https://isplus.com/article/view/isp202608200016"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠",
+   "source_url": "https://isplus.com/article/view/isp202608200016",
+   "verdict": "일치",
+   "memo": "당진시민축구단전 한석진 득점"
+  },
+  {
+   "id": "cbd00499d1",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 전북, 정정용 감독과 상호 합의로 결별 · 8일 구단 보도자료로 발표됐다. 후임 선임 작업은 진행 중이다.",
+   "ref": {
+    "source_name": "풋볼리스트",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "8일 보도자료, 후임 사령탑 선임 작업 진행 중"
+  },
+  {
+   "id": "3ac9682166",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 차기 감독, 결별 발표 날에도 미발표 · 벤투 전 대표팀 감독이 유력하다는 보도가 있지만 구단은 차기 사령탑을 발표하지 않았다.",
+   "ref": {
+    "source_name": "톱스타뉴스",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16296692"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16296692",
+   "verdict": "일치",
+   "memo": "벤투 유력 후보 거론, 구단 차기 사령탑 미발표"
+  },
+  {
+   "id": "393c77e6ba",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[보도] 한석진, 7월 18일 인천 원정에서 K리그1 데뷔 · 김예건과 함께 후반 22분 교체 투입됐다.",
+   "ref": {
+    "source_name": "서울신문",
+    "source_url": "https://m.seoul.co.kr/news/2026/07/19/20260719500092"
+   },
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://m.seoul.co.kr/news/2026/07/19/20260719500092",
+   "verdict": "일치",
+   "memo": "한석진·김예건 나란히 후반 22분 교체 출전, 데뷔전"
+  },
+  {
+   "id": "89447b0318",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 한석진의 K리그1 데뷔전 상대는? / A. 인천 유나이티드",
+   "grade": "보도",
+   "source_name": "서울신문",
+   "source_url": "https://m.seoul.co.kr/news/2026/07/19/20260719500092",
+   "verdict": "일치",
+   "memo": "K리그1 데뷔전 인천 유나이티드 원정"
+  }
+ ]
+}
