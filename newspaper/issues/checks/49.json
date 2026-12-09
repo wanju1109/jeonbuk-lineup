@@ -1,0 +1,374 @@
+{
+ "no": 49,
+ "date": "2026-12-10",
+ "rows": [
+  {
+   "id": "39bf8e3498",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "중학교 때부터 꾼 꿈, 안양 원정 38분으로 이뤘다",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "'중학교 때부터 꿈만 꾸던 순간이 이뤄졌다', 10/24 안양 원정 데뷔. 38분은 ctx dossier minutes 38"
+  },
+  {
+   "id": "175fdb1039",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 3/32는 전북 유스 출신 오른쪽 수비수 황승준. 10월 24일 안양 원정에서 후반 16분 교체로 들어가 38분 동안 프로 데뷔전을 치렀다.",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "전북 성골 유스, 라이트백, 10/24 안양 데뷔 확인. 후반 16분·38분은 ctx dossier matches in 후반 16', minutes 38"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "ca5f97a9a7",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 3/32 오늘의 선수 황승준",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 3/32 player 황승준"
+  },
+  {
+   "id": "e15d6b9fe4",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 4/32 힌트는 3면 퀴즈에",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series next seq 4, 3면 quiz 존재"
+  },
+  {
+   "id": "7d443c3ab0",
+   "where": "1면 hero '황승준' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "황승준 (전북현대 공식 선수 프로필)",
+   "ref": {
+    "image": "player:20250079",
+    "desc": "황승준"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20250079 = 황승준, 출처 구단 선수 프로필"
+  },
+  {
+   "id": "84119176f4",
+   "where": "1면 hero '황승준'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "황승준 / 금산중, 영생고, 용인대를 거쳐 N팀에서 1군으로 올라온 오른쪽 수비수",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "'금산중, 영생고를 거치며… 용인대 진학 후 2025시즌을 앞두고 전북 N팀으로', 라이트백 자리, 1군 콜업"
+  },
+  {
+   "id": "bdab075b3e",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "황승준의 프로 데뷔전은 10월 24일 안양 원정이었다.",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "10/24 33R 안양종합운동장 1-1, 후반 이상명 대신 투입 프로 데뷔전; ctx dossier date 2026-10-24 원정 안양"
+  },
+  {
+   "id": "3cf14b5e46",
+   "where": "2면 list '황승준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 전북 유스에서 자란 수비수 · 금산중과 영생고를 거쳐 용인대에 진학했다. 금산중과 영생고는 전북 U15와 U18 팀이다.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "'금산중, 영생고를 거치며 성장… 용인대 진학'. U15/U18 팀 이름은 facts.json u15-team, u18-team"
+  },
+  {
+   "id": "18bbd587bf",
+   "where": "2면 list '황승준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] 대학에서 돌아와 우선지명 계약 · 용인대에서 오른쪽 측면 수비수로 뛰었고, 2025년 1월 우선지명으로 전북과 프로 계약을 맺었다.",
+   "ref": {
+    "source_name": "골닷컴 (2025년 신인 계약 기사)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2025년 1월 신인 계약 기사)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d",
+   "verdict": "일치",
+   "memo": "'지난해까지 용인대에서 오른쪽 측면 수비수로 활약하며 올 시즌 우선지명으로 프로 계약', 기사 2025.01.20"
+  },
+  {
+   "id": "fd960d38e4",
+   "where": "2면 list '황승준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[3] N팀에서 다듬은 오른쪽 수비 · 2025시즌 N팀에 합류해 여러 자리를 오가다 라이트백에 자리 잡았고, 권순형 감독 아래에서 성장해 1군에 올라왔다.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "'2025시즌을 앞두고 전북 N팀으로', '멀티 플레이어… 라이트백으로 자리를 잡았다', '권순형 감독 지도 속 성장'"
+  },
+  {
+   "id": "40053b6bc2",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 유스 출신 DF",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "전북 성골 유스, 라이트백. DF·2005년생·180cm는 kleague 프로필"
+  },
+  {
+   "id": "cab30340f9",
+   "where": "2면 timeline '금산중에서 안양 원정까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "중·고교 금산중, 영생고 · 전북 U15와 U18에서 뛰었다.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "금산중·영생고 거침; U15/U18 팀명 facts.json"
+  },
+  {
+   "id": "e6676ca1b4",
+   "where": "2면 timeline '금산중에서 안양 원정까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "대학 용인대 · 오른쪽 측면 수비수로 뛰었다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2025년 1월)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d",
+   "verdict": "일치",
+   "memo": "용인대 오른쪽 측면 수비수"
+  },
+  {
+   "id": "8598ba368f",
+   "where": "2면 timeline '금산중에서 안양 원정까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025.01 우선지명 프로 계약 · 유스 출신 신인으로 전북과 계약했다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2025년 1월)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%89%E1%85%AE-7%E1%84%86%E1%85%A7%E1%86%BC%E1%84%80%E1%85%AA-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8--2025%E1%84%89%E1%85%B5%E1%84%8C%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%A2%E1%84%87%E1%85%A1%E1%84%85%E1%85%A1%E1%86%B7-%E1%84%8B%E1%85%B5%E1%86%AF%E1%84%8B%E1%85%B3%E1%84%8F%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1/blt2f8e17a7fa68dc6d",
+   "verdict": "일치",
+   "memo": "유스 출신, 우선지명 프로 계약, 기사 2025.01.20"
+  },
+  {
+   "id": "419816a78a",
+   "where": "2면 timeline '금산중에서 안양 원정까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025 N팀 합류 · 라이트백에 자리 잡았다.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "2025시즌을 앞두고 N팀, 라이트백 정착"
+  },
+  {
+   "id": "b0cb1ae300",
+   "where": "2면 timeline '금산중에서 안양 원정까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.10.24 K리그1 데뷔 · 안양 원정, 후반 16분 교체 투입, 38분 출전.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier matches 2026-10-24 원정 안양 in 후반 16' minutes 38; 데뷔는 인터풋볼 기사"
+  },
+  {
+   "id": "28b930866a",
+   "where": "3면 article '뒤지던 팀에 들어가 지키고' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 5월 3일 FC 서울-전북 경기의 김진규. 김진규는 안양전에서 황승준과 같은 시점에 교체로 들어갔다",
+   "ref": {
+    "image": "commons:김진규:250503",
+    "desc": "김진규 경기 사진. 2025.05.03 FC 서을 vs 전북"
+   },
+   "grade": "보도",
+   "source_name": "서플 (2026.10.24)",
+   "source_url": "https://supple.kr/news/cmvm1y994002rjpjlgmycciun",
+   "verdict": "일치",
+   "memo": "library desc 김진규 2025.05.03 FC 서울 vs 전북; '이상명과 이영재를 빼고 황승준과 김진규를 동시에 투입'"
+  },
+  {
+   "id": "e857b9fb6f",
+   "where": "3면 box '거취는 구단 발표를 기다린'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "그는 데뷔전 뒤 전북 팬들이 계속 기억할 수 있는 선수로 성장하고 싶다고 했다.",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "'전북 팬분들이 계속 기억할 수 있는 선수로 성장하고 싶다'"
+  },
+  {
+   "id": "6869c02524",
+   "where": "3면 quote '오른쪽 수비수 둘이 비운 '",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "오른쪽 수비수 둘이 비운 자리, 유스 출신 스물한 살이 38분 동안 지켰다",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "김태환·김태현 결장, 이상명 라이트백 선발 후 황승준 교체. 21세는 kleague 2005/08/03, 38분은 ctx"
+  },
+  {
+   "id": "8c6f48e4e7",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공식] 황승준, 2026 K리그1 1경기 출전 · K리그 공식 선수 기록에 1경기 0골 0도움으로 올라 있다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250079"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250079",
+   "verdict": "일치",
+   "memo": "2026 K리그1 1경기 0골 0도움, 27 DF 2005/08/03"
+  },
+  {
+   "id": "12ff147cc4",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[보도] 황승준, 10월 24일 안양 원정에서 프로 데뷔 · 이상명 대신 교체로 들어갔다. 전북 유스와 N팀을 거친 선수다.",
+   "ref": {
+    "source_name": "인터풋볼",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼 (2026.10.25)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=697134",
+   "verdict": "일치",
+   "memo": "후반 이상명 대신 교체 데뷔, 유스·N팀 경로"
+  },
+  {
+   "id": "0226793d95",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 안양전, 후반 추가시간 티아고 동점골로 1-1 · 황승준과 김진규가 함께 교체 투입됐다.",
+   "ref": {
+    "source_name": "서플",
+    "source_url": "https://supple.kr/news/cmvm1y994002rjpjlgmycciun"
+   },
+   "grade": "보도",
+   "source_name": "서플 (2026.10.24)",
+   "source_url": "https://supple.kr/news/cmvm1y994002rjpjlgmycciun",
+   "verdict": "일치",
+   "memo": "후반 추가시간 동점, 1-1, 황승준·김진규 동시 투입"
+  },
+  {
+   "id": "6eabff45d9",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 황승준의 K리그1 데뷔전 상대는? / A. FC 안양",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier first 2026-10-24 opp 안양, 시즌 유일 출전; 프로 데뷔는 인터풋볼"
+  }
+ ]
+}
