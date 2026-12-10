@@ -1,0 +1,537 @@
+{
+ "no": 50,
+ "date": "2026-12-11",
+ "rows": [
+  {
+   "id": "80e40cd887",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북, 제11대 감독에 파울루 벤투 선임… 2028년까지 2년 계약",
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "10일 발표, 제11대, 2028년까지 2년 계약 원문 확인"
+  },
+  {
+   "id": "1d9f61ae72",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북현대가 10일 파울루 벤투 감독을 제11대 사령탑으로 선임했다. 포르투갈 코치 4명이 함께 오고, 벤투 감독은 1월 입국한다. 시즌결산 4/32는 유스 출신 미드필더 진태호.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "10일 선임·제11대(SBS), 포르투갈 출신 코치 4명·내년 1월 입국(스포티비) 확인. 진태호 유스 출신은 일간투데이"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "6545e78424",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "새 감독 파울루 벤투 · 2028년까지",
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "2028년까지 2년 계약"
+  },
+  {
+   "id": "be3cd11815",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 4/32 오늘의 선수 진태호",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 4/32 player 진태호"
+  },
+  {
+   "id": "8fa0b6dddc",
+   "where": "1면 hero '전북, 제11대 감독에 파' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 파울루 벤투 감독",
+   "ref": {
+    "image": "bento",
+    "desc": "파울루 벤투 감독 상반신. 세로에 가까움"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library.json bento desc: 파울루 벤투 감독 상반신"
+  },
+  {
+   "id": "742a3a1f34",
+   "where": "1면 hero '전북, 제11대 감독에 파'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북, 제11대 감독에 파울루 벤투 선임 / 2028년까지 2년 계약. 포르투갈 코치 4명이 함께 오고, 감독은 1월 입국한다",
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "포르투갈 출신 코치 4명, 내년 1월 입국, 2028년까지 2년 원문 확인"
+  },
+  {
+   "id": "ae72ff6fe1",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간은 2028년까지 2년이고, 세부 조건은 공개하지 않았다.",
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "2028년까지 2년, 세부 조건 상호 합의로 비공개"
+  },
+  {
+   "id": "7df967328a",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "수상·징계·부상"
+   ],
+   "text": "한국을 떠난 지 4년 만의 복귀이고, K리그 구단을 맡는 것은 처음이다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "약 4년 만에 한국으로 돌아오게 됐다 / K리그 구단을 지휘하는 것은 이번이 처음"
+  },
+  {
+   "id": "05d9203200",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간 · 2028년까지 · 2년",
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "2028년까지 2년 계약"
+  },
+  {
+   "id": "b749a1c759",
+   "where": "2면 timeline '벤투 감독이 걸어온 길'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2010~2014 포르투갈 대표팀 · 유로 2012 4강에 올랐다.",
+   "ref": {
+    "source_name": "스포티비뉴스",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "2010~2014 포르투갈 대표팀, 유로 2012 준결승"
+  },
+  {
+   "id": "eb7034dc3d",
+   "where": "2면 timeline '벤투 감독이 걸어온 길'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2018.08~2022 한국 대표팀 · 2022 카타르 월드컵 16강.",
+   "ref": {
+    "source_name": "SBS",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319"
+   },
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "2018년 8월부터 2022 카타르 월드컵까지, 16강"
+  },
+  {
+   "id": "0e67e1e8f2",
+   "where": "2면 timeline '벤투 감독이 걸어온 길'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2023~ UAE 대표팀 · 지난해 3월 결별했다.",
+   "ref": {
+    "source_name": "SBS",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319"
+   },
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "2023년부터 UAE, 지난해 3월 결별"
+  },
+  {
+   "id": "2c7283ac50",
+   "where": "2면 timeline '벤투 감독이 걸어온 길'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.12.10 전북 제11대 감독 · 2028년까지 2년 계약.",
+   "ref": {
+    "source_name": "SBS",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319"
+   },
+   "grade": "보도",
+   "source_name": "SBS",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "10일 발표, 제11대, 2028년까지 2년"
+  },
+  {
+   "id": "5b89532e2c",
+   "where": "2면 article '새 감독에게 남은 시간' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 전주월드컵경기장 내부 전경",
+   "ref": {
+    "image": "commons:전주월드컵경기장:13",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 내부 전경"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library.json commons:전주월드컵경기장:13 desc: 전주월드컵경기장 내부 전경"
+  },
+  {
+   "id": "34415a10b7",
+   "where": "2면 article '새 감독에게 남은 시간'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "겨울 이적시장과 전지훈련까지 시간이 길지 않다.",
+   "grade": "의견",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "조간의 전망"
+  },
+  {
+   "id": "a63dd3f6f4",
+   "where": "3면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "진태호 (Tae JIN)",
+   "ref": {
+    "image": "player:20240273",
+    "desc": "진태호"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx photo_catalog player:20240273 진태호, 영문명 Tae JIN(dossier profile)"
+  },
+  {
+   "id": "9d21433a91",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 유스 출신 MF",
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "전북현대 유스 시스템에서 성장, MF(K리그 공식 포지션)"
+  },
+  {
+   "id": "76252abda2",
+   "where": "3면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "올해 하반기 용인 임대",
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "2026.07.10 6개월 임대 계약 발표"
+  },
+  {
+   "id": "bdc40ace3f",
+   "where": "3면 article '진태호, 후반에 들어가 바'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "7월 10일에는 K리그2 용인FC로 6개월 임대를 떠났다.",
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "입력 2026.07.10, 6개월 임대, K리그2 용인FC"
+  },
+  {
+   "id": "fbf9e4e2ee",
+   "where": "3면 figs '진태호의 2026 리그'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "K리그2 용인 임대 · 16경기 2도움",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20240273",
+   "verdict": "일치",
+   "memo": "K리그2 용인 16경기 0골 2도움"
+  },
+  {
+   "id": "ff195343d0",
+   "where": "4면 list '진태호에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 고교 시절 준프로 계약 · 전북 U18 전주영생고에서 뛰던 2024년 5월 서정혁, 한석진과 함께 준프로 계약을 맺었다.",
+   "ref": {
+    "source_name": "골닷컴 (2024년 준프로 계약 기사)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "2024.05.19 기사, 전주영생고(U-18) 서정혁·진태호·한석진 준프로 계약"
+  },
+  {
+   "id": "0d3bb95731",
+   "where": "4면 list '진태호에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] 데뷔 두 경기 만의 결승골 도움 · 2025년 4월 26일 수원FC 원정에서 교체로 들어가 추가시간 전진우의 결승골을 도왔다. 전북은 2-1로 이겼다.",
+   "ref": {
+    "source_name": "OSEN (2025.04.27)",
+    "source_url": "https://osen.co.kr/article/G1112555759"
+   },
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112555759",
+   "verdict": "일치",
+   "memo": "2025.4.26 수원FC전, 후반 29분 투입, 추가시간 6분 전진우 결승골 도움, 2-1, 두 경기 만에 공격 포인트"
+  },
+  {
+   "id": "a01ebaa5da",
+   "where": "4면 list '진태호에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] U-17 월드컵과 U-20 아시안컵 · 연령별 대표로 FIFA U-17 월드컵과 AFC U-20 아시안컵에 나섰다.",
+   "ref": {
+    "source_name": "일간투데이 (2026.07.10)",
+    "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236"
+   },
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "FIFA U-17 월드컵과 AFC U-20 아시안컵 대표팀에서 활약"
+  },
+  {
+   "id": "e6a3553bc0",
+   "where": "4면 timeline '영생고에서 용인까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "고교 전주영생고 · 전북 U18에서 뛰었다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "U-18 유스 전주영생고에서 활약"
+  },
+  {
+   "id": "deb2e6cdfb",
+   "where": "4면 timeline '영생고에서 용인까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024.05 준프로 계약 · 영생고 재학 중 전북과 계약했다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%B4-%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%89%E1%85%A5%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A7%E1%86%A8-%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%90%E1%85%A2%E1%84%92%E1%85%A9-%E1%84%92%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%8C%E1%85%B5%E1%86%AB-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%91%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%80%E1%85%A8%E1%84%8B%E1%85%A3%E1%86%A8-%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF/blt7a1a1aa8021356c8",
+   "verdict": "일치",
+   "memo": "2024.05.19 준프로 계약, 영생고 재학 중"
+  },
+  {
+   "id": "9c38ea5ca5",
+   "where": "4면 timeline '영생고에서 용인까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025.04.26 K리그1 첫 도움 · 수원FC 원정, 전진우 결승골.",
+   "ref": {
+    "source_name": "OSEN",
+    "source_url": "https://osen.co.kr/article/G1112555759"
+   },
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112555759",
+   "verdict": "일치",
+   "memo": "수원종합운동장 수원FC전 전진우 결승골 도움"
+  },
+  {
+   "id": "8bc6b9d1f2",
+   "where": "4면 timeline '영생고에서 용인까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.03.08 올 시즌 첫 리그 출전 · 김천 원정, 후반 10분 교체 투입.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier matches 2026-03-08 김천 원정 in 후반 10' 42분"
+  },
+  {
+   "id": "2f68842053",
+   "where": "4면 timeline '영생고에서 용인까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.07.10 용인FC 임대 · 6개월 임대로 K리그2에서 뛰었다.",
+   "ref": {
+    "source_name": "일간투데이",
+    "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236"
+   },
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "2026.07.10 6개월 임대, K리그2 용인FC"
+  },
+  {
+   "id": "16bbc70702",
+   "where": "4면 box '거취는 구단 발표를 기다린'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "진태호의 용인 임대는 6개월 계약이었다.",
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "6개월 임대 계약"
+  },
+  {
+   "id": "802f0479ba",
+   "where": "4면 box '거취는 구단 발표를 기다린'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "새 감독 체제에서 유스 출신 미드필더가 다시 전주성 그라운드를 밟을 수 있을지가 남은 이야기다.",
+   "grade": "의견",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "조간의 전망"
+  },
+  {
+   "id": "1c07795b7b",
+   "where": "5면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 벤투 감독 선임, 2028년까지 2년 계약 · 세부 조건은 공개하지 않았다. 포르투갈 코치 4명이 함께 온다.",
+   "ref": {
+    "source_name": "스포티비뉴스",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "2028년까지 2년(세부 조건 비공개는 SBS), 포르투갈 출신 지도자 4명"
+  },
+  {
+   "id": "64a35c76a8",
+   "where": "5면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 벤투 감독 1월 입국, 해외 전지훈련으로 새 시즌 준비 · 비자 등 행정 절차를 마친 뒤 전지훈련에 나선다.",
+   "ref": {
+    "source_name": "스포티비뉴스",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024666",
+   "verdict": "일치",
+   "memo": "내년 1월 입국, 비자 등 행정 절차 후 해외 전지훈련"
+  },
+  {
+   "id": "2dc83a21a0",
+   "where": "5면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[공식] 진태호, 2026 K리그1 3경기·K리그2 16경기 출전 · K리그 공식 선수 기록에 K리그2 용인 소속 2도움이 올라 있다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20240273"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20240273",
+   "verdict": "일치",
+   "memo": "2026 K리그1 전북 3경기, K리그2 용인 16경기 2도움"
+  },
+  {
+   "id": "df287aef1c",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 진태호가 올해 하반기 임대로 뛴 팀은? / A. 용인FC",
+   "grade": "보도",
+   "source_name": "일간투데이",
+   "source_url": "https://www.dtoday.co.kr/news/articleView.html?idxno=780236",
+   "verdict": "일치",
+   "memo": "용인FC 임대 영입"
+  }
+ ]
+}
