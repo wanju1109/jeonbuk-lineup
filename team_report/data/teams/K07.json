@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k07-sm.png",
   "home_url": "https://www.dragons.co.kr",
   "season": "2026",
-  "generated_at": "2026-12-09T11:29:45+09:00",
+  "generated_at": "2026-12-10T15:46:19+09:00",
   "table": {
     "rank": 16,
     "teams": 17,
@@ -170,7 +170,7 @@
     "history": [
       {
         "round": 1,
-        "rank": 1,
+        "rank": 3,
         "points": 3,
         "played": 1,
         "gd": 3
@@ -421,7 +421,7 @@
         "gd": -19
       }
     ],
-    "best_rank": 1,
+    "best_rank": 3,
     "worst_rank": 16,
     "first_half": {
       "played": 17,
@@ -770,7 +770,7 @@
   ],
   "squad": {
     "size": 35,
-    "avg_age": 26.7,
+    "avg_age": 26.8,
     "foreign": 4,
     "top_scorers": [
       {
@@ -791,7 +791,7 @@
         "name": "하남",
         "position": "FW",
         "back_no": 9,
-        "age": 27,
+        "age": 28,
         "apps": 24,
         "goals": 5,
         "assists": 2,
@@ -889,7 +889,7 @@
         "name": "하남",
         "position": "FW",
         "back_no": 9,
-        "age": 27,
+        "age": 28,
         "apps": 24,
         "goals": 5,
         "assists": 2,
