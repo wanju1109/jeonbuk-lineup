@@ -1,0 +1,397 @@
+{
+ "no": 51,
+ "date": "2026-12-12",
+ "rows": [
+  {
+   "id": "8cb6c627e6",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "등번호 1번 골키퍼, 강원전 101분 동안 골문을 지켰다",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier: 등번호 1(profile.back_no), 2026-07-04 강원전 minutes 101"
+  },
+  {
+   "id": "066e2a71e3",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 5/32는 골키퍼 이주현. 김천에서 정정용 감독의 지도를 받고 1월 전북에 왔고, 7월 4일 강원전에서 송범근 대신 선발로 나서 101분을 뛰었다.",
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107",
+   "verdict": "일치",
+   "memo": "김천 상무 제자·1월 6일 영입(트윅), 송범근 휴식·선발(머니투데이), 101분은 ctx minutes"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx standings 전북 rank 5 pts 55"
+  },
+  {
+   "id": "f9a278ce53",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 5/32 오늘의 선수 이주현",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 5 total 32 player 이주현"
+  },
+  {
+   "id": "801fdc0771",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 6/32는 공격수 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next seq 6, position FW"
+  },
+  {
+   "id": "2df7eb7bfb",
+   "where": "1면 hero '이주현' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이주현 (전북현대 GK)",
+   "ref": {
+    "image": "player:20190057",
+    "desc": "이주현"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20190057 프로필 사진, 포지션 GK(K리그 기록)"
+  },
+  {
+   "id": "5143b20947",
+   "where": "1면 hero '이주현'",
+   "kind": "제목",
+   "risk": [],
+   "text": "이주현 / 송범근이 쉰 날, 1번 골키퍼가 강원전 골문을 지켰다",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202",
+   "verdict": "일치",
+   "memo": "\"골키퍼 송범근도 휴식을 부여받았고, 대신 이주현이 선발 골문을 지켰다\" 확인, 등번호 1 K리그 기록"
+  },
+  {
+   "id": "7813802acd",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "7월 4일 전주월드컵경기장에서 열린 16라운드 강원전에 선발로 나서 101분 동안 골문을 지켰다.",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202",
+   "verdict": "일치",
+   "memo": "4일 전주월드컵경기장 16라운드 강원전, 이주현 선발 확인. 101분은 ctx minutes"
+  },
+  {
+   "id": "4dc90535fd",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이주현은 1월 6일 전북 입단 때 \"전주성의 뜨거운 열기를 등에 업고 뛰는 순간이 기다려진다\"고 말했다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260106500023",
+   "verdict": "일치",
+   "memo": "2026-01-06 웹승인 기사, 입단 소감 문장 원문 일치"
+  },
+  {
+   "id": "07b0e17511",
+   "where": "2면 list '이주현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 부천에서 시작한 프로 생활 · 2019년 부천FC1955에서 프로 생활을 시작했다. K리그 공식 기록에 남은 부천 시절 출전은 K리그2 10경기다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057",
+   "verdict": "일치",
+   "memo": "2019 부천 데뷔(전북일보 \"2019년 부천FC1955에서 데뷔\"), 부천 K리그2 10경기는 K리그 공식 팀별 기록"
+  },
+  {
+   "id": "d60db289c4",
+   "where": "2면 list '이주현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[2] 김천에서 정정용 감독의 지도를 받았다 · 2024년 김천 상무에 입대했고, 2025시즌 K리그1 14경기에서 5번 무실점 경기를 했다. 트윅은 그를 정정용 감독의 김천 상무 제자로 소개했다.",
+   "ref": {
+    "source_name": "트윅 (2026.01.06)",
+    "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107",
+   "verdict": "일치",
+   "memo": "\"2024년 김천 상무 입대\", \"김천 상무 제자\" 확인. 2025 K1 14경기 5 클린시트는 kleague 기록과 일치"
+  },
+  {
+   "id": "8c262ec155",
+   "where": "2면 list '이주현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 가장 많이 공을 준 동료는 박지수 · 강원전에서 이주현의 패스 55개 가운데 18개가 박지수에게, 16개가 김영빈에게 갔다. K리그 부가기록 기준이다.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier pass_to_top 박지수 18, 김영빈 16, 패스 성공47+실패8=55"
+  },
+  {
+   "id": "cdcfe1ddb0",
+   "where": "2면 timeline '부천에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2019 부천FC1955 입단 · K리그2 부천에서 프로 생활을 시작했다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20260106500023"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260106500023",
+   "verdict": "일치",
+   "memo": "\"2019년 부천FC1955에서 데뷔한 그는 K리그2에서\" 확인"
+  },
+  {
+   "id": "5899398d4c",
+   "where": "2면 timeline '부천에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2021~2023 부천 K리그2 10경기 · 2021년 2경기, 2022년 3경기, 2023년 5경기에 나섰다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057",
+   "verdict": "일치",
+   "memo": "2021 2, 2022 3, 2023 5 출장 확인"
+  },
+  {
+   "id": "9fbc8ea155",
+   "where": "2면 timeline '부천에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2024~2025 김천 상무 · 2025시즌 K리그1 14경기 15실점, 무실점 5경기.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057",
+   "verdict": "일치",
+   "memo": "2025 김천 14출장 15실점 5클린시트 확인, 2024 입대는 전북일보"
+  },
+  {
+   "id": "32171d1492",
+   "where": "2면 timeline '부천에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01.06 전북 입단 · 송범근과 함께 골키퍼진을 꾸렸다.",
+   "ref": {
+    "source_name": "트윅",
+    "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107",
+   "verdict": "일치",
+   "memo": "2026-01-06 기사, \"베테랑 송범근과 함께 ... 골키퍼 라인\" 확인"
+  },
+  {
+   "id": "369dd48426",
+   "where": "2면 timeline '부천에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.07.04 강원전 선발 · 16라운드 홈경기에서 101분을 뛰었다.",
+   "ref": {
+    "source_name": "머니투데이",
+    "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202",
+   "verdict": "일치",
+   "memo": "16라운드 홈 강원전 선발 확인, 101분은 ctx minutes"
+  },
+  {
+   "id": "f13d8cc379",
+   "where": "3면 article '휴식기 뒤 첫 경기, 송범' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이승우. 이승우는 강원전에서 만회골을 넣었다",
+   "ref": {
+    "image": "commons:이승우:260411",
+    "desc": "이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202",
+   "verdict": "일치",
+   "memo": "사진 desc 2026.04.11 FC 서울 vs 전북 이승우; 후반 29분 이승우 득점(VAR) 확인"
+  },
+  {
+   "id": "5be04f5183",
+   "where": "3면 article '휴식기 뒤 첫 경기, 송범'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "휴식기 뒤 첫 경기, 송범근 대신 선 골문",
+   "grade": "보도",
+   "source_name": "supple",
+   "source_url": "https://supple.kr/news/cmr6duv9i000xf4k6fe8rmyz1",
+   "verdict": "일치",
+   "memo": "\"휴식기 이후 첫 경기, 그것도 홈에서 패한 것\" 확인. 송범근 명단 제외(휴식)도 확인"
+  },
+  {
+   "id": "5e46d35f54",
+   "where": "3면 article '휴식기 뒤 첫 경기, 송범'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "7월 4일 강원전은 휴식기 뒤 첫 경기였다.",
+   "grade": "보도",
+   "source_name": "supple",
+   "source_url": "https://supple.kr/news/cmr6duv9i000xf4k6fe8rmyz1",
+   "verdict": "일치",
+   "memo": "\"휴식기 이후 첫 경기, 그것도 홈에서 패한 것\" 확인. 송범근 명단 제외(휴식)도 확인"
+  },
+  {
+   "id": "0d8c9697f1",
+   "where": "3면 table '선수 TMI · 이주현'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그 통산 · 25경기 30실점",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057",
+   "verdict": "일치",
+   "memo": "통산 출장 25 실점 30 확인"
+  },
+  {
+   "id": "6105d2fb98",
+   "where": "3면 table '선수 TMI · 이주현'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "입단 때 다짐 · 뒷문을 든든히 지키겠다",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20260106500023",
+   "verdict": "일치",
+   "memo": "입단 소감 \"뒷문을 든든히 지키겠다\" 확인"
+  },
+  {
+   "id": "f4ad25211f",
+   "where": "3면 quiz '내일의 선수 6/32 · '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 11월 21일 서울과의 홈경기 선발이었다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts.first_match 2026-11-21 홈 서울 starter true"
+  },
+  {
+   "id": "96c66c0a95",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공식] 이주현, 2026 K리그1 1경기 2실점 · K리그 공식 선수 기록에 전북 1경기 2실점으로 올라 있다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190057",
+   "verdict": "일치",
+   "memo": "2026 전북 K리그1 1출장 2실점"
+  },
+  {
+   "id": "5eadf50753",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 이주현, 1월 6일 전북 입단 · 정정용 감독의 김천 상무 시절 제자로, 감독 부임 뒤 두 번째 영입이었다.",
+   "ref": {
+    "source_name": "트윅",
+    "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/06/20260106500107",
+   "verdict": "일치",
+   "memo": "\"정정용 신임 감독의 2호 인재 영입\", \"김천 상무 제자\", 1월 6일 기사"
+  },
+  {
+   "id": "230b263a49",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[보도] 강원전, 송범근 휴식으로 이주현 선발 · 전북은 강원에 1-2로 졌다.",
+   "ref": {
+    "source_name": "머니투데이",
+    "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/07/04/2026070416210430202",
+   "verdict": "일치",
+   "memo": "송범근 휴식·이주현 선발, 1-2 패 확인"
+  }
+ ]
+}
