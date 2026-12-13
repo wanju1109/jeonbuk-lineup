@@ -1,0 +1,454 @@
+{
+ "no": 53,
+ "date": "2026-12-14",
+ "rows": [
+  {
+   "id": "df021acb8e",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "브라질에서 온 30번, 경기 막판에 가장 바빴다",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "events_by_15min: 후반 추가시간 34·75-90분 25로 가장 많음, back_no 30, nation 브라질"
+  },
+  {
+   "id": "0adcfbc0d7",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "시즌결산 7/32는 브라질 공격수 도도. 8월 전북에 완전 영입돼 K리그1 8경기에 나섰고, 교체로 들어간 경기 막판에 기록된 플레이가 가장 많았다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374",
+   "verdict": "일치",
+   "memo": "공식 기록 8경기 출전 재확인 + 일간스포츠 8/11 '완전 영입' 원문 재확인, 막판 기록은 ctx events_by_15min"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "dbc57da20b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 7/32 오늘의 선수 도도",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 7, total 32, player 도도"
+  },
+  {
+   "id": "b6464f784a",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 8/32는 공격수 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next seq 8, position FW"
+  },
+  {
+   "id": "b20609fcac",
+   "where": "1면 hero '도도' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "도도 (전북현대 FW)",
+   "ref": {
+    "image": "player:20260374",
+    "desc": "도도"
+   },
+   "grade": "사진정보",
+   "source_name": "photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20260374 도도 FW 프로필 사진"
+  },
+  {
+   "id": "c83037c86b",
+   "where": "1면 hero '도도'",
+   "kind": "제목",
+   "risk": [],
+   "text": "도도 / 8월에 온 브라질 공격수, 교체로 들어가 막판을 책임졌다",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "8/11 영입 보도 재확인, matches 7경기 중 6경기 교체(9/12 포함 8경기 중 7경기 교체), 막판 기록은 events_by_15min"
+  },
+  {
+   "id": "99ce6dd46d",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "도도는 브라질 출신 공격수로, 본명은 비니시우스 호드리게스 아델리누 두스 산투스다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374",
+   "verdict": "일치",
+   "memo": "공식 선수 기록 영문명 VINICIUS RODRIGUES ADELINO DOS SANTOS, 국적 브라질, FW. 한글 표기는 일간스포츠 원문"
+  },
+  {
+   "id": "abbe245185",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 8월 11일 그의 완전 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 '전북은 11일 ... 완전 영입했다고 밝혔다', 등록일 2026.08.11"
+  },
+  {
+   "id": "1c57011fd3",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "선발은 10월 31일 대전과의 홈경기 한 번이었고, 나머지 7경기는 후반 교체로 들어갔다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches: 10-31 대전 홈 starter true, 나머지 교체. 9/12 서울전은 c_report/data/169.json 후반 25' 투입. 공식 8경기와 일치"
+  },
+  {
+   "id": "bdd64127ff",
+   "where": "2면 list '도도에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 산투스 유스 출신이다 · 브라질 산투스와 페호비아리아 유스를 거쳐 고이아스, 빌라 노바, 폰치 프레타, 나우치쿠에서 뛰었다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 유스 '산투스','페호비아리아', 프로팀 고이아스·빌라 노바·폰치 프레타·나우치쿠"
+  },
+  {
+   "id": "66f63e3a73",
+   "where": "2면 list '도도에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[2] 지난해 브라질 2부에서 44경기를 뛰었다 · 2025시즌 빌라 노바 소속으로 브라질 세리에 B 44경기 3골 4도움을 남겼다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 2025 빌라 노바 세리에B 44경기 3골 4도움"
+  },
+  {
+   "id": "e9abcf3079",
+   "where": "2면 list '도도에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 올해 브라질에서 먼저 5골을 넣고 왔다 · 전북에 오기 전 나우치쿠에서 25경기에 나섰고, 세리에 B 16경기에서 5골 2도움을 올렸다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 나우치쿠 25경기, 세리에B 16경기 5골 2도움"
+  },
+  {
+   "id": "047c3eff47",
+   "where": "2면 timeline '브라질 2부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025 빌라 노바에서 세리에 B 44경기 · 3골 4도움.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 2025 빌라 노바 세리에B 44경기 3골 4도움"
+  },
+  {
+   "id": "fe8ed0b8bd",
+   "where": "2면 timeline '브라질 2부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026 (입단 전) 나우치쿠에서 25경기 · 세리에 B 16경기 5골 2도움.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 나우치쿠 25경기, 세리에B 16경기 5골 2도움"
+  },
+  {
+   "id": "2391e4b203",
+   "where": "2면 timeline '브라질 2부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.08.11 전북 완전 영입 발표 · 측면과 중앙을 오갈 수 있는 공격 자원으로 소개됐다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.11)",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 '측면과 중앙을 오갈 수 있는 공격 자원', 11일 완전 영입"
+  },
+  {
+   "id": "2b4e8affaa",
+   "where": "2면 timeline '브라질 2부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.09.09 K리그1 첫 출전 · 강원 원정, 후반 30분 교체 투입. 1-1 무승부.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.first 2026-09-09, matches[0] 강원 원정 1-1, in 후반 30'"
+  },
+  {
+   "id": "26104e2b2f",
+   "where": "2면 timeline '브라질 2부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2026.10.31 첫 선발 · 대전과의 홈경기 0-0, 후반 23분까지 뛰었다.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "matches 10-31 대전 홈 0-0 starter true, out 후반 23' (유일한 선발)"
+  },
+  {
+   "id": "aa2b683095",
+   "where": "3면 article '8경기 가운데 7경기가 교' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 9월 12일 전북-FC 서울 경기의 이탈로. 도도는 이 경기에 후반 25분 교체로 들어갔다",
+   "ref": {
+    "image": "commons:Italo:260912",
+    "desc": "Italo 경기 사진. 2026.09.12 전북 vs FC 서울"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 9월 12일 서울전 기록",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc 'Italo 경기 사진. 2026.09.12 전북 vs FC 서울'. 덧붙인 줄은 9/12 경기 기록 도도 in_label 후반 25'"
+  },
+  {
+   "id": "28cd5c7d3a",
+   "where": "3면 article '8경기 가운데 7경기가 교'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "가장 오래 뛴 경기는 10월 31일 대전과의 홈경기다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "matches minutes 최대 70 (10-31 대전)"
+  },
+  {
+   "id": "6b35c79a74",
+   "where": "3면 article '8경기 가운데 7경기가 교'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 선발로 나서 후반 23분까지 뛰었고, 슈팅 2개를 기록했다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "shots: 10-31 벗어난 슈팅 1, 유효 슈팅(막힘) 1 = 2개, out 후반 23'"
+  },
+  {
+   "id": "8cac4b0f5b",
+   "where": "3면 article '8경기 가운데 7경기가 교'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "교체로 들어가 가장 오래 뛴 경기는 9월 20일 광주와의 홈경기다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "교체 경기 중 9-20 광주 in 후반 14' 40분이 최대(9/12는 후반 25' 투입)"
+  },
+  {
+   "id": "bf7c3af791",
+   "where": "3면 article '8경기 가운데 7경기가 교'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 골은 다음 시즌으로 넘어갔다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374",
+   "verdict": "일치",
+   "memo": "공식 기록 2026 득점 0 재확인"
+  },
+  {
+   "id": "31de6aae52",
+   "where": "3면 table '선수 TMI · 도도'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "영입 당시 소개된 강점 · 전진 드리블과 1대1 돌파",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 '전진 드리블과 1대1 돌파가 강점이다'"
+  },
+  {
+   "id": "7ba7f1f458",
+   "where": "3면 table '선수 TMI · 도도'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "입단 소감 · 전북에 합류해 기쁘고 영광스럽다",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 '훌륭한 클럽에 합류하게 돼 기쁘고 영광스럽다'"
+  },
+  {
+   "id": "ff2bdcf5e9",
+   "where": "3면 quiz '내일의 선수 8/32 · '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 8월 8일 제주와의 홈경기, 후반 22분 교체 투입이었다. 그 경기에서 경고를 받았다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts.first_match 2026-08-08 제주 홈, in 후반 22', yellow 1"
+  },
+  {
+   "id": "f950478bc4",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[공식] 도도, 2026 K리그1 8경기 출전 · K리그 공식 선수 기록에 8경기 0골 0도움으로 올라 있다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374"
+   },
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20260374",
+   "verdict": "일치",
+   "memo": "공식 선수 기록 2026 출장 8, 득점 0, 도움 0 재확인"
+  },
+  {
+   "id": "e20167daa9",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 도도, 8월 전북 완전 영입 · 공격형 미드필더로, 좌우 측면도 소화한다고 소개됐다.",
+   "ref": {
+    "source_name": "일간스포츠",
+    "source_url": "https://isplus.com/article/view/isp202608110098"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 '공격형 미드필더를 비롯해 좌우 측면 공격수까지 소화'"
+  },
+  {
+   "id": "f20bbf8514",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 도도가 거친 브라질 유스팀 두 곳은? / A. 산투스와 페호비아리아",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.11)",
+   "source_url": "https://isplus.com/article/view/isp202608110098",
+   "verdict": "일치",
+   "memo": "원문 유스 산투스·페호비아리아"
+  },
+  {
+   "id": "0c5aa320d5",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 도도의 첫 선발 경기 상대는? / A. 대전 (10월 31일, 0-0)",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털(ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "matches 10-31 대전 홈 0-0 starter true, out 후반 23' (유일한 선발)"
+  }
+ ]
+}
