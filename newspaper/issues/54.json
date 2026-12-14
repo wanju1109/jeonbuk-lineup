@@ -55,10 +55,11 @@
      "variant": "lead",
      "byline": "전주성 조간 편집부",
      "paragraphs": [
-      "어제 퀴즈의 정답은 콤파뇨다. 츄마시, 한석진, 황승준, 진태호, 이주현, 전병관, 도도에 이어 시즌결산 여덟 번째 선수다.",
+      "어제 퀴즈의 정답은 콤파뇨다. 시즌결산 여덟 번째 선수다.",
       "콤파뇨는 지난해 10월 18일 수원FC와의 홈경기에서 전반 2분 선제골을 넣었다. 전북이 2-0으로 이긴 그 경기에서 상대 골문 앞에서 다쳐 전반 33분 교체됐다.",
       "십자인대 부상이었다. 콤파뇨는 10개월 재활을 거쳐 올해 8월 8일 제주와의 홈경기에서 다시 출전 명단에 올랐고, 후반 22분 교체로 들어갔다.",
-      "K리그 공식 기록에 따르면 올 시즌 K리그1 6경기 226분을 뛰었다. 유일한 선발 경기였던 11월 8일 강원 원정에서 직접 얻은 페널티킥을 차 넣었다."
+      "K리그 공식 기록에 따르면 올 시즌 K리그1 6경기 226분을 뛰었다. 유일한 선발 경기였던 11월 8일 강원 원정에서 직접 얻은 페널티킥을 차 넣었다.",
+      "콤파뇨는 전북을 떠난다. 스포티비뉴스는 3일 전북과 콤파뇨의 결별이 확정됐다고 보도했다. 올 시즌으로 계약이 끝나고 재계약은 맺지 않았다는 내용이다. 구단의 공식 발표는 아직 없다."
      ],
      "rule_top": false,
      "kicker": null,
@@ -301,6 +302,17 @@
        "label": null,
        "state": null,
        "value": null
+      },
+      {
+       "date": "2026.12.03",
+       "title": "전북과 결별 보도",
+       "text": "올 시즌으로 계약이 끝나고 재계약은 맺지 않았다.",
+       "source_name": "스포티비뉴스 (2026.12.03)",
+       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
       }
      ],
      "variant": null,
@@ -485,7 +497,7 @@
   },
   {
    "tab": "시즌결산 · 다음 시즌",
-   "teaser": "복귀 뒤 6경기와 내일의 선수 힌트",
+   "teaser": "복귀 뒤 6경기, 전북과의 작별, 내일의 선수 힌트",
    "folio": "시즌결산 8/32 · 다음 시즌",
    "blocks": [
     {
@@ -692,12 +704,12 @@
      "type": "box",
      "span": 6,
      "rule_top": true,
-     "kicker": "다음 시즌",
-     "title": "거취는 구단 발표를 기다린다",
+     "kicker": "작별",
+     "title": "재계약 없이 전북을 떠난다",
      "variant": "dark",
      "paragraphs": [
-      "콤파뇨의 다음 시즌 거취는 구단 발표가 나오면 조간이 전한다.",
-      "올 시즌 기록은 K리그1 6경기 226분 1골이다. 지난해에는 26경기 13골을 넣었다."
+      "스포티비뉴스는 3일 전북과 콤파뇨가 재계약 없이 동행을 마무리한다고 보도했다. 다음 팀은 정해지지 않았고, 국내 다른 팀으로 무게가 기울고 있다고 전했다.",
+      "전북에서 두 시즌 동안 K리그1 32경기 14골을 넣었다. 지난해 26경기 13골, 올해 6경기 1골이다."
      ],
      "dek": null,
      "byline": null,
@@ -825,14 +837,14 @@
        "value": null
       },
       {
-       "tag": "바람",
-       "title": "다음 시즌 처음부터 뛰는 콤파뇨",
-       "text": "부상 없이 시즌을 시작하는 모습을 팬들의 바람으로 남겨 둔다.",
+       "tag": "보도",
+       "title": "콤파뇨, 전북과 결별",
+       "text": "올 시즌으로 계약이 끝나며 재계약은 맺지 않았다는 보도다. 구단 공식 발표는 아직 없다.",
        "label": null,
        "date": null,
        "state": null,
-       "source_name": null,
-       "source_url": null,
+       "source_name": "스포티비뉴스 (2026.12.03)",
+       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
        "value": null
       }
      ],
@@ -965,6 +977,17 @@
        "text": "K리그 데이터포털",
        "source_name": "K리그 데이터포털",
        "source_url": "https://data.kleague.com",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "콤파뇨, 전북과 결별 확정 보도",
+       "text": "스포티비뉴스 (2026.12.03)",
+       "source_name": "스포티비뉴스",
+       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
        "tag": null,
        "label": null,
        "date": null,

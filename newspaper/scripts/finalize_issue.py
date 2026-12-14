@@ -73,6 +73,30 @@ def fact_errors(issue: dict, ctx: dict, lib: dict, facts: dict) -> list[str]:
     return errs
 
 
+def series_filler(issue: dict, ss: dict) -> list[str]:
+    """시즌결산에서 매일 되풀이되는 빈 문장: 지난 선수 이름 나열, 소식 없는 '거취는 구단 발표를 기다린다'."""
+    order = json.loads((NP / "season_review.json").read_text(encoding="utf-8"))["order"]
+    past = [o["name"] for o in order[:ss["seq"] - 1]]
+    errs: list[str] = []
+
+    def walk(o) -> None:
+        if isinstance(o, dict):
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+        elif isinstance(o, str):
+            for sent in re.split(r"(?<=[.?!])\s+", o):
+                if "에 이어" in sent and sum(n in sent for n in past) >= 2:
+                    errs.append(f"지난 선수 이름을 늘어놓지 않습니다. 어제 정답만 쓰세요: {sent!r}")
+                if re.search(r"거취.{0,30}기다린다|구단 발표가 나오(면|는 대로).{0,12}전한다", sent):
+                    errs.append(f"소식이 없으면 거취를 쓰지 않습니다(있으면 보도·공식 내용을 쓰세요): {sent!r}")
+
+    walk(issue)
+    return errs
+
+
 def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
     errs: list[str] = []
     for k in ("headline", "summary", "strip", "pages"):
@@ -139,6 +163,7 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
     if ss and not live:
         pkey = f"player:{ss['player_id']}"
         blocks = [b for page in issue["pages"] for b in page.get("blocks", [])]
+        errs += series_filler(issue, ss)
         if not any(page.get("tab", "").startswith("시즌결산") for page in issue["pages"]):
             errs.append(f"시즌결산 {ss['seq']}/{ss['total']} {ss['player']} 면이 없습니다(tab을 '시즌결산'으로 시작)")
         if not any(b.get("image") == pkey for b in blocks):

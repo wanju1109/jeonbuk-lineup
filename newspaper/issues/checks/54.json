@@ -151,6 +151,20 @@
    "memo": "박스 안에서 넘어져 PK 선언, 직접 키커로 득점 확인. 유일한 선발은 ctx season.starts 1, 11/8 starter true"
   },
   {
+   "id": "cda3e9c100",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "올 시즌으로 계약이 끝나고 재계약은 맺지 않았다는 내용이다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "verdict": "일치",
+   "memo": "단독 보도. 계약 만료·재계약 없음·국내 타 팀 무게"
+  },
+  {
    "id": "8b6c02a46c",
    "where": "2면 list '콤파뇨에 대해 몰랐던 것'",
    "kind": "등급표",
@@ -323,6 +337,24 @@
    "memo": "강릉 강원 홈 3-2, 경기 시작 7분 만 콤파뇨 PK 득점 확인. 복귀 뒤 첫 골은 ctx dossier(6경기 중 유일한 골)"
   },
   {
+   "id": "bd36f51ce9",
+   "where": "2면 timeline '피네롤로에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.12.03 전북과 결별 보도 · 올 시즌으로 계약이 끝나고 재계약은 맺지 않았다.",
+   "ref": {
+    "source_name": "스포티비뉴스 (2026.12.03)",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "verdict": "일치",
+   "memo": "단독 보도. 계약 만료·재계약 없음·국내 타 팀 무게"
+  },
+  {
    "id": "7ef29297a1",
    "where": "3면 article '골키퍼의 패스가 가장 많이'",
    "kind": "본문",
@@ -335,6 +367,34 @@
    "source_url": "",
    "verdict": "일치",
    "memo": "ctx dossier pass_from_top 송범근 12, 최우진 6"
+  },
+  {
+   "id": "649d3fa447",
+   "where": "3면 box '재계약 없이 전북을 떠난다'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "재계약 없이 전북을 떠난다",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "verdict": "일치",
+   "memo": "단독 보도. 계약 만료·재계약 없음·국내 타 팀 무게"
+  },
+  {
+   "id": "31157545f9",
+   "where": "3면 box '재계약 없이 전북을 떠난다'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "스포티비뉴스는 3일 전북과 콤파뇨가 재계약 없이 동행을 마무리한다고 보도했다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "verdict": "일치",
+   "memo": "단독 보도. 계약 만료·재계약 없음·국내 타 팀 무게"
   },
   {
    "id": "819e0337c0",
@@ -383,6 +443,24 @@
    "source_url": "https://www.jjan.kr/articleAmp/20260808500076",
    "verdict": "일치",
    "memo": "십자인대 부상 10개월 만에 출전 명단 확인"
+  },
+  {
+   "id": "9022a972af",
+   "where": "4면 list '오늘의 이야기 등급표'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[보도] 콤파뇨, 전북과 결별 · 올 시즌으로 계약이 끝나며 재계약은 맺지 않았다는 보도다. 구단 공식 발표는 아직 없다.",
+   "ref": {
+    "source_name": "스포티비뉴스 (2026.12.03)",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "verdict": "일치",
+   "memo": "단독 보도. 계약 만료·재계약 없음·국내 타 팀 무게"
   },
   {
    "id": "1a7d5d602f",
