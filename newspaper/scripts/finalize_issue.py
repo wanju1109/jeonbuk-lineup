@@ -148,7 +148,7 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
                 u = it.get("source_url")
                 if u and not re.match(r"^https?://", u):
                     errs.append(f"{where}: source_url이 주소 형식이 아닙니다: {u}")
-        if photos == 0 and pi < len(issue["pages"]):  # 마지막 루머 데스크 면은 사진 없이도 된다
+        if photos == 0 and pi < len(issue["pages"]):  # 마지막 이야기 데스크 면은 사진 없이도 된다
             errs.append(f"{pi}면: 사진이 없습니다(면마다 1개 이상)")
     # 경기 다음 날: 기록에서 찾은 데뷔·첫 골·복귀 선수는 반드시 기사로 다룬다(이름만 스쳐 지나가면 안 된다)
     for n in ctx.get("notables", []):
@@ -176,6 +176,8 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
             for x in b.get("profile") or []:
                 if set(x) - {"label", "value"}:
                     errs.append("hero profile 항목은 label, value만 씁니다")
+    if "루머 데스크" in text:
+        errs.append("마지막 면 이름은 '이야기 데스크'로 씁니다('루머 데스크'가 아니다)")
     if "루머 등급표" in text:
         errs.append("등급표 제목은 '오늘의 이야기 등급표'로 씁니다(공식·보도·설·바람이 함께 있어 '루머 등급표'가 아니다)")
     first = issue["pages"][0].get("blocks", []) if issue["pages"] else []

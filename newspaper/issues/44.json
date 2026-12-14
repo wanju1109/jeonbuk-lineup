@@ -200,7 +200,7 @@
     {
      "type": "signal",
      "span": 5,
-     "title": "루머 신호등",
+     "title": "이야기 신호등",
      "items": [
       {
        "state": "yes",
@@ -629,9 +629,9 @@
    ]
   },
   {
-   "tab": "루머 데스크",
+   "tab": "이야기 데스크",
    "teaser": "벤투 계약 보도, 구단은 확인 미뤄",
-   "folio": "루머 데스크",
+   "folio": "이야기 데스크",
    "blocks": [
     {
      "type": "list",

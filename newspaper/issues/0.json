@@ -220,7 +220,7 @@
      "rule_top": true,
      "variant": null,
      "kicker": null,
-     "title": "루머 신호등",
+     "title": "이야기 신호등",
      "dek": null,
      "byline": null,
      "paragraphs": null,
@@ -745,7 +745,7 @@
    ]
   },
   {
-   "tab": "루머 데스크",
+   "tab": "이야기 데스크",
    "teaser": "이야기 등급표 · 커뮤니티 온도 · 퀴즈",
    "folio": "에버그린 · 에펨코리아 · 루리웹 · 언론",
    "blocks": [
@@ -754,7 +754,7 @@
      "span": 7,
      "rule_top": false,
      "variant": null,
-     "kicker": "루머 데스크",
+     "kicker": "이야기 데스크",
      "title": "오늘의 이야기 등급표",
      "dek": null,
      "byline": null,
