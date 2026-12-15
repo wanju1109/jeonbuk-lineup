@@ -272,3 +272,14 @@ svg text{font-family:var(--f-body)}
 @media (max-width:760px){#season-band .sb-k{font-size:26px}.hero.card .prof li{font-size:18px}}
 .gold .hero.split{background:linear-gradient(120deg,#0f1a14 0,#13261b 55%,#1d2a16 100%);border-bottom:3px solid var(--gold)}
 .gold .hero .over .kicker{color:var(--gold)}
+
+/* 특집 블록: 확률 카드(odds), 전술판(pitch), 산점도(scatter), 긴 출처 목록 */
+.odds{display:grid;gap:10px;margin-top:8px}
+.od{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:end;border:1px solid #3a3220;background:linear-gradient(100deg,#1b2a1f,#0f1712);padding:0 18px 0 12px;min-height:84px}
+.od .ph{height:84px;overflow:hidden;align-self:end}.od .ph img{width:76px;display:block}
+.od .ph span{display:grid;place-items:center;height:84px;font-size:40px;color:var(--muted)}
+.od .bd{align-self:center}.od .bd b{font-size:18px}.od .bd p{margin:2px 0 6px;font-size:14px;color:var(--muted)}
+.od .tr{height:8px;background:#26332b;margin-top:6px}.od .tr i{display:block;height:100%;background:var(--gold)}
+.od strong{align-self:center;font-family:var(--f-display);font-weight:400;font-size:44px;line-height:1;color:var(--gold);min-width:92px;text-align:right}.od small{font-size:20px}
+.odds:not(:has(p)){grid-template-columns:1fr 1fr}@media (max-width:760px){.odds{grid-template-columns:1fr!important}.od{gap:10px;padding-right:10px}.od strong{font-size:34px;min-width:66px}}
+.list.many{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0 28px}.list.many li{padding:7px 0;font-size:13.5px;line-height:1.45}.list.many li b{font-size:14.5px}@media (max-width:900px){.list.many{grid-template-columns:1fr 1fr}}@media (max-width:560px){.list.many{grid-template-columns:1fr}}

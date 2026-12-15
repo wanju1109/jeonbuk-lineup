@@ -156,7 +156,7 @@
   function bars(host, items, title) {
     const rows = (items || []).filter((i) => typeof i.value === "number");
     if (!rows.length) return;
-    const max = Math.max(...rows.map((r) => r.value)) || 1, W = 520, L = 140, R = 80, H = 14 + rows.length * 44;
+    const max = Math.max(...rows.map((r) => r.value)) || 1, W = 520, L = 140, R = 96, H = 14 + rows.length * 44;
     const s = svg(host, W, H, title || "막대 그래프"), x = (v) => L + ((W - L - R) * v) / max;
     rows.forEach((r, i) => {
       const y = 10 + i * 44;
@@ -209,7 +209,7 @@
       return headBits(b) + `<div class="figs">${(b.items || []).map((i) => `<div><b class="num">${esc(i.value)}</b><span>${esc(i.label || i.text)}</span></div>`).join("")}</div>`;
     },
     list(b) {
-      return headBits(b, true) + `<ul class="list">${(b.items || []).map((i) => `<li>${i.tag ? `<span class="tag ${TAGCLS[i.tag] || ""}">${esc(i.tag)}</span>` : ""}<b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ul>`;
+      return headBits(b, true) + `<ul class="list">${(b.items || []).map((i) => `<li>${i.tag ? `<span class="tag ${TAGCLS[i.tag] || ""}">${esc(i.tag)}</span>` : ""}<b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ul>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`;
     },
     timeline(b) {
       return headBits(b, true) + `<ol class="tl">${(b.items || []).map((i) => `<li class="${i.state === "hot" ? "hot" : ""}"><time>${esc(i.date)}</time><b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ol>`;
@@ -225,20 +225,74 @@
       return `<div class="quiz">${headBits(b)}${(b.items || []).map((i) => `<details><summary>${esc(i.title)}</summary><p>${esc(i.text)}</p></details>`).join("")}</div>`;
     },
     table(b) {
-      return headBits(b) + `<table class="tbl table2"><tbody>${(b.items || []).map((i) => `<tr><td>${esc(i.label)}</td><td>${esc(i.value != null ? i.value : i.text)}</td></tr>`).join("")}</tbody></table>`;
+      return headBits(b) + `<table class="tbl table2"><tbody>${(b.items || []).map((i) => `<tr><td>${esc(i.label)}</td><td>${esc(i.value != null ? i.value : i.text)}</td></tr>`).join("")}</tbody></table>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`;
     },
     quote(b) {
       return `<blockquote class="quote">${esc(b.title)}</blockquote>${b.byline ? `<div class="by">${esc(b.byline)}</div>` : ""}`;
     },
     box(b) {
-      return `<div class="box ${b.variant === "dark" ? "dark" : b.variant === "lime" ? "lime" : ""}">${headBits(b)}${paras(b)}${(b.items || []).length ? `<ul class="list">${b.items.map((i) => `<li><b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ul>` : ""}</div>`;
+      return `<div class="box ${b.variant === "dark" ? "dark" : b.variant === "lime" ? "lime" : ""}">${headBits(b)}${paras(b)}${(b.items || []).length ? `<ul class="list${b.items.length > 12 ? " many" : ""}">${b.items.map((i) => `<li><b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ul>` : ""}</div>`;
     },
     index() {
-      return `<h4>오늘의 지면</h4><ul class="idx">${ISSUE.pages.slice(1).map((p, k) => `<li><span>${k + 2}면</span><button data-go="${k + 1}">${esc(p.teaser || p.tab)}</button></li>`).join("")}</ul>`;
+      return `<h4>${ISSUE.special ? "이번 편 차례" : "오늘의 지면"}</h4><ul class="idx">${ISSUE.pages.slice(1).map((p, k) => `<li><span>${k + 2}면</span><button data-go="${k + 1}">${esc(p.teaser || p.tab)}</button></li>`).join("")}</ul>`;
     },
     chart(b) { return headBits(b) + `<div data-chart="${esc(b.chart)}"></div>`; },
     bars(b) { return headBits(b) + `<div data-bars></div>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`; },
+    pitch(b) { return headBits(b) + `<div data-pitch></div>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`; },
+    scatter(b) { return headBits(b) + `<div data-scatter></div>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`; },
+    odds(b) {
+      return headBits(b, true) + `<div class="odds">${(b.items || []).map((i) => { const a = asset(i.image); return `<div class="od"><div class="ph">${a ? imgTag(a) : "<span>?</span>"}</div><div class="bd"><b>${esc(i.label)}</b>${i.text ? `<p>${esc(i.text)}</p>` : ""}<div class="tr"><i style="width:${+i.value}%"></i></div></div><strong>${esc(i.value)}<small>%</small></strong></div>`; }).join("")}</div>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`;
+    },
   };
+
+  function drawPitch(host, b) {
+    const k = 10, s = svg(host, 1000, 640, b.title || "전술판");
+    el("rect", { x: 0, y: 0, width: 1000, height: 640, fill: "#0f1e15" }, s);
+    for (let i = 0; i < 10; i += 2) el("rect", { x: i * 100, y: 0, width: 100, height: 640, fill: "#132419" }, s);
+    const ln = { fill: "none", "stroke-width": 2.5, stroke: "#3c5546" };
+    el("rect", { x: 8, y: 8, width: 984, height: 624, ...ln }, s);
+    el("line", { x1: 500, y1: 8, x2: 500, y2: 632, ...ln }, s);
+    el("circle", { cx: 500, cy: 320, r: 88, ...ln }, s);
+    [[8, 0], [992, 1]].forEach(([x, r]) => { el("rect", { x: r ? x - 157 : x, y: 130, width: 157, height: 380, ...ln }, s); el("rect", { x: r ? x - 53 : x, y: 234, width: 53, height: 172, ...ln }, s); });
+    const id = "ah" + Math.random().toString(36).slice(2, 7), df = el("defs", {}, s);
+    [["hot", "#f2d27c"], ["mv", "#8fa598"]].forEach(([n, c]) => { const m = el("marker", { id: id + n, viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto" }, df); el("path", { d: "M0 0L10 5L0 10z", fill: c }, m); });
+    (b.players || []).filter((p) => p.fx != null).forEach((p) => {
+      const dx = p.x - p.fx, dy = p.y - p.fy, d = Math.hypot(dx, dy) || 1, e = 3.6;
+      el("circle", { cx: p.fx * k, cy: p.fy * k, r: 20, fill: "none", stroke: "#8fa598", "stroke-width": 2, "stroke-dasharray": "5 5" }, s);
+      if (d > 6.5) el("line", { x1: (p.fx + dx / d * 2.3) * k, y1: (p.fy + dy / d * 2.3) * k, x2: (p.x - dx / d * e) * k, y2: (p.y - dy / d * e) * k, stroke: "#8fa598", "stroke-width": 3, "stroke-dasharray": "9 7", "marker-end": `url(#${id}mv)` }, s);
+    });
+    (b.arrows || []).forEach((a) => el("line", { x1: a.x1 * k, y1: a.y1 * k, x2: a.x2 * k, y2: a.y2 * k, stroke: a.s === "hot" ? "#f2d27c" : "#8fa598", "stroke-width": a.s === "hot" ? 7 : 4, "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    (b.players || []).forEach((p) => {
+      const x = p.x * k, y = p.y * k;
+      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 17, fill: "#39443d", stroke: "#6f7f75", "stroke-width": 2 }, s); return; }
+      const fill = p.s === "hot" ? "#d9b45a" : p.s === "sub" ? "#7fb0e0" : "#e6ebe6";
+      if (p.w) { el("rect", { x: x - 52, y: y - 24, width: 104, height: 48, rx: 24, fill }, s); el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 700, fill: "#14140c" }, s, p.t); }
+      else { el("circle", { cx: x, cy: y, r: 29, fill }, s); el("text", { x, y: y + 8, "text-anchor": "middle", "font-size": 22, "font-weight": 700, fill: "#14140c" }, s, p.t || ""); }
+    });
+  }
+
+  function drawScatter(host, b) {
+    const m = window.innerWidth < 760, W = m ? 620 : 1000, H = m ? 640 : 600, l = m ? 50 : 70, r = m ? 16 : 30, t = 20, bt = 60;
+    const X0 = 6, X1 = 30, Y0 = 40, Y1 = 76, s = svg(host, W, H, b.title || "산점도");
+    const x = (v) => l + (W - l - r) * (v - X0) / (X1 - X0), y = (v) => H - bt - (H - t - bt) * (v - Y0) / (Y1 - Y0);
+    for (let v = 10; v <= 30; v += 5) { el("line", { x1: x(v), x2: x(v), y1: t, y2: H - bt, stroke: "var(--rule)" }, s); el("text", { x: x(v), y: H - bt + 22, "text-anchor": "middle", "font-size": 17, fill: "var(--muted)" }, s, v); }
+    for (let v = 40; v <= 75; v += 5) { el("line", { x1: l, x2: W - r, y1: y(v), y2: y(v), stroke: "var(--rule)" }, s); el("text", { x: l - 10, y: y(v) + 6, "text-anchor": "end", "font-size": 17, fill: "var(--muted)" }, s, v); }
+    el("text", { x: W - r, y: H - 8, "text-anchor": "end", "font-size": 17, fill: "var(--muted)" }, s, b.xlabel + " →");
+    el("text", { x: l + 8, y: t + 16, "font-size": 17, fill: "var(--muted)" }, s, "↑ " + b.ylabel);
+    const pts = (b.items || []).map((p) => ({ ...p, cx: x(p.x), cy: y(p.y), big: !!p.state })).sort((a, c) => c.big - a.big || (c.state === "hot") - (a.state === "hot"));
+    const boxes = pts.map((p) => [p.cx - 10, p.cy - 10, p.cx + 10, p.cy + 10, p]);
+    pts.forEach((p) => el("circle", { cx: p.cx, cy: p.cy, r: p.big ? 10 : 6, fill: p.state === "hot" ? "var(--gold)" : p.state === "pick" ? "var(--away)" : "#6d7a71" }, s));
+    pts.forEach((p) => {
+      const fs = p.big ? 20 : 14, w = p.label.length * fs * 0.95;
+      const far = p.big ? [[16, -16], [16, 30], [-16 - w, -16], [-16 - w, 30], [30, 52], [-30 - w, 52], [30, -40], [-30 - w, -40], [-w / 2, 70], [-w / 2, -58]] : [];
+      const cand = [[14, 6], [-14 - w, 6], [-w / 2, -14], [-w / 2, 14 + fs], ...far].map(([dx, dy]) => [p.cx + dx, p.cy + dy - fs, p.cx + dx + w, p.cy + dy + 4]);
+      const ok = cand.find((c) => c[2] < W - 4 && c[0] > l + 2 && c[1] > 2 && c[3] < H - bt && !boxes.some((q) => q[4] !== p && c[0] < q[2] && c[2] > q[0] && c[1] < q[3] && c[3] > q[1]));
+      if (!p.big && (m || !ok)) return;
+      const c = ok || cand[0]; boxes.push([...c, null]);
+      if (cand.indexOf(c) >= 8) el("line", { x1: p.cx, y1: p.cy, x2: Math.max(c[0], Math.min(c[2], p.cx)), y2: c[1] > p.cy ? c[1] + 2 : c[3] - 2, stroke: "var(--muted)", "stroke-width": 1 }, s);
+      el("text", { x: c[0], y: c[3] - 4, "font-size": fs, "font-weight": p.big ? 700 : 400, fill: p.state === "hot" ? "var(--gold)" : p.state === "pick" ? "var(--away)" : "var(--muted)" }, s, p.label);
+    });
+  }
 
   function renderBlock(b) {
     const span = [12, 8, 7, 6, 5, 4].includes(b.span) ? b.span : 12;
@@ -247,6 +301,8 @@
     div.className = `c${span}${b.rule_top ? " rule-top" : ""}`;
     div.innerHTML = fn(b);
     div.querySelectorAll("[data-chart]").forEach((h) => { const f = CHARTS[h.dataset.chart]; if (!f || !f(h)) h.remove(); });
+    div.querySelectorAll("[data-pitch]").forEach((h) => drawPitch(h, b));
+    div.querySelectorAll("[data-scatter]").forEach((h) => drawScatter(h, b));
     div.querySelectorAll("[data-bars]").forEach((h) => bars(h, b.items, b.title));
     if (b.type === "hero") div.style.marginTop = "-4px";
     return div;
@@ -289,7 +345,16 @@
         `<div class="sb-dots" style="grid-template-columns:repeat(${s.total},1fr)" aria-label="${s.total}명 중 ${seq}번째">${dots}</div>`;
     }
     $("#dl-date").textContent = dateLabel;
-    if (ISSUE.edition_note) $("#ear-r").innerHTML = `<span class="proto">${esc(ISSUE.edition_note)}</span><br>매일 07:00 발행`;
+    if (ISSUE.special) {
+      // 특집(예: 벤투의 전북)은 조간과 다른 제호를 쓴다
+      const sp = ISSUE.special;
+      document.title = `${sp.name} ${sp.seq}/${sp.total} · ${sp.part}`;
+      $(".mast h1").textContent = sp.name;
+      $(".mast .ear.l").innerHTML = esc(sp.ear || "전북현대 특집").replace(" / ", "<br>");
+      $("#ear-r").innerHTML = `특집 ${esc(sp.seq)} / ${esc(sp.total)}<br>${esc(sp.part)}`;
+      $("#dl-no").textContent = `특집 ${sp.seq}편 · ${sp.part}`;
+      $(".dateline span:last-child").textContent = sp.tagline || "SPECIAL";
+    } else if (ISSUE.edition_note) $("#ear-r").innerHTML = `<span class="proto">${esc(ISSUE.edition_note)}</span><br>매일 07:00 발행`;
     $("#strip").innerHTML = (ISSUE.strip || []).map((s) => `<span>${esc(s)}</span>`).join("");
     const tabs = $("#tabs"), paper = $("#paper");
     tabs.innerHTML = ""; paper.innerHTML = "";
@@ -384,6 +449,14 @@
       const live = new URLSearchParams(location.search).get("live");
       if (live && /^[\w-]+$/.test(live)) {
         ISSUE = await getJSON(`live/${live}.json`);
+        render();
+        if (EMBED) markReady();
+        return;
+      }
+      // 특집: ?sp=bento-1 (special/bento-1.json). 조간 목록에는 넣지 않는다
+      const sp = new URLSearchParams(location.search).get("sp");
+      if (sp && /^[\w-]+$/.test(sp)) {
+        ISSUE = await getJSON(`special/${sp}.json`);
         render();
         if (EMBED) markReady();
         return;
