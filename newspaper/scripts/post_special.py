@@ -43,6 +43,8 @@ IFRAME_HEIGHT = 1500
 
 
 def body_html(sp: dict, url: str, summary: str) -> str:
+    # 뷰어를 고친 뒤에도 브라우저가 예전 화면을 붙잡지 않도록 글을 쓸(고칠) 때마다 주소를 바꾼다
+    url += f"&v={dt.datetime.now():%Y%m%d%H%M}"
     u = html.escape(url, quote=True)
     full = html.escape(url + "&all=1", quote=True)  # 새 창: 면 나눔 없이 처음부터 끝까지
     label = f"특집 {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
