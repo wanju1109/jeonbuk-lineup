@@ -273,10 +273,10 @@
 
   function drawScatter(host, b) {
     const m = window.innerWidth < 760, W = m ? 620 : 1000, H = m ? 640 : 600, l = m ? 50 : 70, r = m ? 16 : 30, t = 20, bt = 60;
-    const X0 = 6, X1 = 30, Y0 = 40, Y1 = 76, s = svg(host, W, H, b.title || "산점도");
+    const ax = b.axes || {}, X0 = ax.x0 ?? 6, X1 = ax.x1 ?? 30, Y0 = ax.y0 ?? 40, Y1 = ax.y1 ?? 76, XS = ax.xstep || 5, YS = ax.ystep || 5, s = svg(host, W, H, b.title || "산점도");
     const x = (v) => l + (W - l - r) * (v - X0) / (X1 - X0), y = (v) => H - bt - (H - t - bt) * (v - Y0) / (Y1 - Y0);
-    for (let v = 10; v <= 30; v += 5) { el("line", { x1: x(v), x2: x(v), y1: t, y2: H - bt, stroke: "var(--rule)" }, s); el("text", { x: x(v), y: H - bt + 22, "text-anchor": "middle", "font-size": 17, fill: "var(--muted)" }, s, v); }
-    for (let v = 40; v <= 75; v += 5) { el("line", { x1: l, x2: W - r, y1: y(v), y2: y(v), stroke: "var(--rule)" }, s); el("text", { x: l - 10, y: y(v) + 6, "text-anchor": "end", "font-size": 17, fill: "var(--muted)" }, s, v); }
+    for (let v = Math.ceil(X0 / XS) * XS || XS; v <= X1; v += XS) { el("line", { x1: x(v), x2: x(v), y1: t, y2: H - bt, stroke: "var(--rule)" }, s); el("text", { x: x(v), y: H - bt + 22, "text-anchor": "middle", "font-size": 17, fill: "var(--muted)" }, s, v); }
+    for (let v = Math.ceil(Y0 / YS) * YS; v <= Y1; v += YS) { el("line", { x1: l, x2: W - r, y1: y(v), y2: y(v), stroke: "var(--rule)" }, s); el("text", { x: l - 10, y: y(v) + 6, "text-anchor": "end", "font-size": 17, fill: "var(--muted)" }, s, v); }
     el("text", { x: W - r, y: H - 8, "text-anchor": "end", "font-size": 17, fill: "var(--muted)" }, s, b.xlabel + " →");
     el("text", { x: l + 8, y: t + 16, "font-size": 17, fill: "var(--muted)" }, s, "↑ " + b.ylabel);
     const pts = (b.items || []).map((p) => ({ ...p, cx: x(p.x), cy: y(p.y), big: !!p.state })).sort((a, c) => c.big - a.big || (c.state === "hot") - (a.state === "hot"));
