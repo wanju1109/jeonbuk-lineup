@@ -190,7 +190,7 @@ def status(evs: list[dict]) -> str:
     return "진행 중"
 
 
-def page_blocks(date: str, days: int = 14, max_threads: int = 6, per_thread: int = 5) -> list[dict]:
+def page_blocks(date: str, days: int = 14, max_threads: int = 8, per_thread: int = 5) -> list[dict]:
     """신문 마지막 면 '루머 따라가기' 블록. 최근 days일 안에 소식이 나온 사람을 선수별 timeline으로.
     오늘·어제 날짜 소식은 state hot(점 색이 다르다). 모든 줄에 출처(매체 + 원문 링크)를 단다."""
     today = dt.date.fromisoformat(date)
