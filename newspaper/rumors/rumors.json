@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 23:08",
+ "updated": "2026-12-16 08:01",
  "events": [
   {
    "date": "2026-11-03",
@@ -255,6 +255,21 @@
    "id": "55e24ee457",
    "pid": "20220042",
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20220042.png"
+  },
+  {
+   "date": "2026-12-11",
+   "player": "권순형",
+   "role": "coach",
+   "direction": "coach",
+   "club": "전주 영생고",
+   "stage": "단독",
+   "title": "권순형 N팀 감독, 영생고 사령탑으로 이동 보도",
+   "outlet": "인터풋볼",
+   "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700498",
+   "note": "전북 N팀을 맡던 권순형 감독이 내년부터 구단 산하 U-18 영생고를 지휘하며 유망주 육성을 맡는다는 단독 보도.",
+   "id": "099ac2ad3b",
+   "pid": null,
+   "photo": null
   }
  ]
 }

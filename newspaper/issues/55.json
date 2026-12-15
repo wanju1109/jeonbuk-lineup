@@ -743,6 +743,35 @@
      "type": "timeline",
      "span": 6,
      "rule_top": true,
+     "kicker": "감독 · 전주 영생고",
+     "title": "권순형 · 진행 중",
+     "dek": null,
+     "items": [
+      {
+       "date": "12.11",
+       "tag": "단독",
+       "title": "권순형 N팀 감독, 영생고 사령탑으로 이동 보도",
+       "text": "전북 N팀을 맡던 권순형 감독이 내년부터 구단 산하 U-18 영생고를 지휘하며 유망주 육성을 맡는다는 단독 보도.",
+       "source_name": "인터풋볼",
+       "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700498",
+       "state": null,
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 6,
+     "rule_top": true,
      "kicker": "감독",
      "title": "벤투 · 확정",
      "dek": "앞선 소식 3건은 전체 타임라인에",
@@ -936,46 +965,6 @@
        "text": "콤파뇨 결별과 함께 임대 선수들이 원소속팀으로 돌아간다고 전했다. 구단 발표는 아직 없다.",
        "source_name": "전북일보",
        "source_url": "https://www.jjan.kr/article/20261204500056",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "이탈설",
-     "title": "콤파뇨 · 진행 중",
-     "dek": null,
-     "items": [
-      {
-       "date": "11.5",
-       "tag": "보도",
-       "title": "콤파뇨 계약 만료 임박, 전북 재계약 고심",
-       "text": "계약이 올 시즌까지인 콤파뇨에 대해 전북은 재계약을 긍정 검토하나 최종 결정은 시즌 후로 미룬 것으로 전해짐",
-       "source_name": "스포티비뉴스",
-       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1017903",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.3",
-       "tag": "단독",
-       "title": "콤파뇨, 전북과 결별 확정 보도",
-       "text": "계약 만료되는 콤파뇨가 재계약 없이 전북을 떠나며 국내 기업·시민구단 한 곳씩이 영입에 나섰다고 보도",
-       "source_name": "스포티비뉴스",
-       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
        "state": null,
        "label": null,
        "value": null
