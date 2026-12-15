@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko" class="gold" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>전북 이적 루머 타임라인 · 전주성 조간</title>
+<meta name="description" content="전북현대 이적·재계약·감독 루머를 선수별, 날짜별, 팀별로 정리한 타임라인">
+<link rel="icon" href="../../c_report/assets/jeonbuk-emblem.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nanum+Myeongjo:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="../css/paper.css?v=20261215w">
+<link rel="stylesheet" href="rumors.css?v=20261215a">
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="ear l">전주성 조간<br>이적시장 특별판</div>
+    <div class="title"><img src="../../c_report/assets/jeonbuk-emblem.png" alt="전북현대 엠블럼"><h1 class="live">이적 루머 타임라인</h1></div>
+    <div class="ear r" id="ear-r">매일 아침 갱신</div>
+  </header>
+  <div class="dateline"><span id="dl-upd">&nbsp;</span><span id="dl-cnt">&nbsp;</span><span>JEONBUK TRANSFER WATCH</span></div>
+
+  <section class="rt-ctl" aria-label="보기 설정">
+    <div class="rt-views" role="tablist" aria-label="묶는 방법">
+      <button role="tab" data-view="player" aria-selected="true">선수별</button>
+      <button role="tab" data-view="date" aria-selected="false">날짜별</button>
+      <button role="tab" data-view="club" aria-selected="false">팀별</button>
+    </div>
+    <input id="rt-q" type="search" placeholder="선수·구단 이름 찾기 (예: 이승우)" aria-label="선수나 구단 이름으로 찾기">
+    <div class="rt-dirs" aria-label="종류">
+      <button data-dir="" aria-pressed="true">전체</button>
+      <button data-dir="in" aria-pressed="false">영입설</button>
+      <button data-dir="out" aria-pressed="false">이탈설</button>
+      <button data-dir="stay" aria-pressed="false">재계약</button>
+      <button data-dir="coach" aria-pressed="false">감독</button>
+    </div>
+    <p class="rt-legend"><span class="st st-설">설</span> 커뮤니티에서만 도는 이야기 <span class="st st-보도">보도</span> 언론 기사 <span class="st st-단독">단독</span> 단독 기사 <span class="st st-오피셜">오피셜</span> 구단·연맹 발표 <span class="st st-반박">반박</span> 부인·반대 보도</p>
+  </section>
+
+  <main id="rt-main"><p class="loading">루머를 모으는 중…</p></main>
+  <p class="rt-foot">기사 원문 링크를 함께 적습니다. 커뮤니티 '설'은 출처 글이 있는 것만 싣고, 사실로 확인된 것이 아닙니다. 잘못된 내용은 에버그린 쪽지로 알려 주세요. · <a href="../">전주성 조간으로</a></p>
+</div>
+<script src="rumors.js?v=20261215a"></script>
+</body>
+</html>

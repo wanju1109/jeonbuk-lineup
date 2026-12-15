@@ -30,7 +30,8 @@
    ```bash
    python newspaper/scripts/finalize_issue.py --context /tmp/ctx.json --draft /tmp/draft.json --review /tmp/review.json
    ```
-7. `newspaper/issues/{호수}.json`, `newspaper/issues/index.json`, `newspaper/issues/checks/{호수}.json`(검수 기록)만 커밋하고 push한다.
+6-1. 이적 루머 타임라인을 갱신한다(아래 '이적 루머 타임라인'). 신문을 발행하지 못하는 날에도 이 단계는 한다.
+7. `newspaper/issues/{호수}.json`, `newspaper/issues/index.json`, `newspaper/issues/checks/{호수}.json`(검수 기록), `newspaper/rumors/rumors.json`만 커밋하고 push한다.
    커밋 메시지: `chore(newspaper): 전주성 조간 제N호`. 다른 파일은 건드리지 않는다.
    에버그린 게시는 별도 단계가 맡는다. 직접 에버그린에 글을 쓰지 않는다.
 
@@ -51,6 +52,22 @@
    전북 관련 글은 다른 커뮤니티나 기사로 교차 확인하고, 확인되면 등급을 올린다.
 3. 경기 다음 날이면 경기 리뷰, 감독·선수 인터뷰, 평점, 명장면, 팬 반응을 자세히.
 4. 경기 당일이면 예상 라인업, 부상·결장자, 상대 팀 흐름, 중계 정보.
+
+## 이적 루머 타임라인 (매일)
+
+`newspaper/rumors/rumors.json`은 전북 선수·감독의 이적·재계약·감독 소식을 하루하루 쌓는 기록이다. 페이지(`newspaper/rumors/`)가 이것을 선수별·날짜별·팀별로 보여 준다. 신문 지면과 따로 쌓인다.
+
+- 대상: 전북 선수의 이탈설·재계약, 전북 영입설(다른 팀 선수 포함), 감독·코치진. 다른 팀끼리의 이적은 넣지 않는다.
+- 취재에서 찾은 새 소식마다 한 줄씩 넣는다. 이미 있는 선수의 새 기사(반박, 진전, 오피셜)도 꼭 넣는다. 그래야 "12.1 이적설 → 12.3 반박"처럼 이어진다.
+  ```bash
+  python newspaper/scripts/rumor_db.py list --player 이승우      # 그 선수의 지난 기록 확인
+  python newspaper/scripts/rumor_db.py add --file /tmp/rumors_new.json   # [{...}, ...]
+  python newspaper/scripts/rumor_db.py check
+  ```
+- 필드: date(기사·글이 나온 날), player, role(player|coach), direction(in|out|stay|coach), club(상대 구단 또는 null), stage, title(40자 안, 물음표·자극적인 말 금지), outlet, url(필수), note(한두 문장, 원문 문장을 그대로 옮기지 않는다).
+- stage: **오피셜**(구단·연맹 발표, 또는 발표를 전한 기사) / **단독**(제목에 [단독]이 붙은 기사) / **보도**(그 밖의 기사) / **반박**(구단·선수·에이전트의 부인, 또는 앞선 보도와 반대되는 기사) / **설**(커뮤니티에만 있는 이야기. 그 게시글 주소를 url로).
+- 기사는 원문을 열어 날짜·매체·내용을 확인한 것만 넣는다. 같은 날 같은 내용은 가장 먼저 나왔거나 가장 믿을 만한 기사 1~2개만. 설은 같은 이야기가 두 곳 이상의 게시판이나 서로 다른 글 두 개 이상에서 나올 때만, 그 글 하나의 주소를 단다. 유튜브 방송을 옮긴 글 하나뿐이면 넣지 않는다.
+- 잘못 넣은 줄은 `rumor_db.py patch --id … --set key=value`로 고친다. 지우지 말고 고친다.
 
 ## 뉴스 판단 (가장 먼저 지킬 것)
 
