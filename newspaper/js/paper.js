@@ -167,7 +167,7 @@
   }
 
   /* ---------- 블록 ---------- */
-  const TAGCLS = { 공식: "", 보도: "warn", 설: "away", 바람: "mute" };
+  const TAGCLS = { 공식: "", 오피셜: "", 보도: "warn", 단독: "warn", 설: "away", 바람: "mute", 반박: "mute" };
   const paras = (b, cols) => {
     const ps = (b.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("");
     return ps && cols ? `<div class="cols">${ps}</div>` : ps;
@@ -212,7 +212,7 @@
       return headBits(b, true) + `<ul class="list">${(b.items || []).map((i) => `<li>${i.tag ? `<span class="tag ${TAGCLS[i.tag] || ""}">${esc(i.tag)}</span>` : ""}<b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ul>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`;
     },
     timeline(b) {
-      return headBits(b, true) + `<ol class="tl">${(b.items || []).map((i) => `<li class="${i.state === "hot" ? "hot" : ""}"><time>${esc(i.date)}</time><b>${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ol>`;
+      return headBits(b, true) + `<ol class="tl">${(b.items || []).map((i) => `<li class="${i.state === "hot" ? "hot" : ""}"><time>${esc(i.date)}</time><b>${i.tag ? `<span class="tag ${TAGCLS[i.tag] || ""}">${esc(i.tag)}</span>` : ""}${esc(i.title)}</b>${esc(i.text)}${srcLink(i)}</li>`).join("")}</ol>`;
     },
     signal(b) {
       const ic = { yes: ["y", "✓"], no: ["n", "✕"], maybe: ["m", "?"] };
