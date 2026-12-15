@@ -385,20 +385,23 @@
     function show(i, focus) {
       cur = i;
       tabs.forEach((t, j) => { t.setAttribute("aria-selected", j === i); t.tabIndex = j === i ? 0 : -1; });
-      if (mq.matches || EMBED) return;
+      if (mq.matches || EMBED || document.body.classList.contains("allview")) return;
       all.setAttribute("aria-pressed", "false");
       panels.forEach((p, j) => (p.hidden = j !== i));
       if (focus) tabs[i].focus();
       try { history.replaceState(null, "", location.search + "#p" + (i + 1)); } catch (e) {}
     }
-    function go(i) { show(i); if (mq.matches || EMBED) panels[i].scrollIntoView({ behavior: "smooth" }); else window.scrollTo({ top: 0 }); }
+    function go(i) { show(i); if (mq.matches || EMBED || document.body.classList.contains("allview")) panels[i].scrollIntoView({ behavior: "smooth" }); else window.scrollTo({ top: 0 }); }
     tabs.forEach((t, i) => {
       t.addEventListener("click", () => go(i));
       t.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") show((i + 1) % tabs.length, true); if (e.key === "ArrowLeft") show((i - 1 + tabs.length) % tabs.length, true); });
     });
     document.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => go(+b.dataset.go)));
     all.addEventListener("click", () => { const on = all.getAttribute("aria-pressed") !== "true"; all.setAttribute("aria-pressed", on); panels.forEach((p, j) => (p.hidden = !on && j !== cur)); });
-    function layout() { if (mq.matches || EMBED) panels.forEach((p) => (p.hidden = false)); else show(cur); }
+    // ?all=1: 새 창에서 볼 때 면 나눔 없이 처음부터 끝까지 이어서 보여 준다
+    const ALL = new URLSearchParams(location.search).has("all");
+    if (ALL) document.body.classList.add("allview");
+    function layout() { if (mq.matches || EMBED || ALL) panels.forEach((p) => (p.hidden = false)); else show(cur); }
     mq.addEventListener("change", layout);
     addEventListener("hashchange", () => { const h = /^#p(\d+)$/.exec(location.hash); if (h && +h[1] <= panels.length && +h[1] - 1 !== cur) go(+h[1] - 1); });
     const m = /^#p(\d+)$/.exec(location.hash);

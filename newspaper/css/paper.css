@@ -58,6 +58,10 @@ body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-siz
 .tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--sheet);font-weight:700}
 .tabs button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 .tabs .all{margin-left:auto}
+/* 탭이 많으면 잘리지 않고 다음 줄로 (넓은 화면) */
+@media (min-width:761px){.tabs{flex-wrap:wrap;overflow-x:visible}}
+/* ?all=1 새 창 보기: 탭 없이 모든 면을 이어서 */
+.allview .tabs{display:none}
 
 /* 시트 */
 .sheet{background:var(--sheet);border:1px solid var(--rule);padding:24px clamp(16px,3.5vw,40px) 32px;margin-top:6px}

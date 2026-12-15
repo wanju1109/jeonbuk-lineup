@@ -7,7 +7,9 @@
 - 한 번 올린 특집은 다시 올리지 않는다(newspaper/special/posted.json + 게시판 제목 확인).
 - 계정은 윈도우 자격 증명 관리자(keyring)에서 읽는다(post_local.py와 같음).
 
-usage: python newspaper/scripts/post_special.py (--id bento-1 | --due) [--dry-run]
+- --update: 이미 올린 특집 글의 본문을 지금 형식으로 고친다(제목·주소는 그대로).
+
+usage: python newspaper/scripts/post_special.py (--id bento-1 [--update] | --due) [--dry-run]
 """
 
 from __future__ import annotations
@@ -42,10 +44,11 @@ IFRAME_HEIGHT = 1500
 
 def body_html(sp: dict, url: str, summary: str) -> str:
     u = html.escape(url, quote=True)
+    full = html.escape(url + "&all=1", quote=True)  # 새 창: 면 나눔 없이 처음부터 끝까지
     label = f"특집 {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
     return (
         f'<p><b>{html.escape(label)}</b>{" · " + html.escape(summary) if summary else ""}</p>'
-        f'<p><a href="{u}" target="_blank">휴대폰에서는 여기를 눌러 새 창으로 크게 보세요</a></p>'
+        f'<p><a href="{full}" target="_blank">새창에서 보기</a></p>'
         '<div style="width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box;">'
         f'<iframe src="{u}" title="{html.escape(label, quote=True)}" width="100%" height="{IFRAME_HEIGHT}" '
         f'style="width:100%;max-width:1100px;height:{IFRAME_HEIGHT}px;border:0;border-radius:12px;overflow:hidden;background:#0b130e;display:block;" '
@@ -59,6 +62,24 @@ def online(sid: str) -> bool:
         return r.ok and r.json().get("no") == sid
     except (requests.RequestException, ValueError):
         return False
+
+
+def update_one(sid: str, dry_run: bool) -> None:
+    """이미 올린 특집 글의 본문만 다시 쓴다."""
+    posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
+    if sid not in posted:
+        raise SystemExit(f"특집 {sid}는 아직 올리지 않았습니다")
+    srl = posted[sid].rstrip("/").rsplit("/", 1)[-1]
+    issue = json.loads((SPECIAL / f"{sid}.json").read_text(encoding="utf-8"))
+    cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES["칼럼/분석"])
+    eg = Evergreen()
+    try:
+        if not eg.login():
+            raise SystemExit("에버그린 계정이 없습니다")
+        result = eg.post(issue["post_title"], body_html(issue["special"], f"{PAGES}?sp={sid}", issue.get("summary", "")), cat, dry_run=dry_run, document_srl=srl)
+    except EvergreenError as e:
+        raise SystemExit(str(e))
+    log(f"특집 {sid} 본문 수정 · {result}")
 
 
 def post_one(sid: str, dry_run: bool) -> str | None:
@@ -100,11 +121,18 @@ def main() -> None:
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--id", help="특집 id (special/{id}.json)")
     g.add_argument("--due", action="store_true", help="오늘 publish_date 인 특집을 올린다")
+    ap.add_argument("--update", action="store_true", help="--id 와 함께: 이미 올린 글의 본문을 고친다")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--wait-hours", type=float, default=3)
     args = ap.parse_args()
 
     subprocess.run(["git", "-C", str(ROOT), "pull", "-q", "--ff-only"], check=False)
+    if args.update:
+        if not args.id:
+            raise SystemExit("--update 는 --id 와 함께 씁니다")
+        load_credentials()
+        update_one(args.id, args.dry_run)
+        return
     if args.id:
         ids = [args.id]
     else:
