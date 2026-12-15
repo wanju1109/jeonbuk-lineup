@@ -1,0 +1,83 @@
+{
+ "note": "특집 '벤투의 전북' 순서와 게시일(KST 09:00, 집 PC). 각 편은 special/bento-{seq}.json. fotmob_pos는 리그 비교 후보를 뽑을 때 쓰는 FotMob 주 포지션 id(확인하고 고쳐 써도 된다).",
+ "total": 11,
+ "episodes": [
+  {
+   "seq": 1,
+   "part": "센터백",
+   "publish_date": "2026-12-15",
+   "fotmob_pos": null,
+   "file": "bento-1.json"
+  },
+  {
+   "seq": 2,
+   "part": "왼쪽 풀백",
+   "publish_date": "2026-12-16",
+   "fotmob_pos": null,
+   "file": "bento-2.json"
+  },
+  {
+   "seq": 3,
+   "part": "오른쪽 풀백",
+   "publish_date": "2026-12-17",
+   "fotmob_pos": "32",
+   "file": "bento-3.json"
+  },
+  {
+   "seq": 4,
+   "part": "수비형 미드필더",
+   "publish_date": "2026-12-18",
+   "fotmob_pos": "62,64,66",
+   "file": "bento-4.json"
+  },
+  {
+   "seq": 5,
+   "part": "중앙 미드필더",
+   "publish_date": "2026-12-19",
+   "fotmob_pos": "71,72,73,74,75,76,77,78,79",
+   "file": "bento-5.json"
+  },
+  {
+   "seq": 6,
+   "part": "공격형 미드필더",
+   "publish_date": "2026-12-20",
+   "fotmob_pos": "82,85,86",
+   "file": "bento-6.json"
+  },
+  {
+   "seq": 7,
+   "part": "왼쪽 윙어",
+   "publish_date": "2026-12-21",
+   "fotmob_pos": "87,88,107,59",
+   "file": "bento-7.json"
+  },
+  {
+   "seq": 8,
+   "part": "오른쪽 윙어",
+   "publish_date": "2026-12-22",
+   "fotmob_pos": "83,84,103,104,51",
+   "file": "bento-8.json"
+  },
+  {
+   "seq": 9,
+   "part": "최전방 공격수",
+   "publish_date": "2026-12-23",
+   "fotmob_pos": "105,106,115",
+   "file": "bento-9.json"
+  },
+  {
+   "seq": 10,
+   "part": "골키퍼",
+   "publish_date": "2026-12-24",
+   "fotmob_pos": "11",
+   "file": "bento-10.json"
+  },
+  {
+   "seq": 11,
+   "part": "벤투의 베스트 11",
+   "publish_date": "2026-12-25",
+   "fotmob_pos": null,
+   "file": "bento-11.json"
+  }
+ ]
+}
