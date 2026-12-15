@@ -58,8 +58,14 @@ body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-siz
 .tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--sheet);font-weight:700}
 .tabs button:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 .tabs .all{margin-left:auto}
-/* 탭이 많으면 잘리지 않고 다음 줄로 (넓은 화면) */
-@media (min-width:761px){.tabs{flex-wrap:wrap;overflow-x:visible}}
+.tabgrid{display:flex;gap:4px;flex:1 1 auto;min-width:0}
+/* 넓은 화면: 왼쪽에 큰 '한 번에 보기', 오른쪽에 면 탭을 칸으로 (잘리지 않고 다음 줄로) */
+@media (min-width:761px){
+  .tabs{align-items:stretch;gap:6px;overflow-x:visible}
+  .tabs .all{order:-1;margin:0;flex:0 0 112px;font-weight:700;white-space:normal}
+  .tabgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr))}
+  .tabgrid button{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+}
 /* ?all=1 새 창 보기: 탭 없이 모든 면을 이어서 */
 .allview .tabs{display:none}
 

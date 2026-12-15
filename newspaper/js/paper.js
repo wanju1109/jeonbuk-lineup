@@ -358,11 +358,14 @@
     $("#strip").innerHTML = (ISSUE.strip || []).map((s) => `<span>${esc(s)}</span>`).join("");
     const tabs = $("#tabs"), paper = $("#paper");
     tabs.innerHTML = ""; paper.innerHTML = "";
+    const grid0 = document.createElement("div");
+    grid0.className = "tabgrid";
     ISSUE.pages.forEach((p, i) => {
       const t = document.createElement("button");
       t.role = "tab"; t.id = "t" + (i + 1); t.setAttribute("aria-controls", "p" + (i + 1));
       t.textContent = i === 0 ? "1면" : `${i + 1}면 ${p.tab}`;
-      tabs.appendChild(t);
+      t.title = t.textContent;
+      grid0.appendChild(t);
       const sec = document.createElement("section");
       sec.className = "sheet"; sec.id = "p" + (i + 1); sec.setAttribute("role", "tabpanel"); sec.setAttribute("aria-labelledby", t.id);
       sec.innerHTML = `<div class="folio"><span><b>${i + 1}면</b> ${esc(p.tab)}</span><span>${esc(p.folio || `${ISSUE.live ? "" : "전주성 조간 "}${NOLABEL} · ${ISSUE.date.replace(/-/g, ".")}`)}</span></div>`;
@@ -375,6 +378,7 @@
     const all = document.createElement("button");
     all.className = "all"; all.textContent = "한 번에 보기"; all.setAttribute("aria-pressed", "false");
     tabs.appendChild(all);
+    tabs.appendChild(grid0);
     wireTabs(all);
   }
 
