@@ -2,7 +2,7 @@
 
 특집은 조간과 따로 newspaper/special/{id}.json 에 있고, 뷰어 주소는 ?sp={id} 이다.
 - 글 제목은 JSON의 post_title 을 그대로 쓴다. 예: "[특집] 벤투의 전북 1/11 - 센터백"
-- --due: publish_date 가 오늘인 특집 가운데 아직 안 올린 것을 올린다(작업 스케줄러 09:00).
+- --due: publish_date 가 오늘인 특집 가운데 아직 안 올린 것을 올린다(작업 스케줄러 07:30).
   Pages에 아직 안 올라왔으면 최대 3시간 기다린다.
 - 한 번 올린 특집은 다시 올리지 않는다(newspaper/special/posted.json + 게시판 제목 확인).
 - 계정은 윈도우 자격 증명 관리자(keyring)에서 읽는다(post_local.py와 같음).
