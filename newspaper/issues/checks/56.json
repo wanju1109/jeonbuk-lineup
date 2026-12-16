@@ -1,0 +1,319 @@
+{
+ "no": 56,
+ "date": "2026-12-17",
+ "rows": [
+  {
+   "id": "917d4b6026",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "천안에서 온 24번, 그가 뛴 7경기에서 전북은 한 번 졌다",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.dossier team_when_played 4승2무1패, 등번호 24는 K리그 선수 기록"
+  },
+  {
+   "id": "a17fae6473",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 10/32는 수비수 이상명. K리그2 천안에서 데뷔 시즌 33경기를 뛰고 N팀으로 영입돼, 올 시즌 K리그1 7경기 321분을 뛰었다. 그가 나선 7경기에서 전북은 4승 2무 1패를 거뒀다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+   "verdict": "일치",
+   "memo": "K리그 기록 2025 천안 K2 33경기, 2026 K1 7경기; 321분·4승2무1패는 dossier; N팀 영입은 전북일보"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "93ee06361b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 10/32 오늘의 선수 이상명",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 10 total 32 player 이상명"
+  },
+  {
+   "id": "c8b0e1eab4",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 11/32는 2008년생 미드필더 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next hint_facts birth 2008 position MF"
+  },
+  {
+   "id": "a6c27a8dff",
+   "where": "1면 hero '이상명' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이상명 (전북현대 DF)",
+   "ref": {
+    "image": "player:20250159",
+    "desc": "이상명"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20250159 이상명 전북 DF"
+  },
+  {
+   "id": "881c6762fc",
+   "where": "1면 hero '이상명'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "이상명 / K리그2 데뷔 시즌 33경기, 이듬해 N팀으로 와서 K리그1 7경기를 뛴 측면 수비수",
+   "grade": "보도",
+   "source_name": "전북일보 2026.01.12",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "전북일보: 측면 수비수, 2025 K2 천안 데뷔 33경기, N팀 영입; K1 7경기는 dossier"
+  },
+  {
+   "id": "36410a979c",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 올해 1월 12일 천안시티FC에서 뛰던 이상명과 최진웅을 N팀으로 함께 영입했다.",
+   "grade": "보도",
+   "source_name": "전북일보 2026.01.12",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "원문: 12일 N팀에 천안 출신 이상명·최진웅 동시 영입"
+  },
+  {
+   "id": "84bebdd5d6",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "이상명은 2025년 천안에서 프로에 데뷔해 K리그2 33경기에 나섰다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+   "verdict": "일치",
+   "memo": "K리그 기록 2025 천안 K2 33경기; 골닷컴 지난해 천안에서 프로 데뷔"
+  },
+  {
+   "id": "0f92c6d07e",
+   "where": "2면 list '이상명에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[1] 프로 첫해에 33경기를 뛰었다 · 2025년 K리그2 천안시티FC에서 데뷔해 33경기에 나섰고 도움 2개를 기록했다.",
+   "ref": {
+    "source_name": "K리그 공식 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159"
+   },
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+   "verdict": "일치",
+   "memo": "2025 천안 K2 33경기 0골 2도움"
+  },
+  {
+   "id": "375194d00d",
+   "where": "2면 list '이상명에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] N팀 선수로 전북에 왔다 · 전북은 1월 12일 N팀 수비진 보강을 위해 이상명과 최진웅을 함께 영입했다고 밝혔다. 구단은 장기적으로 1군 즉시 전력감으로 키우겠다는 계획을 밝혔다.",
+   "ref": {
+    "source_name": "전북일보 (2026.01.12)",
+    "source_url": "https://www.jjan.kr/article/20260112500288"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 2026.01.12",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "N팀 수비 깊이 보강, 장기적으로 A팀 즉시 전력감으로 성장 계획"
+  },
+  {
+   "id": "f70ff01460",
+   "where": "2면 list '이상명에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[3] 오른쪽 풀백과 중앙 수비를 함께 본다 · 영입 당시 구단 소개는 라이트백과 센터백을 모두 소화하는 멀티 자원이었다. 강점으로는 속도와 힘이 꼽혔다.",
+   "ref": {
+    "source_name": "골닷컴 (2026.01.12)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8B%E1%85%AA-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%92%E1%85%AA%E1%86%A8%E1%84%87%E1%85%A9%E1%84%92%E1%85%A1%E1%86%AB%E1%84%83%E1%85%A1--%E1%84%8E%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%A8-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC%E1%84%86%E1%85%A7%E1%86%BC-%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%AE%E1%86%BC-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/blt6d28ef794cf3accf"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 2026.01.12",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8B%E1%85%AA-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%92%E1%85%AA%E1%86%A8%E1%84%87%E1%85%A9%E1%84%92%E1%85%A1%E1%86%AB%E1%84%83%E1%85%A1--%E1%84%8E%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%A8-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC%E1%84%86%E1%85%A7%E1%86%BC-%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%AE%E1%86%BC-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/blt6d28ef794cf3accf",
+   "verdict": "일치",
+   "memo": "라이트백과 센터백 고루 소화, 속도와 힘에 강점"
+  },
+  {
+   "id": "b5c21d94a1",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "천안시티FC에서 이적",
+   "grade": "보도",
+   "source_name": "전북일보 2026.01.12",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "천안시티FC에서 영입"
+  },
+  {
+   "id": "37c5ef40af",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2025 천안에서 프로 데뷔 · K리그2 33경기 0골 2도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 공식 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159"
+   },
+   "grade": "공식",
+   "source_name": "K리그 공식 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+   "verdict": "일치",
+   "memo": "2025 천안 K2 33경기 0골 2도움"
+  },
+  {
+   "id": "5349e0af62",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01.12 전북 N팀으로 영입 · 천안 동료 최진웅과 함께 전북 유니폼을 입었다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://www.jjan.kr/article/20260112500288"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 2026.01.12",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "최진웅도 천안 출신, 함께 영입"
+  },
+  {
+   "id": "568cdbf474",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2026.04.26 K리그1 첫 출전 · 포항과의 홈경기에 후반 시작과 함께 들어갔다. 전북이 3-2로 이겼다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier first 2026-04-26 포항 홈 3-2 승, in 후반 0'; K리그 기록상 2025는 K2만 있어 K1 첫 출전"
+  },
+  {
+   "id": "81a8f36ab0",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.10.24 마지막 출전 · 안양 원정에 선발로 나섰고 후반 16분에 교체됐다. 경기는 1-1로 끝났다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier last 2026-10-24 안양 원정 1-1, 선발 out 후반 16'"
+  },
+  {
+   "id": "47b797d715",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 31경기 · 경기당 승점 · 1.23 · 1.23",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier team_when_not_played 31경기 pts_per_game 1.23"
+  },
+  {
+   "id": "966e1d35cb",
+   "where": "3면 box '오른쪽 풀백과 센터백, 이'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이상명은 영입 때 두 자리를 모두 볼 수 있는 수비수로 소개됐다.",
+   "grade": "보도",
+   "source_name": "골닷컴 2026.01.12",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8B%E1%85%AA-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%92%E1%85%AA%E1%86%A8%E1%84%87%E1%85%A9%E1%84%92%E1%85%A1%E1%86%AB%E1%84%83%E1%85%A1--%E1%84%8E%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%A8-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC%E1%84%86%E1%85%A7%E1%86%BC-%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%AE%E1%86%BC-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/blt6d28ef794cf3accf",
+   "verdict": "일치",
+   "memo": "라이트백과 센터백 고루 소화 멀티플레이어로 소개"
+  },
+  {
+   "id": "ea5b8d5ea8",
+   "where": "3면 quiz '내일의 선수 11/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 7월 4일 강원과의 홈경기였다. 후반 40분에 들어갔고 전북은 1-2로 졌다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts first_match 2026-07-04 강원 홈 1-2, in 후반 40'"
+  },
+  {
+   "id": "3d262636ad",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 이상명이 프로에 데뷔한 팀은? / A. 천안시티FC (2025년)",
+   "grade": "보도",
+   "source_name": "골닷컴 2026.01.12",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8B%E1%85%AA-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%92%E1%85%AA%E1%86%A8%E1%84%87%E1%85%A9%E1%84%92%E1%85%A1%E1%86%AB%E1%84%83%E1%85%A1--%E1%84%8E%E1%85%A5%E1%86%AB%E1%84%8B%E1%85%A1%E1%86%AB%E1%84%89%E1%85%A5-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%A8-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5%E1%84%89%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC%E1%84%86%E1%85%A7%E1%86%BC-%E1%84%8E%E1%85%AC%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%AE%E1%86%BC-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/blt6d28ef794cf3accf",
+   "verdict": "일치",
+   "memo": "이상명과 최진웅 모두 지난해 천안에서 프로 데뷔"
+  }
+ ]
+}
