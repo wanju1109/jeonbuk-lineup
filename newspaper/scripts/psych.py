@@ -74,7 +74,7 @@ def comments(eg: Evergreen, doc: str) -> list[dict]:
     return out
 
 
-def collect(eg: Evergreen, nick: str, member: str, max_pages: int = 60) -> list[dict]:
+def collect(eg: Evergreen, nick: str, member: str, max_pages: int = 250) -> list[dict]:
     """그 회원의 자유게시판 작성글(작성 글 보기) 가운데 2026년 글만."""
     posts, pg = [], 1
     while pg <= max_pages:
