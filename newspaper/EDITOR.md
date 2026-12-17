@@ -17,8 +17,8 @@
    - `data.last.partial`이 true면 어제 경기의 점수만 들어와 있고 슈팅·출전·득점자 기록(부가기록)은 아직 없는 것이다.
      부가기록은 경기 다음 날 오전 9~10시에야 저장소에 들어온다. 편집 규칙의 '부가기록이 아직 없는 날'을 따른다.
 2. 취재한다(WebSearch, WebFetch). 아래 '취재' 항목.
-2-1. 이적 루머 타임라인을 갱신한다(아래 '이적 루머 타임라인'). 신문을 발행하지 못하는 날에도 이 단계는 한다.
-   마지막 면 '루머 따라가기'는 발행할 때 이 자료로 자동으로 만들어지므로, 반드시 6번보다 먼저 한다.
+2-1. 이적시장 인앤아웃(`transfers.json`)과 이적 루머 타임라인(`rumors.json`)을 갱신한다(아래 두 항목). 신문을 발행하지 못하는 날에도 이 단계는 한다.
+   마지막 면 '인앤아웃'은 발행할 때 이 자료로 자동으로 만들어지므로, 반드시 6번보다 먼저 한다.
 3. 초고를 `/tmp/draft.json`에 쓴다. 아래 '초고 형식'.
 4. 형식을 검사한다. 문제가 나오면 초고를 고쳐 통과할 때까지 반복한다.
    ```bash
@@ -32,7 +32,7 @@
    ```bash
    python newspaper/scripts/finalize_issue.py --context /tmp/ctx.json --draft /tmp/draft.json --review /tmp/review.json
    ```
-7. `newspaper/issues/{호수}.json`, `newspaper/issues/index.json`, `newspaper/issues/checks/{호수}.json`(검수 기록), `newspaper/rumors/rumors.json`만 커밋하고 push한다.
+7. `newspaper/issues/{호수}.json`, `newspaper/issues/index.json`, `newspaper/issues/checks/{호수}.json`(검수 기록), `newspaper/rumors/rumors.json`, `newspaper/rumors/transfers.json`만 커밋하고 push한다.
    커밋 메시지: `chore(newspaper): 전주성 조간 제N호`. 다른 파일은 건드리지 않는다.
    에버그린 게시는 별도 단계가 맡는다. 직접 에버그린에 글을 쓰지 않는다.
 
@@ -53,6 +53,22 @@
    전북 관련 글은 다른 커뮤니티나 기사로 교차 확인하고, 확인되면 등급을 올린다.
 3. 경기 다음 날이면 경기 리뷰, 감독·선수 인터뷰, 평점, 명장면, 팬 반응을 자세히.
 4. 경기 당일이면 예상 라인업, 부상·결장자, 상대 팀 흐름, 중계 정보.
+
+## 이적시장 인앤아웃 (매일, 2027 시즌 개막까지)
+
+`newspaper/rumors/transfers.json`은 2026 시즌이 끝난 뒤 열린 겨울 이적시장에서 들어온 사람과 나간 사람의 명단이다. 선수와 감독·코치진을 나눠 날짜순으로 싣는다.
+
+- **구단이 공식 발표한 것만** 넣는다(전북 또는 상대 구단의 발표, 그 발표를 전한 기사). [단독]·보도·커뮤니티 설은 아무리 확실해 보여도 넣지 않고 `rumors.json`에만 둔다. 공식 발표가 나온 날 그 날짜로 넣는다.
+- 예외는 임대 종료와 임대 복귀 하나다. 따로 발표가 없는 일이 많으므로 `basis`를 "계약"으로 하고 임대가 끝나는 날을 적는다. 정확한 날을 모르면 12월 31일. 나중에 구단 발표나 다른 날짜를 밝힌 기사가 나오면 그 날짜와 출처로 고친다. 임대 연장·완전 이적이 발표되면 그 줄을 빼거나 고친다.
+- 매일 아침 "전북 오피셜", "전북 영입", "전북 결별", 선수 이름으로 검색해 새 공식 발표가 있는지 확인한다. 코치 한 명, N팀 감독, 영생고 감독도 구단이 발표하면 넣는다(`group`은 coach).
+- 지난해 이적은 넣지 않는다.
+  ```bash
+  python newspaper/scripts/transfer_db.py list
+  python newspaper/scripts/transfer_db.py set --file /tmp/inout_new.json   # [{"dir":"in","group":"player","name":"…","pos":"MF","club":"…","how":"이적","date":"2027-01-05","basis":"오피셜","outlet":"…","url":"…","note":null}]
+  python newspaper/scripts/transfer_db.py remove --dir out --name 이름 --why "까닭"
+  python newspaper/scripts/transfer_db.py window --end 2027-02-27          # 2027 시즌 개막일이 공식 발표되면 개막 전날로. 이 날이 지나면 명단이 지면에서 빠진다
+  python newspaper/scripts/transfer_db.py check
+  ```
 
 ## 이적 루머 타임라인 (매일)
 
@@ -124,13 +140,14 @@
   - 관중석 사진(fans)은 정말 응원이 주제일 때만 쓴다.
 - 면마다 span 합이 12 단위가 되게(12, 8+4, 7+5, 6+6). 둘째 줄부터 rule_top true.
 - **사진과 그래픽을 아낌없이.** 글만 길게 이어지는 면을 만들지 않는다. 독자가 훑어봐도 내용이 들어오게 한다.
-  - 면마다 사진 1개 이상(hero/photo/cutout/article.image)이 필수. 가능하면 2개 이상. 마지막 루머 따라가기 면만 예외.
+  - 면마다 사진 1개 이상(hero/photo/cutout/article.image)이 필수. 가능하면 2개 이상. 마지막 인앤아웃 면만 예외.
   - 등장하는 선수·감독은 photo_catalog에 사진이 있으면 cutout이나 article.image로 얼굴을 보여 준다.
   - 숫자가 3개 이상 나오면 글로 늘어놓지 말고 figs·bars·table·chart로 바꾼다. 경과가 있으면 timeline, 판단이 있으면 signal.
   - article 한 블록은 3~4문단이 적당하다. 5문단을 넘기면 둘로 나누고 사이에 사진이나 그래픽을 둔다.
   - 면마다 그래픽(chart, bars, figs, timeline, signal, table) 1개 이상. 선수는 cutout이 가장 보기 좋다.
-- 마지막 면 **'루머 따라가기'**(tab도 이 이름. '루머 데스크'는 검사에서 걸린다): 초고에는 talk(커뮤니티 온도 4~5개), quiz(3문항), 맨 끝 box(span 12)로 출처 모음만 쓴다.
-  선수·감독별 이적 소식 줄(날짜·단계·제목·매체 원문 링크)은 발행할 때 `rumors.json`에서 자동으로 맨 위에 붙는다. 그러니 이적 소식은 지면에 따로 등급표로 쓰지 말고 타임라인(2-1번)에 넣는다. 출처 링크가 없는 이야기는 넣지 않는다.
+- 마지막 면 **'인앤아웃'**(tab도 이 이름. '루머 데스크'는 검사에서 걸린다): 초고에는 talk(커뮤니티 온도 4~5개), quiz(3문항), 맨 끝 box(span 12)로 출처 모음만 쓴다.
+  맨 위의 IN/OUT 명단은 `transfers.json`에서, 그 아래 '새로 나온 이적 소식'은 `rumors.json`의 어제·오늘 줄에서 발행할 때 자동으로 붙는다. 새 소식이 없는 날은 그 칸이 아예 나오지 않는다.
+  이미 실은 이적 소식을 날마다 되풀이하지 않는다(사용자 결정 2026-12-18). 이적 소식을 지면에 따로 표로 쓰지 말고 2-1번 자료에 넣는다.
 
 ## 2026 시즌결산 연재 (ctx `season_series`가 있는 날)
 

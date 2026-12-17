@@ -844,280 +844,171 @@
    ]
   },
   {
-   "tab": "루머 따라가기",
-   "teaser": "이적 소식 선수별 경과와 출처",
-   "folio": "루머 따라가기 · 선수별 경과",
+   "tab": "인앤아웃",
+   "teaser": "이번 겨울 들어온 사람, 나간 사람",
+   "folio": "인앤아웃 · 이번 겨울 이적시장",
    "blocks": [
     {
-     "type": "box",
+     "type": "inout",
      "span": 12,
-     "kicker": "루머 따라가기",
-     "title": "최근 14일 동안 움직인 이적 소식",
-     "paragraphs": [
-      "선수·감독별로 소식이 나온 순서대로 이었다. 단계는 설(커뮤니티) · 보도 · 단독 · 오피셜 · 반박이고, 줄마다 매체 이름을 누르면 원문이 열린다.",
-      "어제와 오늘 새로 나온 소식은 없다."
-     ],
-     "items": [
+     "kicker": "인앤아웃",
+     "title": "2026-27 겨울 이적시장",
+     "groups": [
       {
-       "title": "전체 타임라인",
-       "text": "지금까지 모은 소식을 선수별·날짜별·팀별로 본다.",
-       "source_name": "루머 타임라인 열기",
-       "source_url": "https://wanju1109.github.io/jeonbuk-lineup/newspaper/rumors/",
-       "tag": null,
-       "label": null,
-       "date": null,
-       "state": null,
-       "value": null
+       "label": "선수",
+       "in": [
+        {
+         "name": "김영환",
+         "pos": "MF",
+         "club": "인천",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "네이버 스포츠",
+         "url": "https://m.sports.naver.com/kfootball/article/666/0000111564",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        },
+        {
+         "name": "진태호",
+         "pos": "MF",
+         "club": "용인FC",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "포포투",
+         "url": "https://m.sports.naver.com/kfootball/article/411/0000084269",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "모따",
+         "pos": "FW",
+         "club": "FC안양",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        },
+        {
+         "name": "기티스",
+         "pos": "FW",
+         "club": "제주SK",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        }
+       ]
+      },
+      {
+       "label": "감독·코치진",
+       "in": [
+        {
+         "name": "파울루 벤투",
+         "pos": "감독",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "뉴시스",
+         "url": "https://newsis.com/view/NISX20261210_0003904169",
+         "note": "2028년까지 2년 계약",
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "히카르도 페레즈",
+         "pos": "수석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "티아고 마이아",
+         "pos": "전력분석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "비토르 실베스트르",
+         "pos": "GK코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "누누 마티아스",
+         "pos": "피지컬코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "정정용",
+         "pos": "감독",
+         "club": null,
+         "how": "결별",
+         "basis": "오피셜",
+         "outlet": "일간스포츠",
+         "url": "https://isplus.com/article/view/isp202612080170",
+         "note": "상호 합의",
+         "date": "12.8",
+         "plan": false,
+         "fresh": false
+        }
+       ]
       }
      ],
+     "dek": "구단이 공식 발표한 것만 날짜순으로 적었다.",
+     "caption": "임대가 끝나는 선수는 따로 발표가 없어 임대 계약이 끝나는 날로 적었다. 매체 이름을 누르면 원문이 열린다.",
      "rule_top": false,
      "variant": null,
-     "dek": null,
-     "byline": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "감독 · 전주 영생고",
-     "title": "권순형 · 진행 중",
-     "dek": null,
-     "items": [
-      {
-       "date": "12.11",
-       "tag": "단독",
-       "title": "권순형 N팀 감독, 영생고 사령탑으로 이동 보도",
-       "text": "전북 N팀을 맡던 권순형 감독이 내년부터 구단 산하 U-18 영생고를 지휘하며 유망주 육성을 맡는다는 단독 보도.",
-       "source_name": "인터풋볼",
-       "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700498",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
      "byline": null,
      "paragraphs": null,
      "image": null,
-     "caption": null,
      "big": null,
      "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "감독",
-     "title": "벤투 · 확정",
-     "dek": "앞선 소식 3건은 전체 타임라인에",
-     "items": [
-      {
-       "date": "12.4",
-       "tag": "보도",
-       "title": "포르투갈 매체, 벤투 전북 계약 서명 보도",
-       "text": "포르투갈 매체가 벤투가 전북과 이미 계약했고 곧 발표될 것이라 전했다고 소개, 3년·연 250만 유로설 언급",
-       "source_name": "일간스포츠",
-       "source_url": "https://isplus.com/article/view/isp202612040011",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.4",
-       "tag": "보도",
-       "title": "벤투 전북 3년 계약 합의설, 구단은 언급 유보",
-       "text": "포르투갈 매체들이 3년·세후 약 250만 유로 합의를 보도했고 전북은 시즌 중이라 공식 언급이 어렵다는 입장",
-       "source_name": "OSEN",
-       "source_url": "https://www.osen.co.kr/article/G1112918948",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.8",
-       "tag": "보도",
-       "title": "정정용 결별 발표와 함께 벤투 부임 임박 보도",
-       "text": "전북이 벤투와의 계약을 공식 발표하진 않았으나 부임에 합의했다는 보도가 이어진다고 전함",
-       "source_name": "스포츠경향",
-       "source_url": "https://sports.khan.co.kr/article/202612081725003/",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.10",
-       "tag": "오피셜",
-       "title": "전북, 벤투 감독 선임 발표",
-       "text": "전북이 보도자료로 벤투 선임을 알렸고 계약은 2028년까지 2년, 포르투갈 코치 4명 동행",
-       "source_name": "머니투데이",
-       "source_url": "https://mt.co.kr/sports/2026/12/10/2026121014555114665",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.10",
-       "tag": "오피셜",
-       "title": "벤투 선임 공식 발표, 세부 조건 비공개",
-       "text": "계약 기간 2028년까지 2년이며 연봉 등 세부 조건은 양측 합의로 공개하지 않기로 함",
-       "source_name": "뉴시스",
-       "source_url": "https://newsis.com/view/NISX20261210_0003904169",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "이탈설",
-     "title": "이승우 · 반박됨",
-     "dek": null,
-     "items": [
-      {
-       "date": "12.10",
-       "tag": "반박",
-       "title": "이승우 이적설, 선수 측·구단 사실무근 부인",
-       "text": "커뮤니티발 매각설에 선수 측은 전혀 모르는 내용이라 했고 전북도 타 구단과 논의나 매각 의사가 없다고 전함",
-       "source_name": "스포티비뉴스",
-       "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024688",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "감독",
-     "title": "정정용 · 확정",
-     "dek": null,
-     "items": [
-      {
-       "date": "11.13",
-       "tag": "보도",
-       "title": "정정용 감독 거취 소문 보도",
-       "text": "감독이 떠날 것이라는 소문이 돈다고 썼다. 구단 발표나 입장은 없었다.",
-       "source_name": "스포츠경향",
-       "source_url": "https://sports.khan.co.kr/article/202611130800006",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "11.22",
-       "tag": "보도",
-       "title": "전북, 9월부터 차기 감독 후보군 검토 보도",
-       "text": "전북이 9월부터 차기 사령탑 후보를 추려왔고 정정용 감독이 성적·운영 면에서 미흡하다는 평가를 받았다고 보도",
-       "source_name": "스포츠경향",
-       "source_url": "https://sports.khan.co.kr/article/202611221609003/",
-       "state": null,
-       "label": null,
-       "value": null
-      },
-      {
-       "date": "12.8",
-       "tag": "오피셜",
-       "title": "전북, 정정용 감독과 상호 합의 결별 발표",
-       "text": "시즌 후 운영 방향 논의 끝에 1년 만에 결별, 정 감독은 명문 구단과 함께해 영광이었다고 인사",
-       "source_name": "일간스포츠",
-       "source_url": "https://isplus.com/article/view/isp202612080170",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "이탈설",
-     "title": "기티스 · 진행 중",
-     "dek": null,
-     "items": [
-      {
-       "date": "12.4",
-       "tag": "보도",
-       "title": "기티스, 원소속팀 복귀 보도",
-       "text": "콤파뇨 결별과 함께 임대 선수들이 원소속팀으로 돌아간다고 전했다. 구단 발표는 아직 없다.",
-       "source_name": "전북일보",
-       "source_url": "https://www.jjan.kr/article/20261204500056",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
-     "profile": null
-    },
-    {
-     "type": "timeline",
-     "span": 6,
-     "rule_top": true,
-     "kicker": "이탈설",
-     "title": "모따 · 진행 중",
-     "dek": null,
-     "items": [
-      {
-       "date": "12.4",
-       "tag": "보도",
-       "title": "모따, 원소속팀 복귀 보도",
-       "text": "콤파뇨 결별과 함께 임대 선수들이 원소속팀으로 돌아간다고 전했다. 구단 발표는 아직 없다.",
-       "source_name": "전북일보",
-       "source_url": "https://www.jjan.kr/article/20261204500056",
-       "state": null,
-       "label": null,
-       "value": null
-      }
-     ],
-     "variant": null,
-     "byline": null,
-     "paragraphs": null,
-     "image": null,
-     "caption": null,
-     "big": null,
-     "chart": null,
+     "items": null,
      "profile": null
     },
     {

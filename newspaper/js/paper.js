@@ -227,6 +227,12 @@
     table(b) {
       return headBits(b) + `<table class="tbl table2"><tbody>${(b.items || []).map((i) => `<tr><td>${esc(i.label)}</td><td>${esc(i.value != null ? i.value : i.text)}</td></tr>`).join("")}</tbody></table>${b.caption ? `<p class="cap">${esc(b.caption)}</p>` : ""}`;
     },
+    inout(b) {
+      // 이적시장 인앤아웃: 선수, 감독·코치진을 나눠 IN / OUT 두 칸, 날짜순
+      const row = (m, dir) => `<li class="${m.fresh ? "new" : ""}"><time>${esc(m.date)}${m.plan ? "<small>예정</small>" : ""}</time><div><b>${esc(m.name)}</b><span class="pos">${esc(m.pos)}</span><p>${m.club ? `${dir === "in" ? "←" : "→"} ${esc(m.club)} · ` : ""}${esc(m.how)}${m.note ? ` · ${esc(m.note)}` : ""}${srcLink({ source_name: m.outlet, source_url: m.url })}</p></div></li>`;
+      const col = (g, dir) => `<div class="io-col ${dir}"><h4>${dir.toUpperCase()}<small>${g[dir].length}명</small></h4>${g[dir].length ? `<ol>${g[dir].map((m) => row(m, dir)).join("")}</ol>` : `<p class="io-none">아직 발표가 없다</p>`}</div>`;
+      return headBits(b, true) + (b.groups || []).map((g) => `<section class="io"><h3>${esc(g.label)}</h3><div class="io-cols">${col(g, "in")}${col(g, "out")}</div></section>`).join("") + (b.caption ? `<p class="cap">${esc(b.caption)} 발표 전의 보도와 소문은 <a href="rumors/" target="_blank" rel="noopener">이적 소식 타임라인</a>에 모은다.</p>` : "");
+    },
     quote(b) {
       return `<blockquote class="quote">${esc(b.title)}</blockquote>${b.byline ? `<div class="by">${esc(b.byline)}</div>` : ""}`;
     },

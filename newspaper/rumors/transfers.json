@@ -1,0 +1,140 @@
+{
+ "window": {
+  "name": "2026-27 겨울 이적시장",
+  "start": "2026-12-07",
+  "end": "2027-03-31"
+ },
+ "updated": "2026-12-18 07:32",
+ "moves": [
+  {
+   "dir": "out",
+   "group": "coach",
+   "name": "정정용",
+   "pos": "감독",
+   "club": null,
+   "how": "결별",
+   "date": "2026-12-08",
+   "basis": "오피셜",
+   "outlet": "일간스포츠",
+   "url": "https://isplus.com/article/view/isp202612080170",
+   "note": "상호 합의"
+  },
+  {
+   "dir": "in",
+   "group": "coach",
+   "name": "파울루 벤투",
+   "pos": "감독",
+   "club": null,
+   "how": "선임",
+   "date": "2026-12-10",
+   "basis": "오피셜",
+   "outlet": "뉴시스",
+   "url": "https://newsis.com/view/NISX20261210_0003904169",
+   "note": "2028년까지 2년 계약"
+  },
+  {
+   "dir": "in",
+   "group": "coach",
+   "name": "히카르도 페레즈",
+   "pos": "수석코치",
+   "club": null,
+   "how": "선임",
+   "date": "2026-12-10",
+   "basis": "오피셜",
+   "outlet": "재경일보",
+   "url": "https://news.jkn.co.kr/post/1160565",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "coach",
+   "name": "티아고 마이아",
+   "pos": "전력분석코치",
+   "club": null,
+   "how": "선임",
+   "date": "2026-12-10",
+   "basis": "오피셜",
+   "outlet": "재경일보",
+   "url": "https://news.jkn.co.kr/post/1160565",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "coach",
+   "name": "비토르 실베스트르",
+   "pos": "GK코치",
+   "club": null,
+   "how": "선임",
+   "date": "2026-12-10",
+   "basis": "오피셜",
+   "outlet": "재경일보",
+   "url": "https://news.jkn.co.kr/post/1160565",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "coach",
+   "name": "누누 마티아스",
+   "pos": "피지컬코치",
+   "club": null,
+   "how": "선임",
+   "date": "2026-12-10",
+   "basis": "오피셜",
+   "outlet": "재경일보",
+   "url": "https://news.jkn.co.kr/post/1160565",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "player",
+   "name": "김영환",
+   "pos": "MF",
+   "club": "인천",
+   "how": "임대 복귀",
+   "date": "2026-12-31",
+   "basis": "계약",
+   "outlet": "네이버 스포츠",
+   "url": "https://m.sports.naver.com/kfootball/article/666/0000111564",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "player",
+   "name": "진태호",
+   "pos": "MF",
+   "club": "용인FC",
+   "how": "임대 복귀",
+   "date": "2026-12-31",
+   "basis": "계약",
+   "outlet": "포포투",
+   "url": "https://m.sports.naver.com/kfootball/article/411/0000084269",
+   "note": null
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "모따",
+   "pos": "FW",
+   "club": "FC안양",
+   "how": "임대 종료",
+   "date": "2026-12-31",
+   "basis": "계약",
+   "outlet": "전북일보",
+   "url": "https://www.jjan.kr/article/20261204500056",
+   "note": null
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "기티스",
+   "pos": "FW",
+   "club": "제주SK",
+   "how": "임대 종료",
+   "date": "2026-12-31",
+   "basis": "계약",
+   "outlet": "전북일보",
+   "url": "https://www.jjan.kr/article/20261204500056",
+   "note": null
+  }
+ ]
+}

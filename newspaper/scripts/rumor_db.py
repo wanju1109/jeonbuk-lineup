@@ -176,61 +176,19 @@ def cmd_patch(a) -> None:
     print("고침:", hit[0])
 
 
-PAGE_URL = "https://wanju1109.github.io/jeonbuk-lineup/newspaper/rumors/"
-DIR_KO = {"in": "영입설", "out": "이탈설", "stay": "재계약", "coach": "감독"}
-
-
-def status(evs: list[dict]) -> str:
-    if any(e["stage"] == "오피셜" for e in evs):
-        return "확정"
-    if evs[-1]["stage"] == "반박":
-        return "반박됨"
-    if all(e["stage"] == "설" for e in evs):
-        return "설"
-    return "진행 중"
-
-
-def page_blocks(date: str, days: int = 14, max_threads: int = 8, per_thread: int = 5) -> list[dict]:
-    """신문 마지막 면 '루머 따라가기' 블록. 최근 days일 안에 소식이 나온 사람을 선수별 timeline으로.
-    오늘·어제 날짜 소식은 state hot(점 색이 다르다). 모든 줄에 출처(매체 + 원문 링크)를 단다."""
-    today = dt.date.fromisoformat(date)
-    since = (today - dt.timedelta(days=days)).isoformat()
-    fresh = (today - dt.timedelta(days=1)).isoformat()
-    evs = [e for e in load()["events"] if e["date"] <= date]
-    by: dict[str, list[dict]] = {}
-    for e in evs:
-        by.setdefault(e["player"], []).append(e)
-    threads = [(p, l) for p, l in by.items() if l[-1]["date"] >= since]
-    threads.sort(key=lambda t: (t[1][-1]["date"], len(t[1])), reverse=True)
-    threads = threads[:max_threads]
-    new = sum(1 for e in evs if e["date"] >= fresh)
-    md = lambda d: f"{int(d[5:7])}.{int(d[8:10])}"
-    intro = {
-        "type": "box", "span": 12, "kicker": "루머 따라가기",
-        "title": f"최근 {days}일 동안 움직인 이적 소식" if threads else f"최근 {days}일 동안 새 이적 소식이 없었다",
-        "paragraphs": [
-            "선수·감독별로 소식이 나온 순서대로 이었다. 단계는 설(커뮤니티) · 보도 · 단독 · 오피셜 · 반박이고, 줄마다 매체 이름을 누르면 원문이 열린다.",
-            f"어제와 오늘 새로 나온 소식 {new}건은 색이 다른 점으로 표시했다." if new else "어제와 오늘 새로 나온 소식은 없다.",
-        ],
-        "items": [{"title": "전체 타임라인", "text": "지금까지 모은 소식을 선수별·날짜별·팀별로 본다.",
-                   "source_name": "루머 타임라인 열기", "source_url": PAGE_URL}],
-    }
-    blocks = [intro]
-    for k, (p, l) in enumerate(threads):
-        dirs = " · ".join(dict.fromkeys(DIR_KO[e["direction"]] for e in l))
-        clubs = " · ".join(dict.fromkeys(e["club"] for e in l if e.get("club")))
-        shown = l[-per_thread:]
-        span = 12 if (k == len(threads) - 1 and k % 2 == 0) else 6
-        blocks.append({
-            "type": "timeline", "span": span, "rule_top": True,
-            "kicker": dirs + (f" · {clubs}" if clubs else ""),
-            "title": f"{p} · {status(l)}",
-            "dek": f"앞선 소식 {len(l) - len(shown)}건은 전체 타임라인에" if len(l) > len(shown) else None,
-            "items": [{"date": md(e["date"]), "tag": e["stage"], "title": e["title"], "text": e.get("note") or "",
-                       "source_name": e["outlet"], "source_url": e["url"],
-                       "state": "hot" if e["date"] >= fresh else None} for e in shown],
-        })
-    return blocks
+def page_blocks(date: str, max_items: int = 6) -> list[dict]:
+    """신문 마지막 면 '새로 나온 이적 소식'. 어제·오늘 날짜로 새로 나온 줄만 싣는다.
+    지난 소식은 매일 되풀이하지 않고 타임라인 페이지에만 둔다. 새 소식이 없으면 빈 목록(면에 아무것도 나오지 않는다)."""
+    fresh = (dt.date.fromisoformat(date) - dt.timedelta(days=1)).isoformat()
+    evs = [e for e in load()["events"] if fresh <= e["date"] <= date]
+    evs.sort(key=lambda e: (e["date"], STAGES.index(e["stage"])), reverse=True)
+    if not evs:
+        return []
+    return [{
+        "type": "timeline", "span": 12, "rule_top": True, "kicker": "새로 나온 이적 소식", "title": "어제와 오늘 나온 이야기",
+        "items": [{"date": f"{int(e['date'][5:7])}.{int(e['date'][8:10])}", "tag": e["stage"], "title": e["title"], "text": e.get("note") or "",
+                   "source_name": e["outlet"], "source_url": e["url"], "state": "hot"} for e in evs[:max_items]],
+    }]
 
 
 def cmd_page(a) -> None:

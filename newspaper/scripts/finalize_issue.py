@@ -148,7 +148,7 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
                 u = it.get("source_url")
                 if u and not re.match(r"^https?://", u):
                     errs.append(f"{where}: source_url이 주소 형식이 아닙니다: {u}")
-        if photos == 0 and pi < len(issue["pages"]):  # 마지막 루머 따라가기 면은 사진 없이도 된다
+        if photos == 0 and pi < len(issue["pages"]):  # 마지막 인앤아웃 면은 사진 없이도 된다
             errs.append(f"{pi}면: 사진이 없습니다(면마다 1개 이상)")
     # 경기 다음 날: 기록에서 찾은 데뷔·첫 골·복귀 선수는 반드시 기사로 다룬다(이름만 스쳐 지나가면 안 된다)
     for n in ctx.get("notables", []):
@@ -177,7 +177,7 @@ def check(issue: dict, ctx: dict, lib: dict) -> list[str]:
                 if set(x) - {"label", "value"}:
                     errs.append("hero profile 항목은 label, value만 씁니다")
     if "루머 데스크" in text:
-        errs.append("마지막 면 이름은 '루머 따라가기'입니다('루머 데스크'가 아니다)")
+        errs.append("마지막 면 이름은 '인앤아웃'입니다('루머 데스크'가 아니다)")
     if "루머 등급표" in text:
         errs.append("등급표 제목은 '오늘의 이야기 등급표'로 씁니다(공식·보도·설·바람이 함께 있어 '루머 등급표'가 아니다)")
     first = issue["pages"][0].get("blocks", []) if issue["pages"] else []
@@ -203,17 +203,18 @@ def normalize(issue: dict) -> None:
                     it.setdefault(f, None)
 
 
-RUMOR_TAB = "루머 따라가기"
+INOUT_TAB = "인앤아웃"
 
 
 def rumor_page(issue: dict, date: str) -> None:
-    """마지막 면을 '루머 따라가기'로 만든다. 선수별 소식 줄은 rumors.json에서 바로 만들고(줄마다 출처 링크),
+    """마지막 면을 '인앤아웃'으로 만든다. 공식 발표된 IN/OUT은 transfers.json에서, 어제·오늘 새로 나온 루머는 rumors.json에서 바로 만들고,
     초고 마지막 면의 커뮤니티 온도(talk)·퀴즈(quiz)·출처 모음(box)은 그 아래에 둔다. 검수 뒤에 붙이므로 검수표에는 들어가지 않는다."""
     import rumor_db
+    import transfer_db
     last = issue["pages"][-1]
     talk = [b for b in last["blocks"] if b.get("type") == "talk"][:1]
     quiz = [b for b in last["blocks"] if b.get("type") == "quiz"][:1]
-    boxes = [b for b in last["blocks"] if b.get("type") == "box" and b.get("kicker") != RUMOR_TAB]
+    boxes = [b for b in last["blocks"] if b.get("type") == "box" and b.get("kicker") != INOUT_TAB]
     tail = []
     if talk and quiz:
         talk[0]["span"], quiz[0]["span"] = 7, 5
@@ -222,10 +223,10 @@ def rumor_page(issue: dict, date: str) -> None:
     for b in talk + quiz + boxes:
         b["rule_top"] = True
         tail.append(b)
-    last["tab"] = RUMOR_TAB
-    last["teaser"] = "이적 소식 선수별 경과와 출처"
-    last["folio"] = "루머 따라가기 · 선수별 경과"
-    last["blocks"] = rumor_db.page_blocks(date) + tail
+    last["tab"] = INOUT_TAB
+    last["teaser"] = "이번 겨울 들어온 사람, 나간 사람"
+    last["folio"] = "인앤아웃 · 이번 겨울 이적시장"
+    last["blocks"] = transfer_db.blocks(date) + rumor_db.page_blocks(date) + tail
 
 
 def finalize(ctx: dict, issue: dict, lib: dict, rows: list[dict]) -> Path:
