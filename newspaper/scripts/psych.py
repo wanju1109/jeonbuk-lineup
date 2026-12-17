@@ -54,24 +54,20 @@ def connect() -> Evergreen:
 
 def comments(eg: Evergreen, doc: str) -> list[dict]:
     """글의 모든 댓글(쪽 넘김 포함). depth 0이 원댓글."""
-    out, seen, cpage = [], set(), 1
-    while cpage <= 50:
-        page = eg.get(f"/free/{doc}", cpage=cpage) if cpage > 1 else eg.get(f"/free/{doc}")
+    first = eg.get(f"/free/{doc}")  # 쪽 번호 없이 열면 마지막 쪽이 나오므로 1쪽부터 모두 읽는다
+    last = max([1] + [int(x) for x in re.findall(r"cpage=(\d+)", first)])
+    out, seen = [], set()
+    for page in ([first] if last == 1 else [eg.get(f"/free/{doc}", cpage=i) for i in range(1, last + 1)]):
         arts = re.findall(r'<article class="cmtu([^"]*)" id="comment_(\d+)">(.*?)</article>', page, re.S)
-        new = 0
         for cls, srl, body in arts:
             if srl in seen:
                 continue
             seen.add(srl)
-            new += 1
             m = re.search(r'class="member_(\d+)"[^>]*>(.*?)</a>', body, re.S)
             c = re.search(r'<div class="comment_\d+_\d+[^"]*xe_content">(.*?)</div>', body, re.S)
             d = re.search(r'cmtu--depth(\d+)|cmtu--no_depth', cls)
             out.append({"comment": srl, "member": m.group(1) if m else None, "nick": _text(m.group(2)) if m else "",
                         "text": _text(c.group(1)) if c else "", "top": "no_depth" in cls or (d and d.group(1) in (None, "0"))})
-        if not new or not re.search(rf"cpage={cpage + 1}\b", page):
-            break
-        cpage += 1
     return out
 
 
