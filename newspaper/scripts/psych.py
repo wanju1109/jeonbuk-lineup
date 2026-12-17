@@ -75,10 +75,10 @@ def comments(eg: Evergreen, doc: str) -> list[dict]:
 
 
 def collect(eg: Evergreen, nick: str, member: str, max_pages: int = 60) -> list[dict]:
-    """닉네임으로 자유게시판을 검색해 그 회원(member_srl 일치) 글 가운데 2026년 글만."""
+    """그 회원의 자유게시판 작성글(작성 글 보기) 가운데 2026년 글만."""
     posts, pg = [], 1
     while pg <= max_pages:
-        page = eg.get("/index.php", mid="free", search_target="nick_name", search_keyword=nick, page=pg)
+        page = eg.get("/free", member_srl=member, page=pg)  # 회원 메뉴의 '작성 글 보기'와 같은 목록(예전 닉네임 글 포함)
         rows = [r for r in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S) if "ldtu-notice_text" not in r and "lu-title" in r]
         if not rows:
             break
