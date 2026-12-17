@@ -190,8 +190,8 @@ def cmd_check(a):
     want = f"[특집] 벤투의 전북 {extra} - {sp.get('part')}" if extra else f"[특집] 벤투의 전북 {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
     if d.get("post_title") != want:
         err.append(f"post_title은 '{want}'")
-    if not (9 <= len(d.get("pages", [])) <= (16 if extra else 13)):
-        err.append(f"면 수 {len(d.get('pages', []))} (9~{16 if extra else 13}면)")
+    if not (9 <= len(d.get("pages", [])) <= (22 if extra else 13)):
+        err.append(f"면 수 {len(d.get('pages', []))} (9~{22 if extra else 13}면)")
     lib = json.loads((NP / "img" / "library.json").read_text(encoding="utf-8"))["images"]
     for i, pg in enumerate(d.get("pages", []), 1):
         for b in pg.get("blocks", []):

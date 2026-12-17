@@ -7,7 +7,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 out = Path(sys.argv[1])
 pages = []
-for m in ("book_a", "book_c1", "book_b", "book_d", "book_c2"):
+for m in ("book_a", "book_c1", "book_b", "book_d", "book_q", "book_c2"):
     try:
         pages += importlib.import_module(m).pages
     except ModuleNotFoundError as e:

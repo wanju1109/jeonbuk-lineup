@@ -17,6 +17,24 @@ def old(n, key):
     raise KeyError(key)
 
 
+
+def series_rows():
+    """연재 각 편의 결론(주전 확률 위 세 명)을 그 편 파일에서 읽는다. 아직 없는 편은 자리 이름만 적는다."""
+    ser = json.loads((SPECIAL / "series.json").read_text(encoding="utf-8"))["episodes"]
+    rows = []
+    for e in ser:
+        md = e["publish_date"][5:].replace("-", ".")
+        f = SPECIAL / e["file"]
+        top = None
+        if f.exists():
+            d = json.loads(f.read_text(encoding="utf-8"))
+            od = [b for pg in d["pages"] for b in pg["blocks"] if b["type"] == "odds" and b.get("items")]
+            if od:
+                its = sorted(od[0]["items"], key=lambda i: -i.get("value", 0))[:3]
+                top = ", ".join(f"{i['label']} {i['value']}%" for i in its)
+        rows.append((f"{e['seq']}편 {e['part']} ({md})", top or "확률과 근거는 그 편에 실었다"))
+    return rows
+
 R = "https://www.fifatrainingcentre.com/media/native/world-cup-2022/"
 G_FB = "https://www.goal.com/kr/뉴스/벤투호-풀백이-공격-풀어줘야-밀집-수비-뚫는다/1e3q4jsccgv5i1jnl3i7bpwsmv"
 G_CROSS = old(2, "풀백 축구의 한계")
@@ -122,14 +140,8 @@ pages.append({"tab": "11장 전북", "teaser": "11장 · 2027년 전북에 옮�
         {"state": "no", "title": "점유율 자체를 목표로 삼는다", "text": "본인이 여러 번 아니라고 했다"},
         {"state": "no", "title": "실수 한 번에 방식을 바꾼다", "text": "실수가 나와도 모두 바꾸지는 않는다고 했다"},
     ], "big": "편집부 전망. 겨울 이적시장과 동계 훈련에 따라 달라진다"},
-    table(12, "'벤투의 전북' 열한 편이 본 자리", [
-        ("1편 센터백 (12.15)", "주전 확률 조위제 72%, 박지수 44%, 김영빈 36% · 두 자리"),
-        ("2편 왼쪽 풀백 (12.16)", "최우진 52%, 김태현 18%, 새 영입 18%"),
-        ("3편 오른쪽 풀백 (12.17)", "김태현 38%, 새 영입 28%, 김태환 22%"),
-        ("4편 수비형 미드필더 (12.18)", "새 영입 30%, 감보아 22%, 이영재 18%"),
-        ("5~10편 (12.19~24)", "중앙 미드필더, 공격형 미드필더, 왼쪽 윙어, 오른쪽 윙어, 최전방 공격수, 골키퍼"),
-        ("11편 (12.25)", "벤투의 베스트 11"),
-    ], cap="확률은 각 편에 실린 편집부 전망이다. 2027시즌 리그 경기의 절반 이상을 그 자리에서 선발로 뛸 확률", rule=True),
+    table(12, "'벤투의 전북' 열한 편이 본 자리", series_rows(),
+          cap="확률은 각 편에 실린 편집부 전망이다. 2027시즌 리그 경기의 절반 이상을 그 자리에서 선발로 뛸 확률. 숫자가 없는 줄은 그 편에서 볼 수 있다", rule=True),
 ]})
 
 # ---------------------------------------------------------------- 부록

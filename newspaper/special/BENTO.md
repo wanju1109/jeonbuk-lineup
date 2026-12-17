@@ -71,3 +71,10 @@
 
 연재 11편과 따로인 특별호다. 2026-12-26 07:30에 집 PC가 올린다(파일의 `publish_date`). 매일 도는 특집 루틴은 이 파일을 만들거나 고치지 않는다.
 벤투 인터뷰와 코스타 수석코치 인터뷰(둘 다 페어포인트), FIFA 경기 보고서로 벤투 축구의 원리를 열한 장으로 풀었다. 내용은 `newspaper/scripts/bento_book/`의 파이썬 파일에 있고 `build.py`로 다시 만든다. `special.label`("특별호")이 있으면 뷰어·게시 글·검사가 '1/11' 대신 그 이름을 쓴다.
+
+**11편을 쓰는 날(12월 25일)에만 한 가지를 더 한다.** 특별호 11장의 표 "'벤투의 전북' 열한 편이 본 자리"는 각 편 파일의 확률 블록에서 위 세 명을 읽어 채운다. 11편을 다 쓰고 검사까지 통과한 뒤 아래를 돌려 특별호에 5~10편의 결론을 넣고 함께 커밋한다. 특별호의 다른 내용은 손대지 않는다. 검사가 실패하면 `bento-book.json`을 되돌리고(`git checkout -- newspaper/special/bento-book.json`) 11편만 올린다.
+
+```
+cd newspaper/scripts/bento_book && python build.py ../../special/bento-book.json
+cd ../.. && python scripts/bento_tools.py check special/bento-book.json
+```
