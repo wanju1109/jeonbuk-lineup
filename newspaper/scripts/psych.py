@@ -148,7 +148,7 @@ def main() -> None:
     s = sub.add_parser("applicants"); s.add_argument("--doc", required=True)
     s = sub.add_parser("collect"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     s = sub.add_parser("reply"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True); s.add_argument("--file", required=True)
-    s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60); s.add_argument("--any", action="store_true", help="말 상관없이 원댓글이면 모두 신청")
+    s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60); s.add_argument("--any", action="store_true", help="말 상관없이 원댓글이면 모두 신청"); s.add_argument("--until", help="HH:MM 이 되면 멈춘다")
     s = sub.add_parser("delete-comment"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     a = ap.parse_args()
     eg = connect()
@@ -179,6 +179,9 @@ def main() -> None:
         HOME.mkdir(parents=True, exist_ok=True)
         print(f"감시 시작: {BASE}/free/{a.doc} ({a.every}초마다)", flush=True)
         while True:
+            if a.until and time.strftime("%H:%M") >= a.until:
+                print(time.strftime("%H:%M:%S"), "STOP", a.until, flush=True)
+                break
             try:
                 st = load_state()
                 for c in comments(eg, a.doc):
