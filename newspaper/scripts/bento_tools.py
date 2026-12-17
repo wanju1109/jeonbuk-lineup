@@ -169,7 +169,7 @@ def cmd_leagueset(a):
 
 # ---------- check ----------
 BAD = ("jeonbuk-lineup", "미리보기", "비공개", "FM20", "풋볼매니저", "TODO", "XX")
-BLOCKS = {"hero", "article", "index", "odds", "figs", "pitch", "list", "table", "bars", "timeline", "signal", "cutout", "scatter", "box", "quiz"}
+BLOCKS = {"hero", "article", "index", "odds", "figs", "pitch", "list", "table", "bars", "timeline", "signal", "cutout", "scatter", "box", "quiz", "photo", "quote"}
 
 
 def cmd_check(a):
@@ -186,11 +186,12 @@ def cmd_check(a):
     sp = d.get("special", {})
     if d.get("no") != p.stem:
         err.append("no가 파일 이름과 다르다")
-    want = f"[특집] 벤투의 전북 {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
+    extra = sp.get("label")  # 연재 밖의 특별호(예: bento-book). 면 수가 더 많다
+    want = f"[특집] 벤투의 전북 {extra} - {sp.get('part')}" if extra else f"[특집] 벤투의 전북 {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
     if d.get("post_title") != want:
         err.append(f"post_title은 '{want}'")
-    if not (9 <= len(d.get("pages", [])) <= 13):
-        err.append(f"면 수 {len(d.get('pages', []))} (9~13면)")
+    if not (9 <= len(d.get("pages", [])) <= (16 if extra else 13)):
+        err.append(f"면 수 {len(d.get('pages', []))} (9~{16 if extra else 13}면)")
     lib = json.loads((NP / "img" / "library.json").read_text(encoding="utf-8"))["images"]
     for i, pg in enumerate(d.get("pages", []), 1):
         for b in pg.get("blocks", []):

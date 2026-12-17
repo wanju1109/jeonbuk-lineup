@@ -193,7 +193,7 @@
       const a = asset(b.image);
       const big = b.variant === "lead" || b.variant === "big" || (b.span || 12) >= 7;
       const pic = a ? `<figure class="photo">${imgTag(a)}</figure>${credit(a, b.caption)}` : "";
-      return headBits(b, big) + pic + paras(b, (b.span || 12) >= 7 && (b.paragraphs || []).length >= 3);
+      return headBits(b, big) + pic + paras(b, (b.span || 12) >= 7 && (b.paragraphs || []).length >= 3) + (b.source_name ? `<p class="cap asrc">${srcLink(b).replace("— ", "출처 · ")}</p>` : "");
     },
     photo(b) {
       const a = asset(b.image);
@@ -354,11 +354,11 @@
     if (ISSUE.special) {
       // 특집(예: 벤투의 전북)은 조간과 다른 제호를 쓴다
       const sp = ISSUE.special;
-      document.title = `${sp.name} ${sp.seq}/${sp.total} · ${sp.part}`;
+      document.title = sp.label ? `${sp.name} ${sp.label} · ${sp.part}` : `${sp.name} ${sp.seq}/${sp.total} · ${sp.part}`;
       $(".mast h1").textContent = sp.name;
       $(".mast .ear.l").innerHTML = esc(sp.ear || "전북현대 특집").replace(" / ", "<br>");
-      $("#ear-r").innerHTML = `특집 ${esc(sp.seq)} / ${esc(sp.total)}<br>${esc(sp.part)}`;
-      $("#dl-no").textContent = `특집 ${sp.seq}편 · ${sp.part}`;
+      $("#ear-r").innerHTML = sp.label ? `${esc(sp.label)}<br>${esc(sp.part)}` : `특집 ${esc(sp.seq)} / ${esc(sp.total)}<br>${esc(sp.part)}`; // label: 연재 밖의 특별호
+      $("#dl-no").textContent = sp.label ? `${sp.label} · ${sp.part}` : `특집 ${sp.seq}편 · ${sp.part}`;
       $(".dateline span:last-child").textContent = sp.tagline || "SPECIAL";
     } else if (ISSUE.edition_note) $("#ear-r").innerHTML = `<span class="proto">${esc(ISSUE.edition_note)}</span><br>매일 07:00 발행`;
     $("#strip").innerHTML = (ISSUE.strip || []).map((s) => `<span>${esc(s)}</span>`).join("");

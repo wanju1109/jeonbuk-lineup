@@ -47,7 +47,8 @@ def body_html(sp: dict, url: str, summary: str) -> str:
     url += f"&v={dt.datetime.now():%Y%m%d%H%M}"
     u = html.escape(url, quote=True)
     full = html.escape(url + "&all=1", quote=True)  # 새 창: 면 나눔 없이 처음부터 끝까지
-    label = f"특집 {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
+    # label이 있으면 연재(1/11…) 밖의 특별호다
+    label = f"특집 {sp['name']} {sp['label']} · {sp['part']}" if sp.get('label') else f"특집 {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
     return (
         f'<p><b>{html.escape(label)}</b>{" · " + html.escape(summary) if summary else ""}</p>'
         f'<p><a href="{full}" target="_blank">새창에서 보기</a></p>'
