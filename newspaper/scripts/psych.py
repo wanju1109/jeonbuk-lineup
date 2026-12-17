@@ -7,6 +7,7 @@
   collect --doc 64919286 --comment N     그 댓글 쓴 사람의 2026년 글 목록을 JSON으로 저장
   reply --doc 64919286 --comment N --file result.txt   답글 달기(한 번만)
   delete-comment --doc 64919286 --comment N            내 댓글 지우기(시험용)
+  watch --doc N [--every 60]             새 신청이 오면 collect까지 해 두고 'NEW req_…json' 한 줄을 찍는다(멈출 때까지)
 
 신청자 자료와 처리 기록은 %LOCALAPPDATA%\\JeonjuMorning\\psych\\ 에만 둔다(공개 저장소에 올리지 않는다).
 """
@@ -147,6 +148,7 @@ def main() -> None:
     s = sub.add_parser("applicants"); s.add_argument("--doc", required=True)
     s = sub.add_parser("collect"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     s = sub.add_parser("reply"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True); s.add_argument("--file", required=True)
+    s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60)
     s = sub.add_parser("delete-comment"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     a = ap.parse_args()
     eg = connect()
@@ -170,9 +172,33 @@ def main() -> None:
             sys.exit(f"이미 답함: {st['done'][a.comment]}")
         text = Path(a.file).read_text(encoding="utf-8")
         srl = insert_comment(eg, a.doc, a.comment, text)
-        st["done"][a.comment] = {"reply": srl, "at": time.strftime("%Y-%m-%d %H:%M")}
+        st["done"][a.comment] = {"reply": srl, "member": (json.loads((HOME / f"req_{a.comment}.json").read_text(encoding="utf-8")).get("member") if (HOME / f"req_{a.comment}.json").exists() else None), "at": time.strftime("%Y-%m-%d %H:%M")}
         save_state(st)
         print(f"답글 달기 완료: {BASE}/free/{a.doc}#comment_{srl}")
+    elif a.cmd == "watch":
+        HOME.mkdir(parents=True, exist_ok=True)
+        print(f"감시 시작: {BASE}/free/{a.doc} ({a.every}초마다)", flush=True)
+        while True:
+            try:
+                st = load_state()
+                for c in comments(eg, a.doc):
+                    out = HOME / f"req_{c['comment']}.json"
+                    if not c["top"] or not APPLY.search(c["text"]) or c["comment"] in st["done"] or out.exists():
+                        continue
+                    if any(x.get("member") == c["member"] for x in st["done"].values()):
+                        out.write_text(json.dumps({"nick": c["nick"], "member": c["member"], "comment": c["comment"], "repeat": True}, ensure_ascii=False), encoding="utf-8")
+                    else:
+                        posts = collect(eg, c["nick"], c["member"])
+                        out.write_text(json.dumps({"nick": c["nick"], "member": c["member"], "comment": c["comment"], "posts": posts},
+                                                  ensure_ascii=False, indent=1), encoding="utf-8")
+                    print(time.strftime("%H:%M:%S"), "NEW", out.name, c["nick"], flush=True)
+            except Exception as e:  # 한 번 실패해도 감시는 계속
+                print(time.strftime("%H:%M:%S"), "ERROR", type(e).__name__, str(e)[:200], flush=True)
+                try:
+                    eg = connect()
+                except Exception:
+                    pass
+            time.sleep(a.every)
     elif a.cmd == "delete-comment":
         delete_comment(eg, a.doc, a.comment)
         print("삭제 완료", a.comment)
