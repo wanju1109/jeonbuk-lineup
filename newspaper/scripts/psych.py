@@ -148,7 +148,7 @@ def main() -> None:
     s = sub.add_parser("applicants"); s.add_argument("--doc", required=True)
     s = sub.add_parser("collect"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     s = sub.add_parser("reply"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True); s.add_argument("--file", required=True)
-    s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60)
+    s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60); s.add_argument("--any", action="store_true", help="말 상관없이 원댓글이면 모두 신청")
     s = sub.add_parser("delete-comment"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     a = ap.parse_args()
     eg = connect()
@@ -183,7 +183,7 @@ def main() -> None:
                 st = load_state()
                 for c in comments(eg, a.doc):
                     out = HOME / f"req_{c['comment']}.json"
-                    if not c["top"] or not APPLY.search(c["text"]) or c["comment"] in st["done"] or out.exists():
+                    if not c["top"] or not (a.any or APPLY.search(c["text"])) or c["comment"] in st["done"] or out.exists():
                         continue
                     if any(x.get("member") == c["member"] for x in st["done"].values()):
                         out.write_text(json.dumps({"nick": c["nick"], "member": c["member"], "comment": c["comment"], "repeat": True}, ensure_ascii=False), encoding="utf-8")
