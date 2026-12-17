@@ -910,6 +910,19 @@
          "date": "12.31",
          "plan": true,
          "fresh": false
+        },
+        {
+         "name": "콤파뇨",
+         "pos": "FW",
+         "club": null,
+         "how": "계약 만료",
+         "basis": "계약",
+         "outlet": "스포티비뉴스",
+         "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+         "note": "재계약 없이 결별 보도",
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
         }
        ]
       },
@@ -999,8 +1012,8 @@
        ]
       }
      ],
-     "dek": "구단이 공식 발표한 것만 날짜순으로 적었다.",
-     "caption": "임대가 끝나는 선수는 따로 발표가 없어 임대 계약이 끝나는 날로 적었다. 매체 이름을 누르면 원문이 열린다.",
+     "dek": "구단의 공식 발표와 계약 종료를 날짜순으로 적었다.",
+     "caption": "임대나 계약이 끝나는 선수는 구단이 따로 발표하지 않는 일이 많아 계약이 끝나는 날로 적었다. 계약 만료는 재계약하지 않는다는 보도가 나온 선수만 넣었다. 매체 이름을 누르면 원문이 열린다.",
      "rule_top": false,
      "variant": null,
      "byline": null,

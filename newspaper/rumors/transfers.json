@@ -4,7 +4,7 @@
   "start": "2026-12-07",
   "end": "2027-03-31"
  },
- "updated": "2026-12-18 07:32",
+ "updated": "2026-12-18 07:39",
  "moves": [
   {
    "dir": "out",
@@ -135,6 +135,19 @@
    "outlet": "전북일보",
    "url": "https://www.jjan.kr/article/20261204500056",
    "note": null
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "콤파뇨",
+   "pos": "FW",
+   "club": null,
+   "how": "계약 만료",
+   "date": "2026-12-31",
+   "basis": "계약",
+   "outlet": "스포티비뉴스",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+   "note": "재계약 없이 결별 보도"
   }
  ]
 }
