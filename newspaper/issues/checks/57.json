@@ -1,0 +1,433 @@
+{
+ "no": 57,
+ "date": "2026-12-18",
+ "rows": [
+  {
+   "id": "12e9108794",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "울산전 데뷔골의 2008년생, 리그 8경기를 뛰고 세르비아로 떠났다",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "즈베즈다 이적 8.25 발표; 울산전 데뷔골은 스포츠경향, 리그 8경기는 ctx dossier.season.apps=8"
+  },
+  {
+   "id": "d414b97473",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 11/32는 미드필더 김예건. 고교 재학 중 준프로에서 정식 프로로 바뀐 구단 첫 사례로, K리그1 8경기 330분 동안 울산전 데뷔골을 남기고 8월 세르비아 츠르베나 즈베즈다로 이적했다. 12월 2일 세르비아컵에서 유럽 첫 골을 넣었다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2171630",
+   "verdict": "일치",
+   "memo": "구단 첫 고교 재학 중 준프로→정식 프로 전환; 8경기 330분 ctx; 12.2 유럽 첫 골 엑스포츠뉴스 2225610"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "81cbbce0ea",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 11/32 오늘의 선수 김예건",
+   "grade": "의견",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "연재 안내"
+  },
+  {
+   "id": "7a1e46fac5",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 12/32는 키 193cm 공격수 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts height 193, position FW"
+  },
+  {
+   "id": "551ddc4cf0",
+   "where": "1면 hero '김예건' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김예건 (전북현대 MF, 2026시즌)",
+   "ref": {
+    "image": "player:20260293",
+    "desc": "김예건"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20260293 공식 프로필 사진, 포지션 MF, 2026시즌 전북"
+  },
+  {
+   "id": "8fc0a70ff7",
+   "where": "1면 hero '김예건'",
+   "kind": "제목",
+   "risk": [],
+   "text": "김예건 / 영생고 3학년에 프로가 되고, 두 번째 경기에서 골을 넣고, 여름에 유럽으로 간 미드필더",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202607121240003",
+   "verdict": "일치",
+   "memo": "'고등학교 3학년인 그는 지난 3월 준프로 계약', '두 번째 프로 경기' 데뷔골; 이적 8월(머니투데이)"
+  },
+  {
+   "id": "fec1127100",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "세르비아의 츠르베나 즈베즈다가 8월 25일(한국시간) 김예건 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "'즈베즈다 구단은 25일(한국시간) 구단 공식 채널을 통해 ... 공식 발표'"
+  },
+  {
+   "id": "a4dbe41540",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간은 5년, 등번호는 19번이다.",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "'계약 기간은 5년, 등번호는 19번이다'"
+  },
+  {
+   "id": "796607bdef",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "입단 뒤 공식전 10경기 만에 나온 첫 골이었고, 팀은 3-2로 이겼다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2225610",
+   "verdict": "일치",
+   "memo": "'공식전 10경기 ... 만에 나온 데뷔골', 3-2 승리"
+  },
+  {
+   "id": "5c002444e8",
+   "where": "2면 list '김예건에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 고교생이 정식 프로가 된 구단 첫 사례 · 3월 준프로 계약을 맺은 뒤 7월 9일 정식 프로 계약을 했다. 구단은 고교 재학 중 준프로에서 정식 프로로 바뀐 첫 사례라고 밝혔다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.07.13)",
+    "source_url": "https://www.xportsnews.com/article/2171630"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2171630",
+   "verdict": "일치",
+   "memo": "9일 정식 프로 계약, 3월 준프로, 구단 역사상 최초 고교 재학 중 전환"
+  },
+  {
+   "id": "a47f032f2d",
+   "where": "2면 list '김예건에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] K리그 역대 최연소 득점 7위 · 울산전 골을 넣은 나이는 만 17세 11개월 4일이었다. K리그 역대 최연소 득점 부문 7위 기록이다.",
+   "ref": {
+    "source_name": "스포츠경향 (2026.07.12)",
+    "source_url": "https://sports.khan.co.kr/article/202607121240003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202607121240003",
+   "verdict": "일치",
+   "memo": "'만 17세11개월4일 ... K리그 역대 최연소 득점 부문 7위'"
+  },
+  {
+   "id": "e3dbc465d3",
+   "where": "2면 list '김예건에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "[3] 세 살 위 대표팀에서 뛴다 · 11월 17일 천안에서 열린 U-21 대표팀의 멕시코 친선경기(0-0)에서 풀타임을 뛰었다. 2005년생이 주를 이루는 팀이다.",
+   "ref": {
+    "source_name": "톱스타뉴스 (2026.11.18)",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16279619"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16279619",
+   "verdict": "일치",
+   "memo": "11.17 천안종합운동장 멕시코전 0-0, 풀타임, '2005년생이 주를 이루는'"
+  },
+  {
+   "id": "9f4eb0c5c0",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 U18 영생고 출신",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/03/20/2026032009563346606",
+   "verdict": "일치",
+   "memo": "'전북 현대 U18 전주영생고에 재학 중' (facts.json u18-team과 일치)"
+  },
+  {
+   "id": "8554cfc875",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025 U-17 대표팀 · 2025 AFC U17 아시안컵과 FIFA U-17 월드컵에 나섰다.",
+   "ref": {
+    "source_name": "스타뉴스 (2026.03.20)",
+    "source_url": "https://www.starnewskorea.com/sports/2026/03/20/2026032009563346606"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/03/20/2026032009563346606",
+   "verdict": "일치",
+   "memo": "'2025 AFC U17 아시안컵과 FIFA U-17 월드컵' 출전"
+  },
+  {
+   "id": "c31f16f861",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.03.20 준프로 계약 발표 · 전북 U18 영생고에 다니며 등번호 73번을 받았다.",
+   "ref": {
+    "source_name": "스타뉴스",
+    "source_url": "https://www.starnewskorea.com/sports/2026/03/20/2026032009563346606"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/03/20/2026032009563346606",
+   "verdict": "일치",
+   "memo": "3.20 발표, 영생고 재학, '등번호는 73번이다'"
+  },
+  {
+   "id": "aa0aa15bbe",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2026.07.04 K리그1 첫 출전 · 강원과의 홈경기에 교체로 들어가 13분을 뛰었다. 전북은 1-2로 졌다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 2026-07-04 강원 홈 1-2 패, minutes 13, first=2026-07-04"
+  },
+  {
+   "id": "e90d53f286",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.07.11 프로 첫 골 · 울산 원정에서 2-0으로 앞선 후반에 쐐기골을 넣었다. 전북이 3-1로 이겼다.",
+   "ref": {
+    "source_name": "스포츠경향",
+    "source_url": "https://sports.khan.co.kr/article/202607121240003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202607121240003",
+   "verdict": "일치",
+   "memo": "'2-0으로 앞선 후반 20분 교체', 쐐기골, 3-1 승"
+  },
+  {
+   "id": "71ff7ef94b",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.08.16 전북에서의 마지막 리그 경기 · 부천 원정에 처음 선발로 나서 65분을 뛰었다. 경기는 2-3으로 졌다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.season.last=2026-08-16, matches 부천 원정 starter true(starts=1), 65분, 2-3 패"
+  },
+  {
+   "id": "91ada39bc2",
+   "where": "2면 timeline '금산중에서 세르비아까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.08.25 츠르베나 즈베즈다 이적 · 5년 계약, 등번호 19번.",
+   "ref": {
+    "source_name": "머니투데이",
+    "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "8.25 발표, 5년, 19번"
+  },
+  {
+   "id": "e3debd792e",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 30경기 · 경기당 승점 · 1.47 · 1.47",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.team_when_not_played games 30, pts_per_game 1.47"
+  },
+  {
+   "id": "2fc82a9153",
+   "where": "3면 box '즈베즈다와 5년 계약, 등'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "즈베즈다와 5년 계약, 등번호 19번",
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "5년, 19번"
+  },
+  {
+   "id": "d15c588eec",
+   "where": "3면 box '즈베즈다와 5년 계약, 등'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이적 발표 · 츠르베나 즈베즈다가 8월 25일(한국시간) 공식 채널로 영입을 알렸다. 구단은 그를 공격형 미드필더가 가장 잘 맞고 측면도 볼 수 있는 선수로 소개했다.",
+   "ref": {
+    "source_name": "머니투데이 (2026.08.25)",
+    "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/25/2026082508014539128",
+   "verdict": "일치",
+   "memo": "'공격형 미드필더를 가장 잘 소화하지만 측면에서도 뛸 수 있다'"
+  },
+  {
+   "id": "1f21bd393c",
+   "where": "3면 box '즈베즈다와 5년 계약, 등'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이적을 권한 선배 · 김예건은 국가대표 풀백 설영우와 이야기를 나눴다고 밝혔다. 설영우가 즈베즈다를 매우 좋은 팀이라고 말하며 이곳으로 오라고 권했다고 한다.",
+   "ref": {
+    "source_name": "인터풋볼 (2026.08.25)",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=693158"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=693158",
+   "verdict": "일치",
+   "memo": "'한국 국가대표 풀백 설영우', '즈베즈다가 매우 좋은 팀이라고 말했고 ... 이곳으로 오는 것을 추천했다'"
+  },
+  {
+   "id": "c6490fff67",
+   "where": "3면 box '즈베즈다와 5년 계약, 등'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "유럽 첫 골 · 12월 2일(한국시간) 세르비아컵 16강 슬로벤 루마 원정에 왼쪽 측면 공격수로 선발 출전해 전반 28분 골을 넣었다. 즈베즈다가 3-2로 이겼다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.12.03)",
+    "source_url": "https://www.xportsnews.com/article/2225610"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스",
+   "source_url": "https://www.xportsnews.com/article/2225610",
+   "verdict": "일치",
+   "memo": "2일(한국시간) 세르비아컵 16강 슬로벤 루마 원정, 왼쪽 측면 공격수 선발, 전반 28분, 3-2"
+  },
+  {
+   "id": "49a1661ec5",
+   "where": "3면 box '김예건의 전북 장면, 무엇'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "울산 원정 쐐기골, 첫 선발이었던 부천 원정, 아니면 데뷔전 강원전.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches: 울산 골, 부천 유일한 선발, 강원 첫 출전"
+  },
+  {
+   "id": "6467680575",
+   "where": "3면 quiz '내일의 선수 12/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 7월 11일 울산 원정이었다. 오늘의 선수 김예건이 골을 넣은 바로 그 경기에 후반 41분 들어갔다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts.first_match 2026-07-11 울산 원정 in 후반 41'; 김예건 같은 경기 골"
+  },
+  {
+   "id": "981ff69c1e",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 김예건이 프로 첫 골을 넣은 상대는? / A. 울산 (7월 11일 원정, 3-1 승)",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 2026-07-11 울산 원정 3-1 승 goals 1"
+  }
+ ]
+}
