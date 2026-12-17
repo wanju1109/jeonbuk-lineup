@@ -6,6 +6,7 @@
   applicants --doc 64919286              신청 댓글 목록(이미 답한 것은 state에 표시)
   collect --doc 64919286 --comment N     그 댓글 쓴 사람의 2026년 글 목록을 JSON으로 저장
   reply --doc 64919286 --comment N --file result.txt   답글 달기(한 번만)
+  edit --doc N --comment A B …           이미 단 답글을 result_{번호}.txt 내용으로 고치기
   delete-comment --doc 64919286 --comment N            내 댓글 지우기(시험용)
   watch --doc N [--every 60]             새 신청이 오면 collect까지 해 두고 'NEW req_…json' 한 줄을 찍는다(멈출 때까지)
 
@@ -111,12 +112,13 @@ def collect(eg: Evergreen, nick: str, member: str, max_pages: int = 250) -> list
     return posts
 
 
-def insert_comment(eg: Evergreen, doc: str, parent: str | None, text: str) -> str:
+def insert_comment(eg: Evergreen, doc: str, parent: str | None, text: str, edit: str = "") -> str:
+    """댓글을 쓴다. edit에 내 댓글 번호를 주면 새로 쓰지 않고 그 댓글을 고친다."""
     page = eg.get(f"/free/{doc}")
     token = eg._csrf(page)
     body = "".join(f"<p>{html.escape(line) or '&nbsp;'}</p>" for line in text.strip().split("\n"))
     data = {"module": "board", "act": "procBoardInsertComment", "mid": "free", "document_srl": doc,
-            "comment_srl": "", "content": body, "use_html": "Y", "_rx_csrf_token": token}
+            "comment_srl": edit, "content": body, "use_html": "Y", "_rx_csrf_token": token}
     if parent:
         data["parent_srl"] = parent
     r = eg.s.post(BASE + "/", data=data, headers={
@@ -148,6 +150,7 @@ def main() -> None:
     s = sub.add_parser("applicants"); s.add_argument("--doc", required=True)
     s = sub.add_parser("collect"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     s = sub.add_parser("reply"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True); s.add_argument("--file", required=True)
+    s = sub.add_parser("edit"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True, nargs="+", help="신청 댓글 번호. result_번호.txt 로 답글을 고친다")
     s = sub.add_parser("watch"); s.add_argument("--doc", required=True); s.add_argument("--every", type=int, default=60); s.add_argument("--any", action="store_true", help="말 상관없이 원댓글이면 모두 신청"); s.add_argument("--until", help="HH:MM 이 되면 멈춘다")
     s = sub.add_parser("delete-comment"); s.add_argument("--doc", required=True); s.add_argument("--comment", required=True)
     a = ap.parse_args()
@@ -175,6 +178,12 @@ def main() -> None:
         st["done"][a.comment] = {"reply": srl, "member": (json.loads((HOME / f"req_{a.comment}.json").read_text(encoding="utf-8")).get("member") if (HOME / f"req_{a.comment}.json").exists() else None), "at": time.strftime("%Y-%m-%d %H:%M")}
         save_state(st)
         print(f"답글 달기 완료: {BASE}/free/{a.doc}#comment_{srl}")
+    elif a.cmd == "edit":
+        for cid in a.comment:
+            rid = st["done"][cid]["reply"]
+            insert_comment(eg, a.doc, cid, (HOME / f"result_{cid}.txt").read_text(encoding="utf-8"), edit=rid)
+            print(f"답글 수정 완료: {BASE}/free/{a.doc}#comment_{rid}", flush=True)
+            time.sleep(2)
     elif a.cmd == "watch":
         HOME.mkdir(parents=True, exist_ok=True)
         print(f"감시 시작: {BASE}/free/{a.doc} ({a.every}초마다)", flush=True)
