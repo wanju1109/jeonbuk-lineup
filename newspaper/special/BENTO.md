@@ -48,6 +48,7 @@
   자료 파일은 `special/data/kleague_portal_2026.json`(K리그 데이터포털), `special/data/fotmob_2026.json`(FotMob). 시즌 중 이적한 선수는 두 팀 줄을 합친다. 같은 이름의 다른 선수를 섞지 않는다.
 - 벤투호 A매치 출전: 대한축구협회 기록실 `https://www.kfa.or.kr/archive/player_record.php?search_val={이름}` → `act=detail_view&player_idx={id}`. 2018-09-01~2022-12-31, U-23·올림픽·아시안게임 제외.
 - 카타르 월드컵 FIFA 경기 보고서(PDF): 우루과이 `report_133008.pdf`, 가나 `report_133024.pdf`, 포르투갈 `report_133040.pdf` (`https://www.fifatrainingcentre.com/media/native/world-cup-2022/`). 브라질전은 같은 시리즈에서 찾는다. 'In Possession - Distributions', 'Physical Data', 'Crosses', 'Line Breaks', 'Out of Possession' 표에서 선수 줄을 읽는다.
+- **벤투 본인의 설명(사용자 요청 2026-12-18, 5편부터 반드시 참고)**: `special/data/bento_interview_2025.md`. 2025년 페어포인트 인터뷰(1시간 46분)를 시간대별로 간추린 것이다. 매 편 그 포지션에 해당하는 대목을 찾아 '벤투의 그 포지션'과 '다섯 가지 일' 면에 쓰고, 출처에 영상 주소와 시각을 단다. 직접 인용하지 않고 풀어 쓴다. 전북에 오기 전에 한 말이므로 전북 선수 이야기처럼 쓰지 않는다. 앞 편에 쓴 대목은 되풀이하지 않는다. 해당 대목이 적은 포지션은 억지로 늘리지 않는다.
 - 벤투의 말·전술 분석: 기사 원문을 열어 문장과 말한 날짜를 확인한다(기자회견, 명단 발표, 인터뷰). 아랍에미리트 시절(2023~2025.03)도 찾는다.
 - 전북 소식: 이적·영입 보도는 매체와 날짜를 함께 쓴다. N팀 영입도 찾는다. 구단 뉴스 hyundai-motorsfc.com/media/news.
 
