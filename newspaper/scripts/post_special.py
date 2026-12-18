@@ -153,7 +153,10 @@ def main() -> None:
             # 연재 중(어제나 그제 특집이 있었음)일 때만 오늘 파일을 기다린다
             recent = {(dt.date.today() - dt.timedelta(days=k)).isoformat() for k in (1, 2)}
             ongoing = any(json.loads(f.read_text(encoding="utf-8")).get("publish_date") in recent for f in SPECIAL.glob("*-*.json"))
-            if ids or not ongoing or time.time() > deadline:
+            ser = SPECIAL / "series.json"
+            expected = [e["file"][:-5] for e in json.loads(ser.read_text(encoding="utf-8")).get("episodes", []) if e.get("publish_date") == today] if ser.exists() else []
+            missing = [x for x in expected if x not in ids and x not in posted]
+            if (ids and not missing) or not ongoing or time.time() > deadline:
                 break
             log("오늘 올릴 특집 파일 대기 중…")
             time.sleep(300)

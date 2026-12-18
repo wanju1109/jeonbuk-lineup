@@ -4,6 +4,7 @@ from pathlib import Path
 from common import B, C, S, FOLIO, BV, CV, art, lst, pitch, box, figs, table, it, P, tl, ev
 
 SPECIAL = Path(__file__).resolve().parents[2] / "special"
+PUB = "2026-12-24"  # build.py의 PUB과 같게 둔다
 
 
 def old(n, key):
@@ -32,7 +33,8 @@ def series_rows():
             if od:
                 its = sorted(od[0]["items"], key=lambda i: -i.get("value", 0))[:3]
                 top = ", ".join(f"{i['label']} {i['value']}%" for i in its)
-        rows.append((f"{e['seq']}편 {e['part']} ({md})", top or "확률과 근거는 그 편에 실었다"))
+        later = e["publish_date"] > PUB
+        rows.append((f"{e['seq']}편 {e['part']} ({md})", top or (f"12월 {int(md[3:])}일에 나온다" if later else "확률과 근거는 그 편에 실었다")))
     return rows
 
 R = "https://www.fifatrainingcentre.com/media/native/world-cup-2022/"
