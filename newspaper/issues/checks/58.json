@@ -1,0 +1,456 @@
+{
+ "no": 58,
+ "date": "2026-12-19",
+ "rows": [
+  {
+   "id": "a83b5c93f6",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "여섯 달 임대의 81번, 포항 원정에서 남긴 K리그 첫 골",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://jjan.kr/article/20260725500046",
+   "verdict": "일치",
+   "memo": "6개월 임대(스타뉴스 7.2), 등번호 81, 포항 원정 K리그 데뷔골 원문 대조"
+  },
+  {
+   "id": "f9693cfe46",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 12/32는 리투아니아 국가대표 공격수 기티스. 7월 제주SK에서 6개월 임대로 와 K리그1 7경기 370분을 뛰었고, 7월 25일 포항 원정에서 K리그 데뷔골을 넣었다. 12월 4일 원소속팀 제주SK로 돌아간다는 보도가 나왔다.",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "7월 6개월 임대·리투아니아 대표 확인. 7경기 370분 ctx dossier.season, 데뷔골 전북일보 7.25, 복귀 보도 전북일보 12.4 원문 대조"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5 pts 55"
+  },
+  {
+   "id": "f227959b6a",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 12/32 오늘의 선수 기티스",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 12 player 기티스"
+  },
+  {
+   "id": "f23c7c3914",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 13/32는 2002년생 수비수 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts (birth 2002, DF, 188, first_match 3/21 대전 원정 후반 44분 1-0 승)"
+  },
+  {
+   "id": "40271dfeb8",
+   "where": "1면 hero '기티스' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "기티스 (전북현대 FW, 2026시즌)",
+   "ref": {
+    "image": "player:20260224",
+    "desc": "기티스"
+   },
+   "grade": "사진정보",
+   "source_name": "K리그",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20260224 기티스 FW"
+  },
+  {
+   "id": "f04a8ec753",
+   "where": "1면 hero '기티스'",
+   "kind": "제목",
+   "risk": [],
+   "text": "기티스 / 다섯 나라 리그를 거쳐 제주로, 여름에는 전주로 온 리투아니아 국가대표 공격수",
+   "grade": "보도",
+   "source_name": "Baltic Football News",
+   "source_url": "https://balticfootballnews.com/?p=26558",
+   "verdict": "일치",
+   "memo": "리테리아이 뒤 우크라이나·알바니아·조지아·슬로바키아(유럽 5개국) 뒤 한국, 리투아니아 대표 확인"
+  },
+  {
+   "id": "8aa6a0a614",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "기티스는 7월 2일 제주SK에서 6개월 임대로 전북에 왔다.",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "2일 발표, 6개월 임대 원문 확인"
+  },
+  {
+   "id": "2f7bdd2d45",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "주축 공격수 티아고가 부상으로 빠진 자리를 메우기 위한 영입이었고, 등번호는 81번을 받았다.",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "티아고 부상 이탈 대체, 등번호 81번 원문 확인"
+  },
+  {
+   "id": "1ef5d9ab4a",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "7월 25일 포항 원정 전반 43분 이승우의 패스를 받아 K리그 데뷔골을 넣었다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://jjan.kr/article/20260725500046",
+   "verdict": "일치",
+   "memo": "전반 43분 이승우 패스, 오른발, K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "d09052ae8c",
+   "where": "2면 list '기티스에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 유럽 다섯 나라를 거쳐 한국으로 · 리투아니아 리테리아이에서 뛰다 알바니아, 우크라이나, 조지아, 슬로바키아 리그를 거쳐 제주에 왔다.",
+   "ref": {
+    "source_name": "Baltic Football News (2026.07.02)",
+    "source_url": "https://balticfootballnews.com/?p=26558"
+   },
+   "grade": "보도",
+   "source_name": "Baltic Football News",
+   "source_url": "https://balticfootballnews.com/?p=26558",
+   "verdict": "일치",
+   "memo": "Riteriai에서 시작, Ukraine·Albania·Georgia·Slovakia 거쳐 한국 원문 확인"
+  },
+  {
+   "id": "83f30d0924",
+   "where": "2면 list '기티스에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] 제주가 바이아웃을 발동해 데려왔다 · 제주SK는 1월 젬플린 미할로우체와의 계약에 들어 있던 30만 유로 이적 허용 조항을 발동해 그를 영입했다. 계약 기간은 2년 반이었다.",
+   "ref": {
+    "source_name": "Baltic Football News (2026.01.12)",
+    "source_url": "https://balticfootballnews.com/?p=14711"
+   },
+   "grade": "보도",
+   "source_name": "Baltic Football News",
+   "source_url": "https://balticfootballnews.com/?p=14711",
+   "verdict": "일치",
+   "memo": "Zemplín Michalovce, 제주가 30만 유로 release clause 발동, 2년 반 계약 원문 확인"
+  },
+  {
+   "id": "dd4b1cbe78",
+   "where": "2면 list '기티스에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[3] 벤투의 코치였던 감독이 뽑았다 · 영입 당시 제주 감독 세르지우 코스타는 2022 카타르 월드컵에서 벤투 감독을 보좌한 코치였다. 그 벤투가 이번 겨울 전북 감독이 됐다.",
+   "ref": {
+    "source_name": "스타뉴스 (2026.01.12)",
+    "source_url": "https://www.starnewskorea.com/en/sports/2026/01/12/2026011217135230323"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/en/sports/2026/01/12/2026011217135230323",
+   "verdict": "일치",
+   "memo": "제주 감독 세르지우 코스타가 2022 카타르 월드컵 때 벤투를 보좌 원문 확인. 벤투 전북 선임은 뉴시스 12.10(transfers.json 오피셜)"
+  },
+  {
+   "id": "0fab02e782",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "제주SK에서 임대",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "제주 SK에서 6개월 임대 원문 확인"
+  },
+  {
+   "id": "54ccc9c4e9",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2020 리투아니아 A대표 첫 발탁 · 리투아니아 대표팀에 처음 이름을 올렸다.",
+   "ref": {
+    "source_name": "스타뉴스 (2026.07.02)",
+    "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "2020년 리투아니아 A대표팀 발탁 원문 확인"
+  },
+  {
+   "id": "262b683fbb",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01.12 제주SK 입단 · 슬로바키아 젬플린 미할로우체에서 이적했다. 이때까지 A매치 29경기 2골.",
+   "ref": {
+    "source_name": "Baltic Football News",
+    "source_url": "https://balticfootballnews.com/?p=14711"
+   },
+   "grade": "보도",
+   "source_name": "Baltic Football News",
+   "source_url": "https://balticfootballnews.com/?p=14711",
+   "verdict": "일치",
+   "memo": "1.12 기사, 젬플린 미할로우체에서 이적, 29경기 2골 원문 확인"
+  },
+  {
+   "id": "4bfce35e0b",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.07.02 전북 임대 발표 · 제주에서 전반기 7경기 1도움을 남기고 6개월 임대로 왔다.",
+   "ref": {
+    "source_name": "스타뉴스",
+    "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "2일 발표, 제주 전반기 7경기 1도움, 6개월 임대 원문 확인"
+  },
+  {
+   "id": "e720e5cf5a",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.07.11 전북 첫 리그 경기 · 울산 원정에 후반 41분 교체로 들어갔다. 전북은 3-1로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.matches 7/11 울산 원정 3-1 승, in 후반 41'"
+  },
+  {
+   "id": "eb9ca9b1dd",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.07.25 K리그 데뷔골 · 포항 원정 전반 43분, 이승우의 패스를 받아 오른발로 넣었다.",
+   "ref": {
+    "source_name": "전북일보",
+    "source_url": "https://jjan.kr/article/20260725500046"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://jjan.kr/article/20260725500046",
+   "verdict": "일치",
+   "memo": "전반 43분 이승우 패스, 오른발, K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "a593115aa6",
+   "where": "2면 timeline '빌뉴스에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.09.05 마지막 리그 출전 · 포항과의 홈경기에 후반 40분 들어갔다. 전북은 2-0으로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.matches 9/5 포항 홈 2-0 승, in 후반 40'"
+  },
+  {
+   "id": "a1be9d2ecc",
+   "where": "3면 article '전반 43분, 이승우의 패'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그 데뷔골이었다.",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://jjan.kr/article/20260725500046",
+   "verdict": "일치",
+   "memo": "전반 43분 이승우 패스, 오른발, K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "9dd24bee93",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "K리그 데이터포털 기록. 결장 경기 성적은 최종 순위표(14승 13무 11패)에서 출전 경기 성적을 뺀 값이다. 출전 표본이 7경기로 작다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx standings 전북 14-13-11(55점) - 출전 경기 3-2-2 = 11-11-9, 31경기 44점, 1.42"
+  },
+  {
+   "id": "0da4add6e6",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 31경기 · 경기당 승점 · 1.42 · 1.42",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx standings 전북 14-13-11(55점) - 출전 경기 3-2-2 = 11-11-9, 31경기 44점, 1.42"
+  },
+  {
+   "id": "de75e7444f",
+   "where": "3면 box '원소속팀 제주SK로 복귀 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "원소속팀 제주SK로 복귀 보도",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "12.4 원소속팀 복귀 보도 원문 확인"
+  },
+  {
+   "id": "fca04493e6",
+   "where": "3면 box '원소속팀 제주SK로 복귀 '",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "임대 계약 · 전북은 7월 2일 기티스를 제주SK에서 6개월 임대로 영입했다고 발표했다.",
+   "ref": {
+    "source_name": "스타뉴스 (2026.07.02)",
+    "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349"
+   },
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "2일 발표, 6개월 임대 원문 확인"
+  },
+  {
+   "id": "2b38586bb9",
+   "where": "3면 box '원소속팀 제주SK로 복귀 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "복귀 보도 · 전북일보는 12월 4일 모따와 기티스가 원소속팀인 FC안양과 제주SK로 돌아간다고 전했다.",
+   "ref": {
+    "source_name": "전북일보 (2026.12.04)",
+    "source_url": "https://www.jjan.kr/article/20261204500056"
+   },
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "모따와 기티스는 원소속팀 FC안양과 제주SK로 돌아간다 원문 확인"
+  },
+  {
+   "id": "1f205ecea0",
+   "where": "3면 box '기티스의 전북 장면, 무엇'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "포항 원정 데뷔골, 서울과의 홈경기 끝까지 뛴 경기, 아니면 울산 원정 첫 출전.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier: 8/1 서울 홈 선발 out null(끝까지), 7/11 울산 원정 첫 출전; 데뷔골 전북일보 7.25"
+  },
+  {
+   "id": "19c5d61412",
+   "where": "3면 quiz '내일의 선수 13/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 3월 21일 대전 원정이었다. 후반 44분에 들어갔고 전북은 1-0으로 이겼다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts (birth 2002, DF, 188, first_match 3/21 대전 원정 후반 44분 1-0 승)"
+  },
+  {
+   "id": "965d8a18cd",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 기티스가 K리그 데뷔골을 넣은 상대는? / A. 포항 (7월 25일 원정)",
+   "grade": "보도",
+   "source_name": "전북일보",
+   "source_url": "https://jjan.kr/article/20260725500046",
+   "verdict": "일치",
+   "memo": "전반 43분 이승우 패스, 오른발, K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "26351a6fdf",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 기티스를 전북에 임대 보낸 원소속팀은? / A. 제주SK",
+   "grade": "보도",
+   "source_name": "스타뉴스",
+   "source_url": "https://www.starnewskorea.com/sports/2026/07/02/2026070212590124349",
+   "verdict": "일치",
+   "memo": "제주 SK에서 6개월 임대 원문 확인"
+  }
+ ]
+}
