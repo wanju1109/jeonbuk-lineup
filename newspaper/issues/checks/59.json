@@ -1,0 +1,445 @@
+{
+ "no": 59,
+ "date": "2026-12-20",
+ "rows": [
+  {
+   "id": "699cb6057c",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "포항전 1부 첫 골, 감바전 결승골 도움을 남긴 왼발 센터백",
+   "grade": "보도",
+   "source_name": "스포츠서울",
+   "source_url": "https://www.sportsseoul.com/news/read/1605548",
+   "verdict": "일치",
+   "memo": "1부 리그 데뷔골 확인. 감바전 도움은 톱스타뉴스(김하준 크로스→모따 결승 헤더). 왼발 센터백은 스포츠월드"
+  },
+  {
+   "id": "6f4b06351f",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "시즌결산 13/32는 15번 수비수 김하준. 안양과 서울 이랜드를 거쳐 올 시즌 K리그1 14경기 763분을 뛰었고, 4월 26일 포항전에서 1부 리그 데뷔골을 넣었다. 12월 2일 ACLE 감바 오사카전에서는 모따의 결승 헤더를 도왔다.",
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+   "verdict": "일치",
+   "memo": "14경기 763분 ctx dossier.season, 데뷔골 스포츠서울, 감바전 크로스·결승 헤더 톱스타뉴스, 안양·이랜드 경력 스포츠월드"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank 5 pts 55"
+  },
+  {
+   "id": "a831b36377",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 13/32 오늘의 선수 김하준",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 13 total 32 player 김하준"
+  },
+  {
+   "id": "a961292d4f",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 14/32는 1998년생 미드필더 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts birth 1998 position MF"
+  },
+  {
+   "id": "a437b410c5",
+   "where": "1면 hero '김하준' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김하준 (전북현대 DF, 2026시즌)",
+   "ref": {
+    "image": "player:20230250",
+    "desc": "김하준"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20230250 김하준 DF, 2026 프로필 사진"
+  },
+  {
+   "id": "696565cf01",
+   "where": "1면 hero '김하준'",
+   "kind": "제목",
+   "risk": [],
+   "text": "김하준 / 여의도고와 칼빈대, 안양과 서울 이랜드를 거쳐 전주에 선 188cm 왼발 센터백",
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "여의도고·칼빈대, 안양 데뷔, 188cm 왼발잡이 센터백, 이랜드 임대 확인"
+  },
+  {
+   "id": "20907efad9",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "김하준은 여의도고와 칼빈대를 거쳐 2023년 FC안양에서 프로 무대에 데뷔했다.",
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "여의도고와 칼빈대를 거쳐 2023년 안양 데뷔 확인"
+  },
+  {
+   "id": "176e9a8ce7",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024시즌 도중 전북으로 옮겼고, 2025년 여름에는 서울 이랜드로 임대를 떠나 후반기를 뛰었다.",
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "2024시즌 11경기 후 전북 이적, 2025 전북 1경기 후 이랜드 임대(7월 17일 기사, 하반기) 확인"
+  },
+  {
+   "id": "d73eed6f79",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "4월 26일 포항과의 홈경기에서 이승우의 패스를 받아 1부 리그 데뷔골을 넣었다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112789165",
+   "verdict": "일치",
+   "memo": "전반 44분 박스 안에서 이승우가 김하준에게 넘겼다는 문장 확인. 1부 데뷔골은 스포츠서울"
+  },
+  {
+   "id": "47ea014d66",
+   "where": "2면 list '김하준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[1] 대학을 거쳐 K리그2에서 시작했다 · 여의도고와 칼빈대를 나와 2023년 FC안양에서 데뷔했다. 데뷔 시즌에 17경기 1골을 기록했다.",
+   "ref": {
+    "source_name": "스포츠월드 (2025.07.17)",
+    "source_url": "https://www.sportsworldi.com/newsView/20250717520319"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "여의도고·칼빈대, 2023 안양 데뷔 17경기 1골 확인"
+  },
+  {
+   "id": "026887b2a6",
+   "where": "2면 list '김하준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] 전북에 와서 처음 뛴 무대에 승강 플레이오프가 있었다 · 2024시즌 도중 안양에서 전북으로 옮겨 하반기 리그 4경기와 승강 플레이오프 2경기에 나섰다.",
+   "ref": {
+    "source_name": "스포츠월드 (2025.07.17)",
+    "source_url": "https://www.sportsworldi.com/newsView/20250717520319"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "하반기 리그 4경기와 승강 플레이오프 2경기 출전 확인"
+  },
+  {
+   "id": "043f27c35e",
+   "where": "2면 list '김하준에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[3] 올봄 이랜드가 다시 그를 원했다 · 인터풋볼은 3월 11일 서울 이랜드가 김하준 영입을 계속 추진하고 있고 전북은 난색을 보인다고 전했다. 그는 3월 21일 대전 원정에서 올 시즌 첫 리그 경기를 뛰었다.",
+   "ref": {
+    "source_name": "인터풋볼 (2026.03.11)",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=681720"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=681720",
+   "verdict": "일치",
+   "memo": "3월 11일 기사, 이랜드 영입 계속 노림·전북 난색 확인. 3월 21일 첫 리그 경기는 dossier.matches 첫 줄"
+  },
+  {
+   "id": "ba3973b335",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2023 FC안양에서 프로 데뷔 · K리그2 17경기 1골.",
+   "ref": {
+    "source_name": "스포츠월드 (2025.07.17)",
+    "source_url": "https://www.sportsworldi.com/newsView/20250717520319"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "2023 안양 데뷔, 17경기 1골 확인"
+  },
+  {
+   "id": "393aa2a641",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024 전북 이적 · 안양에서 11경기를 뛴 뒤 전북으로 옮겼다. 하반기 리그 4경기, 승강 플레이오프 2경기.",
+   "ref": {
+    "source_name": "스포츠월드 (2025.07.17)",
+    "source_url": "https://www.sportsworldi.com/newsView/20250717520319"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "2024시즌 11경기 후 전북 이적, 하반기 리그 4경기·승강PO 2경기 확인(ctx profile.seasons 2024 안양 K2 11)"
+  },
+  {
+   "id": "8b515a7afe",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025.07 서울 이랜드 임대 · 전북에서 리그 1경기를 뛴 뒤 임대로 이랜드에 합류했다. K리그2 18경기 2골.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230250"
+   },
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "2025 전북 1경기 후 이랜드 임대, 기사 2025.07.17. 18경기 2골은 K리그 기록(ctx profile.seasons 2025 서울E k2 18경기 2골)"
+  },
+  {
+   "id": "f12aed706d",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2026.04.26 1부 리그 데뷔골 · 포항과의 홈경기에서 이승우의 패스를 받아 골을 넣었다. 전북은 3-2로 이겼다.",
+   "ref": {
+    "source_name": "스포츠서울 (2026.04.26)",
+    "source_url": "https://www.sportsseoul.com/news/read/1605548"
+   },
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112789165",
+   "verdict": "일치",
+   "memo": "이승우 패스, 전북 3-2 승 확인. 데뷔골은 스포츠서울"
+  },
+  {
+   "id": "40c34ff05d",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.12.02 ACLE 감바전 결승골 도움 · 왼쪽에서 올린 크로스를 모따가 머리로 넣어 1-0으로 이겼다.",
+   "ref": {
+    "source_name": "톱스타뉴스 (2026.12.02)",
+    "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684"
+   },
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+   "verdict": "일치",
+   "memo": "박스 왼쪽 크로스, 모따 헤더, 1-0 승 확인"
+  },
+  {
+   "id": "85fdb4acdc",
+   "where": "3면 article '4월 26일, 첫 선발 경'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "4월 26일, 첫 선발 경기의 첫 골",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches: 4/26 포항전이 첫 starter true, goals 1"
+  },
+  {
+   "id": "ea2905bf36",
+   "where": "3면 article '4월 26일, 첫 선발 경'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "일정·장소"
+   ],
+   "text": "4월 26일 전주월드컵경기장에서 열린 리그 10라운드 포항전은 김하준의 올 시즌 첫 선발 경기였다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112789165",
+   "verdict": "일치",
+   "memo": "4/26 전주월드컵경기장 10라운드, 김하준 포백 선발 확인. 첫 선발은 dossier.matches(앞선 3/21·4/21 교체)"
+  },
+  {
+   "id": "ec60931b9d",
+   "where": "3면 article '4월 26일, 첫 선발 경'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "1부 리그 데뷔골이었다.",
+   "grade": "보도",
+   "source_name": "스포츠서울",
+   "source_url": "https://www.sportsseoul.com/news/read/1605548",
+   "verdict": "일치",
+   "memo": "'1부 리그 데뷔골이었다' 확인"
+  },
+  {
+   "id": "b6b0b2157e",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 이승우",
+   "ref": {
+    "image": "commons:이승우:260411",
+    "desc": "이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc(2026.04.11 FC 서울 vs 전북 경기 사진)와 같은 내용"
+  },
+  {
+   "id": "508a4f54f2",
+   "where": "3면 article '감바 오사카전 후반 4분의'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12월 2일 전주월드컵경기장에서 열린 ACLE 리그 스테이지 6차전 감바 오사카전.",
+   "grade": "보도",
+   "source_name": "톱스타뉴스",
+   "source_url": "https://www.topstarnews.net/news/articleView.html?idxno=16291684",
+   "verdict": "일치",
+   "memo": "12월 2일 전주월드컵경기장, ACLE 리그 스테이지 6차전 홈경기 확인"
+  },
+  {
+   "id": "388be72431",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc(2026.04.11 FC 서울 vs 전북 경기 사진)와 같은 내용"
+  },
+  {
+   "id": "a5edddc29f",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "리그 38경기 기준. 출전 경기 7승 4무 3패, 결장 경기 6승 9무 9패.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.team_when_played 7-4-3, team_when_not_played 6-9-9, 14+24=38"
+  },
+  {
+   "id": "56cc3d984e",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 24경기 · 경기당 승점 · 1.12 · 1.12",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.team_when_not_played games 24 pts_per_game 1.12"
+  },
+  {
+   "id": "039fe3891d",
+   "where": "3면 quiz '내일의 선수 14/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 3월 1일 부천과의 홈 개막전이었다. 선발로 나섰고 전북은 2-3으로 졌다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts.first_match 2026-03-01 round 1 홈 부천 2-3 패 starter true"
+  },
+  {
+   "id": "1c7ef0e9b1",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 김하준이 1부 리그 데뷔골을 넣은 상대는? / A. 포항 (4월 26일 홈)",
+   "grade": "보도",
+   "source_name": "스포츠서울",
+   "source_url": "https://www.sportsseoul.com/news/read/1605548",
+   "verdict": "일치",
+   "memo": "포항전 1부 리그 데뷔골, 4월 26일 전주 홈 확인"
+  },
+  {
+   "id": "6b8c296c45",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 김하준이 2025년 여름 임대로 뛴 팀은? / A. 서울 이랜드",
+   "grade": "보도",
+   "source_name": "스포츠월드",
+   "source_url": "https://www.sportsworldi.com/newsView/20250717520319",
+   "verdict": "일치",
+   "memo": "2025년 7월 이랜드 임대 확인"
+  }
+ ]
+}
