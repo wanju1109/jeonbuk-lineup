@@ -1,0 +1,385 @@
+{
+ "no": 60,
+ "date": "2026-12-21",
+ "rows": [
+  {
+   "id": "fd2944d3c2",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "U-23 아시아 정상의 6번, 김천을 거쳐 전북에서 뛴 22경기",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "2020 AFC U-23 우승(엑스포츠), 등번호 6·22경기는 ctx dossier, 김천 복무는 풋볼리스트"
+  },
+  {
+   "id": "ee8c2c3160",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "시즌결산 14/32는 6번 미드필더 맹성웅. 안양에서 프로에 데뷔해 2020년 AFC U-23 챔피언십 우승을 함께했고, 김천상무 복무를 마친 뒤 올 시즌 K리그1 22경기 932분을 뛰었다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "안양 데뷔·2020 U-23 우승 엑스포츠뉴스, 김천 복무 풋볼리스트, 22경기 932분 dossier.season"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.standings 전북 rank 5 pts 55"
+  },
+  {
+   "id": "37fc49e190",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 14/32 오늘의 선수 맹성웅",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 14 player 맹성웅"
+  },
+  {
+   "id": "c09863d872",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 15/32는 2002년생 공격수 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next hint_facts position FW birth 2002"
+  },
+  {
+   "id": "988a7da406",
+   "where": "1면 hero '맹성웅' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "맹성웅 (전북현대 MF, 2026시즌)",
+   "ref": {
+    "image": "player:20190084",
+    "desc": "맹성웅"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20190084 맹성웅 MF"
+  },
+  {
+   "id": "9a9f1babf5",
+   "where": "1면 hero '맹성웅'",
+   "kind": "제목",
+   "risk": [],
+   "text": "맹성웅 / 배재고와 영남대, 안양과 김천을 거쳐 전주성 3선에 선 183cm 미드필더",
+   "grade": "보도",
+   "source_name": "골닷컴 (2019.10.11)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39",
+   "verdict": "일치",
+   "memo": "배재고·영남대·안양 입단 골닷컴, 183cm는 dossier.profile.height, 김천 복무는 풋볼리스트"
+  },
+  {
+   "id": "df003ae2c3",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "맹성웅은 배재고와 영남대를 거쳐 2019년 FC안양에서 프로에 데뷔했다.",
+   "grade": "보도",
+   "source_name": "골닷컴 (2019.10.11)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39",
+   "verdict": "일치",
+   "memo": "'배재고, 영남대를 졸업하고 올 시즌(2019) 안양에 입단'; 엑스포츠도 2019 안양 입단·프로 데뷔"
+  },
+  {
+   "id": "919f7eb28c",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "안양에서 K리그2 84경기 1골 3도움을 남기고 2022년 1월 전북으로 옮겼다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "'2019년 안양 입단, K리그2 84경기 1골 3도움', 2022.01.13 전북 영입 발표"
+  },
+  {
+   "id": "850fd0e9b8",
+   "where": "2면 list '맹성웅에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 안양에서 조규성과 같은 해 신인이었다 · 골닷컴은 2019년 10월 안양 신인 맹성웅과 조규성이 팀을 이끈다고 전했다. 맹성웅은 자신의 강점으로 수비진과 함께 흐름과 균형을 잡는 일을 꼽았다.",
+   "ref": {
+    "source_name": "골닷컴 (2019.10.11)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2019.10.11)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39",
+   "verdict": "일치",
+   "memo": "조규성과 함께 팀을 이끄는 신인, 강점 발언 흐름·밸런스·수비진과 수비 대조"
+  },
+  {
+   "id": "ac47c67d39",
+   "where": "2면 list '맹성웅에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] 2020년 AFC U-23 챔피언십 우승 멤버다 · 엑스포츠뉴스는 2022년 전북 이적 소식을 전하며 그가 2019년 U-23 대표팀에 뽑혔고 2020년 AFC U-23 챔피언십 우승을 함께했다고 소개했다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2022.01.13)",
+    "source_url": "https://www.xportsnews.com/article/1524930"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "2019년 U-23 대표 발탁, 2020년 AFC U-23 챔피언십 우승 문장 대조"
+  },
+  {
+   "id": "f8d3cb5646",
+   "where": "2면 list '맹성웅에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "수상·징계·부상",
+    "일정·장소"
+   ],
+   "text": "[3] 김천에서 넣은 첫 골의 상대가 전북이었다 · 2024년 7월 14일 김천종합운동장에서 열린 김천과 전북의 23라운드. 맹성웅은 경기 종료 직전 김천의 네 번째 골을 넣었고, 연맹은 그를 23라운드 MVP로 뽑았다. 김천이 4-0으로 이겼다.",
+   "ref": {
+    "source_name": "뉴시스 (2024.07.16)",
+    "source_url": "https://www.newsis.com/view/NISX20240716_0002812886"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2024.07.16)",
+   "source_url": "https://www.newsis.com/view/NISX20240716_0002812886",
+   "verdict": "일치",
+   "memo": "2024.7.14 김천종합운동장 김천-전북 4-0, 종료 직전 김천 첫 골·네 번째 골, 연맹 23라운드 MVP"
+  },
+  {
+   "id": "2f589abc0b",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2019 FC안양에서 프로 데뷔 · 배재고와 영남대를 거쳐 안양에 입단했다.",
+   "ref": {
+    "source_name": "골닷컴 (2019.10.11)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2019.10.11)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%EA%B9%80%ED%95%99%EB%B2%94%ED%98%B8%EC%9D%98-%EC%83%88-%EB%B0%9C%EA%B2%AC-%EB%A7%B9%EC%84%B1%EC%9B%85-%ED%81%B0-%EC%9E%90%EC%8B%A0%EA%B0%90%EC%9D%84-%EC%96%BB%EC%97%88%EB%8B%A4/1cttj3qarjmye145ngjcj9fi39",
+   "verdict": "일치",
+   "memo": "배재고·영남대 거쳐 2019 안양 입단"
+  },
+  {
+   "id": "1998f4b54a",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2020 AFC U-23 챔피언십 우승 · U-23 대표팀의 일원으로 우승을 함께했다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2022.01.13)",
+    "source_url": "https://www.xportsnews.com/article/1524930"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "2020년 AFC U-23 챔피언십 우승"
+  },
+  {
+   "id": "865960dbb9",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2022.01 전북 이적 · 안양에서 K리그2 84경기 1골 3도움을 기록한 뒤 전북으로 옮겼다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2022.01.13)",
+    "source_url": "https://www.xportsnews.com/article/1524930"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2022.01.13)",
+   "source_url": "https://www.xportsnews.com/article/1524930",
+   "verdict": "일치",
+   "memo": "K리그2 84경기 1골 3도움 후 2022.01 전북 이적"
+  },
+  {
+   "id": "0ea8e77c5e",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "수상·징계·부상"
+   ],
+   "text": "2024 김천상무 입대 · 7월 14일 전북을 상대로 김천 첫 골을 넣고 23라운드 MVP에 뽑혔다.",
+   "ref": {
+    "source_name": "뉴시스 (2024.07.16)",
+    "source_url": "https://www.newsis.com/view/NISX20240716_0002812886"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2024.07.16)",
+   "source_url": "https://www.newsis.com/view/NISX20240716_0002812886",
+   "verdict": "일치",
+   "memo": "2024시즌 김천 합격은 풋볼리스트, 7.14 전북전 김천 첫 골·23R MVP는 뉴시스"
+  },
+  {
+   "id": "21bc0a15cb",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "2025 전역 후 전북 복귀 · 김천과 전북에서 리그 22경기 1골 2도움을 기록했다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.01.12)",
+    "source_url": "https://v.daum.net/v/20260112183123403"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.01.12)",
+   "source_url": "https://v.daum.net/v/20260112183123403",
+   "verdict": "일치",
+   "memo": "'리그 22경기 1골 2도움' 김천과 전북 합계, K리그 기록 2025 김천18+전북4 일치"
+  },
+  {
+   "id": "4940665194",
+   "where": "2면 timeline '안양에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026 K리그1 22경기 932분 · 3월 1일 부천과의 개막전 선발로 시즌을 시작했다.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20190084"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.season apps 22 minutes 932, matches[0] 2026-03-01 부천 홈 선발"
+  },
+  {
+   "id": "8605a756cc",
+   "where": "3면 article '3월 8일, 옛 은사의 옛'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "3월 8일 김천종합운동장에서 열린 리그 2라운드 김천 원정.",
+   "grade": "보도",
+   "source_name": "스포츠조선 (2026.03.08)",
+   "source_url": "https://v.daum.net/v/20260308155654841",
+   "verdict": "일치",
+   "memo": "김천종합운동장, 개막 두 번째 경기(ctx round 2)"
+  },
+  {
+   "id": "7241c3a7ef",
+   "where": "3면 article '3월 8일, 옛 은사의 옛'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "정정용 감독이 2025년까지 이끈 김천과 올 시즌 처음 만난 경기라 '정정용 더비'로 불렸다.",
+   "grade": "보도",
+   "source_name": "스포츠조선 (2026.03.08)",
+   "source_url": "https://v.daum.net/v/20260308155654841",
+   "verdict": "일치",
+   "memo": "'2023년 5월부터 지난해까지 김천을 이끌었다', 제목 '정정용 더비', 시즌 2라운드라 올 시즌 첫 맞대결"
+  },
+  {
+   "id": "d13eae7bff",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 맹성웅",
+   "ref": {
+    "image": "commons:맹성웅:260411",
+    "desc": "맹성웅 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc '맹성웅 경기 사진. 2026.04.11 FC 서울 vs 전북'"
+  },
+  {
+   "id": "2c927fa48b",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "리그 38경기 기준. 출전 경기 7승 8무 7패, 결장 경기 6승 5무 5패.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier team_when_played 7-8-7, team_when_not_played 6-5-5"
+  },
+  {
+   "id": "80787496fe",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 16경기 · 경기당 승점 · 1.44 · 1.44",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "team_when_not_played games 16 pts_per_game 1.44"
+  },
+  {
+   "id": "b9c6ac9a86",
+   "where": "3면 quiz '내일의 선수 15/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 8월 1일 서울과의 홈경기였다. 후반 16분 교체로 들어갔고 경기는 0-0으로 끝났다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "next.hint_facts.first_match 2026-08-01 서울 홈 후반 16' 0-0"
+  },
+  {
+   "id": "6c66e25e72",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 맹성웅이 김천에서 첫 골을 넣은 상대는? / A. 전북 (2024년 7월 14일)",
+   "grade": "보도",
+   "source_name": "뉴시스 (2024.07.16)",
+   "source_url": "https://www.newsis.com/view/NISX20240716_0002812886",
+   "verdict": "일치",
+   "memo": "2024.7.14 김천-전북에서 김천 입대 후 첫 골"
+  }
+ ]
+}
