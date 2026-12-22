@@ -189,6 +189,8 @@ def cmd_check(a):
     extra = sp.get("label")  # 연재 밖의 특별호(예: bento-book). 면 수가 더 많다
     kind, name = sp.get("kind", "특집"), sp.get("name", "벤투의 전북")  # 다른 칼럼(예: easy-1)은 kind와 name을 따로 둔다
     want = f"[{kind}] {name} {extra} - {sp.get('part')}" if extra else f"[{kind}] {name} {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
+    if sp.get("title_tag"):  # 제목 틀을 따로 정한 연재. 예: "[알고보면 쉬운 축구 시리즈] 2편 - 제목"
+        want = f"[{sp['title_tag']}] {sp.get('label')} - {sp.get('title')}"
     if d.get("post_title") != want:
         err.append(f"post_title은 '{want}'")
     if not (9 <= len(d.get("pages", [])) <= (22 if extra else 13)):

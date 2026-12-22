@@ -3,6 +3,7 @@
 특집은 조간과 따로 newspaper/special/{id}.json 에 있고, 뷰어 주소는 ?sp={id} 이다.
 - 글 제목은 JSON의 post_title 을 그대로 쓴다. 예: "[특집] 벤투의 전북 1/11 - 센터백"
 - --due: publish_date 가 오늘인 특집 가운데 아직 안 올린 것을 올린다(작업 스케줄러 07:30).
+  special.post_at 이 있는 글(칼럼 '알고 보면 쉬운 축구'는 "10:00")은 그 시각 뒤에 도는 작업(10:00)이 올린다.
   Pages에 아직 안 올라왔으면 최대 3시간 기다린다.
 - 한 번 올린 특집은 다시 올리지 않는다(newspaper/special/posted.json + 게시판 제목 확인).
 - 계정은 윈도우 자격 증명 관리자(keyring)에서 읽는다(post_local.py와 같음).
@@ -159,6 +160,7 @@ def main() -> None:
         ids = [args.id]
     else:
         today = dt.date.today().isoformat()
+        started = dt.datetime.now().strftime("%H:%M")
         posted = json.loads(POSTED.read_text(encoding="utf-8")) if POSTED.exists() else {}
         ids = []
         deadline = time.time() + args.wait_hours * 3600
@@ -167,11 +169,14 @@ def main() -> None:
                 if f.name == "posted.json":
                     continue
                 d = json.loads(f.read_text(encoding="utf-8"))
+                # special.post_at("10:00")이 있으면 그 시각 전에는 올리지 않는다(07:30 작업은 건너뛰고 10:00 작업이 올린다)
+                if (d.get("special") or {}).get("post_at", "00:00") > started:
+                    continue
                 if d.get("publish_date") == today and d["no"] not in posted and d["no"] not in ids:
                     ids.append(d["no"])
             # 연재 중(어제나 그제 특집이 있었음)일 때만 오늘 파일을 기다린다
             recent = {(dt.date.today() - dt.timedelta(days=k)).isoformat() for k in (1, 2)}
-            ongoing = any(json.loads(f.read_text(encoding="utf-8")).get("publish_date") in recent for f in SPECIAL.glob("*-*.json"))
+            ongoing = any((lambda j: j.get("publish_date") in recent and not (j.get("special") or {}).get("post_at"))(json.loads(f.read_text(encoding="utf-8"))) for f in SPECIAL.glob("*-*.json"))
             ser = SPECIAL / "series.json"
             expected = [e["file"][:-5] for e in json.loads(ser.read_text(encoding="utf-8")).get("episodes", []) if e.get("publish_date") == today] if ser.exists() else []
             missing = [x for x in expected if x not in ids and x not in posted]

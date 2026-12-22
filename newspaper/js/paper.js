@@ -285,6 +285,22 @@
       el("path", { d: `M${L + PW - 12} ${e}A12 12 0 0 ${bot ? 0 : 1} ${L + PW} ${e + d * 12}`, ...ln }, s);
     });
     el("rect", { x: L, y: T, width: PW, height: PH, fill: `url(#${id}v)` }, s);
+    // lanes: 경기장을 세로 다섯 줄(윙·하프 스페이스·중앙·하프 스페이스·윙)로 나눠 칠한다. 경계는 페널티 박스 옆선과 골 에어리어 옆선.
+    // 값 5개: "hot"(금색) "sub"(파란색) "dim"(어둡게) ""(그대로). lane_from: 칠을 시작하는 깊이(x, 기본 0)
+    if (b.lanes) {
+      const E = [0, 13.04, 23.38, 40.62, 50.96, 64], y1 = Y(b.lane_from || 0), y0 = T;
+      b.lanes.forEach((v, k) => {
+        const c = v === "hot" ? ["#e9c463", 0.3] : v === "sub" ? ["#7fb0e0", 0.26] : v === "dim" ? ["#000", 0.35] : null;
+        if (c) el("rect", { x: X(E[k]), y: y0, width: X(E[k + 1]) - X(E[k]), height: y1 - y0, fill: c[0], opacity: c[1] }, s);
+        if (k) el("line", { x1: X(E[k]), y1: T, x2: X(E[k]), y2: T + PH, stroke: "#f2d27c", "stroke-width": 2, "stroke-dasharray": "4 10", opacity: 0.75 }, s);
+      });
+    }
+    // notes: 경기장 위에 적는 글자 {x, y, t, s("hot"|""), big}
+    const notes = () => (b.notes || []).forEach((n) => {
+      const fs = n.big ? 34 : 22, w = String(n.t).length * fs * (/^[0-9.%]+$/.test(n.t) ? 0.62 : 0.98) + 20, x = X(n.y), y = Y(n.x);
+      el("rect", { x: x - w / 2, y: y - fs * 0.75, width: w, height: fs * 1.35, rx: 8, fill: "#08130c", opacity: n.big ? 0.75 : 0.85 }, s);
+      el("text", { x, y: y + fs * 0.3, "text-anchor": "middle", "font-size": fs, "font-weight": 800, fill: n.s === "hot" ? "#f2d27c" : "#f3f6f3" }, s, n.t);
+    });
     const P = (b.players || []);
     P.filter((p) => p.fx != null).forEach((p) => {
       const x0 = X(p.fy), y0 = Y(p.fx), x1 = X(p.y), y1 = Y(p.x), dx = x1 - x0, dy = y1 - y0, d = Math.hypot(dx, dy) || 1, e = p.image ? 56 : 40;
@@ -314,6 +330,7 @@
         el("text", { x: tx, y: ty + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#f3f6f3" }, s, p.n);
       }
     });
+    notes();
   }
 
   function drawPitch(host, b) {
