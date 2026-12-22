@@ -48,7 +48,8 @@ def body_html(sp: dict, url: str, summary: str) -> str:
     u = html.escape(url, quote=True)
     full = html.escape(url + "&all=1", quote=True)  # 새 창: 면 나눔 없이 처음부터 끝까지
     # label이 있으면 연재(1/11…) 밖의 특별호다
-    label = f"특집 {sp['name']} {sp['label']} · {sp['part']}" if sp.get('label') else f"특집 {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
+    kind = sp.get("kind", "특집")
+    label = f"{kind} {sp['name']} {sp['label']} · {sp['part']}" if sp.get('label') else f"{kind} {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
     return (
         f'<p><b>{html.escape(label)}</b>{" · " + html.escape(summary) if summary else ""}</p>'
         f'<p><a href="{full}" target="_blank">새창에서 보기</a></p>'
@@ -74,7 +75,7 @@ def update_one(sid: str, dry_run: bool) -> None:
         raise SystemExit(f"특집 {sid}는 아직 올리지 않았습니다")
     srl = posted[sid].rstrip("/").rsplit("/", 1)[-1]
     issue = json.loads((SPECIAL / f"{sid}.json").read_text(encoding="utf-8"))
-    cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES["칼럼/분석"])
+    cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES[issue["special"].get("category") or "칼럼/분석"])  # special.category: 말머리 이름
     eg = Evergreen()
     try:
         if not eg.login():
@@ -92,7 +93,7 @@ def post_one(sid: str, dry_run: bool) -> str | None:
         return None
     issue = json.loads((SPECIAL / f"{sid}.json").read_text(encoding="utf-8"))
     sp, title = issue["special"], issue["post_title"]
-    cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES["칼럼/분석"])
+    cat = int(os.environ.get("EVERGREEN_CATEGORY") or CATEGORIES[issue["special"].get("category") or "칼럼/분석"])  # special.category: 말머리 이름
     url = f"{PAGES}?sp={sid}"
     eg = Evergreen()
     try:

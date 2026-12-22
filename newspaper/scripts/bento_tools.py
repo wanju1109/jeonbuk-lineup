@@ -187,7 +187,8 @@ def cmd_check(a):
     if d.get("no") != p.stem:
         err.append("no가 파일 이름과 다르다")
     extra = sp.get("label")  # 연재 밖의 특별호(예: bento-book). 면 수가 더 많다
-    want = f"[특집] 벤투의 전북 {extra} - {sp.get('part')}" if extra else f"[특집] 벤투의 전북 {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
+    kind, name = sp.get("kind", "특집"), sp.get("name", "벤투의 전북")  # 다른 칼럼(예: easy-1)은 kind와 name을 따로 둔다
+    want = f"[{kind}] {name} {extra} - {sp.get('part')}" if extra else f"[{kind}] {name} {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
     if d.get("post_title") != want:
         err.append(f"post_title은 '{want}'")
     if not (9 <= len(d.get("pages", [])) <= (22 if extra else 13)):

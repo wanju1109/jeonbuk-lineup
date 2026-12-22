@@ -251,7 +251,73 @@
     },
   };
 
+  // 세로 경기장: 아래가 우리 골문(골키퍼), 위가 상대 골문. 스쿼드 그림용(b.vertical)
+  function drawPitchV(host, b) {
+    const W = 680, H = 990, L = 20, T = 24, PW = 640, PH = 900;
+    const s = svg(host, W, H, b.title || "스쿼드");
+    s.style.maxWidth = "600px"; s.style.display = "block"; s.style.margin = "0 auto";
+    const X = (y) => L + (y / 64) * PW, Y = (x) => T + ((100 - x) / 100) * PH;
+    const id = "pv" + Math.random().toString(36).slice(2, 7), df = el("defs", {}, s);
+    const g = el("linearGradient", { id: id + "g", x1: 0, y1: 0, x2: 0, y2: 1 }, df);
+    el("stop", { offset: "0", "stop-color": "#1f5c3a" }, g); el("stop", { offset: "1", "stop-color": "#123a25" }, g);
+    const rg = el("radialGradient", { id: id + "v", cx: 0.5, cy: 0.45, r: 0.75 }, df);
+    el("stop", { offset: "0.55", "stop-color": "#000", "stop-opacity": 0 }, rg); el("stop", { offset: "1", "stop-color": "#000", "stop-opacity": 0.45 }, rg);
+    const sh = el("filter", { id: id + "s", x: "-40%", y: "-40%", width: "180%", height: "200%" }, df);
+    el("feDropShadow", { dx: 0, dy: 6, stdDeviation: 6, "flood-color": "#000", "flood-opacity": 0.55 }, sh);
+    [["hot", "#f2d27c"], ["mv", "#cfe0d5"]].forEach(([n, c]) => { const m = el("marker", { id: id + n, viewBox: "0 0 10 10", refX: 8, refY: 5, markerWidth: 5, markerHeight: 5, orient: "auto" }, df); el("path", { d: "M0 0L10 5L0 10z", fill: c }, m); });
+    el("rect", { x: 0, y: 0, width: W, height: H, rx: 22, fill: "#0c2015" }, s);
+    el("rect", { x: L, y: T, width: PW, height: PH, fill: `url(#${id}g)` }, s);
+    for (let i = 0; i < 10; i += 2) el("rect", { x: L, y: T + i * PH / 10, width: PW, height: PH / 10, fill: "#fff", opacity: 0.035 }, s);
+    const ln = { fill: "none", "stroke-width": 2.5, stroke: "#eaf3ec", "stroke-opacity": 0.6 };
+    const cx = L + PW / 2;
+    el("rect", { x: L, y: T, width: PW, height: PH, ...ln }, s);
+    el("line", { x1: L, y1: T + PH / 2, x2: L + PW, y2: T + PH / 2, ...ln }, s);
+    el("circle", { cx, cy: T + PH / 2, r: 80, ...ln }, s);
+    el("circle", { cx, cy: T + PH / 2, r: 4, fill: "#eaf3ec", opacity: 0.7 }, s);
+    [0, 1].forEach((bot) => {
+      const e = bot ? T + PH : T, d = bot ? -1 : 1;
+      el("rect", { x: cx - 190, y: bot ? e - 142 : e, width: 380, height: 142, ...ln }, s);
+      el("rect", { x: cx - 86, y: bot ? e - 48 : e, width: 172, height: 48, ...ln }, s);
+      el("rect", { x: cx - 34, y: bot ? e : e - 12, width: 68, height: 12, ...ln, "stroke-opacity": 0.4 }, s);
+      el("circle", { cx, cy: e + d * 95, r: 3.5, fill: "#eaf3ec", opacity: 0.7 }, s);
+      el("path", { d: `M${cx - 64} ${e + d * 142}A80 80 0 0 ${bot ? 1 : 0} ${cx + 64} ${e + d * 142}`, ...ln }, s);
+      el("path", { d: `M${L + 12} ${e}A12 12 0 0 ${bot ? 1 : 0} ${L} ${e + d * 12}`, ...ln }, s);
+      el("path", { d: `M${L + PW - 12} ${e}A12 12 0 0 ${bot ? 0 : 1} ${L + PW} ${e + d * 12}`, ...ln }, s);
+    });
+    el("rect", { x: L, y: T, width: PW, height: PH, fill: `url(#${id}v)` }, s);
+    const P = (b.players || []);
+    P.filter((p) => p.fx != null).forEach((p) => {
+      const x0 = X(p.fy), y0 = Y(p.fx), x1 = X(p.y), y1 = Y(p.x), dx = x1 - x0, dy = y1 - y0, d = Math.hypot(dx, dy) || 1, e = p.image ? 56 : 40;
+      el("circle", { cx: x0, cy: y0, r: 24, fill: "none", stroke: "#cfe0d5", "stroke-width": 2.5, "stroke-dasharray": "6 6", opacity: 0.8 }, s);
+      if (d > e + 40) el("line", { x1: x0 + dx / d * 28, y1: y0 + dy / d * 28, x2: x1 - dx / d * e, y2: y1 - dy / d * e, stroke: "#cfe0d5", "stroke-width": 3.5, "stroke-dasharray": "10 8", "marker-end": `url(#${id}mv)`, opacity: 0.9 }, s);
+    });
+    (b.arrows || []).forEach((a) => el("line", { x1: X(a.y1), y1: Y(a.x1), x2: X(a.y2), y2: Y(a.x2), stroke: a.s === "hot" ? "#f2d27c" : "#cfe0d5", "stroke-width": a.s === "hot" ? 7 : 4, "stroke-linecap": "round", "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    P.forEach((p, k) => {
+      const x = X(p.y), y = Y(p.x);
+      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 20, fill: "#2c3a32", stroke: "#8a9a90", "stroke-width": 2 }, s); return; }
+      const ring = p.s === "hot" ? "#e9c463" : p.s === "sub" ? "#7fb0e0" : "#f3f6f3";
+      const face = p.image && asset(p.image), r = face ? 44 : 30;
+      const gp = el("g", { filter: `url(#${id}s)` }, s);
+      el("circle", { cx: x, cy: y, r: r + (face ? 5 : 0), fill: ring }, gp);
+      if (face) {
+        const cid = id + "c" + k, cp = el("clipPath", { id: cid }, df);
+        el("circle", { cx: x, cy: y, r }, cp);
+        el("circle", { cx: x, cy: y, r, fill: "#173524" }, s);
+        // square: 얼굴만 잘라 둔 정사각형 사진(img/faces). 아니면 상반신 프로필 사진의 윗부분을 쓴다
+        const im = el("image", face.square ? { x: x - r, y: y - r, width: r * 2, height: r * 2, preserveAspectRatio: "xMidYMid slice", "clip-path": `url(#${cid})` } : { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, s);
+        im.setAttribute("href", face.src);
+        if (p.t) { el("circle", { cx: x + 34, cy: y - 32, r: 19, fill: ring, stroke: "#0c2015", "stroke-width": 3 }, s); el("text", { x: x + 34, y: y - 25, "text-anchor": "middle", "font-size": 20, "font-weight": 800, fill: "#14140c" }, s, p.t); }
+      } else el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 800, fill: "#14140c" }, s, p.t || "");
+      if (p.n) {
+        const fs = 24, w = p.n.length * fs * 0.98 + 22, ty = y + r + (face ? 10 : 7), tx = Math.min(Math.max(x, w / 2 + 4), W - w / 2 - 4);
+        el("rect", { x: tx - w / 2, y: ty, width: w, height: 34, rx: 17, fill: "#08130c", opacity: 0.9, stroke: p.s === "hot" ? "#e9c463" : "none", "stroke-width": 1.5 }, s);
+        el("text", { x: tx, y: ty + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#f3f6f3" }, s, p.n);
+      }
+    });
+  }
+
   function drawPitch(host, b) {
+    if (b.vertical) return drawPitchV(host, b);
     const k = 10, s = svg(host, 1000, 640, b.title || "전술판");
     el("rect", { x: 0, y: 0, width: 1000, height: 640, fill: "#0f1e15" }, s);
     for (let i = 0; i < 10; i += 2) el("rect", { x: i * 100, y: 0, width: 100, height: 640, fill: "#132419" }, s);
@@ -272,6 +338,21 @@
       const x = p.x * k, y = p.y * k;
       if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 17, fill: "#39443d", stroke: "#6f7f75", "stroke-width": 2 }, s); return; }
       const fill = p.s === "hot" ? "#d9b45a" : p.s === "sub" ? "#7fb0e0" : "#e6ebe6";
+      // 이름표(n)와 얼굴 사진(image): 스쿼드 그림용
+      const tag = (yy) => { if (!p.n) return; const fs = 25, w = p.n.length * fs * 0.98 + 18; el("rect", { x: x - w / 2, y: yy, width: w, height: 34, rx: 6, fill: "#0b140e", opacity: 0.88 }, s); el("text", { x, y: yy + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#e6ebe6" }, s, p.n); };
+      const face = p.image && asset(p.image);
+      if (face) {
+        const r = 46, cid = id + "c" + Math.round(x) + "_" + Math.round(y), cp = el("clipPath", { id: cid }, df);
+        el("circle", { cx: x, cy: y, r }, cp);
+        el("circle", { cx: x, cy: y, r: r + 4, fill }, s);
+        el("circle", { cx: x, cy: y, r, fill: "#1c2c22" }, s);
+        const im = el("image", { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, s);
+        im.setAttribute("href", face.src);
+        if (p.t) { el("circle", { cx: x + r * 0.78, cy: y - r * 0.72, r: 19, fill }, s); el("text", { x: x + r * 0.78, y: y - r * 0.72 + 7, "text-anchor": "middle", "font-size": 20, "font-weight": 700, fill: "#14140c" }, s, p.t); }
+        tag(y + r + 8);
+        return;
+      }
+      if (p.n) tag(y + 34);
       if (p.w) { el("rect", { x: x - 52, y: y - 24, width: 104, height: 48, rx: 24, fill }, s); el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 700, fill: "#14140c" }, s, p.t); }
       else { el("circle", { cx: x, cy: y, r: 29, fill }, s); el("text", { x, y: y + 8, "text-anchor": "middle", "font-size": 22, "font-weight": 700, fill: "#14140c" }, s, p.t || ""); }
     });

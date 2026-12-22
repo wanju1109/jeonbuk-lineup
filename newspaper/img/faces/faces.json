@@ -1,0 +1,131 @@
+{
+ "note": "스쿼드 그림용 얼굴 사진. 위키미디어 공용의 자유 라이선스 사진에서 얼굴 부분만 잘랐다(240px). 쓸 때는 작가와 라이선스를 반드시 밝힌다. provided: true 는 운영자가 직접 준 사진으로, 출처와 라이선스 기록이 없다.",
+ "faces": {
+  "노이어": {
+   "src": "img/faces/neuer.webp",
+   "artist": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg"
+  },
+  "카푸": {
+   "src": "img/faces/cafu.webp",
+   "artist": "Lula Oficial",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cafu_-_26.02.2026_-_Cerim%C3%B4nia_de_apresenta%C3%A7%C3%A3o_das_ta%C3%A7as_da_Copa_do_Mundo_de_2026.jpg"
+  },
+  "카를로스": {
+   "src": "img/faces/roberto-carlos.webp",
+   "artist": "Web Summit",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:LS3_1288_(53332367864)_(cropped).jpg"
+  },
+  "라모스": {
+   "src": "img/faces/ramos.webp",
+   "artist": "Real Madrid",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio_Ramos_Interview_2021_(cropped).jpg"
+  },
+  "푸욜": {
+   "src": "img/faces/puyol.webp",
+   "artist": "Pedro J Pacheco",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Premios_Goya_2020_-_Carles_Pujol.jpg"
+  },
+  "부스케츠": {
+   "src": "img/faces/busquets.webp",
+   "artist": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sergio_Busquets_NYCFC_Miami_24_Sep_2025-020_(cropped).jpg"
+  },
+  "이니에스타": {
+   "src": "img/faces/iniesta.webp",
+   "artist": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg"
+  },
+  "메시": {
+   "src": "img/faces/messi.webp",
+   "artist": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg"
+  },
+  "호날두": {
+   "src": "img/faces/cristiano-ronaldo.webp",
+   "artist": "Bryan Berlin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg"
+  },
+  "긱스": {
+   "src": "img/faces/giggs.webp",
+   "artist": "Дмитрий Голубович",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ryan_Giggs_2015_(cropped).jpg"
+  },
+  "호나우두": {
+   "src": "img/faces/ronaldo.webp",
+   "artist": "Lula Oficial",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_(cropped2).jpg"
+  },
+  "권순태": {
+   "src": "img/faces/kwoun-suntae.webp",
+   "artist": "Mahmood Hosseini",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kwoun_Sun-tae.jpg"
+  },
+  "김진수": {
+   "src": "img/faces/kim-jinsu.webp",
+   "artist": "Explicit",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:240611_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_vs_%EC%A4%91%EA%B5%AD_(%EA%B9%80%EC%A7%84%EC%88%98).jpg"
+  },
+  "홍정호": {
+   "src": "img/faces/hong-jeongho.webp",
+   "artist": "Manri Cheon",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Jeong-Ho.jpg"
+  },
+  "김상식": {
+   "src": "img/faces/kim-sangsik.webp",
+   "artist": "Sao Thể Thao",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kim_Sang_Sik_in_December_2024.png"
+  },
+  "이재성": {
+   "src": "img/faces/lee-jaesung.webp",
+   "artist": "M.Sadegh Nikgostar",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Asian_Nations_Cup_-_Jordan_and_South_Korea_(74)_(cropped)_2.jpg"
+  },
+  "이동국": {
+   "src": "img/faces/lee-donggook.webp",
+   "artist": "GOAL TV",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EB%8F%99%EA%B5%AD_2020%EB%85%84.jpg"
+  },
+  "최철순": {
+   "src": "img/faces/choi-chulsoon.webp",
+   "artist": "고려",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeonbuk_HyundaI_Motors_FC_players_Lee_Jae-Sung,_Choi_Chul-soon,_Shin_Hyung-min_and_Kim_Min-jae_attended_The_Remind_Green_Concert.jpg"
+  },
+  "김민재": {
+   "src": "img/faces/kim-minjae.webp",
+   "artist": "고려",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeonbuk_HyundaI_Motors_FC_players_Lee_Jae-Sung,_Choi_Chul-soon,_Shin_Hyung-min_and_Kim_Min-jae_attended_The_Remind_Green_Concert.jpg"
+  },
+  "레오나르도": {
+   "src": "img/faces/leonardo.webp",
+   "provided": true
+  },
+  "한교원": {
+   "src": "img/faces/han-kyowon.webp",
+   "provided": true
+  },
+  "에닝요": {
+   "src": "img/faces/eninho.webp",
+   "provided": true
+  }
+ }
+}
