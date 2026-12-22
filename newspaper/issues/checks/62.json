@@ -1,0 +1,387 @@
+{
+ "no": 62,
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "id": "b09e52792b",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "넉 달 만의 선발, 할아버지께 바친 취소된 골",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.08.31)",
+   "source_url": "https://www.xportsnews.com/article/2190226",
+   "verdict": "일치",
+   "memo": "4월 강원 원정 이후 4개월 만의 선발, 할아버지 위한 세리머니, 득점 취소 원문 대조"
+  },
+  {
+   "id": "50a507170b",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 16/32는 16번 미드필더 감보아. 벤피카·브라가 유스 출신으로 2025년 여름 전북에 왔고, 올 시즌 K리그1 21경기에 나섰고 8월 30일부터 10경기 연속 선발로 뛰었다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "벤피카·브라가 유스, 2025년 7월 영입 원문 대조. 16번(K리그 선수 기록), 21경기·8.30부터 10경기 연속 선발은 ctx dossier.matches"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "aefd81695f",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 16/32 오늘의 선수 감보아",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 16, total 32, player 감보아"
+  },
+  {
+   "id": "c1fae37677",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 17/32는 1994년생 미드필더 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts profile birth 1994, position MF, seq 17"
+  },
+  {
+   "id": "525b5c83fa",
+   "where": "1면 hero '감보아' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "감보아 (전북현대 MF, 2026시즌)",
+   "ref": {
+    "image": "player:20250353",
+    "desc": "감보아"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250353",
+   "verdict": "일치",
+   "memo": "감보아 포지션 MF, 전북 소속 확인"
+  },
+  {
+   "id": "846a20bad7",
+   "where": "1면 hero '감보아'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "감보아 / 벤피카·브라가 유스를 거쳐 아시아 첫 도전을 전주에서 시작한 포르투갈 미드필더",
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "b6247b7352",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 2025년 7월 7일 폴란드 포곤 슈체친에서 뛰던 포르투갈 미드필더 주앙 감보아의 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "185f9c17ce",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "벤피카와 브라가 유스를 거쳤고 포르투갈 U-16부터 U-21까지 연령별 대표를 지냈다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "3b63b06981",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "8월 30일 인천 원정부터 11월 8일 강원 원정까지는 10경기 연속 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 8.30 인천~11.8 강원 starter true 10경기 연속, 그 사이 출전 경기 모두 선발"
+  },
+  {
+   "id": "5dc99a992b",
+   "where": "2면 list '감보아에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[1] 벤피카와 브라가 유스에서 자랐다 · 포르투갈 U-16부터 U-21까지 연령별 대표를 거쳤다. 프로 데뷔는 2015년 브라가 B였다.",
+   "ref": {
+    "source_name": "마이데일리 (2025.07.07)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "0584db1c52",
+   "where": "2면 list '감보아에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] 더블 시즌 한가운데 전북에 왔다 · 아시아 무대 첫 도전이었다. 2025시즌 공식전 16경기에 나섰고, 그해 K리그1 기록은 13경기다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.04.16) · K리그 선수 기록",
+    "source_url": "https://www.xportsnews.com/article/2137059"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.04.16)",
+   "source_url": "https://www.xportsnews.com/article/2137059",
+   "verdict": "일치",
+   "memo": "2025시즌 공식전 16경기 더블 멤버 원문 확인. 2025 K리그1 13경기는 K리그 선수 기록, 아시아 첫 도전은 마이데일리"
+  },
+  {
+   "id": "d2051f04b5",
+   "where": "2면 list '감보아에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[3] 올 시즌 리그 첫 경기는 8라운드였다 · 4월 중순 보도에 따르면 몸 상태에 문제는 없었고, 3월 말 N팀 경기 한 경기를 풀타임으로 뛰었다. 리그 첫 출전은 4월 18일 강원 원정 선발이었다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.04.16) · K리그 데이터포털",
+    "source_url": "https://www.xportsnews.com/article/2137059"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.04.16)",
+   "source_url": "https://www.xportsnews.com/article/2137059",
+   "verdict": "일치",
+   "memo": "몸 상태 문제없음, 3월 말 N팀 1경기 풀타임 원문 확인. 리그 첫 출전 4.18 강원 원정 선발은 ctx dossier.matches"
+  },
+  {
+   "id": "890a3e2a44",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 출신",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250353",
+   "verdict": "일치",
+   "memo": "국적 포르투갈"
+  },
+  {
+   "id": "bbacc6f57f",
+   "where": "2면 timeline '브라가에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2015 브라가 B에서 프로 데뷔 · 이후 브라가, 마르티무, 샤베스, 이스토릴 프라이아에서 뛰었다.",
+   "ref": {
+    "source_name": "마이데일리 (2025.07.07)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "38c28f530c",
+   "where": "2면 timeline '브라가에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2022 벨기에 아우트헤버를레이 뢰번 이적 · 포르투갈을 떠나 벨기에 무대로 옮겼다.",
+   "ref": {
+    "source_name": "마이데일리 (2025.07.07)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "4793a32fa9",
+   "where": "2면 timeline '브라가에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2023 폴란드 포곤 슈체친 입단 · 두 시즌 75경기 2골 4도움을 남겼다.",
+   "ref": {
+    "source_name": "마이데일리 (2025.07.07)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "50acc865e7",
+   "where": "2면 timeline '브라가에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2025.07 전북 입단 · 등번호 5번, 등록명 감보아로 아시아 무대에 처음 섰다.",
+   "ref": {
+    "source_name": "마이데일리 (2025.07.07)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2025.07.07)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2025070719574454895",
+   "verdict": "일치",
+   "memo": "기사 원문 재확인: 7일 발표, 포곤 슈체친, 벤피카·브라가 유스, U-16~U-21, 2015 브라가B 데뷔, 브라가·마르티무·샤베스·이스토릴 프라이아, 2022 아우트헤버를레이 뢰번, 2023 포곤 75경기 2골 4도움, 5번, 아시아 첫 도전"
+  },
+  {
+   "id": "049d470440",
+   "where": "2면 timeline '브라가에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.08.30 4개월 만의 리그 선발 · 인천 원정에서 선발로 돌아왔다. 11월 8일까지 10경기 연속 선발의 시작이었다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.08.31)",
+    "source_url": "https://www.xportsnews.com/article/2190226"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.08.31)",
+   "source_url": "https://www.xportsnews.com/article/2190226",
+   "verdict": "일치",
+   "memo": "4월 강원 원정 이후 4개월 만의 선발 원문 확인. 8.30~11.8 선발 10경기 연속은 ctx dossier.matches"
+  },
+  {
+   "id": "a6b5097b3d",
+   "where": "3면 article '8월 30일, 하늘을 가리'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "8월 30일 인천축구전용경기장에서 열린 K리그1 26라운드 인천 원정.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.08.31)",
+   "source_url": "https://www.xportsnews.com/article/2190226",
+   "verdict": "일치",
+   "memo": "30일 인천축구전용경기장 26라운드 원정, 인정됐다면 K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "8f1ed05dee",
+   "where": "3면 article '8월 30일, 하늘을 가리'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "인정됐다면 K리그 데뷔골이었다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.08.31)",
+   "source_url": "https://www.xportsnews.com/article/2190226",
+   "verdict": "일치",
+   "memo": "30일 인천축구전용경기장 26라운드 원정, 인정됐다면 K리그 데뷔골 원문 확인"
+  },
+  {
+   "id": "c33d875369",
+   "where": "3면 article '8월 30일, 하늘을 가리'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이 경기부터 11월 8일 강원 원정까지 10경기 연속 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 8.30 인천~11.8 강원 starter true 10경기 연속, 그 사이 출전 경기 모두 선발"
+  },
+  {
+   "id": "00fad37d8e",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "리그 38경기 기준. 출전 경기 8승 9무 4패, 결장 경기 5승 4무 8패.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "team_when_played 8승9무4패, team_when_not_played 5승4무8패 17경기 ppg 1.12"
+  },
+  {
+   "id": "bdbde6a0fc",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 17경기 · 경기당 승점 · 1.12 · 1.12",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "team_when_played 8승9무4패, team_when_not_played 5승4무8패 17경기 ppg 1.12"
+  },
+  {
+   "id": "3f127d9591",
+   "where": "3면 quiz '내일의 선수 17/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 3월 1일 1라운드 부천과의 홈경기였다. 후반 45분 교체로 들어갔고 경기는 2-3으로 끝났다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 (ctx)",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.first_match 2026-03-01 R1 홈 부천 2-3, in 후반 45'"
+  }
+ ]
+}
