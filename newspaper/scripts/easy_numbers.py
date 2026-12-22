@@ -137,7 +137,7 @@ def build():
         "assets": ASSETS,
         "data": {},
         "special": {"key": "easy", "kind": "칼럼", "category": "팁/정보", "heights": {str(k): v for k, v in HEIGHTS.items()}, "name": NAME, "seq": 1, "total": 1, "label": LABEL, "part": PART,
-                    "title_tag": TAG, "title": TITLE, "post_at": "10:00",
+                    "title_tag": TAG, "title": TITLE, "post_at": "10:00", "fit": True,
                     "ear": "전북현대 칼럼 / 등번호와 자리", "tagline": "FOOTBALL BY NUMBERS"},
         "post_title": f"[{TAG}] {LABEL} - {TITLE}",
         "publish_date": PUB,

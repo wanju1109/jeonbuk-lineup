@@ -17,6 +17,7 @@ from statistics import mean
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = Path(__file__).resolve().parent
 NP = HERE.parent
+SPECIAL_DIR = NP / "special"
 DATA = NP / "special" / "data"
 sys.path.insert(0, str(HERE))
 
@@ -191,6 +192,29 @@ def cmd_check(a):
     want = f"[{kind}] {name} {extra} - {sp.get('part')}" if extra else f"[{kind}] {name} {sp.get('seq')}/{sp.get('total')} - {sp.get('part')}"
     if sp.get("title_tag"):  # 제목 틀을 따로 정한 연재. 예: "[알고보면 쉬운 축구 시리즈] 2편 - 제목"
         want = f"[{sp['title_tag']}] {sp.get('label')} - {sp.get('title')}"
+    if sp.get("key") == "easy":  # 칼럼 '알고 보면 쉬운 축구' (special/EASY.md)
+        for k, v in (("kind", "칼럼"), ("category", "팁/정보"), ("name", "알고 보면 쉬운 축구"), ("title_tag", "알고보면 쉬운 축구 시리즈"),
+                     ("post_at", "10:00"), ("label", f"{sp.get('seq')}편")):
+            if sp.get(k) != v:
+                err.append(f"special.{k}는 '{v}'")
+        if d.get("no") != f"easy-{sp.get('seq')}":
+            err.append("no는 easy-{seq}")
+        if not sp.get("title") or not sp.get("part"):
+            err.append("special.title, part 필요")
+        if not sp.get("heights") and not sp.get("fit"):
+            err.append("special.fit: true 필요(게시할 때 높이를 잰다)")
+        if d.get("date") != d.get("publish_date"):
+            err.append("date와 publish_date가 다르다")
+        for q in SPECIAL_DIR.glob("easy-*.json"):
+            if q.name in (p.name, "easy-series.json"):
+                continue
+            o = json.loads(q.read_text(encoding="utf-8"))
+            if o.get("publish_date") == d.get("publish_date") or (o.get("special") or {}).get("part") == sp.get("part"):
+                err.append(f"{q.name}과 게시일 또는 주제가 같다")
+        if not any(b.get("type") == "pitch" and b.get("vertical") for pg in d.get("pages", []) for b in pg.get("blocks", [])):
+            err.append("세로 경기장 그림(pitch, vertical)이 하나도 없다")
+        if not any(b.get("type") == "quiz" for pg in d.get("pages", []) for b in pg.get("blocks", [])):
+            err.append("퀴즈가 없다")
     if d.get("post_title") != want:
         err.append(f"post_title은 '{want}'")
     if not (9 <= len(d.get("pages", [])) <= (22 if extra else 13)):

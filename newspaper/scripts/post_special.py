@@ -4,6 +4,7 @@
 - 글 제목은 JSON의 post_title 을 그대로 쓴다. 예: "[특집] 벤투의 전북 1/11 - 센터백"
 - --due: publish_date 가 오늘인 특집 가운데 아직 안 올린 것을 올린다(작업 스케줄러 07:30).
   special.post_at 이 있는 글(칼럼 '알고 보면 쉬운 축구'는 "10:00")은 그 시각 뒤에 도는 작업(10:00)이 올린다.
+  special.fit 이 있고 heights 가 없으면 올릴 때 크롬으로 전체 높이를 재서 iframe을 그만큼 펼친다.
   Pages에 아직 안 올라왔으면 최대 3시간 기다린다.
 - 한 번 올린 특집은 다시 올리지 않는다(newspaper/special/posted.json + 게시판 제목 확인).
 - 계정은 윈도우 자격 증명 관리자(keyring)에서 읽는다(post_local.py와 같음).
@@ -51,7 +52,38 @@ def fit_height(heights: dict) -> int:
     return max(int(h) for w, h in heights.items() if int(w) >= 900) + 80
 
 
+BROWSERS = (r"C:\Program Files\Google\Chrome\Application\chrome.exe", r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
+            r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe")
+
+
+def measure(url: str) -> dict:
+    """한 번에 보기(&all=1) 화면의 전체 높이를 창 없는 브라우저로 잰다. {폭: 높이}. 못 재면 빈 dict.
+    뷰어(paper.js)가 다 그린 뒤 <html data-h="높이">를 남긴다. 매일 자동으로 쓰는 칼럼(special.fit)은 높이표가 없어 올릴 때 잰다."""
+    import re
+    import tempfile
+    out = {}
+    exe = next((b for b in BROWSERS if Path(b).exists()), None)
+    if not exe:
+        return out
+    for w in (900, 950, 1010, 1060, 1100):
+        try:
+            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as prof:
+                r = subprocess.run([exe, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={prof}", f"--window-size={w},2000",
+                                    "--virtual-time-budget=20000", "--dump-dom", f"{url}&all=1&m={int(time.time())}"], capture_output=True, timeout=120)
+            m = re.search(r'<html[^>]*data-h="(\d+)"', r.stdout.decode("utf-8", "replace"))
+            if m and int(m.group(1)) > 2000:
+                out[str(w)] = int(m.group(1))
+        except (OSError, subprocess.SubprocessError):
+            pass
+    return out
+
+
 def body_html(sp: dict, url: str, summary: str) -> str:
+    if sp.get("fit") and not sp.get("heights"):
+        got = measure(url)
+        log(f"높이 측정 {got or '실패(면 나눔 화면으로 올림)'}")
+        if len(got) >= 3:
+            sp = {**sp, "heights": {k: v + 60 for k, v in got.items()}}  # 창 폭과 실제 폭이 조금 달라 여유를 더 둔다
     # 뷰어를 고친 뒤에도 브라우저가 예전 화면을 붙잡지 않도록 글을 쓸(고칠) 때마다 주소를 바꾼다
     url += f"&v={dt.datetime.now():%Y%m%d%H%M}"
     u = html.escape(url, quote=True)

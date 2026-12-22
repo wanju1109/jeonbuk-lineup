@@ -88,7 +88,7 @@ def build():
         "data": {},
         "special": {"key": "easy", "kind": "칼럼", "category": "팁/정보", "heights": {str(k): v for k, v in HEIGHTS.items()},
                     "name": E.NAME, "seq": 2, "total": 2, "label": LABEL, "part": PART,
-                    "title_tag": E.TAG, "title": TITLE, "post_at": "10:00",
+                    "title_tag": E.TAG, "title": TITLE, "post_at": "10:00", "fit": True,
                     "ear": "전북현대 칼럼 / 하프 스페이스", "tagline": "THE HALF-SPACE"},
         "post_title": f"[{E.TAG}] {LABEL} - {TITLE}",
         "publish_date": PUB,

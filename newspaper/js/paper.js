@@ -524,11 +524,13 @@
     if (m && mq.matches) panels[cur].scrollIntoView();
   }
 
+  const MEASURE = new URLSearchParams(location.search).has("all");
   function markReady() {
     const imgs = [...document.images].filter((i) => !i.complete);
     Promise.all(imgs.map((i) => new Promise((r) => { i.onload = i.onerror = r; })))
       .then(() => (document.fonts ? document.fonts.ready : null))
-      .then(() => requestAnimationFrame(() => { document.documentElement.dataset.ready = "1"; }));
+      // data-h: 다 그린 뒤의 전체 높이. 게시 스크립트(post_special.py)가 창 없는 브라우저로 읽어 iframe 높이를 정한다
+      .then(() => requestAnimationFrame(() => { document.documentElement.dataset.h = document.documentElement.scrollHeight; document.documentElement.dataset.ready = "1"; }));
   }
 
   /* 지난 호: 연도 → 월 → 호. 지금 보는 호가 있는 달만 펼친다. */
@@ -567,7 +569,7 @@
       if (live && /^[\w-]+$/.test(live)) {
         ISSUE = await getJSON(`live/${live}.json`);
         render();
-        if (EMBED) markReady();
+        if (EMBED || MEASURE) markReady();
         return;
       }
       // 특집: ?sp=bento-1 (special/bento-1.json). 조간 목록에는 넣지 않는다
@@ -575,7 +577,7 @@
       if (sp && /^[\w-]+$/.test(sp)) {
         ISSUE = await getJSON(`special/${sp}.json`);
         render();
-        if (EMBED) markReady();
+        if (EMBED || MEASURE) markReady();
         return;
       }
       const want = new URLSearchParams(location.search).get("no");
@@ -584,7 +586,7 @@
       if (!pick) throw new Error("발행된 호가 없습니다");
       ISSUE = await getJSON(`issues/${pick.no}.json`);
       render();
-      if (EMBED) markReady();
+      if (EMBED || MEASURE) markReady();
       renderArchive(list, pick);
     } catch (e) {
       $("#paper").innerHTML = `<p class="err">신문을 불러오지 못했습니다. (${esc(e.message)})</p>`;
