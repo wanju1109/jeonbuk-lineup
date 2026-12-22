@@ -42,25 +42,12 @@ PAGES = "https://wanju1109.github.io/jeonbuk-lineup/newspaper/"
 IFRAME_HEIGHT = 1500
 
 
-def fit_height(heights: dict) -> str:
-    """폭별 높이표(special.heights)를 CSS 식으로 바꾼다. 글 안의 iframe이 폭에 맞는 전체 높이를 갖게 해
-    안쪽 스크롤 없이 게시판 스크롤 하나로 읽게 한다. 게시판에는 스크립트를 쓸 수 없어서 컨테이너 폭 단위(cqw)와
-    clamp()로 계단 함수를 만든다: 폭이 W를 넘으면 D만큼 더하거나 뺀다."""
-    pts = sorted((int(w), int(h)) for w, h in heights.items())
-    bands = [(pts[i][0], max(pts[i][1], pts[i + 1][1]) + 80) for i in range(len(pts) - 1)]  # (시작 폭, 그 구간 최대 높이 + 여유)
-    bands.append((pts[-1][0], pts[-1][1] + 80))
-    merged = [list(bands[0])]
-    for w, h in bands[1:]:
-        if abs(h - merged[-1][1]) < 200:
-            merged[-1][1] = max(merged[-1][1], h)
-        else:
-            merged.append([w, h])
-    # 높이를 올려 합친 구간 때문에 생긴 차이를 다시 계산
-    expr = f"{merged[0][1]}px"
-    for (w, h), (_, prev) in zip(merged[1:], merged):
-        d = h - prev
-        expr += f" {'+' if d > 0 else '-'} clamp(0px, (100cqw - {w}px) * 9999, {abs(d)}px)"
-    return f"calc({expr})"
+def fit_height(heights: dict) -> int:
+    """폭별 높이표(special.heights)에서 PC 화면(폭 900px 이상)에 맞는 전체 높이를 고른다.
+    에버그린 게시판은 글의 style에서 px 같은 단순한 값만 남기고 calc()·clamp()·container-type을 지운다
+    (2026-12-22 확인). 그래서 폭에 따라 높이를 바꿀 수 없고 고정 높이 하나만 쓸 수 있다.
+    PC에서는 안쪽 스크롤이 없어지고, 폭이 좁은 휴대폰에서는 내용이 더 길어 안쪽 스크롤이 남는다."""
+    return max(int(h) for w, h in heights.items() if int(w) >= 900) + 80
 
 
 def body_html(sp: dict, url: str, summary: str) -> str:
@@ -72,14 +59,13 @@ def body_html(sp: dict, url: str, summary: str) -> str:
     kind = sp.get("kind", "특집")
     label = f"{kind} {sp['name']} {sp['label']} · {sp['part']}" if sp.get('label') else f"{kind} {sp['name']} {sp['seq']}/{sp['total']} · {sp['part']}"
     if sp.get("heights"):
-        # 한 번에 보기를 기본으로 하고, 폭에 맞는 전체 높이로 펼친다(안쪽 스크롤 없음).
-        # cqw를 모르는 옛 브라우저는 앞의 height(고정 높이, 안쪽 스크롤)를 쓴다
+        # 한 번에 보기를 기본으로 하고, PC 폭에 맞는 전체 높이로 펼친다(PC에서는 안쪽 스크롤 없음)
         return (
             f'<p><b>{html.escape(label)}</b>{" · " + html.escape(summary) if summary else ""}</p>'
             f'<p><a href="{full}" target="_blank">새창에서 보기</a></p>'
-            '<div style="width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box;container-type:inline-size;">'
-            f'<iframe src="{full}" title="{html.escape(label, quote=True)}" width="100%" height="{IFRAME_HEIGHT}" '
-            f'style="width:100%;height:{IFRAME_HEIGHT}px;height:{fit_height(sp["heights"])};border:0;border-radius:12px;background:#0b130e;display:block;" '
+            '<div style="width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box;">'
+            f'<iframe src="{full}" title="{html.escape(label, quote=True)}" width="100%" height="{fit_height(sp["heights"])}" '
+            f'style="width:100%;max-width:1100px;height:{fit_height(sp["heights"])}px;border:0;border-radius:12px;background:#0b130e;display:block;" '
             'loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>'
         )
     return (
