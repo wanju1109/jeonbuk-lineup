@@ -8,7 +8,7 @@
   "emblem": "https://portal.kleague.com/images/portal/img-emble-k37-sm.png",
   "home_url": "https://chfc.kr",
   "season": "2026",
-  "generated_at": "2026-12-23T06:52:47+09:00",
+  "generated_at": "2026-12-24T06:53:51+09:00",
   "table": {
     "rank": 13,
     "teams": 17,
@@ -770,7 +770,7 @@
   ],
   "squad": {
     "size": 32,
-    "avg_age": 25.9,
+    "avg_age": 26.0,
     "foreign": 4,
     "top_scorers": [
       {
@@ -803,7 +803,7 @@
         "name": "김선민",
         "position": "MF",
         "back_no": 5,
-        "age": 34,
+        "age": 35,
         "apps": 32,
         "goals": 3,
         "assists": 1,
