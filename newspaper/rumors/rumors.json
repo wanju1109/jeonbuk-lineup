@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 08:01",
+ "updated": "2026-12-24 06:11",
  "events": [
   {
    "date": "2026-11-03",
@@ -270,6 +270,21 @@
    "id": "099ac2ad3b",
    "pid": null,
    "photo": null
+  },
+  {
+   "date": "2026-12-23",
+   "player": "서재민",
+   "role": "player",
+   "direction": "in",
+   "club": "인천",
+   "stage": "단독",
+   "title": "전북, 인천 서재민 바이아웃 지급 영입 보도",
+   "outlet": "스포츠서울",
+   "url": "https://www.sportsseoul.com/news/read/1658344",
+   "note": "여러 이적시장 관계자를 인용해 전북이 바이아웃 금액을 지급했다고 전했다. 메디컬 테스트와 입단 절차가 남았다고 했다.",
+   "id": "2dfd620c62",
+   "pid": "20220279",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20220279.png"
   }
  ]
 }

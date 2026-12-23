@@ -1,0 +1,401 @@
+{
+ "no": 63,
+ "date": "2026-12-24",
+ "rows": [
+  {
+   "id": "7e1c538c73",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "벤투가 처음 태극마크를 달아 준 왼발, 리그 도움 7개로 시즌을 닫다",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "원문 '첫 발탁에 A매치 데뷔', 벤투 감독이 투입. 리그 도움 7은 K리그 선수 기록 2026 K리그1 30경기 0골 7도움"
+  },
+  {
+   "id": "a24824a654",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "시즌결산 17/32는 28번 미드필더 이영재. 2019년 벤투호에서 A매치에 데뷔했고, 올 시즌 K리그1 30경기에서 도움 7개를 올렸다. 새 시즌에는 그 벤투 감독을 전북에서 다시 만난다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "2019 홍콩전 A매치 데뷔(벤투 감독). 30경기 7도움은 K리그 선수 기록, 벤투 선임은 뉴시스 12.10"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "97b3641bd5",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 17/32 오늘의 선수 이영재",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 17, player 이영재"
+  },
+  {
+   "id": "f2e6c07aaa",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 18/32는 1994년생 수비수 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next 박지수 birth 1994, position DF"
+  },
+  {
+   "id": "e622c65c5d",
+   "where": "1면 hero '이영재' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이영재 (전북현대 MF, 2026시즌)",
+   "ref": {
+    "image": "player:20150104",
+    "desc": "이영재"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20150104 photo_catalog 이영재 전북 MF 28"
+  },
+  {
+   "id": "e84887725b",
+   "where": "1면 hero '이영재'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이영재 / 벤투 감독 아래서 A매치에 데뷔한 왼발, 새 감독과 전주에서 다시 만난다",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "벤투 감독이 홍콩전 후반 39분 투입해 A매치 데뷔. 벤투 전북 선임은 뉴시스 12.10"
+  },
+  {
+   "id": "1462c485aa",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "일정·장소"
+   ],
+   "text": "이영재는 2019년 12월 11일 부산아시아드주경기장에서 열린 동아시안컵 홍콩전에서 A매치에 데뷔했다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "2019 E-1 1차전 11일 부산아시아드주경기장 홍콩전, 후반 39분 김보경 대신, 9분 출전, 벤투 감독"
+  },
+  {
+   "id": "4873f9293b",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "9월 5일 포항전부터 10월 31일 대전전까지는 8경기 연속 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.matches 9/5 포항~10/31 대전 starter true 8경기, 11/8 강원 교체"
+  },
+  {
+   "id": "1bc6dea69e",
+   "where": "2면 list '이영재에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[1] 첫 A매치는 벤투 감독 아래서 · 2019년 동아시안컵 홍콩전 후반 39분에 들어가 A매치에 데뷔했다. 경기 뒤 그는 벤투 감독이 중거리 슈팅을 요구했다고 밝혔다.",
+   "ref": {
+    "source_name": "스포티비뉴스 (2019.12.12)",
+    "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764"
+   },
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "후반 39분 김보경 대신 투입·A매치 데뷔, 이영재가 '중거리 슈팅을 요구했다'고 말함"
+  },
+  {
+   "id": "8946466395",
+   "where": "2면 list '이영재에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "일정·장소"
+   ],
+   "text": "[2] A매치 첫 공격포인트는 엄지성의 데뷔골 · 2022년 1월 15일 튀르키예 안탈리아에서 열린 아이슬란드전(5-1 승). 김천 소속으로 후반에 들어가 후반 41분 왼쪽 크로스로 엄지성의 헤더 골을 도왔다.",
+   "ref": {
+    "source_name": "머니투데이 (2022.01.15)",
+    "source_url": "https://www.mt.co.kr/sports/2022/01/15/2022011519285276821"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이 (2022.01.15)",
+   "source_url": "https://www.mt.co.kr/sports/2022/01/15/2022011519285276821",
+   "verdict": "일치",
+   "memo": "2022.1.15 안탈리아 마르단 스타디움 5-1, 후반 이영재(김천) 투입, 후반 41분 이영재 크로스→엄지성 헤더 데뷔골"
+  },
+  {
+   "id": "5e02bd3e28",
+   "where": "2면 list '이영재에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 수원FC 주장, 잔류를 이끈 동점골 · 김천 상무에서 전역한 뒤 2023년 수원FC 주장을 맡았다. 부산과의 승강 플레이오프 2차전 후반 30분에 동점골을 넣었다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.01.08)",
+    "source_url": "https://sports.khan.co.kr/article/202401081643003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.01.08)",
+   "source_url": "https://sports.khan.co.kr/article/202401081643003",
+   "verdict": "일치",
+   "memo": "김천 상무 제대 후 수원FC 주장, 부산과 승강PO 2차전 후반 30분 동점골"
+  },
+  {
+   "id": "9c0b609421",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2015 울산에서 프로 데뷔 · 첫해 K리그1 10경기 1골 2도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104",
+   "verdict": "일치",
+   "memo": "2015 울산 10경기 1골 2도움, 프로 데뷔는 스포츠경향 '2015년 울산에서 프로 무대'"
+  },
+  {
+   "id": "e3f77a2b5e",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2019 경남을 거쳐 강원으로 · 그해 강원에서 K리그1 13경기 6골 5도움을 올렸다. 12월에는 처음 A대표팀에 뽑혔다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 스포티비뉴스",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104",
+   "verdict": "일치",
+   "memo": "2019 경남 11경기·강원 13경기 6골 5도움. 12월 첫 발탁은 스포티비뉴스 2019.12.12 '첫 발탁'"
+  },
+  {
+   "id": "d8528670f2",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2021 수원FC 이적 · K리그1 30경기 5골 7도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104",
+   "verdict": "일치",
+   "memo": "2021 수원FC 30경기 5골 7도움"
+  },
+  {
+   "id": "37e47772f4",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2022 김천 상무에서 군 복무 · 그해 K리그1 37경기 3골 7도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150104",
+   "verdict": "일치",
+   "memo": "2022 김천 K리그1 37경기 3골 7도움(ctx dossier seasons, 공식 페이지 전체 39/3/8에 PO 2경기 1도움 포함)"
+  },
+  {
+   "id": "47bc95e760",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024.01 전북 입단 · 전북은 1월 8일 수원FC에서 뛴 미드필더 이영재의 영입을 발표했다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.01.08)",
+    "source_url": "https://sports.khan.co.kr/article/202401081643003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.01.08)",
+   "source_url": "https://sports.khan.co.kr/article/202401081643003",
+   "verdict": "일치",
+   "memo": "전북 8일 '수원FC에서 활약한 검증된 미드필더 이영재를 영입' 발표"
+  },
+  {
+   "id": "07612fc08c",
+   "where": "2면 timeline '울산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.12 벤투 감독과 다시 한 팀 · 전북이 12월 10일 벤투 감독 선임을 발표했다.",
+   "ref": {
+    "source_name": "뉴시스 (2026.12.10)",
+    "source_url": "https://newsis.com/view/NISX20261210_0003904169"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.12.10)",
+   "source_url": "https://newsis.com/view/NISX20261210_0003904169",
+   "verdict": "일치",
+   "memo": "전북 제11대 사령탑 벤투 선임 10일 발표"
+  },
+  {
+   "id": "3f38892384",
+   "where": "3면 article '10월 18일, 폭우 속 '",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "10월 18일 전주월드컵경기장에서 열린 K리그1 32라운드 제주SK전.",
+   "grade": "보도",
+   "source_name": "OSEN (2026.10.18)",
+   "source_url": "https://www.osen.co.kr/article/G1112894695",
+   "verdict": "일치",
+   "memo": "18일 오후 2시 전주월드컵경기장 하나은행 K리그1 2026 32라운드 제주SK전"
+  },
+  {
+   "id": "bb0cff97d1",
+   "where": "3면 article '10월 18일, 폭우 속 '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이 경기는 9월 5일 포항전부터 이어진 8경기 연속 선발의 여섯 번째 경기였다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.matches 선발: 9/5,9/9,9/12,9/20,10/9,10/18 → 여섯 번째"
+  },
+  {
+   "id": "fd8fd8779d",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 이영재",
+   "ref": {
+    "image": "commons:이영재:250702-1",
+    "desc": "이영재 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library.json commons:이영재:250702-1 desc '이영재 경기 사진. 2025.07.02 FC 서울 vs 전북'"
+  },
+  {
+   "id": "18109a796f",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 8경기는 표본이 작다. 선발 12경기는 승·무·패가 4번씩이었다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx team_when_not_played games 8; 선발 12경기 결과 4승4무4패 dossier.matches로 셈"
+  },
+  {
+   "id": "7d8aa46c34",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 8경기 · 경기당 승점 · 2.25 · 2.25",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx team_when_not_played pts_per_game 2.25"
+  },
+  {
+   "id": "68c6988b25",
+   "where": "3면 quiz '내일의 선수 18/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 3 / A. 올 시즌 리그 첫 출전은 3월 1일 1라운드 부천과의 홈경기였다. 선발로 나섰고 경기는 2-3으로 끝났다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts.first_match 2026-03-01 1R 홈 부천 2-3 starter true"
+  },
+  {
+   "id": "f58b3f395a",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 이영재의 A매치 데뷔전 상대는? / A. 홍콩 (2019년 동아시안컵)",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2019.12.12)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=333764",
+   "verdict": "일치",
+   "memo": "2019 동아시안컵 1차전 홍콩전 A매치 데뷔"
+  },
+  {
+   "id": "25c5177430",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 2022년 아이슬란드전에서 이영재의 크로스로 A매치 데뷔골을 넣은 선수는? / A. 엄지성",
+   "grade": "보도",
+   "source_name": "머니투데이 (2022.01.15)",
+   "source_url": "https://www.mt.co.kr/sports/2022/01/15/2022011519285276821",
+   "verdict": "일치",
+   "memo": "후반 41분 이영재 크로스→엄지성 A매치 데뷔골"
+  }
+ ]
+}
