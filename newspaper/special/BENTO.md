@@ -39,6 +39,7 @@
 - `strip`: `["특집 · 벤투의 전북", "N편 {part}", "다음 편 · {다음 part}"]`, `folio`: `벤투의 전북 · N편 {part}`
 - 선수 사진: 전북 선수 `player:{K리그 id}` → `https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/{id}.png` (credit "사진 전북현대 공식 선수 프로필"), 다른 팀 선수 `kl:{id}` → `https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/{팀코드}/player_{id}.png` (credit "사진 K리그 공식 선수 프로필"). 주소가 200으로 열리는지 확인한다. 선수 id·생년·키는 `player_report/data/players/*.json`.
 - 1면 사진: 편마다 다르게. 위키미디어 공용에서 저작권(CC BY/BY-SA/CC0)과 찍힌 날짜·장면을 확인하고 `newspaper/img/`에 webp로 저장해 `img/library.json`에 등록한 뒤 그 key를 쓴다. 사진 설명에는 확인된 것만 쓴다(예: 골 장면이라는 근거가 없으면 '바레인전의 김진수'까지만). 마땅한 사진이 없으면 `img/bento.webp`나 경기장 사진을 쓰되 앞 편과 같은 것은 피한다.
+- **움직여야 더 잘 이해되는 그림은 움직이게 그린다. pitch 그림은 선수 이동(`fx, fy`)이 먼저, 그다음 `arrows`가 적힌 순서대로 공이 날아가며 저절로 움직인다(사용자 요청 2026-12-24).** 패스 순서, 선수가 자리를 옮기는 일, 압박·침투·전환처럼 '순서와 방향'이 요점인 설명은 멈춘 배치만 두지 말고 선수 이동(`fx, fy`)과 화살표(`arrows`)를 넣어 움직임으로 보여 준다. 숫자·구역·이름표만 보여 주는 그림은 억지로 움직이지 않는다.
 - 문체: 짧은 평서문. 자극적인 제목 금지. "편집부 전망"임을 확률마다 밝힌다. 'jeonbuk-lineup', '미리보기', 풋볼매니저(FM) 자료는 절대 쓰지 않는다.
 
 ## 자료
