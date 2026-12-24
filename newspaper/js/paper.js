@@ -344,8 +344,7 @@
     if (b.anim === false || (!movers.length && !arrows.length)) return;
     const q = new URLSearchParams(location.search);
     if (q.has("still")) return;
-    // 기기에서 '움직임 줄이기'를 켠 사람에게는 저절로 돌리지 않고, 그림을 누르면 한 번만 보여 준다
-    const calm = !q.has("motion") && window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const calm = q.has("calm");  // 사용자 결정(2026-12-24): 기기의 움직임 줄이기 설정과 상관없이 항상 저절로 움직인다. ?calm 을 붙이면 눌러서 보기
     const items = [];
     movers.forEach((m) => items.push({ step: m.step != null ? m.step : 0, mv: m }));
     const base = movers.some((m) => m.step == null) ? 1 : 0;
