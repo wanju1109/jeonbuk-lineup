@@ -57,6 +57,7 @@
 
 - `players`: `{x, y, t(동그라미 안 글자), n(이름), s("hot" 금색 / "sub" 파랑 / "opp" 상대), image(사진 키), fx, fy(여기서 움직여 왔다는 점선)}`
 - `arrows`: `{x1, y1, x2, y2, s("hot" 또는 다른 값)}` · `notes`: `{x, y, t, s, big}` 글자 · `lanes`: 다섯 줄 색칠 5개 값(`"hot"`/`"sub"`/`"dim"`/`""`), `lane_from`: 색칠을 시작할 x
+- **그림은 저절로 움직인다.** `fx, fy`가 있는 선수는 점선 자리에서 제자리로 걸어가고, `arrows`는 적힌 순서대로 공이 날아가며 하나씩 그려진다(선수 이동이 먼저, 그다음 화살표). 그래서 화살표는 실제 공이 가는 순서대로 적는다. 순서를 직접 정하려면 선수·화살표에 `step`(0부터, 같은 값은 함께 움직임)을 적는다. 움직이면 안 되는 그림(숫자만 적은 그림 등)은 블록에 `"anim": false`.
 - 사진이 있는 선수는 y를 7~57 안에 둔다. 선수끼리 x·y가 9 이상 떨어져야 겹치지 않는다.
 - cutout은 span 4로 세 개를 나란히 놓는다(span 3은 한 줄에 서지 않는다).
 - 뷰어(`js/paper.js`)는 고치지 않는다. 지금 있는 블록(hero, article, index, figs, pitch, list, table, bars, timeline, signal, cutout, scatter, box, quiz, photo, quote)으로만 만든다.

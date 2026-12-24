@@ -307,30 +307,83 @@
       el("circle", { cx: x0, cy: y0, r: 24, fill: "none", stroke: "#cfe0d5", "stroke-width": 2.5, "stroke-dasharray": "6 6", opacity: 0.8 }, s);
       if (d > e + 40) el("line", { x1: x0 + dx / d * 28, y1: y0 + dy / d * 28, x2: x1 - dx / d * e, y2: y1 - dy / d * e, stroke: "#cfe0d5", "stroke-width": 3.5, "stroke-dasharray": "10 8", "marker-end": `url(#${id}mv)`, opacity: 0.9 }, s);
     });
-    (b.arrows || []).forEach((a) => el("line", { x1: X(a.y1), y1: Y(a.x1), x2: X(a.y2), y2: Y(a.x2), stroke: a.s === "hot" ? "#f2d27c" : "#cfe0d5", "stroke-width": a.s === "hot" ? 7 : 4, "stroke-linecap": "round", "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    const lines = (b.arrows || []).map((a) => el("line", { x1: X(a.y1), y1: Y(a.x1), x2: X(a.y2), y2: Y(a.x2), stroke: a.s === "hot" ? "#f2d27c" : "#cfe0d5", "stroke-width": a.s === "hot" ? 7 : 4, "stroke-linecap": "round", "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    const movers = [];
     P.forEach((p, k) => {
-      const x = X(p.y), y = Y(p.x);
-      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 20, fill: "#2c3a32", stroke: "#8a9a90", "stroke-width": 2 }, s); return; }
+      const x = X(p.y), y = Y(p.x), G = el("g", {}, s);
+      if (p.fx != null) movers.push({ G, dx: X(p.fy) - x, dy: Y(p.fx) - y, step: p.step });
+      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 20, fill: "#2c3a32", stroke: "#8a9a90", "stroke-width": 2 }, G); return; }
       const ring = p.s === "hot" ? "#e9c463" : p.s === "sub" ? "#7fb0e0" : "#f3f6f3";
       const face = p.image && asset(p.image), r = face ? 44 : 30;
-      const gp = el("g", { filter: `url(#${id}s)` }, s);
+      const gp = el("g", { filter: `url(#${id}s)` }, G);
       el("circle", { cx: x, cy: y, r: r + (face ? 5 : 0), fill: ring }, gp);
       if (face) {
         const cid = id + "c" + k, cp = el("clipPath", { id: cid }, df);
         el("circle", { cx: x, cy: y, r }, cp);
-        el("circle", { cx: x, cy: y, r, fill: "#173524" }, s);
+        el("circle", { cx: x, cy: y, r, fill: "#173524" }, G);
         // square: 얼굴만 잘라 둔 정사각형 사진(img/faces). 아니면 상반신 프로필 사진의 윗부분을 쓴다
-        const im = el("image", face.square ? { x: x - r, y: y - r, width: r * 2, height: r * 2, preserveAspectRatio: "xMidYMid slice", "clip-path": `url(#${cid})` } : { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, s);
+        const im = el("image", face.square ? { x: x - r, y: y - r, width: r * 2, height: r * 2, preserveAspectRatio: "xMidYMid slice", "clip-path": `url(#${cid})` } : { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, G);
         im.setAttribute("href", face.src);
-        if (p.t) { el("circle", { cx: x + 34, cy: y - 32, r: 19, fill: ring, stroke: "#0c2015", "stroke-width": 3 }, s); el("text", { x: x + 34, y: y - 25, "text-anchor": "middle", "font-size": 20, "font-weight": 800, fill: "#14140c" }, s, p.t); }
-      } else el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 800, fill: "#14140c" }, s, p.t || "");
+        if (p.t) { el("circle", { cx: x + 34, cy: y - 32, r: 19, fill: ring, stroke: "#0c2015", "stroke-width": 3 }, G); el("text", { x: x + 34, y: y - 25, "text-anchor": "middle", "font-size": 20, "font-weight": 800, fill: "#14140c" }, G, p.t); }
+      } else el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 800, fill: "#14140c" }, G, p.t || "");
       if (p.n) {
         const fs = 24, w = p.n.length * fs * 0.98 + 22, ty = y + r + (face ? 10 : 7), tx = Math.min(Math.max(x, w / 2 + 4), W - w / 2 - 4);
-        el("rect", { x: tx - w / 2, y: ty, width: w, height: 34, rx: 17, fill: "#08130c", opacity: 0.9, stroke: p.s === "hot" ? "#e9c463" : "none", "stroke-width": 1.5 }, s);
-        el("text", { x: tx, y: ty + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#f3f6f3" }, s, p.n);
+        el("rect", { x: tx - w / 2, y: ty, width: w, height: 34, rx: 17, fill: "#08130c", opacity: 0.9, stroke: p.s === "hot" ? "#e9c463" : "none", "stroke-width": 1.5 }, G);
+        el("text", { x: tx, y: ty + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#f3f6f3" }, G, p.n);
       }
     });
     notes();
+    animatePitch(s, b, movers, lines, X, Y);
+  }
+
+  // 경기장 그림을 움직인다: 점선으로 옮겨 온 선수(fx, fy)가 먼저 제자리로 가고, 화살표는 적힌 순서대로 공이 날아가며 그려진다.
+  // 화면에 보일 때만 돌고, 끝 모습에서 잠깐 멈췄다가 되풀이한다. b.anim === false 이면 멈춘 그림.
+  // step(선수·화살표에 적는 0부터의 차례)을 주면 그 차례에 움직인다. 같은 step은 함께 움직인다.
+  function animatePitch(s, b, movers, lines, X, Y) {
+    const arrows = b.arrows || [];
+    if (b.anim === false || (!movers.length && !arrows.length)) return;
+    const q = new URLSearchParams(location.search);
+    if (q.has("still")) return;
+    // 기기에서 '움직임 줄이기'를 켠 사람에게는 저절로 돌리지 않고, 그림을 누르면 한 번만 보여 준다
+    const calm = !q.has("motion") && window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const items = [];
+    movers.forEach((m) => items.push({ step: m.step != null ? m.step : 0, mv: m }));
+    const base = movers.some((m) => m.step == null) ? 1 : 0;
+    arrows.forEach((a, k) => {
+      const ball = el("circle", { r: 11, fill: "#fff", stroke: "#0c2015", "stroke-width": 3, visibility: "hidden" }, s);
+      items.push({ step: a.step != null ? a.step : base + k, ar: { ln: lines[k], ball, x1: X(a.y1), y1: Y(a.x1), x2: X(a.y2), y2: Y(a.x2) } });
+    });
+    const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
+    const D = 1000, GAP = 250, HOLD0 = 700, HOLD1 = 2600, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
+    const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+    function frame(ms) {
+      items.forEach((i) => {
+        const t0 = HOLD0 + steps.indexOf(i.step) * (D + GAP), u = Math.min(Math.max((ms - t0) / D, 0), 1), e = ease(u);
+        if (i.mv) i.mv.G.setAttribute("transform", `translate(${(i.mv.dx * (1 - e)).toFixed(1)} ${(i.mv.dy * (1 - e)).toFixed(1)})`);
+        else {
+          const a = i.ar, x = a.x1 + (a.x2 - a.x1) * e, y = a.y1 + (a.y2 - a.y1) * e;
+          a.ln.setAttribute("visibility", u > 0.04 ? "visible" : "hidden");
+          a.ln.setAttribute("x2", x.toFixed(1)); a.ln.setAttribute("y2", y.toFixed(1));
+          a.ball.setAttribute("visibility", u > 0 && u < 1 ? "visible" : "hidden");
+          a.ball.setAttribute("cx", x.toFixed(1)); a.ball.setAttribute("cy", y.toFixed(1));
+        }
+      });
+    }
+    let on = false, start = 0, raf = 0;
+    const tick = (now) => { if (!on) return; const ms = now - start; if (calm && ms >= total) { on = false; rest(); return; } frame(ms % total); raf = requestAnimationFrame(tick); };
+    const rest = () => frame(total);  // 끝 모습(멈춘 그림과 같다)
+    s.style.cursor = "pointer";
+    if (calm) {
+      el("text", { x: 664, y: 58, "text-anchor": "end", "font-size": 24, "font-weight": 700, fill: "#f2d27c", opacity: 0.9 }, s, "▶ 누르면 움직입니다");
+      s.addEventListener("click", () => { start = performance.now(); if (!on) { on = true; raf = requestAnimationFrame(tick); } });
+      return;
+    }
+    if (!("IntersectionObserver" in window)) return;
+    new IntersectionObserver((es) => es.forEach((e) => {
+      if (e.isIntersecting && !on) { on = true; start = performance.now(); raf = requestAnimationFrame(tick); }
+      else if (!e.isIntersecting && on) { on = false; cancelAnimationFrame(raf); rest(); }
+    }), { threshold: 0.35 }).observe(s);
+    s.addEventListener("click", () => { start = performance.now(); });  // 누르면 처음부터 다시
   }
 
   function drawPitch(host, b) {
