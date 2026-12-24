@@ -333,13 +333,13 @@
       }
     });
     notes();
-    animatePitch(s, b, movers, lines, X, Y);
+    animatePitch(s, b, movers, lines, (x, y) => [X(y), Y(x)], 680);
   }
 
   // 경기장 그림을 움직인다: 점선으로 옮겨 온 선수(fx, fy)가 먼저 제자리로 가고, 화살표는 적힌 순서대로 공이 날아가며 그려진다.
   // 화면에 보일 때만 돌고, 끝 모습에서 잠깐 멈췄다가 되풀이한다. b.anim === false 이면 멈춘 그림.
   // step(선수·화살표에 적는 0부터의 차례)을 주면 그 차례에 움직인다. 같은 step은 함께 움직인다.
-  function animatePitch(s, b, movers, lines, X, Y) {
+  function animatePitch(s, b, movers, lines, pt, W) {
     const arrows = b.arrows || [];
     if (b.anim === false || (!movers.length && !arrows.length)) return;
     const q = new URLSearchParams(location.search);
@@ -351,7 +351,8 @@
     const base = movers.some((m) => m.step == null) ? 1 : 0;
     arrows.forEach((a, k) => {
       const ball = el("circle", { r: 11, fill: "#fff", stroke: "#0c2015", "stroke-width": 3, visibility: "hidden" }, s);
-      items.push({ step: a.step != null ? a.step : base + k, ar: { ln: lines[k], ball, x1: X(a.y1), y1: Y(a.x1), x2: X(a.y2), y2: Y(a.x2) } });
+      const [x1, y1] = pt(a.x1, a.y1), [x2, y2] = pt(a.x2, a.y2);
+      items.push({ step: a.step != null ? a.step : base + k, ar: { ln: lines[k], ball, x1, y1, x2, y2 } });
     });
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
     const D = 1000, GAP = 250, HOLD0 = 700, HOLD1 = 2600, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
@@ -374,7 +375,7 @@
     const rest = () => frame(total);  // 끝 모습(멈춘 그림과 같다)
     s.style.cursor = "pointer";
     if (calm) {
-      el("text", { x: 664, y: 58, "text-anchor": "end", "font-size": 24, "font-weight": 700, fill: "#f2d27c", opacity: 0.9 }, s, "▶ 누르면 움직입니다");
+      el("text", { x: W - 16, y: W > 800 ? 40 : 58, "text-anchor": "end", "font-size": 24, "font-weight": 700, fill: "#f2d27c", opacity: 0.9 }, s, "▶ 누르면 움직입니다");
       s.addEventListener("click", () => { start = performance.now(); if (!on) { on = true; raf = requestAnimationFrame(tick); } });
       return;
     }
@@ -403,29 +404,32 @@
       el("circle", { cx: p.fx * k, cy: p.fy * k, r: 20, fill: "none", stroke: "#8fa598", "stroke-width": 2, "stroke-dasharray": "5 5" }, s);
       if (d > 6.5) el("line", { x1: (p.fx + dx / d * 2.3) * k, y1: (p.fy + dy / d * 2.3) * k, x2: (p.x - dx / d * e) * k, y2: (p.y - dy / d * e) * k, stroke: "#8fa598", "stroke-width": 3, "stroke-dasharray": "9 7", "marker-end": `url(#${id}mv)` }, s);
     });
-    (b.arrows || []).forEach((a) => el("line", { x1: a.x1 * k, y1: a.y1 * k, x2: a.x2 * k, y2: a.y2 * k, stroke: a.s === "hot" ? "#f2d27c" : "#8fa598", "stroke-width": a.s === "hot" ? 7 : 4, "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    const lines = (b.arrows || []).map((a) => el("line", { x1: a.x1 * k, y1: a.y1 * k, x2: a.x2 * k, y2: a.y2 * k, stroke: a.s === "hot" ? "#f2d27c" : "#8fa598", "stroke-width": a.s === "hot" ? 7 : 4, "marker-end": `url(#${id}${a.s === "hot" ? "hot" : "mv"})` }, s));
+    const movers = [];
     (b.players || []).forEach((p) => {
-      const x = p.x * k, y = p.y * k;
-      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 17, fill: "#39443d", stroke: "#6f7f75", "stroke-width": 2 }, s); return; }
+      const x = p.x * k, y = p.y * k, G = el("g", {}, s);
+      if (p.fx != null) movers.push({ G, dx: (p.fx - p.x) * k, dy: (p.fy - p.y) * k, step: p.step });
+      if (p.s === "opp") { el("circle", { cx: x, cy: y, r: 17, fill: "#39443d", stroke: "#6f7f75", "stroke-width": 2 }, G); return; }
       const fill = p.s === "hot" ? "#d9b45a" : p.s === "sub" ? "#7fb0e0" : "#e6ebe6";
       // 이름표(n)와 얼굴 사진(image): 스쿼드 그림용
-      const tag = (yy) => { if (!p.n) return; const fs = 25, w = p.n.length * fs * 0.98 + 18; el("rect", { x: x - w / 2, y: yy, width: w, height: 34, rx: 6, fill: "#0b140e", opacity: 0.88 }, s); el("text", { x, y: yy + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#e6ebe6" }, s, p.n); };
+      const tag = (yy) => { if (!p.n) return; const fs = 25, w = p.n.length * fs * 0.98 + 18; el("rect", { x: x - w / 2, y: yy, width: w, height: 34, rx: 6, fill: "#0b140e", opacity: 0.88 }, G); el("text", { x, y: yy + 25, "text-anchor": "middle", "font-size": fs, "font-weight": 700, fill: p.s === "hot" ? "#f2d27c" : "#e6ebe6" }, G, p.n); };
       const face = p.image && asset(p.image);
       if (face) {
         const r = 46, cid = id + "c" + Math.round(x) + "_" + Math.round(y), cp = el("clipPath", { id: cid }, df);
         el("circle", { cx: x, cy: y, r }, cp);
-        el("circle", { cx: x, cy: y, r: r + 4, fill }, s);
-        el("circle", { cx: x, cy: y, r, fill: "#1c2c22" }, s);
-        const im = el("image", { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, s);
+        el("circle", { cx: x, cy: y, r: r + 4, fill }, G);
+        el("circle", { cx: x, cy: y, r, fill: "#1c2c22" }, G);
+        const im = el("image", { x: x - r * 1.5, y: y - r * 1.08, width: r * 3, height: r * 3, preserveAspectRatio: "xMidYMin slice", "clip-path": `url(#${cid})` }, G);
         im.setAttribute("href", face.src);
-        if (p.t) { el("circle", { cx: x + r * 0.78, cy: y - r * 0.72, r: 19, fill }, s); el("text", { x: x + r * 0.78, y: y - r * 0.72 + 7, "text-anchor": "middle", "font-size": 20, "font-weight": 700, fill: "#14140c" }, s, p.t); }
+        if (p.t) { el("circle", { cx: x + r * 0.78, cy: y - r * 0.72, r: 19, fill }, G); el("text", { x: x + r * 0.78, y: y - r * 0.72 + 7, "text-anchor": "middle", "font-size": 20, "font-weight": 700, fill: "#14140c" }, G, p.t); }
         tag(y + r + 8);
         return;
       }
       if (p.n) tag(y + 34);
-      if (p.w) { el("rect", { x: x - 52, y: y - 24, width: 104, height: 48, rx: 24, fill }, s); el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 700, fill: "#14140c" }, s, p.t); }
-      else { el("circle", { cx: x, cy: y, r: 29, fill }, s); el("text", { x, y: y + 8, "text-anchor": "middle", "font-size": 22, "font-weight": 700, fill: "#14140c" }, s, p.t || ""); }
+      if (p.w) { el("rect", { x: x - 52, y: y - 24, width: 104, height: 48, rx: 24, fill }, G); el("text", { x, y: y + 9, "text-anchor": "middle", "font-size": 26, "font-weight": 700, fill: "#14140c" }, G, p.t); }
+      else { el("circle", { cx: x, cy: y, r: 29, fill }, G); el("text", { x, y: y + 8, "text-anchor": "middle", "font-size": 22, "font-weight": 700, fill: "#14140c" }, G, p.t || ""); }
     });
+    animatePitch(s, b, movers, lines, (x, y) => [x * k, y * k], 1000);
   }
 
   function drawScatter(host, b) {
