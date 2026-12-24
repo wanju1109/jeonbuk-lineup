@@ -1,0 +1,420 @@
+{
+ "no": 64,
+ "date": "2026-12-25",
+ "rows": [
+  {
+   "id": "63eab60427",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "K3에서 다시 시작한 센터백, 전북 첫 시즌을 8경기 연속 선발로 닫다",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "오마이스타: 인천 방출 뒤 K3 의정부 거쳐 경남. 8경기 연속 선발은 ctx matches R31~R38 선발"
+  },
+  {
+   "id": "1e6cb53a03",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "시즌결산 18/32는 5번 수비수 박지수. 인천에서 방출된 뒤 K3를 거쳐 국가대표가 됐고, 전북 첫 시즌에는 장기 부상 공백을 딛고 K리그1 17경기에 나섰다.",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "방출·K3·국가대표(오마이스타), 장기 부상(현대차그룹 7.1), 17경기는 ctx season.apps"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5 pts 55"
+  },
+  {
+   "id": "190f3c5f74",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 18/32 오늘의 선수 박지수",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 18 total 32 player 박지수"
+  },
+  {
+   "id": "995447e774",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 19/32는 1996년생 공격수 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next hint_facts birth 1996 position FW"
+  },
+  {
+   "id": "126f6be347",
+   "where": "1면 hero '박지수' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "박지수 (전북현대 DF, 2026시즌)",
+   "ref": {
+    "image": "player:20130142",
+    "desc": "박지수"
+   },
+   "grade": "사진정보",
+   "source_name": "자료 사진 목록",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20130142 박지수 DF 전북 2026 프로필"
+  },
+  {
+   "id": "2e11877b09",
+   "where": "1면 hero '박지수'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "박지수 / 방출과 K3를 지나 국가대표가 된 센터백, 전주에서 맞은 첫 시즌",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "오마이스타: 방출, K3 의정부, 2018 첫 A대표. 전북 첫 시즌은 2026.1.8 입단(전북일보)"
+  },
+  {
+   "id": "07ef035ec4",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 1월 8일 A매치 16경기에 나선 수비수 박지수의 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "전북일보 (2026.01.08)",
+   "source_url": "https://www.jjan.kr/article/20260108500088",
+   "verdict": "일치",
+   "memo": "\"전북현대는 8일 ... 박지수(31)를 영입\" \"A대표팀에서 16경기\""
+  },
+  {
+   "id": "fdf4c13d04",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "중국 우한싼전에서 뛰다 약 3년 만에 K리그로 돌아왔다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.02.23)",
+   "source_url": "https://www.xportsnews.com/article/2114819",
+   "verdict": "일치",
+   "memo": "\"약 3년 만에 K리그로 돌아왔다\", 우한싼전은 오마이스타 확인"
+  },
+  {
+   "id": "a036b7915f",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "강원전을 앞둔 7월 1일 현대자동차그룹 소식은 장기 부상을 털어낸 박지수가 출전 명단에 올랐다고 전했다.",
+   "grade": "보도",
+   "source_name": "현대자동차그룹 뉴스 (2026.07.01)",
+   "source_url": "https://www.hyundaimotorgroup.com/ko/news/jeonbuk-hyundai-k-league-1-restart-gangwon-first-win",
+   "verdict": "일치",
+   "memo": "7월 1일 기사, 장기 부상 털고 강원전 출전 명단에 이름"
+  },
+  {
+   "id": "36d35231dd",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "10월 9일 대전전부터 12월 6일 인천과의 최종전까지 8경기 연속 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.matches 10-09 R31 ~ 12-06 R38 8경기 모두 starter true"
+  },
+  {
+   "id": "019cf755d0",
+   "where": "2면 list '박지수에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[1] 방출 뒤 K3에서 다시 시작했다 · 인천 유스 출신으로 프로에 입단했지만 1년 만에 방출됐다. 지금은 해체된 K3리그 팀 의정부를 거쳐 경남에 입단했다.",
+   "ref": {
+    "source_name": "오마이스타 (2026.01.09)",
+    "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"인천 유나이티드 유스 출신\" \"단 1년 만에 방출\" \"K3리그 의정부(해체)\" 이후 경남"
+  },
+  {
+   "id": "b492d11f95",
+   "where": "2면 list '박지수에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "수상·징계·부상"
+   ],
+   "text": "[2] 첫 대표팀 소집은 벤투 감독 아래서 · 2018년 10월 벤투 감독의 부름을 받아 처음 A대표팀에 뽑혔다. 그해 11월 호주 원정에서 성인 대표로 첫발을 뗐다.",
+   "ref": {
+    "source_name": "오마이스타 (2026.01.09) · 경북매일 (2018.11.22)",
+    "source_url": "https://kbmaeil.com/article/201811220236971"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"그해(2018) 10월 파울루 벤투 감독의 선택을 받아 생애 첫 A대표팀\" + 경북매일 \"호주에서 성인 대표로 첫발\"(2018.11)"
+  },
+  {
+   "id": "d2b4b1324f",
+   "where": "2면 list '박지수에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 카타르 월드컵 직전에 다쳤다 · 2022년 카타르 월드컵 직전 아이슬란드와의 평가전에서 발목을 다쳐 본선에 나서지 못했다.",
+   "ref": {
+    "source_name": "엑스포츠뉴스 (2026.02.23)",
+    "source_url": "https://www.xportsnews.com/article/2114819"
+   },
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.02.23)",
+   "source_url": "https://www.xportsnews.com/article/2114819",
+   "verdict": "일치",
+   "memo": "\"대회 직전 아이슬란드와 평가전 때 발목 부상으로 결국 본선에 나서지 못했다\""
+  },
+  {
+   "id": "be4f2df89e",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2015 경남 입단 · 첫해 K리그2 28경기 1골 1도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142",
+   "verdict": "일치",
+   "memo": "K리그 선수 기록 2015 경남 28경기 1골 1도움, ctx seasons k2"
+  },
+  {
+   "id": "fba433e0fb",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2017 경남의 승격 · 중앙 수비수로 경남의 K리그1 승격을 이끌고 K리그2 베스트11에 뽑혔다.",
+   "ref": {
+    "source_name": "오마이스타 (2026.01.09)",
+    "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"팀의 다이렉트 승격과 K리그2 베스트 11에 선정\" (2017)"
+  },
+  {
+   "id": "f04549de56",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2018 K리그1 33경기, 그리고 대표팀 · K리그1 33경기 2골을 기록했고 10월 처음 A대표팀에 뽑혔다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 오마이스타",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142",
+   "verdict": "일치",
+   "memo": "K리그 기록 2018 경남 K1 33경기 2골, 10월 첫 A대표는 오마이스타"
+  },
+  {
+   "id": "6b014ce5db",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2019 광저우 헝다 이적 · 두 시즌 동안 56경기에 나서 1골 1도움을 기록했다.",
+   "ref": {
+    "source_name": "오마이스타 (2026.01.09)",
+    "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"칸나바로 감독 믿음 아래 2년 동안 56경기에 나서 1골 1도움\" (광저우 헝다 2019)"
+  },
+  {
+   "id": "60aad9de28",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2021 수원FC를 거쳐 김천 상무로 · 수원FC에서 K리그1 14경기를 뛴 뒤 김천 상무에서 군 복무를 했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 오마이스타",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20130142",
+   "verdict": "일치",
+   "memo": "K리그 기록 2021 수원FC 14경기, 2021~22 김천. 군 복무는 오마이스타"
+  },
+  {
+   "id": "ea519a2b61",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2023 포르티모넨스를 거쳐 우한싼전으로 · 포르투갈 포르티모넨스에서 후반기 14경기를 뛰었다. 그해 여름 중국 우한싼전으로 옮겨 주장을 맡았다.",
+   "ref": {
+    "source_name": "오마이스타 (2026.01.09)",
+    "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253"
+   },
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"포르티모넨스\" \"후반기 14경기\" \"2023년 여름 다시 중국 무대\" \"우한에서도 주장직\""
+  },
+  {
+   "id": "19291ba205",
+   "where": "2면 timeline '의정부에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01 전북 입단 · 전북이 1월 8일 영입을 발표했다.",
+   "ref": {
+    "source_name": "전북일보 (2026.01.08)",
+    "source_url": "https://www.jjan.kr/article/20260108500088"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 (2026.01.08)",
+   "source_url": "https://www.jjan.kr/article/20260108500088",
+   "verdict": "일치",
+   "memo": "\"전북현대는 8일 ... 영입했다고 밝혔다\" 2026-01-08"
+  },
+  {
+   "id": "65d4909bd1",
+   "where": "3면 article '8월 16일, 교체로 들어'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "8월 16일 부천종합운동장에서 열린 K리그1 23라운드 부천전.",
+   "grade": "보도",
+   "source_name": "머니투데이 (2026.08.16)",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/16/2026081618290277922",
+   "verdict": "일치",
+   "memo": "부천종합운동장, 8월 16일. 23라운드는 ctx matches round 23"
+  },
+  {
+   "id": "a5932f4a8b",
+   "where": "3면 article '8월 16일, 교체로 들어'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "박지수의 올 시즌 리그 유일한 골이다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx dossier.season.goals 1, shots에서 골 1건(08-16)"
+  },
+  {
+   "id": "3d0cf11d31",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 김영빈",
+   "ref": {
+    "image": "commons:김영빈:260411",
+    "desc": "김영빈 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "자료 사진 목록",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library.json commons:김영빈:260411 desc 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "821b46b83d",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 21경기 · 경기당 승점 · 1.52 · 1.52",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx team_when_not_played games 21 pts_per_game 1.52"
+  },
+  {
+   "id": "5220678d66",
+   "where": "3면 box '벤투 감독과 다시 만나는 '",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "박지수를 처음 A대표팀에 부른 감독이 벤투였다.",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"그해 10월 파울루 벤투 감독의 선택을 받아 생애 첫 A대표팀\". 벤투 선임 발표는 뉴시스 12.10"
+  },
+  {
+   "id": "b0953ff7d2",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 박지수가 경남에 오기 전 뛴 K3리그 팀은? / A. 의정부 (지금은 해체)",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.01.09)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003197253",
+   "verdict": "일치",
+   "memo": "\"K3리그에 자리하고 있던 의정부(해체)\""
+  }
+ ]
+}
