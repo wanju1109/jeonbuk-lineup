@@ -1,0 +1,467 @@
+{
+ "no": 65,
+ "date": "2026-12-26",
+ "rows": [
+  {
+   "id": "507a22bcb5",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "승격도 잔류도 골로 지킨 윙어, 전주에서 보낸 첫 시즌 33경기",
+   "grade": "보도",
+   "source_name": "이데일리",
+   "source_url": "https://v.daum.net/v/20251207082147417",
+   "verdict": "일치",
+   "memo": "2022 대전 승격 쐐기골(이데일리), 2025 승강PO 2차전 55초 골·잔류(스포츠경향), 33경기는 ctx season.apps"
+  },
+  {
+   "id": "09c8e26f67",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 19/32는 11번 공격수 김승섭. 정정용 감독의 전북 1호 영입으로 와 K리그1 33경기에 나섰고, 5월 5일 광주전에서 전북 첫 골을 넣었다.",
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "1호 영입·11번 FW(ctx back_no 11), 33경기 ctx, 5/5 광주전 첫 골 OSEN·K리그 경기기록"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5 pts 55"
+  },
+  {
+   "id": "4e221b6f84",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 19/32 오늘의 선수 김승섭",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 19/32, player 김승섭"
+  },
+  {
+   "id": "82f06a65cb",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 20/32는 1993년생 공격수 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next.hint_facts birth 1993, FW"
+  },
+  {
+   "id": "a0f6876447",
+   "where": "1면 hero '김승섭' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "김승섭 (전북현대 FW, 2026시즌)",
+   "ref": {
+    "image": "player:20180212",
+    "desc": "김승섭"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20180212 김승섭 FW 전북"
+  },
+  {
+   "id": "84485dc5a1",
+   "where": "1면 hero '김승섭'",
+   "kind": "제목",
+   "risk": [],
+   "text": "김승섭 / 대전의 승격과 제주의 잔류를 골로 지킨 윙어, 전주에서 맞은 첫 시즌",
+   "grade": "보도",
+   "source_name": "이데일리",
+   "source_url": "https://v.daum.net/v/20251207082147417",
+   "verdict": "일치",
+   "memo": "승격 쐐기골(이데일리)·잔류 55초 골(스포츠경향 202512071611013)"
+  },
+  {
+   "id": "5449703703",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 1월 5일 제주SK에서 뛰던 공격수 김승섭의 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "전북 5일 제주SK 공격수 김승섭 영입 발표 원문 대조"
+  },
+  {
+   "id": "07f3547189",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "정정용 감독이 전북에 와서 처음 데려온 선수였다.",
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "'정정용 감독의 1호 영입' 원문 대조"
+  },
+  {
+   "id": "c94dda3b8f",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "첫 골은 5월 5일 광주전에서 나왔다.",
+   "grade": "공식",
+   "source_name": "K리그 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=67&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "5/5 광주전 김승섭 50분 득점, ctx 시즌 1골 5/5"
+  },
+  {
+   "id": "12ef3de3f1",
+   "where": "1면 figs '김승섭의 2026 리그'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "경고·퇴장 (33경기) · 0장",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season.yellow 0, red 0 (33경기)"
+  },
+  {
+   "id": "68e27aafb8",
+   "where": "2면 list '김승섭에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 대전의 승격을 확정한 쐐기골 · 대전 소속으로 2021년과 2022년 승강 플레이오프에 나섰다. 2022년 대전이 K리그1로 올라가던 승강 플레이오프에서 쐐기골을 넣었다.",
+   "ref": {
+    "source_name": "이데일리 (2025.12.07)",
+    "source_url": "https://v.daum.net/v/20251207082147417"
+   },
+   "grade": "보도",
+   "source_name": "이데일리",
+   "source_url": "https://v.daum.net/v/20251207082147417",
+   "verdict": "일치",
+   "memo": "2021·2022 승강PO 출전, 2022 대전 승격 쐐기골 원문 문장 확인"
+  },
+  {
+   "id": "fcebf1b498",
+   "where": "2면 list '김승섭에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] 승강 플레이오프 최단 시간 골 · 2025년 12월 7일 수원 삼성과의 승강 플레이오프 2차전에서 경기 시작 55초 만에 왼발로 골을 넣었다. 승강 플레이오프 역사상 가장 빠른 골이었고, 제주는 합계 3-0으로 1부에 남았다.",
+   "ref": {
+    "source_name": "스포츠경향 (2025.12.07)",
+    "source_url": "https://sports.khan.co.kr/article/202512071611013"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202512071611013",
+   "verdict": "일치",
+   "memo": "2025.12.7 수원 삼성 2차전 55초 왼발골, 승강PO 최단시간, 합계 3-0 잔류 원문 확인"
+  },
+  {
+   "id": "aca354a6d1",
+   "where": "2면 list '김승섭에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[3] 경희대의 빠른 발, 대전에서 다섯 시즌 · 경희대에서 빠른 발로 대학 무대에 이름을 알렸다. 2018년 K리그2 대전에 입단해 프로에 데뷔했고, 2023년 자유계약 신분으로 제주에 입단했다.",
+   "ref": {
+    "source_name": "노컷뉴스 (2023.01.02)",
+    "source_url": "https://nocutnews.co.kr/news/5873291"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스",
+   "source_url": "https://nocutnews.co.kr/news/5873291",
+   "verdict": "일치",
+   "memo": "경희대 스피드로 대학무대, 2018 대전 입단 데뷔, 자유계약 신분 제주 원문 확인. 대전 5시즌은 ctx seasons 2018~2022"
+  },
+  {
+   "id": "75884eac8c",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "K리그2 116경기",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180212",
+   "verdict": "일치",
+   "memo": "K리그2 통산 116경기, 키 177, 1996년생, 등번호 11"
+  },
+  {
+   "id": "c59123c0b2",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2018 대전 입단, 프로 데뷔 · 첫해 K리그2 21경기 2골 1도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180212"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180212",
+   "verdict": "일치",
+   "memo": "2018 대전 21경기 2골 1도움"
+  },
+  {
+   "id": "3772a4fe84",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2022 대전의 승격 · K리그2 31경기 5골 3도움을 기록했고, 승강 플레이오프 쐐기골로 대전의 승격을 함께했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 이데일리",
+    "source_url": "https://v.daum.net/v/20251207082147417"
+   },
+   "grade": "보도",
+   "source_name": "이데일리",
+   "source_url": "https://v.daum.net/v/20251207082147417",
+   "verdict": "일치",
+   "memo": "쐐기골 이데일리. 31경기 5골 3도움은 ctx seasons 2022 k2(K리그 공식, PO 제외)"
+  },
+  {
+   "id": "07a953fadf",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2023 제주 이적 · 3년 계약으로 제주에 입단해 첫 K리그1 시즌에 29경기 2골 1도움을 기록했다.",
+   "ref": {
+    "source_name": "노컷뉴스 · K리그 선수 기록",
+    "source_url": "https://nocutnews.co.kr/news/5873291"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스",
+   "source_url": "https://nocutnews.co.kr/news/5873291",
+   "verdict": "일치",
+   "memo": "계약기간 3년(2025년까지). 2023 제주 K1 29경기 2골 1도움 K리그 공식 기록"
+  },
+  {
+   "id": "1757ba7708",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2024 김천 상무, 정정용 감독과의 만남 · 군 복무를 위해 김천 상무에 입대해 당시 팀을 이끌던 정정용 감독과 함께했다.",
+   "ref": {
+    "source_name": "트윅 (2026.01.05)",
+    "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "2024~25 김천 군 복무 중 당시 팀 이끌던 정정용 감독과 함께"
+  },
+  {
+   "id": "b78bb62880",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025 김천에서 7골, 제주로 돌아와 잔류 · 김천에서 K리그1 33경기 7골 3도움을 기록했다. 10월 28일 전역한 뒤 제주로 돌아가 1부 잔류를 함께했다.",
+   "ref": {
+    "source_name": "트윅 (2026.01.05) · K리그 선수 기록",
+    "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "김천 7골 3도움, 10월 28일 전역 뒤 제주 복귀 1부 잔류 기여. 33경기는 K리그 기록"
+  },
+  {
+   "id": "0b873247d0",
+   "where": "2면 timeline '대전에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026 정정용 감독의 전북 1호 영입 · 1월 5일 전북 입단이 발표됐다. 올 시즌 K리그1 33경기 1골을 기록했다.",
+   "ref": {
+    "source_name": "트윅 (2026.01.05)",
+    "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147"
+   },
+   "grade": "보도",
+   "source_name": "트윅",
+   "source_url": "https://www.twig24.com/news/2026/01/05/20260105500147",
+   "verdict": "일치",
+   "memo": "1월 5일 발표, 1호 영입. 33경기 1골 ctx season"
+  },
+  {
+   "id": "adfc11044a",
+   "where": "3면 article '5월 5일, 12번째 경기'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "5월 5일, 12번째 경기에서 나온 첫 골",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx matches: 5/5 광주전이 시즌 12번째 출전, 첫 골. OSEN '전북 이적 후 첫 골'"
+  },
+  {
+   "id": "47d1ec2d12",
+   "where": "3면 article '5월 5일, 12번째 경기'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "5월 5일 전주월드컵경기장에서 열린 K리그1 12라운드 광주전.",
+   "grade": "공식",
+   "source_name": "K리그 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=67&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "2026/05/05 전주월드컵 12R 광주전, 관중 20,364"
+  },
+  {
+   "id": "42a6b7344c",
+   "where": "3면 article '5월 5일, 12번째 경기'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "김승섭은 두 경기 연속 교체로 나선 뒤 이날 다시 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx matches R10 포항·R11 제주 교체, R12 광주 선발. OSEN '선발 복귀전'"
+  },
+  {
+   "id": "04c2f6bf45",
+   "where": "3면 article '5월 5일, 12번째 경기'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북 유니폼을 입고 넣은 첫 골이었다.",
+   "grade": "보도",
+   "source_name": "OSEN",
+   "source_url": "https://osen.co.kr/article/G1112795253",
+   "verdict": "일치",
+   "memo": "'전북 이적 후 첫 골' 원문 확인, ctx 시즌 유일 골"
+  },
+  {
+   "id": "136b7a468f",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 정정용 감독",
+   "ref": {
+    "image": "commons:정정용:260411",
+    "desc": "정정용 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library commons:정정용:260411 desc '정정용 경기 사진. 2026.04.11 FC 서울 vs 전북'"
+  },
+  {
+   "id": "cea98d847e",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "K리그 공식 경기 기록 기준. 결장 5경기는 표본이 작고, 팀 성적은 선수 한 명의 몫으로만 볼 수 없다.",
+   "grade": "의견",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "표본 크기 설명과 해석 주의(ctx team_when_not_played games 5)"
+  },
+  {
+   "id": "a633887a88",
+   "where": "3면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 5경기 · 경기당 승점 · 1.4 · 1.40",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx team_when_not_played pts_per_game 1.4, games 5"
+  },
+  {
+   "id": "3497e6ad0a",
+   "where": "3면 quiz '내일의 선수 20/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 1 / A. 1993년에 태어난 브라질 출신 공격수다. 키는 190cm다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx next.hint_facts profile birth 1993, nation 브라질, height 190, FW"
+  },
+  {
+   "id": "410617914b",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 김승섭이 2025년 승강 플레이오프 2차전에서 첫 골을 넣기까지 걸린 시간은? / A. 55초",
+   "grade": "보도",
+   "source_name": "스포츠경향",
+   "source_url": "https://sports.khan.co.kr/article/202512071611013",
+   "verdict": "일치",
+   "memo": "55초 만의 골 원문 확인"
+  },
+  {
+   "id": "a81b9fab04",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 김승섭의 출신 대학은? / A. 경희대",
+   "grade": "보도",
+   "source_name": "노컷뉴스",
+   "source_url": "https://nocutnews.co.kr/news/5873291",
+   "verdict": "일치",
+   "memo": "경희대 시절 원문 확인"
+  }
+ ]
+}
