@@ -362,7 +362,7 @@
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
     const D = 1000, GAP = 250, HOLD0 = 700, HOLD1 = 2600, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
-    function frame(ms) {
+    let frame = function (ms) {
       items.forEach((i) => {
         const t0 = HOLD0 + steps.indexOf(i.step) * (D + GAP), u = Math.min(Math.max((ms - t0) / D, 0), 1), e = ease(u);
         if (i.mv) i.mv.G.setAttribute("transform", `translate(${(i.mv.dx * (1 - e)).toFixed(1)} ${(i.mv.dy * (1 - e)).toFixed(1)})`);
@@ -387,6 +387,18 @@
       return;
     }
     if (!("IntersectionObserver" in window)) return;
+    // 움직이는 그림 표시(사용자 요청 2026-12-26): 멈춘 그림과 눈으로 구분되게 왼쪽 위에 딱지를 붙이고, 아래에 한 바퀴 진행 막대를 둔다.
+    if (!document.getElementById("mv-style")) {
+      const st = document.createElement("style"); st.id = "mv-style";
+      st.textContent = ".mv-host{position:relative}.mv-badge{position:absolute;left:8px;top:8px;z-index:2;display:flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;border-radius:999px;background:#f2d27c;color:#0c2015;font-size:12.5px;font-weight:800;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.45);pointer-events:none}.mv-badge i{width:8px;height:8px;border-radius:50%;background:#c22;animation:mvdot 1.1s ease-in-out infinite}@keyframes mvdot{50%{opacity:.25;transform:scale(.7)}}.mv-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(242,210,124,.18);pointer-events:none}.mv-bar b{display:block;height:100%;width:0;background:#f2d27c}@media (max-width:560px){.mv-badge{font-size:11.5px;padding:3px 8px 3px 7px}}";
+      document.head.appendChild(st);
+    }
+    const host = s.parentNode; host.classList.add("mv-host");
+    const badge = document.createElement("div"); badge.className = "mv-badge"; badge.innerHTML = "<i></i>움직이는 그림"; host.appendChild(badge);
+    const bar = document.createElement("div"); bar.className = "mv-bar"; const fill = document.createElement("b"); bar.appendChild(fill); host.appendChild(bar);
+    const moveEnd = HOLD0 + steps.length * (D + GAP);
+    const frame0 = frame;
+    frame = (ms) => { frame0(ms); fill.style.width = (Math.min(ms / moveEnd, 1) * 100).toFixed(1) + "%"; };
     new IntersectionObserver((es) => es.forEach((e) => {
       if (e.isIntersecting && !on) { on = true; start = performance.now(); raf = requestAnimationFrame(tick); }
       else if (!e.isIntersecting && on) { on = false; cancelAnimationFrame(raf); rest(); }
