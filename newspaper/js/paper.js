@@ -345,14 +345,20 @@
     const q = new URLSearchParams(location.search);
     if (q.has("still")) return;
         const calm = q.has("calm");  // 사용자 결정(2026-12-24): 기기의 움직임 줄이기 설정과 상관없이 항상 저절로 움직인다. ?calm 을 붙이면 눌러서 보기
+    // 멈춰 있는 줄: still 을 적은 화살표와, 옆줄까지 곧게 그은 점선(오프사이드 선 같은 기준선)은 움직이지 않는다.
+    const fixed = (a) => a.still || (a.s === "mv" && a.x1 === a.x2 && (a.y2 <= 1 || a.y2 >= 63));
+    // b.sync: 그림 안의 모든 움직임이 같은 순간에 일어난다(패스와 침투처럼 함께 봐야 이해되는 장면).
     const items = [];
-    movers.forEach((m) => items.push({ step: m.step != null ? m.step : 0, mv: m }));
+    movers.forEach((m) => items.push({ step: b.sync ? 0 : m.step != null ? m.step : 0, mv: m }));
     const base = movers.some((m) => m.step == null) ? 1 : 0;
     arrows.forEach((a, k) => {
-      const ball = el("circle", { r: 11, fill: "#fff", stroke: "#0c2015", "stroke-width": 3, visibility: "hidden" }, s);
+      if (fixed(a)) return;
+      // ball:false 는 공이 아니라 사람이 뛰는 길: 공 없이 줄만 그려진다.
+      const ball = a.ball === false ? null : el("circle", { r: 11, fill: "#fff", stroke: "#0c2015", "stroke-width": 3, visibility: "hidden" }, s);
       const [x1, y1] = pt(a.x1, a.y1), [x2, y2] = pt(a.x2, a.y2);
-      items.push({ step: a.step != null ? a.step : base + k, ar: { ln: lines[k], ball, x1, y1, x2, y2 } });
+      items.push({ step: b.sync ? 0 : a.step != null ? a.step : base + k, ar: { ln: lines[k], ball, x1, y1, x2, y2 } });
     });
+    if (!items.length) return;
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
     const D = 1000, GAP = 250, HOLD0 = 700, HOLD1 = 2600, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
@@ -364,8 +370,10 @@
           const a = i.ar, x = a.x1 + (a.x2 - a.x1) * e, y = a.y1 + (a.y2 - a.y1) * e;
           a.ln.setAttribute("visibility", u > 0.04 ? "visible" : "hidden");
           a.ln.setAttribute("x2", x.toFixed(1)); a.ln.setAttribute("y2", y.toFixed(1));
-          a.ball.setAttribute("visibility", u > 0 && u < 1 ? "visible" : "hidden");
-          a.ball.setAttribute("cx", x.toFixed(1)); a.ball.setAttribute("cy", y.toFixed(1));
+          if (a.ball) {
+            a.ball.setAttribute("visibility", u > 0 && u < 1 ? "visible" : "hidden");
+            a.ball.setAttribute("cx", x.toFixed(1)); a.ball.setAttribute("cy", y.toFixed(1));
+          }
         }
       });
     }

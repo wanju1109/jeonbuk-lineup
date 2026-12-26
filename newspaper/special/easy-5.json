@@ -139,7 +139,8 @@
        "y2": 43,
        "s": "hot"
       }
-     ]
+     ],
+     "sync": true
     },
     {
      "type": "table",
@@ -589,7 +590,8 @@
        "y2": 30,
        "s": "hot"
       }
-     ]
+     ],
+     "sync": true
     },
     {
      "type": "pitch",
@@ -896,7 +898,8 @@
        "y2": 44,
        "s": "hot"
       }
-     ]
+     ],
+     "sync": true
     },
     {
      "type": "list",
@@ -1098,7 +1101,8 @@
        "y2": 28,
        "s": "hot"
       }
-     ]
+     ],
+     "sync": true
     },
     {
      "type": "pitch",
