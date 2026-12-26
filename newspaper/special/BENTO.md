@@ -88,3 +88,4 @@ cd ../.. && python scripts/bento_tools.py check special/bento-book.json
 - 담을 것: 경력과 기록(출처 있는 숫자만), 플레이 특징, 그리고 **벤투 감독 아래서 맡을 역할과 플레이**를 아주 자세하게. 벤투 팀의 그 자리가 하는 일(벤투의 전북 시리즈에서 확인한 내용)과 선수의 기록을 나란히 놓고, 포메이션 그림·움직이는 그림으로 보여 준다.
 - 역할 분석은 편집부의 풀이임을 밝힌다. 감독이나 구단이 말하지 않은 기용 계획을 사실처럼 쓰지 않는다. 단어 하나까지 정확하게(EASY.md 검증 규칙).
 - 첫 대상: 서재민(MF, 인천 → 전북, 2026-12-26 발표, 구단뉴스 100939).
+- 만드는 법: 본보기는 `scripts/signing/seo_jaemin.py` → `special/signing-seo-jaemin.json`(뷰어 `?sp=signing-seo-jaemin`). 파일 이름은 `signing-{영문 이름}.json`, `publish_date`는 발표 다음 날, `post_at`은 두지 않는다(집 PC 07:30 작업이 올린다). 제목은 `[영입 특집] {선수} - {부제}`(`special.title_tag` "영입 특집", `label` 선수 이름, `title` 부제, `fit: true`). 기록은 K리그 공식 선수 기록 페이지와 데이터포털, 전북과 맞붙은 경기 자료(c_report)에서 직접 계산하고, 5편 같은 해당 포지션 편의 비교 집합과 확률표를 다시 계산해 싣는다.
