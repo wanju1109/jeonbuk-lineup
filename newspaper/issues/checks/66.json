@@ -1,0 +1,585 @@
+{
+ "no": 66,
+ "date": "2026-12-27",
+ "rows": [
+  {
+   "id": "c3d50933b2",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "벤투 감독 체제 첫 영입, 인천 미드필더 서재민 전북행 발표",
+   "grade": "보도",
+   "source_name": "뉴스핌 (2026.12.26)",
+   "source_url": "https://www.newspim.com/news/view/20261226000071",
+   "verdict": "일치",
+   "memo": "뉴스핌 제목 \"벤투호 1호 영입 발표\", 스타뉴스 26일 발표 확인. transfers.json에 12.10 이후 다른 선수 영입 없음"
+  },
+  {
+   "id": "e1c5114d98",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북이 26일 인천 미드필더 서재민의 영입을 발표했다. 시즌결산 20/32는 9번 공격수 티아고. 올 시즌 K리그1 30경기 13골을 넣었다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "26일 발표, 인천 미드필더 확인. 티아고 30경기 13골은 K리그 선수 기록"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "07e809ac7d",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "서재민 영입 발표 (12.26)",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "26일 보도자료로 발표"
+  },
+  {
+   "id": "af665c0a48",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 20/32 오늘의 선수 티아고",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 20, player 티아고"
+  },
+  {
+   "id": "ad633f23cc",
+   "where": "1면 hero '서재민, 전북 유니폼 입는' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "서재민 (2026시즌 인천 유나이티드 MF 프로필)",
+   "ref": {
+    "image": "player:20220279",
+    "desc": "서재민"
+   },
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "photo_catalog player:20220279 서재민 인천 MF"
+  },
+  {
+   "id": "c00b4c1202",
+   "where": "1면 hero '서재민, 전북 유니폼 입는'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "서재민, 전북 유니폼 입는다 / 인천에서 뛰던 23세 중앙 미드필더. 벤투 감독 체제의 첫 선수 영입이다",
+   "grade": "보도",
+   "source_name": "뉴스핌 (2026.12.26)",
+   "source_url": "https://www.newspim.com/news/view/20261226000071",
+   "verdict": "일치",
+   "memo": "뉴스핌 제목 \"벤투호 1호 영입 발표\", 스타뉴스 26일 발표 확인. transfers.json에 12.10 이후 다른 선수 영입 없음"
+  },
+  {
+   "id": "2b6a900e0d",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북현대가 26일 인천 유나이티드에서 뛰던 미드필더 서재민(23)의 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "스타뉴스 (2026.12.26)",
+   "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+   "verdict": "일치",
+   "memo": "\"미드필더 서재민(23)\", 인천에서 영입"
+  },
+  {
+   "id": "5e61ff7084",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "파울루 벤투 감독 선임 뒤 처음 발표한 선수 영입이다.",
+   "grade": "보도",
+   "source_name": "뉴스핌 (2026.12.26)",
+   "source_url": "https://www.newspim.com/news/view/20261226000071",
+   "verdict": "일치",
+   "memo": "뉴스핌 제목 \"벤투호 1호 영입 발표\", 스타뉴스 26일 발표 확인. transfers.json에 12.10 이후 다른 선수 영입 없음"
+  },
+  {
+   "id": "d464b940a1",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간과 이적 조건은 밝히지 않았다.",
+   "grade": "보도",
+   "source_name": "스타뉴스 (2026.12.26)",
+   "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+   "verdict": "일치",
+   "memo": "계약 기간·이적료 언급 없음 확인 (풋볼리스트도 동일)"
+  },
+  {
+   "id": "9272082108",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "서재민은 FC서울 유스팀 오산고를 나와 2023년 서울에서 프로에 데뷔했다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "오산고 출신, 2023년 서울에서 프로 데뷔 확인"
+  },
+  {
+   "id": "02ad7573dd",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "2024년 서울 이랜드로 옮겨 K리그2 29경기 2골 1도움을 기록하고 그해 K리그2 영플레이어상을 받았다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "2024 서울 이랜드 K리그2 29경기 2골 1도움, 2024 K리그2 영플레이어상 확인 (OSEN 2024 시상식 기사도 일치)"
+  },
+  {
+   "id": "69eb0552e9",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "풋볼리스트는 수원FC 수비수 박철우와 대구FC 수비수 황재원의 영입도 이미 확정된 것으로 알려졌다고 전했다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "\"아직 발표되지 않은 영입 중 수원FC 수비수 박철우, 대구FC 수비수 황재원 등의 영입이 이미 확정된 것으로 알려져\" 확인"
+  },
+  {
+   "id": "6f25065d32",
+   "where": "1면 figs '숫자로 본 서재민'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024 K리그2 서울 이랜드 (1도움) · 29경기 2골",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "2024 서울 이랜드 K리그2 29경기 2골 1도움, 2024 K리그2 영플레이어상 확인 (OSEN 2024 시상식 기사도 일치)"
+  },
+  {
+   "id": "2de2e60eba",
+   "where": "1면 figs '숫자로 본 서재민'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "2024 K리그2 · 영플레이어상",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "2024 서울 이랜드 K리그2 29경기 2골 1도움, 2024 K리그2 영플레이어상 확인 (OSEN 2024 시상식 기사도 일치)"
+  },
+  {
+   "id": "306879a0d3",
+   "where": "1면 timeline '오산고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2023 FC서울에서 프로 데뷔 · 서울 유스팀 오산고를 나와 서울에서 프로 무대에 섰다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.26)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "오산고 출신, 2023년 서울에서 프로 데뷔 확인"
+  },
+  {
+   "id": "333f85978a",
+   "where": "1면 timeline '오산고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "2024 서울 이랜드 이적, 영플레이어상 · K리그2 29경기 2골 1도움을 기록하고 K리그2 영플레이어상을 받았다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.26)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "2024 서울 이랜드 K리그2 29경기 2골 1도움, 2024 K리그2 영플레이어상 확인 (OSEN 2024 시상식 기사도 일치)"
+  },
+  {
+   "id": "c8b3ed616f",
+   "where": "1면 timeline '오산고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026 인천에서 K리그1 · 개막 10라운드까지 매 경기 베스트 러너에 들었고, 그 가운데 6경기에서 1위였다.",
+   "ref": {
+    "source_name": "뉴스1 (2026.12.26)",
+    "source_url": "https://www.news1.kr/sports/soccer/6399085"
+   },
+   "grade": "보도",
+   "source_name": "뉴스1 (2026.12.26)",
+   "source_url": "https://www.news1.kr/sports/soccer/6399085",
+   "verdict": "일치",
+   "memo": "개막 10라운드까지 매 경기 베스트 러너, 10경기 중 6번 1위 확인"
+  },
+  {
+   "id": "8ea9c15bb0",
+   "where": "1면 timeline '오산고에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.26 전북 입단 발표 · 인천에서 옮겨 왔다. 벤투 감독 선임 뒤 첫 선수 영입이다.",
+   "ref": {
+    "source_name": "스타뉴스 (2026.12.26)",
+    "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055"
+   },
+   "grade": "보도",
+   "source_name": "뉴스핌 (2026.12.26)",
+   "source_url": "https://www.newspim.com/news/view/20261226000071",
+   "verdict": "일치",
+   "memo": "뉴스핌 \"벤투호 1호 영입 발표\", 스타뉴스 인천에서 영입 확인"
+  },
+  {
+   "id": "8fa0b6dddc",
+   "where": "1면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 파울루 벤투 감독",
+   "ref": {
+    "image": "bento",
+    "desc": "파울루 벤투 감독 상반신. 세로에 가까움"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library bento desc: 파울루 벤투 감독 상반신"
+  },
+  {
+   "id": "ce0d1b626c",
+   "where": "2면 article '티아고'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 8월 14일 티아고와 재계약했다고 발표했다.",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.14)",
+   "source_url": "https://isplus.com/article/view/isp202608140029",
+   "verdict": "일치",
+   "memo": "14일 재계약 발표 확인 (2026.08.14 기사)"
+  },
+  {
+   "id": "09f94a7416",
+   "where": "2면 article '티아고'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "재계약 발표 뒤 골이 몰렸다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier: 8월 14일 이전 4골(4.18, 5.2, 5.5, 5.17), 이후 9골"
+  },
+  {
+   "id": "ef06ab7106",
+   "where": "2면 figs '티아고의 2026 리그'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그1 통산 (128경기) · 46골",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+   "verdict": "일치",
+   "memo": "K리그1 2023 17 + 2024 7 + 2025 9 + 2026 13 = 46골, 36+32+30+30=128경기"
+  },
+  {
+   "id": "6330b6ea38",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 티아고",
+   "ref": {
+    "image": "commons:Tiago Orobó:250702",
+    "desc": "Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: Tiago Orobó 경기 사진. 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "075325cc87",
+   "where": "3면 list '티아고에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 17골, 득점왕과 같은 골 수 · 2023년 대전에서 K리그1 36경기 17골 7도움을 기록했다. 울산 주민규와 득점과 출전 경기 수가 같았지만 득점왕은 주민규에게 돌아갔고, 티아고는 득점 2위로 시즌을 마쳤다.",
+   "ref": {
+    "source_name": "노컷뉴스 (2023.12.04)",
+    "source_url": "https://www.nocutnews.co.kr/news/6057861"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2023.12.04)",
+   "source_url": "https://www.nocutnews.co.kr/news/6057861",
+   "verdict": "일치",
+   "memo": "\"36경기에 출전해 17골(7도움)으로 득점 2위\", \"주민규와 골 수, 출전 경기 수는 같지만\" 확인"
+  },
+  {
+   "id": "a62567d5a5",
+   "where": "3면 list '티아고에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[2] 승강 플레이오프 두 경기 연속 골 · 2024년 서울 이랜드와의 승강 플레이오프 1차전 목동 원정에서 전반 38분 선제골을 넣었다. 2차전에서는 0-1로 뒤진 후반 초반 김진규의 크로스를 머리로 받아 동점골을 넣었다. 전북은 합계 4-2로 1부에 남았다.",
+   "ref": {
+    "source_name": "더팩트 (2024.12.01) · OSEN (2024.12.08)",
+    "source_url": "https://osen.co.kr/article/G1112470428"
+   },
+   "grade": "보도",
+   "source_name": "OSEN (2024.12.08)",
+   "source_url": "https://osen.co.kr/article/G1112470428",
+   "verdict": "일치",
+   "memo": "더팩트: 목동, 전반 38분 선제골, 2-1 승. OSEN: 2차전 0-1에서 후반 5분 김진규 크로스 헤더 동점, 합계 4-2 잔류"
+  },
+  {
+   "id": "0b395afeda",
+   "where": "3면 list '티아고에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[3] 사우디 2부에서 온 공격수 · 브라질 1부 세리에A와 쿠웨이트, 사우디아라비아 무대를 거쳤다. 2021년 여름 사우디 2부 알 자발라인으로 옮겼고, 2022년 여름 K리그2 경남에 입단하며 한국에 왔다.",
+   "ref": {
+    "source_name": "경남신문 (2022.07.28)",
+    "source_url": "https://knnews.co.kr/news/articleView.php?idxno=1382221"
+   },
+   "grade": "보도",
+   "source_name": "경남신문 (2022.07.28)",
+   "source_url": "https://knnews.co.kr/news/articleView.php?idxno=1382221",
+   "verdict": "일치",
+   "memo": "쿠웨이트·사우디 거쳐 세리에A, 2021년 여름 사우디 2부 알 자발라인, 2022.07.28 경남 입단 기사"
+  },
+  {
+   "id": "90e74b7388",
+   "where": "3면 timeline '경남에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2022 경남 입단 · K리그2 35경기 18골 2도움, 승강 플레이오프를 포함해 시즌 19골을 넣었다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+   "verdict": "일치",
+   "memo": "2022 경남 K리그2 35경기 18골 2도움, 플레이오프 포함 37경기 19골"
+  },
+  {
+   "id": "45ed28c3ec",
+   "where": "3면 timeline '경남에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2023 대전에서 K리그1 득점 2위 · K리그1 36경기 17골 7도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 노컷뉴스",
+    "source_url": "https://www.nocutnews.co.kr/news/6057861"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+   "verdict": "일치",
+   "memo": "2023 대전 K리그1 36경기 17골 7도움, 득점 2위는 노컷뉴스"
+  },
+  {
+   "id": "7e153609bf",
+   "where": "3면 timeline '경남에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024 전북 이적, 1부 잔류를 지킨 두 골 · K리그1 32경기 7골 1도움. 승강 플레이오프 두 경기에서 모두 골을 넣었다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · OSEN",
+    "source_url": "https://osen.co.kr/article/G1112470428"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+   "verdict": "일치",
+   "memo": "2024 K리그1 32경기 7골 1도움(K리그), 승강 PO 2경기 골(더팩트·OSEN)"
+  },
+  {
+   "id": "f3e44f94f3",
+   "where": "3면 timeline '경남에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025 전북 두 번째 시즌 · K리그1 30경기 9골 5도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+   "verdict": "일치",
+   "memo": "2025 K리그1 30경기 9골 5도움"
+  },
+  {
+   "id": "e6c909492d",
+   "where": "3면 timeline '경남에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026 재계약, 전북에서 가장 많은 골 · 8월 14일 재계약이 발표됐다. K리그1 30경기 13골 2도움으로 시즌을 마쳤다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.08.14) · K리그 선수 기록",
+    "source_url": "https://isplus.com/article/view/isp202608140029"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.08.14)",
+   "source_url": "https://isplus.com/article/view/isp202608140029",
+   "verdict": "일치",
+   "memo": "14일 재계약 발표 확인 (2026.08.14 기사)"
+  },
+  {
+   "id": "5725134225",
+   "where": "4면 article '11월 29일, 문수에서 '",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "11월 29일 울산문수축구경기장에서 열린 K리그1 37라운드 울산 원정.",
+   "grade": "공식",
+   "source_name": "K리그 공식 경기 기록 (37R 울산-전북)",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=221&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "2026/11/29 울산 문수 축구경기장, 37R, 관중 15,120"
+  },
+  {
+   "id": "98c0c37503",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "K리그 데이터포털 부가기록이 있는 29경기 출전과 9경기 결장 기준. 팀 성적은 선수 한 명의 몫으로만 볼 수 없다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier team_when_played 11-11-7 (29경기, 1.52), team_when_not_played 2-2-5 (9경기, 0.89)"
+  },
+  {
+   "id": "83551fe403",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 경기 · 경기당 승점 · 0.89 · 0.89",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier team_when_played 11-11-7 (29경기, 1.52), team_when_not_played 2-2-5 (9경기, 0.89)"
+  },
+  {
+   "id": "1884afc498",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 경기 · 승무패 · 2 · 2승 2무 5패",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier team_when_played 11-11-7 (29경기, 1.52), team_when_not_played 2-2-5 (9경기, 0.89)"
+  },
+  {
+   "id": "3628357b22",
+   "where": "4면 quiz '내일의 선수 21/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 힌트 1 / A. 1996년에 태어난 브라질 출신 공격수다. 키는 193cm다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts: FW, 브라질, 1996/02/10, 193cm"
+  },
+  {
+   "id": "fd76a07b4b",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력",
+    "수상·징계·부상"
+   ],
+   "text": "Q. 서재민이 2024년 K리그2에서 받은 상은? / A. 영플레이어상",
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "2024 서울 이랜드 K리그2 29경기 2골 1도움, 2024 K리그2 영플레이어상 확인 (OSEN 2024 시상식 기사도 일치)"
+  }
+ ]
+}

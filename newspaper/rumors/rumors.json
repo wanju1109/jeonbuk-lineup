@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 06:08",
+ "updated": "2026-12-27 06:09",
  "events": [
   {
    "date": "2026-11-03",
@@ -300,6 +300,51 @@
    "id": "2dfd620c62",
    "pid": "20220279",
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20220279.png"
+  },
+  {
+   "date": "2026-12-26",
+   "player": "박철우",
+   "role": "player",
+   "direction": "in",
+   "club": "수원FC",
+   "stage": "보도",
+   "title": "수원FC 수비수 박철우 영입 확정 보도",
+   "outlet": "풋볼리스트",
+   "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "note": "서재민 영입 기사에서 아직 발표되지 않은 영입으로 함께 전했다. 구단 발표는 없다.",
+   "id": "ded250215f",
+   "pid": "20220139",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K35/player_20220139.png"
+  },
+  {
+   "date": "2026-12-26",
+   "player": "서재민",
+   "role": "player",
+   "direction": "in",
+   "club": "인천",
+   "stage": "오피셜",
+   "title": "전북, 인천 미드필더 서재민 영입 발표",
+   "outlet": "스타뉴스",
+   "url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+   "note": "구단이 26일 보도자료로 영입을 알렸다. 계약 기간과 조건은 밝히지 않았다.",
+   "id": "b570b6ab1e",
+   "pid": "20220279",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20220279.png"
+  },
+  {
+   "date": "2026-12-26",
+   "player": "황재원",
+   "role": "player",
+   "direction": "in",
+   "club": "대구FC",
+   "stage": "보도",
+   "title": "대구 수비수 황재원 영입 확정 보도",
+   "outlet": "풋볼리스트",
+   "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "note": "서재민 영입 기사에서 아직 발표되지 않은 영입으로 함께 전했다. 구단 발표는 없다.",
+   "id": "ecc9ac98bf",
+   "pid": "20220106",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K17/player_20220106.png"
   }
  ]
 }

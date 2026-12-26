@@ -1,0 +1,2016 @@
+{
+ "no": 66,
+ "date": "2026-12-27",
+ "matchday_after": false,
+ "headline": "벤투 감독 체제 첫 영입, 인천 미드필더 서재민 전북행 발표",
+ "summary": "전북이 26일 인천 미드필더 서재민의 영입을 발표했다. 시즌결산 20/32는 9번 공격수 티아고. 올 시즌 K리그1 30경기 13골을 넣었다.",
+ "strip": [
+  "K리그1 최종 5위 · 승점 55",
+  "서재민 영입 발표 (12.26)",
+  "시즌결산 20/32 오늘의 선수 티아고"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제66호 · 2026.12.27",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "player:20220279",
+     "kicker": "오피셜 · 12월 26일",
+     "title": "서재민, 전북 유니폼 입는다",
+     "dek": "인천에서 뛰던 23세 중앙 미드필더. 벤투 감독 체제의 첫 선수 영입이다",
+     "caption": "서재민 (2026시즌 인천 유나이티드 MF 프로필)",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전북현대가 26일 인천 유나이티드에서 뛰던 미드필더 서재민(23)의 영입을 발표했다. 파울루 벤투 감독 선임 뒤 처음 발표한 선수 영입이다. 계약 기간과 이적 조건은 밝히지 않았다.",
+      "구단은 서재민을 왕성한 활동량과 축구 지능, 간결한 볼 배급을 갖춘 중앙 미드필더로 소개했다. 압박과 수비 커버, 공격 때 쉬지 않는 움직임을 강점으로 꼽았다.",
+      "서재민은 FC서울 유스팀 오산고를 나와 2023년 서울에서 프로에 데뷔했다. 2024년 서울 이랜드로 옮겨 K리그2 29경기 2골 1도움을 기록하고 그해 K리그2 영플레이어상을 받았다. 2026시즌 인천으로 옮겨 K리그1을 뛰었다.",
+      "서재민은 구단을 통해 하루빨리 전주성에서 팬들과 함께 뛰고 싶다며 \"매 순간 책임감을 갖고 뛰겠다\"고 말했다. 풋볼리스트는 수원FC 수비수 박철우와 대구FC 수비수 황재원의 영입도 이미 확정된 것으로 알려졌다고 전했다. 두 선수는 구단 발표 전이다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "숫자로 본 서재민",
+     "items": [
+      {
+       "value": "23세",
+       "label": "중앙 미드필더",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "29경기 2골",
+       "label": "2024 K리그2 서울 이랜드 (1도움)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "영플레이어상",
+       "label": "2024 K리그2",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "6회",
+       "label": "2026 개막 10경기 베스트 러너 1위 (인천)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 7,
+     "rule_top": true,
+     "kicker": "경력",
+     "title": "오산고에서 전주성까지",
+     "items": [
+      {
+       "date": "2023",
+       "title": "FC서울에서 프로 데뷔",
+       "text": "서울 유스팀 오산고를 나와 서울에서 프로 무대에 섰다.",
+       "source_name": "풋볼리스트 (2026.12.26)",
+       "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2024",
+       "title": "서울 이랜드 이적, 영플레이어상",
+       "text": "K리그2 29경기 2골 1도움을 기록하고 K리그2 영플레이어상을 받았다.",
+       "source_name": "풋볼리스트 (2026.12.26)",
+       "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026",
+       "title": "인천에서 K리그1",
+       "text": "개막 10라운드까지 매 경기 베스트 러너에 들었고, 그 가운데 6경기에서 1위였다.",
+       "source_name": "뉴스1 (2026.12.26)",
+       "source_url": "https://www.news1.kr/sports/soccer/6399085",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "12.26",
+       "title": "전북 입단 발표",
+       "text": "인천에서 옮겨 왔다. 벤투 감독 선임 뒤 첫 선수 영입이다.",
+       "source_name": "스타뉴스 (2026.12.26)",
+       "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "photo",
+     "span": 5,
+     "rule_top": true,
+     "image": "bento",
+     "caption": "자료 사진 · 파울루 벤투 감독",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 20/32",
+   "teaser": "9번 티아고, 올 시즌 K리그1 30경기 13골",
+   "folio": "시즌결산 20/32 · 티아고",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "kicker": "시즌결산 20/32 · TIAGO",
+     "title": "티아고",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "어제 퀴즈의 정답은 티아고다. 시즌결산 스무 번째 선수다.",
+      "1993년생 브라질 공격수 티아고는 올 시즌 K리그1 30경기에 나서 13골 2도움을 기록했다. 전북에 온 2024년 7골, 2025년 9골에 이어 전북에서 보낸 세 시즌 가운데 가장 많은 리그 골이다.",
+      "전북은 8월 14일 티아고와 재계약했다고 발표했다. 구단은 출전 시간에 비해 높은 공격포인트 생산성과 승부처에서의 영향력을 높이 봤다. 티아고는 그때 전북이 아닌 다른 팀으로 옮기는 것은 생각하지 않았다고 말했다.",
+      "재계약 발표 뒤 골이 몰렸다. 8월 이후 리그에서 9골을 넣었고, 11월 29일 울산 원정에서는 혼자 두 골을 넣었다."
+     ],
+     "rule_top": false,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20220244",
+     "big": "13",
+     "paragraphs": [
+      "2026 K리그1 골",
+      "190cm 브라질 FW",
+      "등번호 9"
+     ],
+     "caption": "티아고",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "티아고의 2026 리그",
+     "items": [
+      {
+       "value": "30경기",
+       "label": "K리그1 출전",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "13골",
+       "label": "K리그1 득점 (2도움)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "6승 3무 1패",
+       "label": "티아고가 골을 넣은 10경기의 팀 성적",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "46골",
+       "label": "K리그1 통산 (128경기)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "bars",
+     "span": 6,
+     "rule_top": true,
+     "title": "달마다 넣은 리그 골",
+     "items": [
+      {
+       "label": "4월",
+       "value": 1,
+       "text": "1골",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5월",
+       "value": 3,
+       "text": "3골",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "8월",
+       "value": 0,
+       "text": "0골",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "9월",
+       "value": 3,
+       "text": "3골",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "10월",
+       "value": 4,
+       "text": "4골",
+       "state": "hot",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "11월",
+       "value": 2,
+       "text": "2골",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그1 득점 기록 기준. 3월, 12월은 골이 없다. 5월 세 골은 모두 교체로 들어가 넣었다.",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "photo",
+     "span": 6,
+     "rule_top": true,
+     "image": "commons:Tiago Orobó:250702",
+     "caption": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 티아고",
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 · 몰랐던 사실",
+   "teaser": "득점 공동 1위, 승강 PO 두 경기 연속 골, 사우디 2부에서 온 공격수",
+   "folio": "시즌결산 20/32 · 몰랐던 사실",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 7,
+     "kicker": "몰랐던 사실 3가지",
+     "title": "티아고에 대해 몰랐던 것",
+     "items": [
+      {
+       "tag": "1",
+       "title": "17골, 득점왕과 같은 골 수",
+       "text": "2023년 대전에서 K리그1 36경기 17골 7도움을 기록했다. 울산 주민규와 득점과 출전 경기 수가 같았지만 득점왕은 주민규에게 돌아갔고, 티아고는 득점 2위로 시즌을 마쳤다.",
+       "source_name": "노컷뉴스 (2023.12.04)",
+       "source_url": "https://www.nocutnews.co.kr/news/6057861",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "2",
+       "title": "승강 플레이오프 두 경기 연속 골",
+       "text": "2024년 서울 이랜드와의 승강 플레이오프 1차전 목동 원정에서 전반 38분 선제골을 넣었다. 2차전에서는 0-1로 뒤진 후반 초반 김진규의 크로스를 머리로 받아 동점골을 넣었다. 전북은 합계 4-2로 1부에 남았다.",
+       "source_name": "더팩트 (2024.12.01) · OSEN (2024.12.08)",
+       "source_url": "https://osen.co.kr/article/G1112470428",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "3",
+       "title": "사우디 2부에서 온 공격수",
+       "text": "브라질 1부 세리에A와 쿠웨이트, 사우디아라비아 무대를 거쳤다. 2021년 여름 사우디 2부 알 자발라인으로 옮겼고, 2022년 여름 K리그2 경남에 입단하며 한국에 왔다.",
+       "source_name": "경남신문 (2022.07.28)",
+       "source_url": "https://knnews.co.kr/news/articleView.php?idxno=1382221",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "cutout",
+     "span": 5,
+     "image": "player:20180025",
+     "big": "51",
+     "paragraphs": [
+      "티아고에게 가장 많이",
+      "패스를 보낸 동료",
+      "골키퍼 송범근"
+     ],
+     "caption": "송범근",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "경력",
+     "title": "경남에서 전주성까지",
+     "items": [
+      {
+       "date": "2022",
+       "title": "경남 입단",
+       "text": "K리그2 35경기 18골 2도움, 승강 플레이오프를 포함해 시즌 19골을 넣었다.",
+       "source_name": "K리그 선수 기록",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2023",
+       "title": "대전에서 K리그1 득점 2위",
+       "text": "K리그1 36경기 17골 7도움을 기록했다.",
+       "source_name": "K리그 선수 기록 · 노컷뉴스",
+       "source_url": "https://www.nocutnews.co.kr/news/6057861",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2024",
+       "title": "전북 이적, 1부 잔류를 지킨 두 골",
+       "text": "K리그1 32경기 7골 1도움. 승강 플레이오프 두 경기에서 모두 골을 넣었다.",
+       "source_name": "K리그 선수 기록 · OSEN",
+       "source_url": "https://osen.co.kr/article/G1112470428",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2025",
+       "title": "전북 두 번째 시즌",
+       "text": "K리그1 30경기 9골 5도움을 기록했다.",
+       "source_name": "K리그 선수 기록",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026",
+       "title": "재계약, 전북에서 가장 많은 골",
+       "text": "8월 14일 재계약이 발표됐다. K리그1 30경기 13골 2도움으로 시즌을 마쳤다.",
+       "source_name": "일간스포츠 (2026.08.14) · K리그 선수 기록",
+       "source_url": "https://isplus.com/article/view/isp202608140029",
+       "state": "hot",
+       "tag": null,
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "table",
+     "span": 6,
+     "rule_top": true,
+     "title": "티아고가 골을 넣은 10경기",
+     "items": [
+      {
+       "label": "4월 18일 강원 (원정)",
+       "value": "1-1 무 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5월 2일 제주 (원정)",
+       "value": "2-0 승 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5월 5일 광주 (홈)",
+       "value": "4-0 승 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "5월 17일 김천 (홈)",
+       "value": "1-0 승 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "9월 5일 포항 (홈)",
+       "value": "2-0 승 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "9월 20일 광주 (홈)",
+       "value": "2-2 무 · 2골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "10월 9일 대전 (원정)",
+       "value": "1-2 패 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "10월 18일 제주 (홈)",
+       "value": "3-2 승 · 2골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "10월 24일 안양 (원정)",
+       "value": "1-1 무 · 1골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "11월 29일 울산 (원정)",
+       "value": "2-1 승 · 2골",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "table",
+     "span": 6,
+     "rule_top": true,
+     "title": "선수 TMI · 티아고의 2026 부가기록",
+     "items": [
+      {
+       "label": "패스",
+       "value": "성공 230 · 실패 71 (76.4%)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "공중볼 경합",
+       "value": "승 58 · 패 63",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "볼 획득",
+       "value": "58회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "오프사이드",
+       "value": "11회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "티아고에게 패스를 가장 많이 보낸 동료",
+       "value": "송범근 51회 · 이영재 48회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "티아고가 패스를 가장 많이 보낸 동료",
+       "value": "강상윤 · 이영재 각 30회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 · 현대가 더비",
+   "teaser": "11월 29일 울산 원정 멀티골, 내일의 선수 힌트",
+   "folio": "시즌결산 20/32 · 현대가 더비",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "시즌의 장면",
+     "title": "11월 29일, 문수에서 7분 사이 두 골",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "11월 29일 울산문수축구경기장에서 열린 K리그1 37라운드 울산 원정. 관중 15,120명이 들어왔다. 티아고는 선발로 나섰다.",
+      "후반 23분 이승우의 침투 패스와 이동준의 문전 경합 끝에 티아고가 선제골을 넣었다. 7분 뒤에는 오른쪽을 돌파한 이동준의 패스를 받아 결승골을 넣었다. 울산은 후반 37분 이진현의 골로 한 골을 따라붙었다.",
+      "전북은 2-1로 이기며 리그 5경기 만에 승리를 거뒀다. 올 시즌 울산과의 네 차례 맞대결을 모두 이겼다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20170121",
+     "big": "도움",
+     "paragraphs": [
+      "울산전 결승골",
+      "티아고에게 패스",
+      "7번 이동준"
+     ],
+     "caption": "이동준",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "bars",
+     "span": 12,
+     "rule_top": true,
+     "title": "뛴 경기와 안 뛴 경기의 팀 성적",
+     "items": [
+      {
+       "label": "티아고 출전 경기 · 경기당 승점",
+       "value": 1.52,
+       "text": "1.52",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "결장 경기 · 경기당 승점",
+       "value": 0.89,
+       "text": "0.89",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "출전 경기 · 승무패",
+       "value": 11,
+       "text": "11승 11무 7패",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "결장 경기 · 승무패",
+       "value": 2,
+       "text": "2승 2무 5패",
+       "state": "hot",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그 데이터포털 부가기록이 있는 29경기 출전과 9경기 결장 기준. 팀 성적은 선수 한 명의 몫으로만 볼 수 없다.",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "그때 그 시절",
+     "title": "2024년 12월 8일, 전주성의 헤더",
+     "variant": "lime",
+     "paragraphs": [
+      "2년 전 이맘때 전북은 서울 이랜드와 승강 플레이오프 2차전을 치렀다. 1차전을 2-1로 이긴 전북은 2차전에서 먼저 실점했다.",
+      "후반 초반 김진규가 올린 크로스를 티아고가 머리로 받아 1-1을 만들었다. 문선민의 후반 추가시간 골로 전북은 2-1로 이겨 합계 4-2로 K리그1에 남았다."
+     ],
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "오늘의 질문",
+     "title": "벤투 감독 아래 티아고, 선발과 교체 가운데 어느 쪽이 더 무서울까요",
+     "variant": "dark",
+     "paragraphs": [
+      "올 시즌 5월의 세 골은 모두 교체로 들어가 넣었고, 10월의 네 골은 모두 선발로 나선 경기에서 나왔습니다. 에버그린 댓글로 의견을 남겨 주세요."
+     ],
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "quiz",
+     "span": 12,
+     "rule_top": true,
+     "title": "내일의 선수 21/32 · 누구일까요?",
+     "items": [
+      {
+       "title": "힌트 1",
+       "text": "1996년에 태어난 브라질 출신 공격수다. 키는 193cm다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "힌트 2",
+       "text": "올 시즌 K리그1 29경기에 나섰고, 그 가운데 17경기가 선발이었다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "힌트 3",
+       "text": "3월 1일 부천과의 개막전에 선발로 나서 79분을 뛰었다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "정답",
+       "text": "내일 아침 조간에서. 에버그린 댓글로 먼저 맞혀 보세요",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "인앤아웃",
+   "teaser": "이번 겨울 들어온 사람, 나간 사람",
+   "folio": "인앤아웃 · 이번 겨울 이적시장",
+   "blocks": [
+    {
+     "type": "inout",
+     "span": 12,
+     "kicker": "인앤아웃",
+     "title": "2026-27 겨울 이적시장",
+     "groups": [
+      {
+       "label": "선수",
+       "in": [
+        {
+         "name": "서재민",
+         "pos": "MF",
+         "club": "인천",
+         "how": "이적",
+         "basis": "오피셜",
+         "outlet": "풋볼리스트",
+         "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+         "note": null,
+         "date": "12.26",
+         "plan": false,
+         "fresh": true
+        },
+        {
+         "name": "김영환",
+         "pos": "MF",
+         "club": "인천",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "네이버 스포츠",
+         "url": "https://m.sports.naver.com/kfootball/article/666/0000111564",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        },
+        {
+         "name": "진태호",
+         "pos": "MF",
+         "club": "용인FC",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "포포투",
+         "url": "https://m.sports.naver.com/kfootball/article/411/0000084269",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "모따",
+         "pos": "FW",
+         "club": "FC안양",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        },
+        {
+         "name": "기티스",
+         "pos": "FW",
+         "club": "제주SK",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        },
+        {
+         "name": "콤파뇨",
+         "pos": "FW",
+         "club": null,
+         "how": "계약 만료",
+         "basis": "계약",
+         "outlet": "스포티비뉴스",
+         "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+         "note": "재계약 없이 결별 보도",
+         "date": "12.31",
+         "plan": true,
+         "fresh": false
+        }
+       ]
+      },
+      {
+       "label": "감독·코치진",
+       "in": [
+        {
+         "name": "파울루 벤투",
+         "pos": "감독",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "뉴시스",
+         "url": "https://newsis.com/view/NISX20261210_0003904169",
+         "note": "2028년까지 2년 계약",
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "히카르도 페레즈",
+         "pos": "수석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "티아고 마이아",
+         "pos": "전력분석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "비토르 실베스트르",
+         "pos": "GK코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "누누 마티아스",
+         "pos": "피지컬코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "정정용",
+         "pos": "감독",
+         "club": null,
+         "how": "결별",
+         "basis": "오피셜",
+         "outlet": "일간스포츠",
+         "url": "https://isplus.com/article/view/isp202612080170",
+         "note": "상호 합의",
+         "date": "12.8",
+         "plan": false,
+         "fresh": false
+        }
+       ]
+      }
+     ],
+     "dek": "구단의 공식 발표와 계약 종료를 날짜순으로 적었다.",
+     "caption": "임대나 계약이 끝나는 선수는 구단이 따로 발표하지 않는 일이 많아 계약이 끝나는 날로 적었다. 계약 만료는 재계약하지 않는다는 보도가 나온 선수만 넣었다. 매체 이름을 누르면 원문이 열린다.",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "새로 나온 이적 소식",
+     "title": "어제와 오늘 나온 이야기",
+     "items": [
+      {
+       "date": "12.26",
+       "tag": "오피셜",
+       "title": "전북, 인천 미드필더 서재민 영입 발표",
+       "text": "구단이 26일 보도자료로 영입을 알렸다. 계약 기간과 조건은 밝히지 않았다.",
+       "source_name": "스타뉴스",
+       "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+       "state": "hot",
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "12.26",
+       "tag": "보도",
+       "title": "수원FC 수비수 박철우 영입 확정 보도",
+       "text": "서재민 영입 기사에서 아직 발표되지 않은 영입으로 함께 전했다. 구단 발표는 없다.",
+       "source_name": "풋볼리스트",
+       "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+       "state": "hot",
+       "label": null,
+       "value": null
+      },
+      {
+       "date": "12.26",
+       "tag": "보도",
+       "title": "대구 수비수 황재원 영입 확정 보도",
+       "text": "서재민 영입 기사에서 아직 발표되지 않은 영입으로 함께 전했다. 구단 발표는 없다.",
+       "source_name": "풋볼리스트",
+       "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+       "state": "hot",
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "quiz",
+     "span": 12,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "서재민이 2024년 K리그2에서 받은 상은?",
+       "text": "영플레이어상",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "2023년 티아고와 17골로 득점이 같았던 울산 공격수는?",
+       "text": "주민규",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "11월 29일 울산전에서 티아고의 결승골을 도운 선수는?",
+       "text": "이동준",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": true,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "서재민 영입 발표, 경력, 소감",
+       "text": "풋볼리스트 (2026.12.26)",
+       "source_name": "풋볼리스트",
+       "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "벤투 감독 체제 첫 영입",
+       "text": "스타뉴스 (2026.12.26)",
+       "source_name": "스타뉴스",
+       "source_url": "https://www.starnewskorea.com/sports/2026/12/26/2026122617414595055",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "서재민 베스트 러너 기록",
+       "text": "뉴스1 (2026.12.26)",
+       "source_name": "뉴스1",
+       "source_url": "https://www.news1.kr/sports/soccer/6399085",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "티아고 프로필과 시즌별 기록",
+       "text": "K리그 공식 선수 기록",
+       "source_name": "K리그",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220244",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "티아고 재계약",
+       "text": "일간스포츠 (2026.08.14)",
+       "source_name": "일간스포츠",
+       "source_url": "https://isplus.com/article/view/isp202608140029",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "11월 29일 울산전 득점 시각과 관중",
+       "text": "K리그 공식 경기 기록",
+       "source_name": "K리그",
+       "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=221&leagueId=1&startTabNum=3",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "울산전 득점 장면과 맞대결 전적",
+       "text": "일간스포츠 (2026.11.29)",
+       "source_name": "일간스포츠",
+       "source_url": "https://isplus.com/article/view/isp202611290052",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "울산전 리그 5경기 만의 승리",
+       "text": "뉴스1 (2026.11.29)",
+       "source_name": "뉴스1",
+       "source_url": "https://www.news1.kr/sports/soccer/6369672",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "2023년 득점 공동 1위",
+       "text": "노컷뉴스 (2023.12.04)",
+       "source_name": "노컷뉴스",
+       "source_url": "https://www.nocutnews.co.kr/news/6057861",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "2024년 승강 PO 1차전",
+       "text": "더팩트 (2024.12.01)",
+       "source_name": "더팩트",
+       "source_url": "https://news.tf.co.kr/read/ogmeta/2156536.htm",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "2024년 승강 PO 2차전",
+       "text": "OSEN (2024.12.08)",
+       "source_name": "OSEN",
+       "source_url": "https://osen.co.kr/article/G1112470428",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "티아고 경남 입단과 이전 경력",
+       "text": "경남신문 (2022.07.28)",
+       "source_name": "경남신문",
+       "source_url": "https://knnews.co.kr/news/articleView.php?idxno=1382221",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": true,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20220279": {
+   "src": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20220279.png",
+   "alt": "서재민",
+   "back_no": 15,
+   "credit": "사진 K리그 선수 프로필"
+  },
+  "player:20220244": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20220244.png",
+   "alt": "티아고",
+   "back_no": 9,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20180025": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20180025.png",
+   "alt": "송범근",
+   "back_no": 31,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20170121": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20170121.png",
+   "alt": "이동준",
+   "back_no": 7,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 38,
+    "w": 22,
+    "d": 8,
+    "l": 8,
+    "gf": 68,
+    "ga": 34,
+    "pts": 74,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 38,
+    "w": 16,
+    "d": 11,
+    "l": 11,
+    "gf": 62,
+    "ga": 47,
+    "pts": 59,
+    "rank": 2,
+    "gd": 15
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 38,
+    "w": 17,
+    "d": 6,
+    "l": 15,
+    "gf": 59,
+    "ga": 56,
+    "pts": 57,
+    "rank": 3,
+    "gd": 3
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 38,
+    "w": 13,
+    "d": 16,
+    "l": 9,
+    "gf": 50,
+    "ga": 39,
+    "pts": 55,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 38,
+    "w": 14,
+    "d": 13,
+    "l": 11,
+    "gf": 49,
+    "ga": 39,
+    "pts": 55,
+    "rank": 5,
+    "gd": 10
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 38,
+    "w": 14,
+    "d": 12,
+    "l": 12,
+    "gf": 45,
+    "ga": 40,
+    "pts": 54,
+    "rank": 6,
+    "gd": 5
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 38,
+    "w": 13,
+    "d": 14,
+    "l": 11,
+    "gf": 45,
+    "ga": 51,
+    "pts": 53,
+    "rank": 7,
+    "gd": -6
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 38,
+    "w": 14,
+    "d": 10,
+    "l": 14,
+    "gf": 48,
+    "ga": 44,
+    "pts": 52,
+    "rank": 8,
+    "gd": 4
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 38,
+    "w": 11,
+    "d": 12,
+    "l": 15,
+    "gf": 37,
+    "ga": 51,
+    "pts": 45,
+    "rank": 9,
+    "gd": -14
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 38,
+    "w": 8,
+    "d": 20,
+    "l": 10,
+    "gf": 41,
+    "ga": 45,
+    "pts": 44,
+    "rank": 10,
+    "gd": -4
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 38,
+    "w": 7,
+    "d": 12,
+    "l": 19,
+    "gf": 38,
+    "ga": 60,
+    "pts": 33,
+    "rank": 11,
+    "gd": -22
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 38,
+    "w": 5,
+    "d": 14,
+    "l": 19,
+    "gf": 40,
+    "ga": 76,
+    "pts": 29,
+    "rank": 12,
+    "gd": -36
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 5,
+   "pts": 55,
+   "w": 14,
+   "d": 13,
+   "l": 11,
+   "gf": 49,
+   "ga": 39
+  },
+  "form": [
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   },
+   {
+    "r": "W",
+    "label": "인천 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": null,
+  "last": {
+   "game_id": "228",
+   "date": "2026-12-06",
+   "round": 38,
+   "home": "전북",
+   "away": "인천",
+   "venue": "전주 월드컵",
+   "attendance": 8008,
+   "comp": "K리그1 38R",
+   "score": [
+    2,
+    1
+   ],
+   "date_label": "12월 6일(일)",
+   "weather": "흐리고 비",
+   "referee": "김종혁",
+   "managers": {
+    "home": "정정용",
+    "away": "윤정환"
+   },
+   "shots": [
+    [
+     "A",
+     1,
+     6,
+     "MST",
+     94.3,
+     50.0
+    ],
+    [
+     "H",
+     1,
+     11,
+     "GL",
+     93.7,
+     55.2
+    ],
+    [
+     "H",
+     1,
+     18,
+     "MST",
+     80.6,
+     27.3
+    ],
+    [
+     "A",
+     1,
+     29,
+     "MST",
+     89.6,
+     46.3
+    ],
+    [
+     "H",
+     1,
+     34,
+     "AST",
+     88.2,
+     34.7
+    ],
+    [
+     "H",
+     1,
+     36,
+     "BT",
+     87.1,
+     59.3
+    ],
+    [
+     "H",
+     1,
+     38,
+     "AST",
+     89.7,
+     49.6
+    ],
+    [
+     "H",
+     1,
+     39,
+     "AST",
+     77.2,
+     47.3
+    ],
+    [
+     "H",
+     1,
+     40,
+     "MST",
+     83.4,
+     55.2
+    ],
+    [
+     "A",
+     1,
+     41,
+     "BT",
+     90.2,
+     32.7
+    ],
+    [
+     "A",
+     1,
+     44,
+     "MST",
+     94.4,
+     42.9
+    ],
+    [
+     "A",
+     2,
+     53,
+     "MST",
+     90.3,
+     58.7
+    ],
+    [
+     "A",
+     2,
+     55,
+     "MST",
+     85.4,
+     36.2
+    ],
+    [
+     "A",
+     2,
+     56,
+     "AST",
+     84.6,
+     68.1
+    ],
+    [
+     "H",
+     2,
+     64,
+     "MST",
+     90.7,
+     48.7
+    ],
+    [
+     "H",
+     2,
+     70,
+     "MST",
+     91.9,
+     72.2
+    ],
+    [
+     "H",
+     2,
+     71,
+     "MST",
+     88.3,
+     27.8
+    ],
+    [
+     "A",
+     2,
+     73,
+     "AST",
+     79.5,
+     62.2
+    ],
+    [
+     "H",
+     2,
+     76,
+     "MST",
+     93.0,
+     47.8
+    ],
+    [
+     "A",
+     2,
+     77,
+     "AST",
+     90.4,
+     28.0
+    ],
+    [
+     "A",
+     2,
+     78,
+     "BT",
+     76.2,
+     64.3
+    ],
+    [
+     "A",
+     2,
+     78,
+     "AST",
+     78.7,
+     24.7
+    ],
+    [
+     "A",
+     2,
+     86,
+     "GL",
+     93.4,
+     41.2
+    ],
+    [
+     "H",
+     2,
+     87,
+     "AST",
+     89.2,
+     54.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "AST",
+     83.6,
+     49.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "MST",
+     93.7,
+     51.7
+    ],
+    [
+     "A",
+     2,
+     92,
+     "AST",
+     94.3,
+     30.3
+    ],
+    [
+     "A",
+     2,
+     93,
+     "MST",
+     82.9,
+     40.2
+    ],
+    [
+     "H",
+     2,
+     94,
+     "GL",
+     89.7,
+     46.6
+    ]
+   ],
+   "goals": [
+    {
+     "side": "H",
+     "player": "전병관",
+     "label": "12'",
+     "minute": 12,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "페리어",
+     "label": "87'",
+     "minute": 87,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "모따",
+     "label": "90+5'",
+     "minute": 94,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     14
+    ],
+    [
+     "유효슈팅",
+     7,
+     6
+    ],
+    [
+     "패스 성공",
+     251,
+     361
+    ],
+    [
+     "패스 성공률",
+     79.9,
+     87.6,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     6,
+     8
+    ],
+    [
+     "반칙",
+     6,
+     7
+    ],
+    [
+     "경고",
+     4,
+     1
+    ]
+   ]
+  },
+  "upcoming_league": []
+ },
+ "series": {
+  "kind": "season",
+  "seq": 20,
+  "n": 13,
+  "total": 32,
+  "player": "티아고",
+  "player_id": "20220244",
+  "lead": false
+ }
+}

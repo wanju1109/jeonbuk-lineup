@@ -4,7 +4,7 @@
   "start": "2026-12-07",
   "end": "2027-03-31"
  },
- "updated": "2026-12-18 07:39",
+ "updated": "2026-12-27 06:09",
  "moves": [
   {
    "dir": "out",
@@ -82,6 +82,19 @@
    "basis": "오피셜",
    "outlet": "재경일보",
    "url": "https://news.jkn.co.kr/post/1160565",
+   "note": null
+  },
+  {
+   "dir": "in",
+   "group": "player",
+   "name": "서재민",
+   "pos": "MF",
+   "club": "인천",
+   "how": "이적",
+   "date": "2026-12-26",
+   "basis": "오피셜",
+   "outlet": "풋볼리스트",
+   "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
    "note": null
   },
   {
