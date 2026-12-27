@@ -360,7 +360,7 @@
     });
     if (!items.length) return;
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
-    const D = 1000, GAP = 250, HOLD0 = 700, HOLD1 = 2600, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
+    const D = 1000, GAP = 250, HOLD0 = 350, HOLD1 = 1300, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
     let frame = function (ms) {
       items.forEach((i) => {
@@ -387,10 +387,10 @@
       return;
     }
     if (!("IntersectionObserver" in window)) return;
-    // 움직이는 그림 표시(사용자 요청 2026-12-26): 멈춘 그림과 눈으로 구분되게 왼쪽 위에 딱지를 붙이고, 아래에 한 바퀴 진행 막대를 둔다.
+    // 움직이는 그림 표시(사용자 요청 2026-12-26): 멈춘 그림과 눈으로 구분되게 그림 네모 바깥, 왼쪽 위 모서리에 바로 붙는 딱지를 달고(그림 안에 두지 않는다, 사용자 요청 2026-12-27), 아래에 한 바퀴 진행 막대를 둔다.
     if (!document.getElementById("mv-style")) {
       const st = document.createElement("style"); st.id = "mv-style";
-      st.textContent = ".mv-host{position:relative}.mv-badge{position:absolute;left:8px;top:8px;z-index:2;display:flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;border-radius:999px;background:#f2d27c;color:#0c2015;font-size:12.5px;font-weight:800;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.45);pointer-events:none}.mv-badge i{width:8px;height:8px;border-radius:50%;background:#c22;animation:mvdot 1.1s ease-in-out infinite}@keyframes mvdot{50%{opacity:.25;transform:scale(.7)}}.mv-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(242,210,124,.18);pointer-events:none}.mv-bar b{display:block;height:100%;width:0;background:#f2d27c}@media (max-width:560px){.mv-badge{font-size:11.5px;padding:3px 8px 3px 7px}}";
+      st.textContent = ".mv-host{position:relative;margin-top:30px;overflow:visible}.mv-badge{position:absolute;left:0;bottom:100%;z-index:2;display:flex;align-items:center;gap:6px;padding:4px 10px 4px 8px;border-radius:7px 7px 0 0;white-space:nowrap;background:#f2d27c;color:#0c2015;font-size:12.5px;font-weight:800;line-height:1.2;pointer-events:none}.mv-badge i{width:8px;height:8px;border-radius:50%;background:#c22;animation:mvdot 1.1s ease-in-out infinite}@keyframes mvdot{50%{opacity:.25;transform:scale(.7)}}.mv-bar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(242,210,124,.18);pointer-events:none}.mv-bar b{display:block;height:100%;width:0;background:#f2d27c}@media (max-width:560px){.mv-badge{font-size:11.5px;padding:3px 8px 3px 7px}}";
       document.head.appendChild(st);
     }
     const host = s.parentNode; host.classList.add("mv-host");
