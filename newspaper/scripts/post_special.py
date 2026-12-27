@@ -66,15 +66,17 @@ def measure(url: str) -> dict:
     if not exe:
         return out
     for w in (900, 950, 1010, 1060, 1100):
-        try:
-            with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as prof:
-                r = subprocess.run([exe, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={prof}", f"--window-size={w},2000",
-                                    "--virtual-time-budget=20000", "--dump-dom", f"{url}&all=1&m={int(time.time())}"], capture_output=True, timeout=120)
-            m = re.search(r'<html[^>]*data-h="(\d+)"', r.stdout.decode("utf-8", "replace"))
-            if m and int(m.group(1)) > 2000:
-                out[str(w)] = int(m.group(1))
-        except (OSError, subprocess.SubprocessError):
-            pass
+        for _ in range(3):  # 가끔 한 번에 못 잰다(2026-12-27 확인). 폭마다 세 번까지 다시 잰다
+            try:
+                with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as prof:
+                    r = subprocess.run([exe, "--headless=new", "--disable-gpu", "--no-first-run", f"--user-data-dir={prof}", f"--window-size={w},2000",
+                                        "--virtual-time-budget=20000", "--dump-dom", f"{url}&all=1&m={int(time.time())}"], capture_output=True, timeout=120)
+                m = re.search(r'<html[^>]*data-h="(\d+)"', r.stdout.decode("utf-8", "replace"))
+                if m and int(m.group(1)) > 2000:
+                    out[str(w)] = int(m.group(1))
+                    break
+            except (OSError, subprocess.SubprocessError):
+                pass
     return out
 
 
