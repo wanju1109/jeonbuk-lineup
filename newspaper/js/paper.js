@@ -360,7 +360,7 @@
     });
     if (!items.length) return;
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
-    const D = 1000, GAP = 250, HOLD0 = 250, HOLD1 = 850, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
+    const D = 1000, GAP = 250, HOLD0 = 0, HOLD1 = 0, total = Math.max(HOLD0 + steps.length * (D + GAP) - GAP + HOLD1, D);  // 쉬는 시간 없이 곧바로 다시 재생(사용자 요청 2026-12-27)
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
     let frame = function (ms) {
       items.forEach((i) => {
@@ -396,7 +396,7 @@
     const host = s.parentNode; host.classList.add("mv-host");
     const badge = document.createElement("div"); badge.className = "mv-badge"; badge.innerHTML = "<i></i>움직이는 그림"; host.appendChild(badge);
     const bar = document.createElement("div"); bar.className = "mv-bar"; const fill = document.createElement("b"); bar.appendChild(fill); host.appendChild(bar);
-    const moveEnd = HOLD0 + steps.length * (D + GAP);
+    const moveEnd = total - HOLD1;
     const frame0 = frame;
     frame = (ms) => { frame0(ms); fill.style.width = (Math.min(ms / moveEnd, 1) * 100).toFixed(1) + "%"; };
     new IntersectionObserver((es) => es.forEach((e) => {
