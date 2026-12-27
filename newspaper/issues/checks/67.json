@@ -1,0 +1,408 @@
+{
+ "no": 67,
+ "date": "2026-12-28",
+ "rows": [
+  {
+   "id": "51cc0f6bd8",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌 첫 승과 최종전 결승골, 1년 임대를 마치는 193cm 공격수",
+   "grade": "공식",
+   "source_name": "K리그 공식 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=228&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "3/18 안양전 결승골로 시즌 첫 승(뉴시스), 12/6 인천전 추가시간 결승골(K리그 기록 90+5분), 원소속팀 복귀(전북일보 12.4), 키 193cm(K리그 프로필) 대조"
+  },
+  {
+   "id": "5974f94abe",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "시즌결산 21/32는 99번 공격수 모따. 안양에서 임대로 와 K리그1 29경기 5골을 넣었고, 친정 안양전에서 전북의 시즌 첫 승을, 인천과의 최종전에서 추가시간 결승골을 만들었다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=228&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "29경기 5골(K리그 선수 기록), 안양에서 임대(노컷 1.9), 안양전 첫 승(뉴시스), 인천 최종전 추가시간 결승골(K리그 228), 등번호 99(K리그 프로필) 대조"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "469e016b2c",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 21/32 오늘의 선수 모따",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 21, total 32, player 모따"
+  },
+  {
+   "id": "1940bf7dc3",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 22/32는 1996년생 수비수 차례",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series.next seq 22, hint_facts birth 1996, position DF"
+  },
+  {
+   "id": "7e1d02faea",
+   "where": "1면 hero '모따' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "모따 (전북현대 FW, 2026시즌)",
+   "ref": {
+    "image": "player:20230224",
+    "desc": "모따"
+   },
+   "grade": "사진정보",
+   "source_name": "K리그 선수 프로필",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224",
+   "verdict": "일치",
+   "memo": "player:20230224 프로필 사진, K리그 프로필 FW·전북 소속"
+  },
+  {
+   "id": "fa43708ba6",
+   "where": "1면 hero '모따'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "모따 / 친정 안양을 상대로 첫 승을 열고, 최종전 추가시간에 마지막 승리를 닫은 임대 공격수",
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.03.18)",
+   "source_url": "https://www.newsis.com/view/NISX20260318_0003554308",
+   "verdict": "일치",
+   "memo": "안양전 시즌 첫 승 결승골(뉴시스), 최종전 추가시간 결승골(K리그 228 90+5분), 안양 임대(노컷 1.9) 대조"
+  },
+  {
+   "id": "f2eb772c94",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 1월 9일 FC안양에서 뛴 브라질 출신 스트라이커 모따를 임대로 영입했다고 발표했다.",
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.09)",
+   "source_url": "https://nocutnews.co.kr/news/6453839",
+   "verdict": "일치",
+   "memo": "전북이 9일 FC안양에서 뛴 브라질 출신 스트라이커 모따 임대 영입 발표 원문 대조"
+  },
+  {
+   "id": "e2cc0b8d8e",
+   "where": "2면 list '모따에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[1] 안양 구단 역사의 1부 첫 골 · 2025년 2월 16일 승격팀 안양은 울산 원정 개막전에서 1-0으로 이겼다. 후반 추가시간 야고의 크로스를 모따가 헤더로 넣었고, 안양의 K리그1 첫 골로 기록됐다.",
+   "ref": {
+    "source_name": "OSEN (2025.02.16)",
+    "source_url": "https://v.daum.net/v/20250216155654562"
+   },
+   "grade": "보도",
+   "source_name": "OSEN (2025.02.16)",
+   "source_url": "https://v.daum.net/v/20250216155654562",
+   "verdict": "일치",
+   "memo": "2025.2.16 울산 0-1 안양, 후반 추가시간 야고 크로스 모따 헤더, 안양 K리그1 첫 득점 원문 대조"
+  },
+  {
+   "id": "56cf7598d3",
+   "where": "2면 list '모따에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] 2024년 K리그2 득점왕 · 천안시티FC 소속으로 2024년 K리그2 35경기에서 16골 5도움을 올려 득점왕에 올랐다. 16골 가운데 7골을 머리로 넣었다.",
+   "ref": {
+    "source_name": "마이데일리 (2024.11.30)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2024113007251135194"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2024.11.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2024113007251135194",
+   "verdict": "일치",
+   "memo": "천안시티FC 35경기 16골 5도움 득점왕, 머리 7골 원문 대조"
+  },
+  {
+   "id": "60d7646f0a",
+   "where": "2면 list '모따에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[3] K3리그에서 시작한 한국 무대 · 2022년 K3리그 천안시축구단으로 한국에 왔다. 천안시티FC가 2023년 K리그2에 참가하면서 K리그에 데뷔했다.",
+   "ref": {
+    "source_name": "노컷뉴스 (2026.01.09)",
+    "source_url": "https://nocutnews.co.kr/news/6453839"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.09)",
+   "source_url": "https://nocutnews.co.kr/news/6453839",
+   "verdict": "일치",
+   "memo": "2022년 K3리그 천안시축구단으로 한국 무대, 2023년 천안시티FC K리그2 참가로 K리그 데뷔 원문 대조"
+  },
+  {
+   "id": "d7948b7c47",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "K리그2 70경기 26골",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224",
+   "verdict": "일치",
+   "memo": "K리그2 합계 70경기 26골 6도움"
+  },
+  {
+   "id": "c7b7f545e0",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2022 K3리그 천안시축구단 · 한국 무대에 처음 발을 디뎠다.",
+   "ref": {
+    "source_name": "노컷뉴스",
+    "source_url": "https://nocutnews.co.kr/news/6453839"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.09)",
+   "source_url": "https://nocutnews.co.kr/news/6453839",
+   "verdict": "일치",
+   "memo": "2022년 K3리그 천안시축구단을 통해 한국 무대 입성 원문 대조"
+  },
+  {
+   "id": "96b2c64558",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2023 천안시티FC, K리그 데뷔 · 팀의 K리그2 참가와 함께 첫 시즌 35경기 10골 1도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224",
+   "verdict": "일치",
+   "memo": "2023 천안 K리그2 35경기 10골 1도움(K리그 기록), K리그2 참가와 함께 데뷔(노컷 1.9)"
+  },
+  {
+   "id": "de7ee1ae99",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2024 K리그2 득점왕 · 35경기 16골 5도움으로 리그 최다 득점을 기록했다.",
+   "ref": {
+    "source_name": "마이데일리",
+    "source_url": "https://www.mydaily.co.kr/page/view/2024113007251135194"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2024.11.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2024113007251135194",
+   "verdict": "일치",
+   "memo": "35경기 16골 5도움 K리그2 최다 득점 원문 대조, K리그 기록 2024 35/16/5 일치"
+  },
+  {
+   "id": "c9b12e1c95",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2025 안양 이적, 첫 K리그1 시즌 · 37경기 14골 4도움으로 팀 내 최다 골을 넣었다.",
+   "ref": {
+    "source_name": "노컷뉴스",
+    "source_url": "https://nocutnews.co.kr/news/6461368"
+   },
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.24)",
+   "source_url": "https://nocutnews.co.kr/news/6461368",
+   "verdict": "일치",
+   "memo": "지난해 팀 내 최다 골 14골(노컷 1.24), 2025 안양 K리그1 37경기 14골 4도움(K리그 기록) 대조"
+  },
+  {
+   "id": "277b7fe9d1",
+   "where": "2면 timeline '천안에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026 전북 임대 · K리그1 29경기 5골 2도움을 기록했다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230224",
+   "verdict": "일치",
+   "memo": "2026 전북 K리그1 29경기 5골 2도움, 임대 영입(노컷 1.9)"
+  },
+  {
+   "id": "f85ec379b5",
+   "where": "3면 article '3월 18일, 친정을 상대'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "3월 18일, 친정을 상대로 연 시즌 첫 승",
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.03.18)",
+   "source_url": "https://www.newsis.com/view/NISX20260318_0003554308",
+   "verdict": "일치",
+   "memo": "개막 3경기 2무1패 뒤 4라운드 안양전 2-1 승리가 시즌 첫 승, 모따는 지난 시즌 안양 소속 원문 대조"
+  },
+  {
+   "id": "0052c2f38a",
+   "where": "3면 article '3월 18일, 친정을 상대'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "3월 18일 전주월드컵경기장에서 열린 K리그1 4라운드 안양전.",
+   "grade": "공식",
+   "source_name": "K리그 공식 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=23&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "2026.3.18 전주 월드컵, 전북 홈 vs 안양, 4라운드(뉴시스) 대조"
+  },
+  {
+   "id": "900639e907",
+   "where": "3면 article '3월 18일, 친정을 상대'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "전북은 2-1로 이겨 4경기 만에 리그 첫 승을 거뒀다.",
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.03.18)",
+   "source_url": "https://www.newsis.com/view/NISX20260318_0003554308",
+   "verdict": "일치",
+   "memo": "전북 2-1 안양, 4경기 만의 첫 승 원문 대조. K리그 공식 기록 득점(자책골 10분, 김운 26분, 모따 86분)으로 2-1 확인"
+  },
+  {
+   "id": "388be72431",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2026년 4월 11일 FC 서울-전북 경기의 모따",
+   "ref": {
+    "image": "commons:Bruno Mota:260411",
+    "desc": "Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc: Bruno Mota 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "d0e360c269",
+   "where": "3면 box '12월 2일, 감바 오사카'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "12월 2일 전주월드컵경기장에서 열린 ACLE 리그 스테이지 6차전 감바 오사카전에서 후반 시작 직후 김하준의 왼쪽 크로스를 머리로 넣었다.",
+   "grade": "보도",
+   "source_name": "엑스포츠뉴스 (2026.12.02)",
+   "source_url": "https://www.xportsnews.com/article/2225296",
+   "verdict": "일치",
+   "memo": "12.2 전주월드컵경기장 ACLE 리그 스테이지 6차전 감바 1-0, 후반 시작 직후 김하준 왼쪽 크로스 모따 헤더 원문 대조"
+  },
+  {
+   "id": "079e9b6898",
+   "where": "3면 box '임대 1년이 남긴 숫자'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "임대 1년이 남긴 숫자",
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.09)",
+   "source_url": "https://nocutnews.co.kr/news/6453839",
+   "verdict": "일치",
+   "memo": "1월 임대 영입 확인"
+  },
+  {
+   "id": "a14d77f39b",
+   "where": "3면 box '임대 1년이 남긴 숫자'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "모따는 1월 입단 때 전북의 11번째 K리그1 우승 트로피를 위해 모든 힘을 쏟겠다고 했다.",
+   "grade": "보도",
+   "source_name": "노컷뉴스 (2026.01.09)",
+   "source_url": "https://nocutnews.co.kr/news/6453839",
+   "verdict": "일치",
+   "memo": "팀의 11번째 K리그1 우승 트로피를 위해 모든 에너지를 쏟겠다는 입단 소감 원문 대조"
+  },
+  {
+   "id": "fba8e6ae87",
+   "where": "3면 box '임대 1년이 남긴 숫자'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "시즌 첫 승과 마지막 승리, 아시아 무대의 결승골이 그 머리와 발에서 나왔다.",
+   "grade": "공식",
+   "source_name": "K리그 공식 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&meetSeq=1&gameId=228&leagueId=1&startTabNum=3",
+   "verdict": "일치",
+   "memo": "시즌 첫 승 결승골(뉴시스), 최종전 결승골(K리그 228), ACLE 감바전 결승 헤더(엑스포츠뉴스) 대조"
+  },
+  {
+   "id": "80b5740bea",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 모따가 2024년 K리그2에서 차지한 타이틀은? / A. 득점왕 (16골)",
+   "grade": "보도",
+   "source_name": "마이데일리 (2024.11.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2024113007251135194",
+   "verdict": "일치",
+   "memo": "2024 K리그2 득점왕 16골 원문 대조"
+  }
+ ]
+}
