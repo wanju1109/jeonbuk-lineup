@@ -360,7 +360,7 @@
     });
     if (!items.length) return;
     const steps = [...new Set(items.map((i) => i.step))].sort((p, q) => p - q);
-    const D = 1000, GAP = 250, HOLD0 = 350, HOLD1 = 1300, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
+    const D = 1000, GAP = 250, HOLD0 = 250, HOLD1 = 850, total = HOLD0 + steps.length * (D + GAP) + HOLD1;
     const ease = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
     let frame = function (ms) {
       items.forEach((i) => {
