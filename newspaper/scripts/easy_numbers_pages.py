@@ -65,7 +65,7 @@ def pages(m):
     # ---------- 1면 ----------
     P.append(page(f"{m.LABEL} {m.PART}", [
         {"type": "hero", "span": 12, "rule_top": False, "image": "commons:이승우:260411",
-         "kicker": f"칼럼 {m.LABEL} · 등번호와 자리", "title": "6번 자리, 8번 자리가 대체 뭔데",
+         "kicker": f"칼럼 {m.LABEL} · 등번호와 자리", "title": "6번 자리, 8번 자리",
          "dek": "중계에서 매번 듣지만 아무도 설명해 주지 않는 말. 1번부터 11번까지 한 번에 정리한다",
          "caption": "2026년 4월 11일 서울 원정 경기의 이승우. 등번호는 10번인데, 올 시즌 그가 가장 많이 선 곳은 10번 자리가 아니었다"},
         art([

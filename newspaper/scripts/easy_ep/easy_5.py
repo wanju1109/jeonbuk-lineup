@@ -29,7 +29,7 @@ from easy_tools import events, lane
 NP = Path(__file__).resolve().parents[2]
 PUB = "2026-12-26"
 SEQ, LABEL, PART = 5, "5편", "오프사이드"
-TITLE = "오프사이드가 대체 뭔데?"
+TITLE = "오프사이드"
 
 E.PLAYERS.update({"이영재": ("20150104", 28), "모따": ("20230224", 99), "김태현": ("20180185", 77)})
 for _n, (_i, _no) in E.PLAYERS.items():

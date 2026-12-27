@@ -32,7 +32,7 @@ from season_player import matches
 NP = Path(__file__).resolve().parents[2]
 PUB = "2026-12-28"
 SEQ, LABEL, PART = 7, "7편", "가짜 9번"
-TITLE = "가짜 9번이 대체 뭔데?"
+TITLE = "가짜 9번"
 
 E.PLAYERS.update({"모따": ("20230224", 99), "기티스": ("20260224", 81), "콤파뇨": ("20250061", 96)})
 for _n, (_i, _no) in E.PLAYERS.items():

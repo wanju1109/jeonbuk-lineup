@@ -29,7 +29,7 @@ from season_player import matches
 NP = Path(__file__).resolve().parents[2]
 PUB = "2026-12-27"
 SEQ, LABEL, PART = 6, "6편", "인버티드 풀백"
-TITLE = "인버티드 풀백이 대체 뭔데?"
+TITLE = "인버티드 풀백"
 
 E.PLAYERS.update({"김태현": ("20180185", 77), "이영재": ("20150104", 28)})
 for _n, (_i, _no) in E.PLAYERS.items():

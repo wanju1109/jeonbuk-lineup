@@ -28,7 +28,7 @@ from season_player import matches
 NP = Path(__file__).resolve().parents[2]
 PUB = "2026-12-29"
 SEQ, LABEL, PART = 8, "8편", "볼란치"
-TITLE = "볼란치가 대체 뭔데?"
+TITLE = "볼란치"
 
 E.PLAYERS.update({"감보아": ("20250353", 16), "이영재": ("20150104", 28)})
 for _n, (_i, _no) in E.PLAYERS.items():

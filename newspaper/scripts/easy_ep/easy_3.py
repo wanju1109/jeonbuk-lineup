@@ -26,7 +26,7 @@ from easy_tools import events
 NP = Path(__file__).resolve().parents[2]
 PUB = "2026-12-24"
 SEQ, LABEL, PART = 3, "3편", "빌드업"
-TITLE = "빌드업이 대체 뭔데?"
+TITLE = "빌드업"
 
 E.PLAYERS.update({"박지수": ("20130142", 5)})
 for _n, (_i, _no) in E.PLAYERS.items():
