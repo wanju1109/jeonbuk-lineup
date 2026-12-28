@@ -1,0 +1,580 @@
+{
+ "no": 68,
+ "date": "2026-12-29",
+ "rows": [
+  {
+   "id": "0868e5d1f6",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "수비수 연제운 강원 이적 발표, 성남 시절 스승 정경호 감독과 재회",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "강원 이적 공식 발표, 2016·2022년 성남에서 정경호 지도 확인"
+  },
+  {
+   "id": "ad96721dd5",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북 센터백 연제운이 28일 강원FC로 옮겼다. 시즌결산 22/32는 77번 수비수 김태현. 올 시즌 K리그1 24경기에 나서 2도움을 기록했고, 슈퍼컵에서는 두 골을 모두 크로스로 만들었다.",
+   "grade": "보도",
+   "source_name": "포포투 · K리그 기록 · 골닷컴",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "28일 이적 발표(포포투), 24경기 2도움(K리그 선수 기록), 슈퍼컵 두 골 김태현 크로스(골닷컴 2026.02.21)"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "8f9a5fdf2f",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "연제운 강원 이적 발표 (12.28)",
+   "grade": "보도",
+   "source_name": "베스트일레븐",
+   "source_url": "https://www.besteleven.com/news/articleView.html?idxno=315272",
+   "verdict": "일치",
+   "memo": "28일 오전 전북·강원 동시 발표"
+  },
+  {
+   "id": "556a5a0236",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 22/32 오늘의 선수 김태현",
+   "grade": "기록",
+   "source_name": "ctx season_series",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "seq 22, player 김태현"
+  },
+  {
+   "id": "4e6d6040d3",
+   "where": "1면 hero '연제운, 강원으로 간다' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 2025년 7월 2일 FC 서울-전북 경기의 연제운",
+   "ref": {
+    "image": "commons:연제운:250702",
+    "desc": "연제운 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc: 연제운 경기 사진. 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "b35526d4d4",
+   "where": "1면 hero '연제운, 강원으로 간다'",
+   "kind": "제목",
+   "risk": [],
+   "text": "연제운, 강원으로 간다 / 2024년부터 전북에서 뛴 32세 센터백. 성남 시절 스승 정경호 감독과 다시 만난다",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2024년 전북, 32세, 성남 시절 정경호와 인연, 강원에서 재회"
+  },
+  {
+   "id": "f8f62b7ef2",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북과 강원은 28일 오전 나란히 이적 소식을 알렸다.",
+   "grade": "보도",
+   "source_name": "베스트일레븐",
+   "source_url": "https://www.besteleven.com/news/articleView.html?idxno=315272",
+   "verdict": "일치",
+   "memo": "전북과 강원은 28일 오전 나란히 이적 소식을 전했다"
+  },
+  {
+   "id": "1e3350dfcf",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "연제운은 선문대를 나와 2016년 성남FC에서 프로에 데뷔했다.",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "선문대 출신, 2016년 성남FC 데뷔"
+  },
+  {
+   "id": "c3da5173b4",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그 통산 기록은 224경기 6골 2도움이다.",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "K리그 통산 224경기 6골 2도움"
+  },
+  {
+   "id": "a64756d70b",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "연제운이 데뷔한 2016년 정 감독의 지도를 받았고, 군 복무를 마친 2022년에도 함께했다.",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2016년 정 감독 지도, 군 복무 마친 2022년에도 함께"
+  },
+  {
+   "id": "2cf8ac6780",
+   "where": "1면 figs '숫자로 본 연제운'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그 통산 출전 (6골 2도움) · 224경기",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "통산 224경기 6골 2도움"
+  },
+  {
+   "id": "33fe706337",
+   "where": "1면 figs '숫자로 본 연제운'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "성남FC에서 프로 데뷔 · 2016",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2016년 성남FC 데뷔"
+  },
+  {
+   "id": "be459ac3e9",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2016 성남FC에서 프로 데뷔 · 선문대를 나와 성남에 입단했다. 데뷔 시즌 정경호 감독의 지도를 받았다.",
+   "ref": {
+    "source_name": "포포투 (2026.12.28)",
+    "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919"
+   },
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "선문대 출신, 2016 성남 데뷔, 2016년 정 감독 지도"
+  },
+  {
+   "id": "516c506278",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2018 성남의 K리그1 승격 · 성남 수비의 주축으로 승격에 힘을 보탰다.",
+   "ref": {
+    "source_name": "뉴스핌 (2026.12.28)",
+    "source_url": "https://www.newspim.com/news/view/20261228000446"
+   },
+   "grade": "보도",
+   "source_name": "뉴스핌",
+   "source_url": "https://www.newspim.com/news/view/20261228000446",
+   "verdict": "일치",
+   "memo": "2018년 팀의 K리그1 승격에 기여, 주축 수비수"
+  },
+  {
+   "id": "2605e23721",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2023 제주 유나이티드 · 김천 상무에서 군 복무를 마쳤고, 2023년 제주 유니폼을 입었다.",
+   "ref": {
+    "source_name": "뉴스핌 (2026.12.28)",
+    "source_url": "https://www.newspim.com/news/view/20261228000446"
+   },
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "김천 상무 군 복무, 2023년 제주"
+  },
+  {
+   "id": "f8b8eb701b",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024 전북 입단 · 전북 유니폼을 입었다.",
+   "ref": {
+    "source_name": "포포투 (2026.12.28)",
+    "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919"
+   },
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2024년 전북 현대"
+  },
+  {
+   "id": "a7ebd82fc7",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.24 강원행 임박 단독 보도 · 강원이 수비 중심을 잡을 베테랑으로 연제운을 데려온다고 전했다.",
+   "ref": {
+    "source_name": "인터풋볼 (2026.12.24)",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701399"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701399",
+   "verdict": "일치",
+   "memo": "12.24 [단독], 강원 센터백 보강 타깃, 이적 임박"
+  },
+  {
+   "id": "d09a2ecf37",
+   "where": "1면 timeline '탄천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.28 강원 이적 발표 · 전북과 강원이 같은 날 오전 이적 소식을 알렸다.",
+   "ref": {
+    "source_name": "베스트일레븐 (2026.12.28)",
+    "source_url": "https://www.besteleven.com/news/articleView.html?idxno=315272"
+   },
+   "grade": "보도",
+   "source_name": "베스트일레븐",
+   "source_url": "https://www.besteleven.com/news/articleView.html?idxno=315272",
+   "verdict": "일치",
+   "memo": "28일 오전 나란히 발표"
+  },
+  {
+   "id": "662f902f8d",
+   "where": "1면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그 통산 224경기",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "통산 224경기"
+  },
+  {
+   "id": "68a2c6459d",
+   "where": "1면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024년 전북 입단",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2024년 전북 현대"
+  },
+  {
+   "id": "eb951f3eb2",
+   "where": "2면 article '김태현'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "3월 1일 부천과의 개막전부터 12월 6일 인천과의 최종전까지 시즌의 처음과 끝을 모두 뛰었다.",
+   "grade": "기록",
+   "source_name": "ctx dossier.matches",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "첫 경기 2026-03-01 부천 선발, 마지막 2026-12-06 인천(38R) 선발"
+  },
+  {
+   "id": "aee7e821f9",
+   "where": "2면 article '김태현'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 2024년 여름 김천 상무에서 뛰던 김태현을 임대 후 완전 이적 조건으로 영입했다.",
+   "grade": "보도",
+   "source_name": "골닷컴 (2024)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8E%E1%85%B3%E1%86%A8%E1%84%86%E1%85%A7%E1%86%AB-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%92%E1%85%AA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%A5%E1%86%AF%E1%84%90%E1%85%B5-%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%A7%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/bltbf7958da9dda4675",
+   "verdict": "일치",
+   "memo": "임대 후 완전 이적 조건 영입 31일 발표(페이지 2024.08 게시), 당시 김천 상무 소속"
+  },
+  {
+   "id": "31085976cd",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "K리그2 141경기",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "K리그2 합계 141경기"
+  },
+  {
+   "id": "54d2f59674",
+   "where": "3면 list '김태현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 김천의 승격 시즌 감독이 정정용이었다 · 김태현은 2023년 김천 상무에서 K리그2 21경기를 뛰었다. 그해 정정용 감독의 김천은 최종전에서 서울 이랜드를 1-0으로 꺾고 역전 우승으로 1부에 올랐다. 두 사람은 2026년 전북에서 다시 만났다.",
+   "ref": {
+    "source_name": "뉴시스 (2023.11.26)",
+    "source_url": "https://www.newsis.com/view/NISX20231126_0002535460"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2023.11.26)",
+   "source_url": "https://www.newsis.com/view/NISX20231126_0002535460",
+   "verdict": "일치",
+   "memo": "정정용 김천, 서울E 1-0 역전 우승 1부 복귀. 2023 김천 K리그2 21경기는 K리그 선수 기록, 김천 시절 재회는 위키트리"
+  },
+  {
+   "id": "fe89944ed2",
+   "where": "3면 list '김태현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[2] 슈퍼컵 두 골이 모두 그의 크로스에서 나왔다 · 2월 21일 대전전 전반 31분 모따의 골, 후반 21분 티아고의 헤더가 모두 김태현의 크로스에서 시작됐다. K리그 경기 페이지 평점은 양 팀 최고인 8.4였다.",
+   "ref": {
+    "source_name": "골닷컴 (2026.02.21) · K리그",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%8E%E1%85%A1-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-20%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%87%E1%85%AE%E1%84%92%E1%85%AA%E1%86%AF%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%89%E1%85%B2%E1%84%91%E1%85%A5%E1%84%8F%E1%85%A5%E1%86%B8%E1%84%89%E1%85%A5-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC--%E1%84%89%E1%85%A1%E1%86%B7%E1%84%87%E1%85%A1-%E1%84%8F%E1%85%B5%E1%86%AF%E1%84%85%E1%85%A5-%E1%84%86%E1%85%A9%E1%84%84%E1%85%A1-%E1%84%90%E1%85%B5%E1%84%8B%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8%E1%84%80%E1%85%A9%E1%86%AF-%E1%84%8B%E1%85%A1%E1%87%81%E1%84%89%E1%85%A6%E1%84%8B%E1%85%AF-%E1%84%83%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%AB-2%E1%84%83%E1%85%A2-0-%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%B8/blt691db16b114d677e"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2026.02.21) · K리그 경기 기록",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%82%E1%85%A9%E1%86%A8%E1%84%89%E1%85%A2%E1%86%A8-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%8E%E1%85%A1-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-20%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%87%E1%85%AE%E1%84%92%E1%85%AA%E1%86%AF%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%89%E1%85%B2%E1%84%91%E1%85%A5%E1%84%8F%E1%85%A5%E1%86%B8%E1%84%89%E1%85%A5-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC--%E1%84%89%E1%85%A1%E1%86%B7%E1%84%87%E1%85%A1-%E1%84%8F%E1%85%B5%E1%86%AF%E1%84%85%E1%85%A5-%E1%84%86%E1%85%A9%E1%84%84%E1%85%A1-%E1%84%90%E1%85%B5%E1%84%8B%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8%E1%84%80%E1%85%A9%E1%86%AF-%E1%84%8B%E1%85%A1%E1%87%81%E1%84%89%E1%85%A6%E1%84%8B%E1%85%AF-%E1%84%83%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%AB-2%E1%84%83%E1%85%A2-0-%E1%84%8C%E1%85%A6%E1%84%8B%E1%85%A1%E1%86%B8/blt691db16b114d677e",
+   "verdict": "일치",
+   "memo": "전반 31분 김태현 크로스-모따 왼발, 후반 21분 김태현 크로스-티아고 헤더. K리그 경기 페이지 평점 김태현 8.4 양 팀 최고"
+  },
+  {
+   "id": "bc6b7341cd",
+   "where": "3면 list '김태현에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 친정 서울 이랜드와 승강 PO에서 만났다 · 2019년 서울 이랜드에서 뛰었다. 2024년 12월 8일 서울 이랜드와의 승강 플레이오프 2차전에 전북 포백의 한 자리를 맡아 선발로 나섰다. 이날 포백에는 연제운도 있었다.",
+   "ref": {
+    "source_name": "스포츠조선 (2024.12.08)",
+    "source_url": "https://v.daum.net/v/20241208132721176"
+   },
+   "grade": "보도",
+   "source_name": "스포츠조선 (2024.12.08)",
+   "source_url": "https://v.daum.net/v/20241208132721176",
+   "verdict": "일치",
+   "memo": "승강PO 2차전 vs 서울 이랜드, 포백 김태현 연제운 김하준 김태환. 2019 서울E는 K리그 선수 기록, 2024 전북 PO 2경기 출전"
+  },
+  {
+   "id": "924fc744c8",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2018 안산 그리너스에서 프로 데뷔 · K리그2 18경기 2도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2018 안산 K리그2 18경기 0골 2도움, 데뷔는 골닷컴"
+  },
+  {
+   "id": "085989a6f3",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2019 서울 이랜드 · K리그2 11경기 2도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2019 서울E 11경기 2도움"
+  },
+  {
+   "id": "463421aa38",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2021 전남 드래곤즈 · 두 시즌 동안 K리그2 66경기를 뛰었다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2021 전남 29경기, 2022 37경기 = 66"
+  },
+  {
+   "id": "407c47b94a",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2023 김천 상무, K리그2 우승 · 21경기에 나섰고 팀은 1부로 올라갔다.",
+   "ref": {
+    "source_name": "K리그 선수 기록 · 뉴시스",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2023 김천 K리그2 21경기, 우승·승격은 뉴시스"
+  },
+  {
+   "id": "a6c943cf79",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2024 김천에서 K리그1 2골, 여름에 전북 · 김천에서 13경기 2골을 넣은 뒤 전북으로 옮겼다.",
+   "ref": {
+    "source_name": "골닷컴",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8E%E1%85%B3%E1%86%A8%E1%84%86%E1%85%A7%E1%86%AB-%E1%84%89%E1%85%AE%E1%84%87%E1%85%B5-%E1%84%80%E1%85%A1%E1%86%BC%E1%84%92%E1%85%AA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8--%E1%84%86%E1%85%A5%E1%86%AF%E1%84%90%E1%85%B5-%E1%84%91%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%A7%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8/bltbf7958da9dda4675"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2024 김천 K리그1 13경기 2골, 이후 전북 13경기"
+  },
+  {
+   "id": "b6fb2d045c",
+   "where": "3면 timeline '안산에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026 전북 세 번째 시즌 · K리그1 24경기 2도움, 슈퍼컵 2도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20180185",
+   "verdict": "일치",
+   "memo": "2026 전북 K리그1 24/0/2, 슈퍼컵 1/0/2. 2024·2025·2026 전북 세 시즌"
+  },
+  {
+   "id": "33801e7c11",
+   "where": "4면 bars '선수 TMI · 기록된 플'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "선수 TMI · 기록된 플레이가 가장 많았던 시간은 킥오프 직후",
+   "grade": "기록",
+   "source_name": "ctx dossier.events_by_15min",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "0-15분 287로 가장 많음"
+  },
+  {
+   "id": "be904b6057",
+   "where": "4면 table '수비수 김태현 (24경기 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "경고 · 4장 (퇴장 0)",
+   "grade": "기록",
+   "source_name": "ctx dossier.season",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "yellow 4, red 0"
+  },
+  {
+   "id": "d5d1995984",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 14경기 · 1.29 · 4승 6무 4패 · 경기당 승점 1.29",
+   "grade": "기록",
+   "source_name": "ctx dossier.team_when_not_played",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "4승6무4패 14경기 1.29"
+  },
+  {
+   "id": "9da8261243",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 연제운이 2016년 프로에 데뷔한 팀은? / A. 성남FC",
+   "grade": "보도",
+   "source_name": "포포투",
+   "source_url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "verdict": "일치",
+   "memo": "2016년 성남FC 데뷔"
+  },
+  {
+   "id": "9ee72b25b9",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 2023년 김태현이 뛴 김천 상무의 K리그2 우승을 이끈 감독은? / A. 정정용",
+   "grade": "보도",
+   "source_name": "뉴시스 (2023.11.26)",
+   "source_url": "https://www.newsis.com/view/NISX20231126_0002535460",
+   "verdict": "일치",
+   "memo": "2023 김천 K리그2 우승 감독 정정용"
+  }
+ ]
+}

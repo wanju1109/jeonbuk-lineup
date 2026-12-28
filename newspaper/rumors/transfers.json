@@ -4,7 +4,7 @@
   "start": "2026-12-07",
   "end": "2027-03-31"
  },
- "updated": "2026-12-27 06:09",
+ "updated": "2026-12-29 06:10",
  "moves": [
   {
    "dir": "out",
@@ -95,6 +95,19 @@
    "basis": "오피셜",
    "outlet": "풋볼리스트",
    "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "note": null
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "연제운",
+   "pos": "DF",
+   "club": "강원FC",
+   "how": "이적",
+   "date": "2026-12-28",
+   "basis": "오피셜",
+   "outlet": "포포투",
+   "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
    "note": null
   },
   {

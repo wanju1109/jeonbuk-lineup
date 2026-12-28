@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 06:09",
+ "updated": "2026-12-29 06:15",
  "events": [
   {
    "date": "2026-11-03",
@@ -302,6 +302,21 @@
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K18/player_20220279.png"
   },
   {
+   "date": "2026-12-24",
+   "player": "연제운",
+   "role": "player",
+   "direction": "out",
+   "club": "강원FC",
+   "stage": "단독",
+   "title": "연제운, 강원 이적 임박 보도",
+   "outlet": "인터풋볼",
+   "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701399",
+   "note": "강원이 이기혁·강투지 등의 이탈에 대비해 베테랑 센터백으로 연제운을 데려온다고 전했다. 성남 시절 코치였던 정경호 감독과 다시 만난다는 내용이다.",
+   "id": "503074a83d",
+   "pid": "20160157",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20160157.png"
+  },
+  {
    "date": "2026-12-26",
    "player": "박철우",
    "role": "player",
@@ -345,6 +360,21 @@
    "id": "ecc9ac98bf",
    "pid": "20220106",
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K17/player_20220106.png"
+  },
+  {
+   "date": "2026-12-28",
+   "player": "연제운",
+   "role": "player",
+   "direction": "out",
+   "club": "강원FC",
+   "stage": "오피셜",
+   "title": "강원, 전북 수비수 연제운 영입 발표",
+   "outlet": "포포투",
+   "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+   "note": "강원이 28일 연제운 영입을 공식 발표했고 전북도 같은 날 이적 소식을 알렸다. 성남 시절 정경호 감독과 다시 만난다.",
+   "id": "dd0541dffe",
+   "pid": "20160157",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20160157.png"
   }
  ]
 }
