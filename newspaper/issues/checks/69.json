@@ -1,0 +1,363 @@
+{
+ "no": 69,
+ "date": "2026-12-30",
+ "rows": [
+  {
+   "id": "007a891caa",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "개막부터 21경기 연속 선발, 여름에 오카야마로 떠난 수비형 미드필더",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.dossier.matches: 1~21라운드 모두 starter true. 오카야마 이적·수비형 미드필더는 J리그 발표문(본인 'defensive midfielder')과 대조"
+  },
+  {
+   "id": "b6a4b2a25f",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "시즌결산 23/32는 브라질 미드필더 오베르단. 1월 포항에서 와 K리그1 개막 후 21경기에 모두 선발로 나섰고, 8월 J리그 파지아노 오카야마로 완전 이적했다.",
+   "grade": "보도",
+   "source_name": "J리그 (2026.08.07)",
+   "source_url": "https://www.jleague.jp/en/news/article/34593/",
+   "verdict": "일치",
+   "memo": "J리그 8.7 오카야마 완전 이적 발표, 일간스포츠 1.10 포항→전북 영입. 21경기 모두 선발은 dossier.season apps 21 starts 21"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "data.jeonbuk rank 5, pts 55"
+  },
+  {
+   "id": "1c3ca76d76",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 23/32 오늘의 선수 오베르단",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series seq 23 total 32 player 오베르단"
+  },
+  {
+   "id": "424c0b7d7c",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "내일 24/32는 2004년생 수비수 차례",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts.profile position DF, birth 2004/07/18"
+  },
+  {
+   "id": "cbfc7c3610",
+   "where": "1면 hero '오베르단' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "오베르단 (전북현대 MF, 2026시즌)",
+   "ref": {
+    "image": "player:20230043",
+    "desc": "오베르단"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20230043 전북현대 공식 선수 프로필 사진(2026), 이름·포지션만 적음"
+  },
+  {
+   "id": "94288958a0",
+   "where": "1면 hero '오베르단'",
+   "kind": "제목",
+   "risk": [],
+   "text": "오베르단 / 개막전부터 8월 1일 서울전까지 21경기를 모두 선발로 뛰고 일본으로 떠난 중원의 버팀목",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier first 2026-03-01 last 2026-08-01, apps 21 starts 21. 일본행은 J리그 발표"
+  },
+  {
+   "id": "626fb4bb92",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 1월 10일 포항 스틸러스에서 뛴 브라질 미드필더 오베르단을 영입했다고 발표했다.",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.01.10)",
+   "source_url": "https://isplus.com/article/view/isp202601100022",
+   "verdict": "일치",
+   "memo": "원문: 전북 구단은 10일 ... 오베르단을 영입. 포항 출신 브라질 MF 확인"
+  },
+  {
+   "id": "4cebaffcc7",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "서울전 엿새 뒤인 8월 7일 J리그 파지아노 오카야마가 오베르단의 완전 이적 영입을 발표했다.",
+   "grade": "보도",
+   "source_name": "J리그 (2026.08.07)",
+   "source_url": "https://www.jleague.jp/en/news/article/34593/",
+   "verdict": "일치",
+   "memo": "J리그 2026.08.07 permanent transfer from Jeonbuk 확인. 8.1 서울전(ctx)에서 엿새 뒤"
+  },
+  {
+   "id": "2be2b7e192",
+   "where": "2면 list '오베르단에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] K리그 첫해에 베스트11 · 2023년 포항에 입단해 K리그1 33경기 1골 2도움을 기록했고, 그해 K리그1 베스트11 미드필더로 뽑혔다. 2024년에도 베스트11 미드필더에 이름을 올렸다.",
+   "ref": {
+    "source_name": "OSEN (2023.12.04)",
+    "source_url": "https://osen.co.kr/article/G1112235085"
+   },
+   "grade": "보도",
+   "source_name": "OSEN (2023.12.04)",
+   "source_url": "https://osen.co.kr/article/G1112235085",
+   "verdict": "일치",
+   "memo": "OSEN 2023: K리그 데뷔 첫 시즌 베스트11 중앙 미드필더, 33경기 1골 2도움. OSEN 2024.11.29 중원 명단에 오베르단(포항)"
+  },
+  {
+   "id": "0989b1a59a",
+   "where": "2면 list '오베르단에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[2] 팀 K리그 팬 투표 1위 · 2025년 7월 뉴캐슬 유나이티드와의 쿠팡플레이 시리즈를 앞두고 열린 팀 K리그 팬 일레븐 투표에서 2만2,728표로 가장 많은 표를 받았다.",
+   "ref": {
+    "source_name": "경북매일 (2025.07.15)",
+    "source_url": "https://kbmaeil.com/article/20250715500296"
+   },
+   "grade": "보도",
+   "source_name": "경북매일 (2025.07.15)",
+   "source_url": "https://kbmaeil.com/article/20250715500296",
+   "verdict": "일치",
+   "memo": "원문: 뉴캐슬전 팬 일레븐 투표 오베르단 2만2천728표 최다 득표"
+  },
+  {
+   "id": "e077ec0445",
+   "where": "2면 list '오베르단에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[3] 트레이드로 전주에 왔다 · 전북은 유망주 수비수 진시우와 현금을 포항에 보내고 오베르단을 데려왔다. 주장 박진섭이 중국 저장으로, 한국영이 대구로 떠나 중원에 빈자리가 생긴 때였다.",
+   "ref": {
+    "source_name": "오마이뉴스 (2026.05.08)",
+    "source_url": "https://v.daum.net/v/XIufXmpX7F"
+   },
+   "grade": "보도",
+   "source_name": "오마이뉴스 (2026.05.08)",
+   "source_url": "https://v.daum.net/v/XIufXmpX7F",
+   "verdict": "일치",
+   "memo": "원문: 유망주 진시우와 현금 트레이드로 수혈 / '캡틴' 박진섭 중국 저장 이적, 한국영 자유계약으로 대구행"
+  },
+  {
+   "id": "aa5dd7700e",
+   "where": "2면 timeline '포항에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2023 포항 입단, 베스트11 · K리그1 33경기 1골 2도움. 데뷔 시즌에 베스트11 미드필더로 뽑혔다.",
+   "ref": {
+    "source_name": "OSEN (2023.12.04)",
+    "source_url": "https://osen.co.kr/article/G1112235085"
+   },
+   "grade": "보도",
+   "source_name": "OSEN (2023.12.04)",
+   "source_url": "https://osen.co.kr/article/G1112235085",
+   "verdict": "일치",
+   "memo": "데뷔 첫 시즌 베스트11, 33경기 1골 2도움 일치"
+  },
+  {
+   "id": "926391012c",
+   "where": "2면 timeline '포항에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2024 2년 연속 베스트11 · K리그1 35경기 3골 2도움으로 다시 베스트11 미드필더에 올랐다.",
+   "ref": {
+    "source_name": "OSEN (2024.11.29)",
+    "source_url": "https://osen.co.kr/article/G1112465864"
+   },
+   "grade": "보도",
+   "source_name": "OSEN (2024.11.29)",
+   "source_url": "https://osen.co.kr/article/G1112465864",
+   "verdict": "일치",
+   "memo": "2024 대상 베스트11 중원 명단 오베르단(포항). 35경기 3골 2도움은 K리그 선수 기록 2024 행"
+  },
+  {
+   "id": "639712878d",
+   "where": "2면 timeline '포항에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2025 포항에서 6골 · K리그1 31경기 6골. 포항 세 시즌 합계는 99경기 10골 4도움이다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230043"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230043",
+   "verdict": "일치",
+   "memo": "K리그 선수 기록 2025 포항 31경기 6골 0도움, 2023~2025 합 99경기 10골 4도움(일간스포츠 통산 99경기 10골 4도움과 일치)"
+  },
+  {
+   "id": "2947a72b34",
+   "where": "2면 timeline '포항에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01 전북 이적 · 1월 10일 전북이 영입을 발표했다.",
+   "ref": {
+    "source_name": "일간스포츠 (2026.01.10)",
+    "source_url": "https://isplus.com/article/view/isp202601100022"
+   },
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.01.10)",
+   "source_url": "https://isplus.com/article/view/isp202601100022",
+   "verdict": "일치",
+   "memo": "전북 구단은 10일 영입 발표"
+  },
+  {
+   "id": "b2d0871889",
+   "where": "2면 timeline '포항에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.08 파지아노 오카야마 · 8월 7일 오카야마가 완전 이적 영입을 발표했다. 등번호는 80번이다.",
+   "ref": {
+    "source_name": "J리그 (2026.08.07)",
+    "source_url": "https://www.jleague.jp/en/news/article/34593/"
+   },
+   "grade": "보도",
+   "source_name": "J리그 (2026.08.07)",
+   "source_url": "https://www.jleague.jp/en/news/article/34593/",
+   "verdict": "일치",
+   "memo": "J리그 발표 2026.08.07, No. 80, permanent transfer"
+  },
+  {
+   "id": "47d1ec2d12",
+   "where": "3면 article '5월 5일, 어린이날의 헤'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "5월 5일 전주월드컵경기장에서 열린 K리그1 12라운드 광주전.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 2026-05-05 round 12 홈 광주 venue 전주 월드컵"
+  },
+  {
+   "id": "dd01c7e8d9",
+   "where": "3면 article '5월 5일, 어린이날의 헤'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "오베르단은 전반 43분 머리로 시즌 첫 골을 넣었다.",
+   "grade": "보도",
+   "source_name": "오마이뉴스 (2026.05.08)",
+   "source_url": "https://v.daum.net/v/XIufXmpX7F",
+   "verdict": "일치",
+   "memo": "원문: 전반 43분 헤더로 시즌 첫 골"
+  },
+  {
+   "id": "cb6732137b",
+   "where": "3면 article '5월 5일, 어린이날의 헤'",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "전북은 4-0으로 이겼고, 한국프로축구연맹은 7일 오베르단을 12라운드 MVP로 뽑았다.",
+   "grade": "보도",
+   "source_name": "오마이뉴스 (2026.05.08)",
+   "source_url": "https://v.daum.net/v/XIufXmpX7F",
+   "verdict": "일치",
+   "memo": "원문: 4-0 대승, 연맹 7일 12라운드 MVP 발표. 스코어는 ctx 4-0과 일치"
+  },
+  {
+   "id": "e15706d809",
+   "where": "3면 article '5월 5일, 어린이날의 헤'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이 골이 올 시즌 오베르단의 유일한 리그 골이 됐다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.season goals 1"
+  },
+  {
+   "id": "af3fb7c801",
+   "where": "3면 box '반년 동안 쉬지 않은 자리'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "오베르단은 입단 때 전주성에서 팬들과 승리의 '오오렐레'를 외치고 싶다고 했다.",
+   "grade": "보도",
+   "source_name": "일간스포츠 (2026.01.10)",
+   "source_url": "https://isplus.com/article/view/isp202601100022",
+   "verdict": "일치",
+   "memo": "원문: 전주성에서 승리의 '오오렐레'를 팬들과 함께 외치고 싶다"
+  },
+  {
+   "id": "e9570a7e09",
+   "where": "3면 quiz '내일의 선수 24/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 힌트 3 / A. 리그 첫 출전은 3월 14일 광주 원정, 후반 41분 교체 투입이었다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "season_series.next.hint_facts.first_match 2026-03-14 3R 원정 광주 in 후반 41'"
+  },
+  {
+   "id": "53f65bb4e5",
+   "where": "4면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 오베르단이 K리그 데뷔 시즌인 2023년에 뽑힌 상은? / A. K리그1 베스트11 미드필더",
+   "grade": "보도",
+   "source_name": "OSEN (2023.12.04)",
+   "source_url": "https://osen.co.kr/article/G1112235085",
+   "verdict": "일치",
+   "memo": "2023 K리그 데뷔 첫 시즌 베스트11 중앙 미드필더"
+  }
+ ]
+}
