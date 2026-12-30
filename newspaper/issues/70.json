@@ -1,0 +1,1813 @@
+{
+ "no": 70,
+ "date": "2026-12-31",
+ "matchday_after": false,
+ "headline": "전남, 전북 수비수 이상명 영입 발표",
+ "summary": "전남 드래곤즈가 30일 전북 수비수 이상명 영입을 발표했다. 시즌결산 24/32는 66번 수비수 최우진. 올 시즌 K리그1 31경기에 나섰고, 10월 아시안게임 금메달 대표팀의 일원이었다.",
+ "strip": [
+  "K리그1 최종 5위 · 승점 55",
+  "이상명 전남 이적 발표 (12.30)",
+  "시즌결산 24/32 오늘의 선수 최우진"
+ ],
+ "pages": [
+  {
+   "tab": "종합",
+   "teaser": "",
+   "folio": "전주성 조간 제70호 · 2026.12.31",
+   "blocks": [
+    {
+     "type": "hero",
+     "span": 12,
+     "image": "player:20250159",
+     "kicker": "이적 발표 · 12월 30일",
+     "title": "이상명, 전남으로 간다",
+     "dek": "천안에서 프로에 데뷔하고 전주에서 K리그1 7경기를 뛴 측면 수비수가 전남으로 떠난다",
+     "caption": "이상명 (전북현대 DF, 2026시즌)",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "전남 드래곤즈가 30일 전북 수비수 이상명을 영입했다고 발표했다. 미드필더 한종무, 구단 유스 출신 골키퍼 김현석과 함께 알린 포지션별 보강이다.",
+      "이상명은 2025년 천안시티FC에서 프로에 데뷔해 첫해 K리그2 33경기 2도움을 기록했다. 전북은 올해 1월 12일 그를 N팀으로 영입했고, 이상명은 올 시즌 K리그1 7경기에 나서 321분을 뛰었다.",
+      "전남은 키 182cm의 이상명이 측면 수비수이면서 센터백까지 맡을 수 있어 수비진 운용의 폭을 넓혀 줄 것으로 기대한다고 밝혔다. 계약 형태는 발표되지 않았다. 이상명은 \"그라운드 위에서 실력으로 증명하고 싶다\"고 말했다.",
+      "2면부터는 시즌결산 24번째 선수, 아시안게임 금메달 대표팀의 수비수 최우진 이야기다."
+     ],
+     "rule_top": false,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "index",
+     "span": 4,
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "숫자로 본 이상명",
+     "items": [
+      {
+       "value": "33경기",
+       "label": "2025 천안 K리그2 출전 (2도움)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "7경기",
+       "label": "2026 전북 K리그1 출전 (선발 4)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "321분",
+       "label": "2026 K리그1 출전 시간",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "4승 2무 1패",
+       "label": "그가 뛴 리그 경기의 전북 성적",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "경과",
+     "title": "천안에서 전주성, 그리고 전남",
+     "items": [
+      {
+       "date": "2025",
+       "title": "천안에서 프로 데뷔",
+       "text": "첫해 K리그2 33경기 2도움.",
+       "source_name": "K리그 선수 기록",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.01.12",
+       "title": "전북 N팀 입단",
+       "text": "전북이 천안의 이상명과 최진웅을 N팀으로 함께 영입했다.",
+       "source_name": "전북일보 (2026.01.12)",
+       "source_url": "https://www.jjan.kr/article/20260112500288",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.04.26",
+       "title": "K리그1 첫 경기",
+       "text": "홈 포항전 교체 출전. 전북이 3-2로 이겼다.",
+       "source_name": "K리그 데이터포털",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.10.24",
+       "title": "마지막 리그 경기",
+       "text": "안양 원정에 선발로 나섰다. 1-1 무승부.",
+       "source_name": "K리그 데이터포털",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.12.30",
+       "title": "전남 영입 발표",
+       "text": "전남이 한종무, 김현석과 함께 영입을 발표했다.",
+       "state": "hot",
+       "source_name": "마이데일리 (2026.12.30)",
+       "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+       "tag": null,
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 24/32",
+   "teaser": "66번 최우진, 올 시즌 K리그1 31경기 1골",
+   "folio": "시즌결산 24/32 · 최우진",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "variant": "lead",
+     "kicker": "시즌결산 24/32 · WOOJIN CHOI",
+     "title": "최우진",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "어제 퀴즈의 정답은 최우진이다. 시즌결산 스물네 번째 선수다.",
+      "2004년생 수비수 최우진은 올 시즌 K리그1 31경기에 나서 2,205분을 뛰었다. 선발은 23경기였고 1골을 넣었다. 3월 14일 광주 원정에서 교체로 첫 경기를 뛰었고, 12월 6일 인천과의 최종전에도 선발로 나섰다.",
+      "전북은 2025년 2월 인천 유나이티드에서 뛰던 최우진을 영입했다. 2023년 인천에서 프로에 데뷔해 두 시즌 동안 K리그1 31경기 1골 5도움을 기록한 선수다.",
+      "올해 7월에는 이민성 감독이 이끄는 아시안게임 남자 대표팀 23명에 뽑혔다. 한국은 10월 3일 결승에서 일본을 1-0으로 꺾고 금메달을 땄다."
+     ],
+     "rule_top": false,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "photo",
+     "span": 4,
+     "image": "commons:최우진:260411-1",
+     "caption": "자료 사진 · 최우진 경기 사진 (2026.04.11 FC 서울 vs 전북)",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "figs",
+     "span": 12,
+     "rule_top": true,
+     "title": "최우진의 2026 리그",
+     "items": [
+      {
+       "value": "31경기",
+       "label": "K리그1 출전 (선발 23)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "2,205분",
+       "label": "출전 시간 (경기당 71.1분)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "87.6%",
+       "label": "패스 성공률 (성공 865 · 실패 122)",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "value": "173회",
+       "label": "볼 획득",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 · 몰랐던 사실",
+   "teaser": "고교 시절 윙어, 홍명보호 발탁, 아시안게임 금메달",
+   "folio": "시즌결산 24/32 · 몰랐던 사실",
+   "blocks": [
+    {
+     "type": "list",
+     "span": 7,
+     "kicker": "몰랐던 사실 3가지",
+     "title": "최우진에 대해 몰랐던 것",
+     "items": [
+      {
+       "tag": "1",
+       "title": "고교 때까지는 윙어",
+       "text": "전북은 영입 당시 최우진이 고교 시절까지 윙어로 뛰었다고 소개했다. 빠른 발과 돌파, 강한 왼발이 장점으로 꼽혔다.",
+       "source_name": "머니투데이 (2025.02.01)",
+       "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "2",
+       "title": "스무 살에 홍명보호",
+       "text": "인천에서 뛰던 2024년 8월, 북중미 월드컵 아시아 3차 예선을 앞둔 홍명보 감독의 대표팀 명단에 이름을 올렸다.",
+       "source_name": "머니투데이 (2025.02.01)",
+       "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "tag": "3",
+       "title": "아시안게임 금메달 대표팀",
+       "text": "7월 9일 발표된 아시안게임 남자 대표팀 23명에 전북 소속 수비수로 뽑혔다. 한국은 결승에서 일본을 이기고 대회 사상 처음 4회 연속 금메달을 땄다.",
+       "source_name": "SBS (2026.07.09) · 뉴시스 (2026.10.03)",
+       "source_url": "https://www.newsis.com/view/NISX20261003_0003813682",
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "cutout",
+     "span": 5,
+     "image": "player:20230029",
+     "big": "金",
+     "paragraphs": [
+      "2026 아시안게임",
+      "남자 대표팀 23명",
+      "결승 일본전 1-0"
+     ],
+     "caption": "최우진",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "경력",
+     "title": "인천에서 전주성, 그리고 나고야",
+     "items": [
+      {
+       "date": "2023",
+       "title": "인천에서 프로 데뷔",
+       "text": "K리그1 5경기 1골 1도움.",
+       "source_name": "K리그 선수 기록",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230029",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2024",
+       "title": "주전과 대표팀",
+       "text": "K리그1 26경기 4도움. 8월 A대표팀 명단에 들었다.",
+       "source_name": "머니투데이 (2025.02.01)",
+       "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2025.02",
+       "title": "전북 이적",
+       "text": "이적 첫해 K리그1 12경기 1도움. 전북은 이 시즌 K리그1 정상에 올랐다.",
+       "source_name": "뉴시스 (2025.11.28)",
+       "source_url": "https://mobile.newsis.com/view/NISX20251128_0003420928",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.07",
+       "title": "아시안게임 대표 선발",
+       "text": "이민성 감독의 남자 대표팀 23명에 수비수로 뽑혔다.",
+       "source_name": "SBS (2026.07.09)",
+       "source_url": "https://sports.news.nate.com/view/20260709n13508",
+       "tag": null,
+       "label": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "date": "2026.10.03",
+       "title": "금메달",
+       "text": "결승에서 일본을 1-0으로 꺾었다. 남자 축구 4회 연속 우승이다.",
+       "state": "hot",
+       "source_name": "뉴시스 (2026.10.03)",
+       "source_url": "https://www.newsis.com/view/NISX20261003_0003813682",
+       "tag": null,
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "시즌결산 · 측면",
+   "teaser": "부천 원정 추격골, 가장 바빴던 시간, 내일의 선수 힌트",
+   "folio": "시즌결산 24/32 · 측면",
+   "blocks": [
+    {
+     "type": "article",
+     "span": 8,
+     "kicker": "시즌의 장면",
+     "title": "8월 16일, 부천에서 넣은 추격골",
+     "byline": "전주성 조간 편집부",
+     "paragraphs": [
+      "8월 16일 부천종합운동장에서 열린 K리그1 23라운드 부천전. 전북은 0-3으로 끌려가고 있었다.",
+      "후반 14분 최우진이 강한 왼발 슈팅으로 추격골을 넣었다. 올 시즌 그의 유일한 리그 골이다. 후반 34분 교체로 들어간 박지수가 한 골을 더 넣었지만 경기는 2-3으로 끝났다.",
+      "최우진은 이날 선발로 나서 교체 없이 끝까지 뛰었다. 올 시즌 그가 때린 리그 슈팅 8개 가운데 골이 된 것은 이 하나다."
+     ],
+     "rule_top": false,
+     "variant": null,
+     "dek": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "cutout",
+     "span": 4,
+     "image": "player:20140143",
+     "big": "165",
+     "paragraphs": [
+      "최우진이 가장 많이",
+      "패스를 보낸 동료",
+      "받은 패스도 1위 207"
+     ],
+     "caption": "김영빈",
+     "rule_top": false,
+     "variant": null,
+     "kicker": null,
+     "title": null,
+     "dek": null,
+     "byline": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "bars",
+     "span": 6,
+     "rule_top": true,
+     "title": "숫자 놀이 · 가장 바빴던 시간은 전반 30~45분",
+     "items": [
+      {
+       "label": "0-15분",
+       "value": 237,
+       "text": "237회",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "15-30분",
+       "value": 228,
+       "text": "228회",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "30-45분",
+       "value": 274,
+       "text": "274회",
+       "state": "hot",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "45-60분",
+       "value": 230,
+       "text": "230회",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "60-75분",
+       "value": 223,
+       "text": "223회",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "75-90분",
+       "value": 219,
+       "text": "219회",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그1 31경기에서 기록된 플레이 수(추가시간 제외)",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "table",
+     "span": 6,
+     "rule_top": true,
+     "title": "수비수 최우진 (31경기 합계)",
+     "items": [
+      {
+       "label": "패스",
+       "value": "성공 865 · 실패 122",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "볼 획득",
+       "value": "173회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "클리어링",
+       "value": "50회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "패스 차단",
+       "value": "44회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "슈팅 막음",
+       "value": "40회",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "경고",
+       "value": "2장",
+       "tag": null,
+       "title": null,
+       "text": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "bars",
+     "span": 12,
+     "rule_top": true,
+     "title": "뛴 경기와 안 뛴 경기의 팀 성적",
+     "items": [
+      {
+       "label": "최우진 출전 31경기",
+       "value": 1.39,
+       "text": "11승 10무 10패 · 경기당 승점 1.39",
+       "state": "green",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "source_name": null,
+       "source_url": null
+      },
+      {
+       "label": "결장 7경기",
+       "value": 1.29,
+       "text": "2승 3무 2패 · 경기당 승점 1.29",
+       "tag": null,
+       "title": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null
+      }
+     ],
+     "caption": "K리그1 38경기 기준. 결장 경기는 7경기로 표본이 작다.",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "기자 수첩",
+     "title": "금메달을 걸고 돌아온 스물두 살",
+     "variant": "dark",
+     "paragraphs": [
+      "최우진은 전북 2년 차에 리그 출전을 12경기에서 31경기로 늘렸다. 3월에는 교체로 시작했지만 시즌 마지막 일곱 경기는 모두 선발이었다.",
+      "그 사이 아시안게임 금메달도 목에 걸었다. 내년이면 전북 3년 차. 벤투 감독이 측면에 누구를 세울지 정할 때 그의 이름이 빠지기는 어렵다."
+     ],
+     "dek": null,
+     "byline": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "quote",
+     "span": 12,
+     "rule_top": true,
+     "title": "윙어로 자라 풀백이 된 왼발이 나고야에서 금메달을 걸고 전주로 돌아왔다.",
+     "byline": "한 줄 만평 · 전주성 조간",
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "quiz",
+     "span": 12,
+     "rule_top": true,
+     "title": "내일의 선수 25/32 · 누구일까요?",
+     "items": [
+      {
+       "title": "힌트 1",
+       "text": "1998년에 태어난 공격수다. 키는 173cm다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "힌트 2",
+       "text": "올 시즌 K리그1 34경기에 나서 8골을 넣었다. 선발은 16경기였다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "힌트 3",
+       "text": "리그 첫 출전은 3월 1일 부천과의 홈 개막전, 후반 시작과 함께 교체 투입이었다.",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "정답",
+       "text": "내일 아침 조간에서. 에버그린 댓글로 먼저 맞혀 보세요",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  },
+  {
+   "tab": "인앤아웃",
+   "teaser": "이번 겨울 들어온 사람, 나간 사람",
+   "folio": "인앤아웃 · 이번 겨울 이적시장",
+   "blocks": [
+    {
+     "type": "inout",
+     "span": 12,
+     "kicker": "인앤아웃",
+     "title": "2026-27 겨울 이적시장",
+     "groups": [
+      {
+       "label": "선수",
+       "in": [
+        {
+         "name": "서재민",
+         "pos": "MF",
+         "club": "인천",
+         "how": "이적",
+         "basis": "오피셜",
+         "outlet": "풋볼리스트",
+         "url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+         "note": null,
+         "date": "12.26",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "김영환",
+         "pos": "MF",
+         "club": "인천",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "네이버 스포츠",
+         "url": "https://m.sports.naver.com/kfootball/article/666/0000111564",
+         "note": null,
+         "date": "12.31",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "진태호",
+         "pos": "MF",
+         "club": "용인FC",
+         "how": "임대 복귀",
+         "basis": "계약",
+         "outlet": "포포투",
+         "url": "https://m.sports.naver.com/kfootball/article/411/0000084269",
+         "note": null,
+         "date": "12.31",
+         "plan": false,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "연제운",
+         "pos": "DF",
+         "club": "강원FC",
+         "how": "이적",
+         "basis": "오피셜",
+         "outlet": "포포투",
+         "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102919",
+         "note": null,
+         "date": "12.28",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "이상명",
+         "pos": "DF",
+         "club": "전남 드래곤즈",
+         "how": "이적",
+         "basis": "오피셜",
+         "outlet": "마이데일리",
+         "url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+         "note": "전남 발표, 계약 형태 미공개",
+         "date": "12.30",
+         "plan": false,
+         "fresh": true
+        },
+        {
+         "name": "모따",
+         "pos": "FW",
+         "club": "FC안양",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "기티스",
+         "pos": "FW",
+         "club": "제주SK",
+         "how": "임대 종료",
+         "basis": "계약",
+         "outlet": "전북일보",
+         "url": "https://www.jjan.kr/article/20261204500056",
+         "note": null,
+         "date": "12.31",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "콤파뇨",
+         "pos": "FW",
+         "club": null,
+         "how": "계약 만료",
+         "basis": "계약",
+         "outlet": "스포티비뉴스",
+         "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
+         "note": "재계약 없이 결별 보도",
+         "date": "12.31",
+         "plan": false,
+         "fresh": false
+        }
+       ]
+      },
+      {
+       "label": "감독·코치진",
+       "in": [
+        {
+         "name": "파울루 벤투",
+         "pos": "감독",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "뉴시스",
+         "url": "https://newsis.com/view/NISX20261210_0003904169",
+         "note": "2028년까지 2년 계약",
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "히카르도 페레즈",
+         "pos": "수석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "티아고 마이아",
+         "pos": "전력분석코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "비토르 실베스트르",
+         "pos": "GK코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        },
+        {
+         "name": "누누 마티아스",
+         "pos": "피지컬코치",
+         "club": null,
+         "how": "선임",
+         "basis": "오피셜",
+         "outlet": "재경일보",
+         "url": "https://news.jkn.co.kr/post/1160565",
+         "note": null,
+         "date": "12.10",
+         "plan": false,
+         "fresh": false
+        }
+       ],
+       "out": [
+        {
+         "name": "정정용",
+         "pos": "감독",
+         "club": null,
+         "how": "결별",
+         "basis": "오피셜",
+         "outlet": "일간스포츠",
+         "url": "https://isplus.com/article/view/isp202612080170",
+         "note": "상호 합의",
+         "date": "12.8",
+         "plan": false,
+         "fresh": false
+        }
+       ]
+      }
+     ],
+     "dek": "구단의 공식 발표와 계약 종료를 날짜순으로 적었다.",
+     "caption": "임대나 계약이 끝나는 선수는 구단이 따로 발표하지 않는 일이 많아 계약이 끝나는 날로 적었다. 계약 만료는 재계약하지 않는다는 보도가 나온 선수만 넣었다. 매체 이름을 누르면 원문이 열린다.",
+     "rule_top": false,
+     "variant": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "big": null,
+     "chart": null,
+     "items": null,
+     "profile": null
+    },
+    {
+     "type": "timeline",
+     "span": 12,
+     "rule_top": true,
+     "kicker": "새로 나온 이적 소식",
+     "title": "어제와 오늘 나온 이야기",
+     "items": [
+      {
+       "date": "12.30",
+       "tag": "오피셜",
+       "title": "전남, 전북 수비수 이상명 영입 발표",
+       "text": "전남이 30일 한종무, 김현석과 함께 이상명 영입을 발표했다. 계약 형태는 기사에 나오지 않는다.",
+       "source_name": "마이데일리",
+       "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+       "state": "hot",
+       "label": null,
+       "value": null
+      }
+     ],
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "quiz",
+     "span": 12,
+     "title": "오늘의 퀴즈",
+     "items": [
+      {
+       "title": "1. 30일 이상명 영입을 발표한 팀은?",
+       "text": "전남 드래곤즈",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "2. 최우진이 뽑힌 아시안게임 대표팀은 결승에서 누구를 이겼을까?",
+       "text": "일본 (1-0)",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      },
+      {
+       "title": "3. 최우진의 올 시즌 유일한 리그 골은 어느 팀을 상대로?",
+       "text": "8월 16일 부천 원정",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "source_name": null,
+       "source_url": null,
+       "value": null
+      }
+     ],
+     "rule_top": true,
+     "variant": null,
+     "kicker": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    },
+    {
+     "type": "box",
+     "span": 12,
+     "kicker": "출처",
+     "title": "오늘 호 출처 모음",
+     "items": [
+      {
+       "title": "전남, 이상명 영입 발표",
+       "text": "마이데일리 (2026.12.30)",
+       "source_name": "마이데일리",
+       "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "전북, 이상명 N팀 영입",
+       "text": "전북일보 (2026.01.12)",
+       "source_name": "전북일보",
+       "source_url": "https://www.jjan.kr/article/20260112500288",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "이상명 시즌별 기록",
+       "text": "K리그 공식 선수 기록",
+       "source_name": "K리그",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "최우진 프로필과 시즌별 기록",
+       "text": "K리그 공식 선수 기록",
+       "source_name": "K리그",
+       "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230029",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "최우진 전북 이적, 고교 시절 윙어, 대표팀 발탁",
+       "text": "머니투데이 (2025.02.01)",
+       "source_name": "머니투데이",
+       "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "아시안게임 남자 대표팀 23명 명단",
+       "text": "SBS (2026.07.09)",
+       "source_name": "SBS",
+       "source_url": "https://sports.news.nate.com/view/20260709n13508",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "아시안게임 결승 일본전 1-0, 4연패",
+       "text": "뉴시스 (2026.10.03)",
+       "source_name": "뉴시스",
+       "source_url": "https://www.newsis.com/view/NISX20261003_0003813682",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "8월 16일 부천전 리뷰",
+       "text": "머니투데이 (2026.08.16)",
+       "source_name": "머니투데이",
+       "source_url": "https://www.mt.co.kr/sports/2026/08/16/2026081618290277922",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "2025시즌 K리그1 챔피언 전북",
+       "text": "뉴시스 (2025.11.28)",
+       "source_name": "뉴시스",
+       "source_url": "https://mobile.newsis.com/view/NISX20251128_0003420928",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      },
+      {
+       "title": "경기·선수 기록",
+       "text": "K리그 데이터포털",
+       "source_name": "K리그 데이터포털",
+       "source_url": "https://data.kleague.com",
+       "tag": null,
+       "label": null,
+       "date": null,
+       "state": null,
+       "value": null
+      }
+     ],
+     "rule_top": true,
+     "variant": null,
+     "dek": null,
+     "byline": null,
+     "paragraphs": null,
+     "image": null,
+     "caption": null,
+     "big": null,
+     "chart": null,
+     "profile": null
+    }
+   ]
+  }
+ ],
+ "assets": {
+  "player:20250159": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20250159.png",
+   "alt": "이상명",
+   "back_no": 24,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20230029": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20230029.png",
+   "alt": "최우진",
+   "back_no": 66,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  },
+  "player:20140143": {
+   "src": "https://jbhd-upload-file.s3.ap-northeast-2.amazonaws.com/images/player/2026/20140143.png",
+   "alt": "김영빈",
+   "back_no": 2,
+   "credit": "사진 전북현대 공식 선수 프로필"
+  }
+ },
+ "data": {
+  "standings": [
+   {
+    "team": "FC 서울",
+    "short": "서울",
+    "p": 38,
+    "w": 22,
+    "d": 8,
+    "l": 8,
+    "gf": 68,
+    "ga": 34,
+    "pts": 74,
+    "rank": 1,
+    "gd": 34
+   },
+   {
+    "team": "대전 하나",
+    "short": "대전",
+    "p": 38,
+    "w": 16,
+    "d": 11,
+    "l": 11,
+    "gf": 62,
+    "ga": 47,
+    "pts": 59,
+    "rank": 2,
+    "gd": 15
+   },
+   {
+    "team": "울산 HD",
+    "short": "울산",
+    "p": 38,
+    "w": 17,
+    "d": 6,
+    "l": 15,
+    "gf": 59,
+    "ga": 56,
+    "pts": 57,
+    "rank": 3,
+    "gd": 3
+   },
+   {
+    "team": "강원 FC",
+    "short": "강원",
+    "p": 38,
+    "w": 13,
+    "d": 16,
+    "l": 9,
+    "gf": 50,
+    "ga": 39,
+    "pts": 55,
+    "rank": 4,
+    "gd": 11
+   },
+   {
+    "team": "전북 현대",
+    "short": "전북",
+    "p": 38,
+    "w": 14,
+    "d": 13,
+    "l": 11,
+    "gf": 49,
+    "ga": 39,
+    "pts": 55,
+    "rank": 5,
+    "gd": 10
+   },
+   {
+    "team": "제주 SK",
+    "short": "제주",
+    "p": 38,
+    "w": 14,
+    "d": 12,
+    "l": 12,
+    "gf": 45,
+    "ga": 40,
+    "pts": 54,
+    "rank": 6,
+    "gd": 5
+   },
+   {
+    "team": "FC 안양",
+    "short": "안양",
+    "p": 38,
+    "w": 13,
+    "d": 14,
+    "l": 11,
+    "gf": 45,
+    "ga": 51,
+    "pts": 53,
+    "rank": 7,
+    "gd": -6
+   },
+   {
+    "team": "인천 유나이티드",
+    "short": "인천",
+    "p": 38,
+    "w": 14,
+    "d": 10,
+    "l": 14,
+    "gf": 48,
+    "ga": 44,
+    "pts": 52,
+    "rank": 8,
+    "gd": 4
+   },
+   {
+    "team": "포항 스틸러스",
+    "short": "포항",
+    "p": 38,
+    "w": 11,
+    "d": 12,
+    "l": 15,
+    "gf": 37,
+    "ga": 51,
+    "pts": 45,
+    "rank": 9,
+    "gd": -14
+   },
+   {
+    "team": "김천 상무",
+    "short": "김천",
+    "p": 38,
+    "w": 8,
+    "d": 20,
+    "l": 10,
+    "gf": 41,
+    "ga": 45,
+    "pts": 44,
+    "rank": 10,
+    "gd": -4
+   },
+   {
+    "team": "부천 FC",
+    "short": "부천",
+    "p": 38,
+    "w": 7,
+    "d": 12,
+    "l": 19,
+    "gf": 38,
+    "ga": 60,
+    "pts": 33,
+    "rank": 11,
+    "gd": -22
+   },
+   {
+    "team": "광주 FC",
+    "short": "광주",
+    "p": 38,
+    "w": 5,
+    "d": 14,
+    "l": 19,
+    "gf": 40,
+    "ga": 76,
+    "pts": 29,
+    "rank": 12,
+    "gd": -36
+   }
+  ],
+  "games_left_to_split": 0,
+  "jeonbuk": {
+   "rank": 5,
+   "pts": 55,
+   "w": 14,
+   "d": 13,
+   "l": 11,
+   "gf": 49,
+   "ga": 39
+  },
+  "form": [
+   {
+    "r": "L",
+    "label": "대전 1-2"
+   },
+   {
+    "r": "W",
+    "label": "제주 3-2"
+   },
+   {
+    "r": "D",
+    "label": "안양 1-1"
+   },
+   {
+    "r": "D",
+    "label": "대전 0-0"
+   },
+   {
+    "r": "L",
+    "label": "강원 2-3"
+   },
+   {
+    "r": "L",
+    "label": "서울 0-1"
+   },
+   {
+    "r": "W",
+    "label": "울산 2-1"
+   },
+   {
+    "r": "W",
+    "label": "인천 2-1"
+   }
+  ],
+  "form_note": "K리그1 기준.",
+  "next": null,
+  "last": {
+   "game_id": "228",
+   "date": "2026-12-06",
+   "round": 38,
+   "home": "전북",
+   "away": "인천",
+   "venue": "전주 월드컵",
+   "attendance": 8008,
+   "comp": "K리그1 38R",
+   "score": [
+    2,
+    1
+   ],
+   "date_label": "12월 6일(일)",
+   "weather": "흐리고 비",
+   "referee": "김종혁",
+   "managers": {
+    "home": "정정용",
+    "away": "윤정환"
+   },
+   "shots": [
+    [
+     "A",
+     1,
+     6,
+     "MST",
+     94.3,
+     50.0
+    ],
+    [
+     "H",
+     1,
+     11,
+     "GL",
+     93.7,
+     55.2
+    ],
+    [
+     "H",
+     1,
+     18,
+     "MST",
+     80.6,
+     27.3
+    ],
+    [
+     "A",
+     1,
+     29,
+     "MST",
+     89.6,
+     46.3
+    ],
+    [
+     "H",
+     1,
+     34,
+     "AST",
+     88.2,
+     34.7
+    ],
+    [
+     "H",
+     1,
+     36,
+     "BT",
+     87.1,
+     59.3
+    ],
+    [
+     "H",
+     1,
+     38,
+     "AST",
+     89.7,
+     49.6
+    ],
+    [
+     "H",
+     1,
+     39,
+     "AST",
+     77.2,
+     47.3
+    ],
+    [
+     "H",
+     1,
+     40,
+     "MST",
+     83.4,
+     55.2
+    ],
+    [
+     "A",
+     1,
+     41,
+     "BT",
+     90.2,
+     32.7
+    ],
+    [
+     "A",
+     1,
+     44,
+     "MST",
+     94.4,
+     42.9
+    ],
+    [
+     "A",
+     2,
+     53,
+     "MST",
+     90.3,
+     58.7
+    ],
+    [
+     "A",
+     2,
+     55,
+     "MST",
+     85.4,
+     36.2
+    ],
+    [
+     "A",
+     2,
+     56,
+     "AST",
+     84.6,
+     68.1
+    ],
+    [
+     "H",
+     2,
+     64,
+     "MST",
+     90.7,
+     48.7
+    ],
+    [
+     "H",
+     2,
+     70,
+     "MST",
+     91.9,
+     72.2
+    ],
+    [
+     "H",
+     2,
+     71,
+     "MST",
+     88.3,
+     27.8
+    ],
+    [
+     "A",
+     2,
+     73,
+     "AST",
+     79.5,
+     62.2
+    ],
+    [
+     "H",
+     2,
+     76,
+     "MST",
+     93.0,
+     47.8
+    ],
+    [
+     "A",
+     2,
+     77,
+     "AST",
+     90.4,
+     28.0
+    ],
+    [
+     "A",
+     2,
+     78,
+     "BT",
+     76.2,
+     64.3
+    ],
+    [
+     "A",
+     2,
+     78,
+     "AST",
+     78.7,
+     24.7
+    ],
+    [
+     "A",
+     2,
+     86,
+     "GL",
+     93.4,
+     41.2
+    ],
+    [
+     "H",
+     2,
+     87,
+     "AST",
+     89.2,
+     54.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "AST",
+     83.6,
+     49.1
+    ],
+    [
+     "H",
+     2,
+     91,
+     "MST",
+     93.7,
+     51.7
+    ],
+    [
+     "A",
+     2,
+     92,
+     "AST",
+     94.3,
+     30.3
+    ],
+    [
+     "A",
+     2,
+     93,
+     "MST",
+     82.9,
+     40.2
+    ],
+    [
+     "H",
+     2,
+     94,
+     "GL",
+     89.7,
+     46.6
+    ]
+   ],
+   "goals": [
+    {
+     "side": "H",
+     "player": "전병관",
+     "label": "12'",
+     "minute": 12,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "A",
+     "player": "페리어",
+     "label": "87'",
+     "minute": 87,
+     "pk": false,
+     "og": false
+    },
+    {
+     "side": "H",
+     "player": "모따",
+     "label": "90+5'",
+     "minute": 94,
+     "pk": false,
+     "og": false
+    }
+   ],
+   "compare": [
+    [
+     "슈팅",
+     15,
+     14
+    ],
+    [
+     "유효슈팅",
+     7,
+     6
+    ],
+    [
+     "패스 성공",
+     251,
+     361
+    ],
+    [
+     "패스 성공률",
+     79.9,
+     87.6,
+     "%"
+    ],
+    [
+     "크로스 성공",
+     6,
+     8
+    ],
+    [
+     "반칙",
+     6,
+     7
+    ],
+    [
+     "경고",
+     4,
+     1
+    ]
+   ]
+  },
+  "upcoming_league": []
+ },
+ "series": {
+  "kind": "season",
+  "seq": 24,
+  "n": 9,
+  "total": 32,
+  "player": "최우진",
+  "player_id": "20230029",
+  "lead": false
+ }
+}

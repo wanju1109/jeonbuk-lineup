@@ -1,0 +1,570 @@
+{
+ "no": 70,
+ "date": "2026-12-31",
+ "rows": [
+  {
+   "id": "6af2a135e5",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전남, 전북 수비수 이상명 영입 발표",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "6ff406d8f1",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전남 드래곤즈가 30일 전북 수비수 이상명 영입을 발표했다. 시즌결산 24/32는 66번 수비수 최우진. 올 시즌 K리그1 31경기에 나섰고, 10월 아시안게임 금메달 대표팀의 일원이었다.",
+   "grade": "보도",
+   "source_name": "마이데일리 · SBS",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "30일 이상명 영입 발표(마이데일리), 최우진 31경기 ctx dossier, AG 대표 23명 SBS 7.9·금메달 뉴시스 10.3"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "ctx data.standings",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "전북 5위 승점 55"
+  },
+  {
+   "id": "f3fdd4e8e0",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이상명 전남 이적 발표 (12.30)",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "49771d7bb9",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 24/32 오늘의 선수 최우진",
+   "grade": "기록",
+   "source_name": "ctx season_series",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "seq 24/32 최우진"
+  },
+  {
+   "id": "09302b80ba",
+   "where": "1면 hero '이상명, 전남으로 간다' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "이상명 (전북현대 DF, 2026시즌)",
+   "ref": {
+    "image": "player:20250159",
+    "desc": "이상명"
+   },
+   "grade": "사진정보",
+   "source_name": "photo_catalog",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "player:20250159 이상명 DF 전북 프로필"
+  },
+  {
+   "id": "7c2d837ed9",
+   "where": "1면 hero '이상명, 전남으로 간다'",
+   "kind": "제목",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이상명, 전남으로 간다 / 천안에서 프로에 데뷔하고 전주에서 K리그1 7경기를 뛴 측면 수비수가 전남으로 떠난다",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "68ba394e87",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전남 드래곤즈가 30일 전북 수비수 이상명을 영입했다고 발표했다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "95ca7ef119",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "미드필더 한종무, 구단 유스 출신 골키퍼 김현석과 함께 알린 포지션별 보강이다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "49a84214af",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "이상명은 2025년 천안시티FC에서 프로에 데뷔해 첫해 K리그2 33경기 2도움을 기록했다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "b7e1599099",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 올해 1월 12일 그를 N팀으로 영입했고, 이상명은 올 시즌 K리그1 7경기에 나서 321분을 뛰었다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "1월 12일 N팀 영입은 전북일보(2026.01.12) 원문, K리그1 7경기는 마이데일리·K리그 선수 기록, 321분은 K리그 데이터포털 dossier"
+  },
+  {
+   "id": "7c084c3220",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 형태는 발표되지 않았다.",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "650ca1335a",
+   "where": "1면 figs '숫자로 본 이상명'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025 천안 K리그2 출전 (2도움) · 33경기",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "a0be112b1e",
+   "where": "1면 timeline '천안에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2025 천안에서 프로 데뷔 · 첫해 K리그2 33경기 2도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "2f66b6f6ec",
+   "where": "1면 timeline '천안에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01.12 전북 N팀 입단 · 전북이 천안의 이상명과 최진웅을 N팀으로 함께 영입했다.",
+   "ref": {
+    "source_name": "전북일보 (2026.01.12)",
+    "source_url": "https://www.jjan.kr/article/20260112500288"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 (2026.01.12)",
+   "source_url": "https://www.jjan.kr/article/20260112500288",
+   "verdict": "일치",
+   "memo": "12일 N팀에 천안 데뷔 수비수 이상명·최진웅 동시 영입 원문 확인"
+  },
+  {
+   "id": "a6d33d027c",
+   "where": "1면 timeline '천안에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.04.26 K리그1 첫 경기 · 홈 포항전 교체 출전. 전북이 3-2로 이겼다.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 dossier",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "이상명 first 2026-04-26 포항 홈 3-2 승 교체"
+  },
+  {
+   "id": "aaf9cdb4ce",
+   "where": "1면 timeline '천안에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.10.24 마지막 리그 경기 · 안양 원정에 선발로 나섰다. 1-1 무승부.",
+   "ref": {
+    "source_name": "K리그 데이터포털",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20250159"
+   },
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 dossier",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "last 2026-10-24 안양 원정 선발 1-1"
+  },
+  {
+   "id": "66c99d0b9d",
+   "where": "1면 timeline '천안에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.12.30 전남 영입 발표 · 전남이 한종무, 김현석과 함께 영입을 발표했다.",
+   "ref": {
+    "source_name": "마이데일리 (2026.12.30)",
+    "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854"
+   },
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "ae369d60aa",
+   "where": "2면 article '최우진'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "3월 14일 광주 원정에서 교체로 첫 경기를 뛰었고, 12월 6일 인천과의 최종전에도 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "ctx season_series.dossier",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "first 2026-03-14 광주 원정 교체 후반41', 12-06 인천 선발"
+  },
+  {
+   "id": "30408cfd10",
+   "where": "2면 article '최우진'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북은 2025년 2월 인천 유나이티드에서 뛰던 최우진을 영입했다.",
+   "grade": "보도",
+   "source_name": "머니투데이 (2025.02.01)",
+   "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+   "verdict": "일치",
+   "memo": "인천 구단 1일 전북 이적 발표, 기사 2025.02.01"
+  },
+  {
+   "id": "6587070596",
+   "where": "2면 article '최우진'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2023년 인천에서 프로에 데뷔해 두 시즌 동안 K리그1 31경기 1골 5도움을 기록한 선수다.",
+   "grade": "보도",
+   "source_name": "머니투데이 (2025.02.01)",
+   "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+   "verdict": "일치",
+   "memo": "2023 인천 데뷔, K리그 31경기 1골 5도움. K리그 기록 2023·2024 인천 5+26경기 1골 5도움으로 재확인"
+  },
+  {
+   "id": "16c16d4746",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 최우진 경기 사진 (2026.04.11 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:최우진:260411-1",
+    "desc": "최우진 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc: 최우진 경기 사진. 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "cce4d9cc46",
+   "where": "3면 list '최우진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 고교 때까지는 윙어 · 전북은 영입 당시 최우진이 고교 시절까지 윙어로 뛰었다고 소개했다. 빠른 발과 돌파, 강한 왼발이 장점으로 꼽혔다.",
+   "ref": {
+    "source_name": "머니투데이 (2025.02.01)",
+    "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이 (2025.02.01)",
+   "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+   "verdict": "일치",
+   "memo": "전북 구단 발표 '고교 시절까지 윙어', 빠른 스피드·저돌적 돌파·정확하고 강력한 왼발"
+  },
+  {
+   "id": "010540b80c",
+   "where": "3면 list '최우진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[2] 스무 살에 홍명보호 · 인천에서 뛰던 2024년 8월, 북중미 월드컵 아시아 3차 예선을 앞둔 홍명보 감독의 대표팀 명단에 이름을 올렸다.",
+   "ref": {
+    "source_name": "머니투데이 (2025.02.01)",
+    "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이 (2025.02.01)",
+   "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+   "verdict": "일치",
+   "memo": "지난해(2024) 8월 북중미 월드컵 3차 예선 홍명보 감독 부름. 2004.07.18생으로 당시 20세(ctx 프로필)"
+  },
+  {
+   "id": "708aa3928b",
+   "where": "3면 list '최우진에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[3] 아시안게임 금메달 대표팀 · 7월 9일 발표된 아시안게임 남자 대표팀 23명에 전북 소속 수비수로 뽑혔다. 한국은 결승에서 일본을 이기고 대회 사상 처음 4회 연속 금메달을 땄다.",
+   "ref": {
+    "source_name": "SBS (2026.07.09) · 뉴시스 (2026.10.03)",
+    "source_url": "https://www.newsis.com/view/NISX20261003_0003813682"
+   },
+   "grade": "보도",
+   "source_name": "SBS (2026.07.09) · 뉴시스 (2026.10.03)",
+   "source_url": "https://www.newsis.com/view/NISX20261003_0003813682",
+   "verdict": "일치",
+   "memo": "SBS 7.9 명단 DF 최우진(전북 현대), 뉴시스 결승 일본 1-0 역대 최초 4연패"
+  },
+  {
+   "id": "60edb0b615",
+   "where": "3면 timeline '인천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2023 인천에서 프로 데뷔 · K리그1 5경기 1골 1도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230029"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20230029",
+   "verdict": "일치",
+   "memo": "2023 인천 5경기 1골 1도움"
+  },
+  {
+   "id": "4b12a2a948",
+   "where": "3면 timeline '인천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2024 주전과 대표팀 · K리그1 26경기 4도움. 8월 A대표팀 명단에 들었다.",
+   "ref": {
+    "source_name": "머니투데이 (2025.02.01)",
+    "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108"
+   },
+   "grade": "보도",
+   "source_name": "머니투데이 (2025.02.01)",
+   "source_url": "https://www.mt.co.kr/sports/2025/02/01/2025020116484543108",
+   "verdict": "일치",
+   "memo": "K리그 기록 2024 인천 26경기 0골 4도움, 8월 대표팀 발탁은 머니투데이"
+  },
+  {
+   "id": "34ab1e10ea",
+   "where": "3면 timeline '인천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025.02 전북 이적 · 이적 첫해 K리그1 12경기 1도움. 전북은 이 시즌 K리그1 정상에 올랐다.",
+   "ref": {
+    "source_name": "뉴시스 (2025.11.28)",
+    "source_url": "https://mobile.newsis.com/view/NISX20251128_0003420928"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2025.11.28)",
+   "source_url": "https://mobile.newsis.com/view/NISX20251128_0003420928",
+   "verdict": "일치",
+   "memo": "K리그 기록 2025 전북 12경기 1도움, 뉴시스 '2025시즌 K리그1 챔피언 전북 현대'"
+  },
+  {
+   "id": "9c65fe8e79",
+   "where": "3면 timeline '인천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026.07 아시안게임 대표 선발 · 이민성 감독의 남자 대표팀 23명에 수비수로 뽑혔다.",
+   "ref": {
+    "source_name": "SBS (2026.07.09)",
+    "source_url": "https://sports.news.nate.com/view/20260709n13508"
+   },
+   "grade": "보도",
+   "source_name": "SBS (2026.07.09)",
+   "source_url": "https://sports.news.nate.com/view/20260709n13508",
+   "verdict": "일치",
+   "memo": "이민성 감독 남자 대표 23명, DF 최우진(전북 현대)"
+  },
+  {
+   "id": "5f5dec04f4",
+   "where": "3면 timeline '인천에서 전주성, 그리고 '",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.10.03 금메달 · 결승에서 일본을 1-0으로 꺾었다. 남자 축구 4회 연속 우승이다.",
+   "ref": {
+    "source_name": "뉴시스 (2026.10.03)",
+    "source_url": "https://www.newsis.com/view/NISX20261003_0003813682"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.10.03)",
+   "source_url": "https://www.newsis.com/view/NISX20261003_0003813682",
+   "verdict": "일치",
+   "memo": "결승 일본 1-0, 역대 최초 4연패"
+  },
+  {
+   "id": "65d4909bd1",
+   "where": "4면 article '8월 16일, 부천에서 넣'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "8월 16일 부천종합운동장에서 열린 K리그1 23라운드 부천전.",
+   "grade": "보도",
+   "source_name": "머니투데이 (2026.08.16)",
+   "source_url": "https://www.mt.co.kr/sports/2026/08/16/2026081618290277922",
+   "verdict": "일치",
+   "memo": "16일 부천종합운동장, ctx round 23"
+  },
+  {
+   "id": "5dd306992a",
+   "where": "4면 article '8월 16일, 부천에서 넣'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "올 시즌 그의 유일한 리그 골이다.",
+   "grade": "기록",
+   "source_name": "ctx season_series.dossier",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "2026 goals 1, shots 중 골 1개(08-16)"
+  },
+  {
+   "id": "c6cfb0cc85",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 ' 설명",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "K리그1 38경기 기준. 결장 경기는 7경기로 표본이 작다.",
+   "grade": "기록",
+   "source_name": "ctx team_when_not_played",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "games 7"
+  },
+  {
+   "id": "2a3d4260a4",
+   "where": "4면 bars '뛴 경기와 안 뛴 경기의 '",
+   "kind": "본문",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "결장 7경기 · 1.29 · 2승 3무 2패 · 경기당 승점 1.29",
+   "grade": "기록",
+   "source_name": "ctx team_when_not_played",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "2-3-2, 1.29"
+  },
+  {
+   "id": "37ba2fd7f3",
+   "where": "4면 quiz '내일의 선수 25/32 ·'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 힌트 3 / A. 리그 첫 출전은 3월 1일 부천과의 홈 개막전, 후반 시작과 함께 교체 투입이었다.",
+   "grade": "기록",
+   "source_name": "ctx season_series.next.hint_facts",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "first_match 2026-03-01 부천 홈 후반 0' 교체"
+  },
+  {
+   "id": "f43d456812",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 1. 30일 이상명 영입을 발표한 팀은? / A. 전남 드래곤즈",
+   "grade": "보도",
+   "source_name": "마이데일리 (2026.12.30)",
+   "source_url": "https://www.mydaily.co.kr/page/view/2026123010210817854",
+   "verdict": "일치",
+   "memo": "마이데일리 원문 재확인: 30일 발표, 한종무·김현석 동시, 2025 천안 데뷔 K리그2 33경기 2도움, 2026 전북 K리그1 7경기, 182cm 측면 수비·센터백, 계약 형태 언급 없음"
+  },
+  {
+   "id": "b03d66d0c3",
+   "where": "5면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "Q. 3. 최우진의 올 시즌 유일한 리그 골은 어느 팀을 상대로? / A. 8월 16일 부천 원정",
+   "grade": "기록",
+   "source_name": "ctx season_series.dossier",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "유일한 골 2026-08-16 부천 원정"
+  }
+ ]
+}
