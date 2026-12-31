@@ -1,0 +1,677 @@
+{
+ "no": 71,
+ "date": "2027-01-01",
+ "rows": [
+  {
+   "id": "a86ba9131d",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "김진규, 해외 진출 고민 끝에 전북과 재계약",
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "31일 재계약 합의 발표, 해외 진출 고민 대조"
+  },
+  {
+   "id": "48997795be",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "전북현대가 31일 계약 만료를 앞둔 미드필더 김진규와 재계약했다고 발표했다. 같은 날 연맹이 발표한 2026 연봉 현황에서 이승우는 2년 연속 국내 선수 1위. 12월 결산과 시즌결산 25/32 이승우.",
+   "grade": "보도",
+   "source_name": "인터풋볼 · 풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362",
+   "verdict": "일치",
+   "memo": "31일 재계약 발표(인터풋볼), 이승우 17억6천 2년 연속 국내 1위(풋볼리스트)"
+  },
+  {
+   "id": "d5e0cdc90b",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "626262e6ab",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "김진규 재계약 발표 (12.31)",
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "12.31 발표"
+  },
+  {
+   "id": "8b545fdd92",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "12월 결산 · 공식전 2전 2승",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털 · AFC",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "ctx month 인천 2-1 승 + AFC MD6 감바 1-0 승"
+  },
+  {
+   "id": "fc4a953cb2",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 25/32 오늘의 선수 이승우",
+   "grade": "기록",
+   "source_name": "시즌결산 순서",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 25 이승우"
+  },
+  {
+   "id": "ae17a61c06",
+   "where": "1면 hero '김진규, 전북에 남는다' 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 김진규 경기 사진 (2025.05.03 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:김진규:250503",
+    "desc": "김진규 경기 사진. 2025.05.03 FC 서을 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc 김진규 경기 사진 2025.05.03 FC 서울 vs 전북"
+  },
+  {
+   "id": "2c478a1e28",
+   "where": "1면 hero '김진규, 전북에 남는다'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "김진규, 전북에 남는다 / 해외 진출을 고민하던 국가대표 출신 미드필더가 계약 만료를 앞두고 재계약에 합의했다",
+   "grade": "보도",
+   "source_name": "인터풋볼 · 스포티비뉴스(11.03)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "해외 진출 고민 후 재계약. 국가대표 출신은 스포티비뉴스 11.03 북중미 월드컵 참가로 확인"
+  },
+  {
+   "id": "1c25141051",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북현대가 31일 계약 만료를 앞둔 미드필더 김진규와 재계약에 합의했다고 발표했다.",
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "31일 계약 만료 앞둔 김진규 재계약 합의 발표"
+  },
+  {
+   "id": "31d9bb732f",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "계약 기간은 공개하지 않았다.",
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "기사에 계약 기간 없음"
+  },
+  {
+   "id": "d43ad328b4",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "김진규는 11월 3일 조호르전 뒤 재계약에 대해 아직 결정된 것이 없고 시즌이 끝나면 선택지가 나올 것이라고 말했었다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.11.03)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1017466",
+   "verdict": "일치",
+   "memo": "지금은 어떤 것도 결정 안 됐다, 시즌 끝나면 선택지"
+  },
+  {
+   "id": "de8abff472",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "이승우가 17억 6천만 원으로 2년 연속 국내 선수 1위에 올랐다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362",
+   "verdict": "일치",
+   "memo": "17억 6,000만원 국내 1위 2년 연속"
+  },
+  {
+   "id": "50e9ddfd09",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "김진규 전북 K리그1 통산 (13골 10도움) · 109경기",
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20150052",
+   "verdict": "일치",
+   "memo": "전북 통산 109경기 13골 10도움"
+  },
+  {
+   "id": "4963f84ad5",
+   "where": "2면 cutout 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "조간 선정 12월의 선수 모따",
+   "ref": {
+    "image": "player:20230224",
+    "desc": "모따"
+   },
+   "grade": "기록",
+   "source_name": "K리그 경기 기록 · AFC",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "cutout 이미지 player:20230224 = 모따(photo_catalog). 12월 두 경기 결승골 근거 선정"
+  },
+  {
+   "id": "971bcbf4c0",
+   "where": "2면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "두 경기 연속 결승골",
+   "grade": "기록",
+   "source_name": "K리그 경기 기록 · AFC",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "12.02 모따 결승 헤더(AFC), 12.06 모따 90+5분 결승골"
+  },
+  {
+   "id": "142de0c4fe",
+   "where": "2면 article '두 경기 모두 모따의 골로'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "모따는 FC안양에서 임대로 온 선수다.",
+   "grade": "보도",
+   "source_name": "전북일보 (2026.12.04)",
+   "source_url": "https://www.jjan.kr/article/20261204500056",
+   "verdict": "일치",
+   "memo": "원소속팀 FC안양으로 돌아간다"
+  },
+  {
+   "id": "98d582f38e",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.02 모따 헤더, 감바 오사카 1-0 · 올해 마지막 ACLE 경기를 이겼다. 남은 두 경기는 2월에 치른다.",
+   "ref": {
+    "source_name": "AFC (2026.12.02)",
+    "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn"
+   },
+   "grade": "공식",
+   "source_name": "AFC (2026.12.02)",
+   "source_url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-jeonbuk-hyundai-motors-fc-kor-1-0-gamba-osaka-jpn",
+   "verdict": "일치",
+   "memo": "MD6 1-0, 모따 헤더. 남은 경기 2월은 스포츠경향 12.15"
+  },
+  {
+   "id": "788a382e7c",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.06 인천 2-1, 리그 5위로 마감 · 전병관 선제골, 모따 추가시간 결승골. 강원과 승점 55로 같았지만 다득점에서 밀렸다.",
+   "ref": {
+    "source_name": "K리그 경기 기록",
+    "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1"
+   },
+   "grade": "공식",
+   "source_name": "K리그 경기 기록",
+   "source_url": "https://www.kleague.com/match.do?year=2026&leagueId=1&gameId=228&meetSeq=1",
+   "verdict": "일치",
+   "memo": "전병관 12분, 모따 90+5분. 강원 55점 50득점, 전북 55점 49득점 ctx"
+  },
+  {
+   "id": "8f11ede7c4",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [
+    "수상·징계·부상"
+   ],
+   "text": "12.07 대상 시상식, 주요 개인상 없이 · 전북은 MVP·감독상·베스트11 등 주요 개인상 수상자를 내지 못했다.",
+   "ref": {
+    "source_name": "스포츠경향 (2026.12.08)",
+    "source_url": "https://sports.khan.co.kr/article/202612080100016/"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.12.08)",
+   "source_url": "https://sports.khan.co.kr/article/202612080100016/",
+   "verdict": "일치",
+   "memo": "주요 개인상 수상자 0명, 베스트11 수상자 없음"
+  },
+  {
+   "id": "dfa6edc83a",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [],
+   "text": "12.08 정정용 감독과 결별 · 구단이 상호 합의로 동행을 마무리한다고 발표했다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.08)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.08)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=217777",
+   "verdict": "일치",
+   "memo": "상호 합의하에 동행 마무리"
+  },
+  {
+   "id": "881c2f994f",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.10 파울루 벤투 감독 선임 · 제11대 감독. 계약은 2028년까지 2년이다.",
+   "ref": {
+    "source_name": "SBS (2026.12.10)",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319"
+   },
+   "grade": "보도",
+   "source_name": "SBS (2026.12.10)",
+   "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887319",
+   "verdict": "일치",
+   "memo": "제11대 사령탑, 2028년까지 2년"
+  },
+  {
+   "id": "33627ff4e1",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.26 서재민 영입 발표 · 인천 유나이티드에서 뛰던 중앙 미드필더를 데려왔다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.26)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 (2026.12.26)",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218259",
+   "verdict": "일치",
+   "memo": "인천에서 뛰던 중앙 미드필더 영입"
+  },
+  {
+   "id": "df2e536015",
+   "where": "2면 timeline '12월을 만든 일곱 장면'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12.31 김진규 재계약 · 계약 만료를 앞두고 잔류에 합의했다.",
+   "ref": {
+    "source_name": "인터풋볼 (2026.12.31)",
+    "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867"
+   },
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "계약 만료 앞두고 재계약"
+  },
+  {
+   "id": "8fa0b6dddc",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 파울루 벤투 감독",
+   "ref": {
+    "image": "bento",
+    "desc": "파울루 벤투 감독 상반신. 세로에 가까움"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc 파울루 벤투 감독 상반신"
+  },
+  {
+   "id": "8fcd55e54a",
+   "where": "3면 table '새 시즌까지의 일정'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "02.09(화) 19:00 · ACLE 7차전 교토 상가 원정",
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.12.15) · SportsCafe",
+   "source_url": "https://sports.khan.co.kr/article/202612151220003/",
+   "verdict": "일치",
+   "memo": "2월 9일 오후 7시 교토 상가 원정 7차전, SportsCafe 10:00 GMT 일치. 화요일"
+  },
+  {
+   "id": "9914188b94",
+   "where": "3면 table '새 시즌까지의 일정'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "02.16(화) 19:00 · ACLE 8차전 상하이 포트 · 전주",
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.12.15) · SportsCafe",
+   "source_url": "https://sports.khan.co.kr/article/202612151220003/",
+   "verdict": "일치",
+   "memo": "2월 16일 오후 7시 전주 상하이 포트 8차전, SportsCafe 10:00 GMT·전주 일치"
+  },
+  {
+   "id": "c69b9158a4",
+   "where": "3면 article '벤투 감독의 첫 달'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "취임 기자회견은 6일 전주에서 열린다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.12.15)",
+   "source_url": "https://sports.khan.co.kr/article/202612151220003/",
+   "verdict": "일치",
+   "memo": "부임 기자회견 1월 6일 전주"
+  },
+  {
+   "id": "c1c31253de",
+   "where": "4면 article '이승우'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "3월 1일 부천과의 홈 개막전에서 후반 시작과 함께 들어가 첫 경기를 뛰었다.",
+   "grade": "기록",
+   "source_name": "K리그 데이터포털",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier 2026-03-01 부천 홈, in 후반 0'"
+  },
+  {
+   "id": "ea525004b3",
+   "where": "4면 article '이승우'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "울산과의 4월 홈경기와 7월 원정경기에서도 모두 교체로 들어가 골을 넣었다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.04.04) · 뉴시스 (2026.07.11)",
+   "source_url": "https://sports.khan.co.kr/article/202604041648003",
+   "verdict": "일치",
+   "memo": "4.4 후반 10분 투입 추가시간 골, 7.11 후반 시작 투입 15분 만에 골"
+  },
+  {
+   "id": "1c4a620645",
+   "where": "4면 article '이승우'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "12월 31일 연맹이 발표한 2026 연봉 현황에서는 17억 6천만 원으로 2년 연속 국내 선수 1위에 올랐다.",
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362",
+   "verdict": "일치",
+   "memo": "연맹 발표 17억 6,000만원, 2년 연속 국내 1위"
+  },
+  {
+   "id": "3584e5ec6e",
+   "where": "4면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 이승우 경기 사진 (2026.04.11 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:이승우:260411",
+    "desc": "이승우 경기 사진. 2026.04.11 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "library.json",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "desc 이승우 경기 사진 2026.04.11 FC 서울 vs 전북"
+  },
+  {
+   "id": "6995381688",
+   "where": "5면 list '이승우에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[1] 바르셀로나 유스에서 유럽 세 나라로 · FC바르셀로나 유소년팀 출신이다. 이탈리아 엘라스 베로나, 벨기에 신트트라위던, 포르투갈 포르티모넨스를 거쳤다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.07.22)",
+    "source_url": "https://sports.khan.co.kr/article/202407221020003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.07.22)",
+   "source_url": "https://sports.khan.co.kr/article/202407221020003",
+   "verdict": "일치",
+   "memo": "바르셀로나 유소년팀, 베로나·신트트라위던·포르티모넨스"
+  },
+  {
+   "id": "653b0f3545",
+   "where": "5면 list '이승우에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "[2] K리그 데뷔는 고향 팀 수원FC · 2021년 12월 고향 팀 수원FC에 입단해 K리그에 데뷔했다. 2년 7개월 동안 88경기 34골 8도움을 남기고 전북으로 왔다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.07.22)",
+    "source_url": "https://sports.khan.co.kr/article/202407221020003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.07.22)",
+   "source_url": "https://sports.khan.co.kr/article/202407221020003",
+   "verdict": "일치",
+   "memo": "2021.12 고향 팀 수원FC 입단, 2년7개월 88경기 34골 8도움"
+  },
+  {
+   "id": "d0b1aec006",
+   "where": "5면 list '이승우에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[3] 2년 연속 국내 연봉 1위 · 2025년에 이어 2026년에도 K리그 국내 선수 가운데 연봉이 가장 많았다. 외국인을 더한 전체로는 대구 세징야 다음이다.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.31)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트 · 서울신문",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362",
+   "verdict": "일치",
+   "memo": "2년 연속 국내 1위, 세징야 20억5천 전체 1위, 서울신문 전체 2위"
+  },
+  {
+   "id": "b233687ec6",
+   "where": "5면 timeline '수원에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음",
+    "소속·경력"
+   ],
+   "text": "2021.12 수원FC 입단 · 유럽 생활을 마치고 고향 팀에서 K리그에 데뷔했다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.07.22)",
+    "source_url": "https://sports.khan.co.kr/article/202407221020003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.07.22)",
+   "source_url": "https://sports.khan.co.kr/article/202407221020003",
+   "verdict": "일치",
+   "memo": "유럽 거쳐 2021.12 고향 팀 수원FC 입단, K리그 데뷔"
+  },
+  {
+   "id": "de1ea34c00",
+   "where": "5면 timeline '수원에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2022 K리그 첫 시즌 14골 · K리그1 35경기 14골 3도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220042"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220042",
+   "verdict": "일치",
+   "memo": "2022 수원FC 35경기 14골 3도움"
+  },
+  {
+   "id": "08ee410ddf",
+   "where": "5면 timeline '수원에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024.07 전북 이적 · 수원FC에서 88경기 34골 8도움을 남겼다.",
+   "ref": {
+    "source_name": "스포츠경향 (2024.07.22)",
+    "source_url": "https://sports.khan.co.kr/article/202407221020003"
+   },
+   "grade": "보도",
+   "source_name": "스포츠경향 (2024.07.22)",
+   "source_url": "https://sports.khan.co.kr/article/202407221020003",
+   "verdict": "일치",
+   "memo": "88경기 34골 8도움, 2024년 7월 이적"
+  },
+  {
+   "id": "462f946e2f",
+   "where": "5면 timeline '수원에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2026 전북 세 번째 시즌 · K리그1 36경기 8골 4도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220042"
+   },
+   "grade": "공식",
+   "source_name": "K리그 선수 기록",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20220042",
+   "verdict": "일치",
+   "memo": "2026 전북 36경기 8골 4도움, 2024·2025·2026"
+  },
+  {
+   "id": "b5bbc0672a",
+   "where": "5면 timeline '수원에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2026.12.31 2년 연속 국내 연봉 1위 · 17억 6천만 원.",
+   "ref": {
+    "source_name": "풋볼리스트 (2026.12.31)",
+    "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362"
+   },
+   "grade": "보도",
+   "source_name": "풋볼리스트",
+   "source_url": "http://www.footballist.co.kr/news/articleView.html?idxno=218362",
+   "verdict": "일치",
+   "memo": "17억 6,000만원 2년 연속"
+  },
+  {
+   "id": "42f162ae17",
+   "where": "6면 article '울산을 상대로 두 번, 교'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "통산 100번째 현대가 더비였다.",
+   "grade": "보도",
+   "source_name": "스포츠경향 (2026.04.04)",
+   "source_url": "https://sports.khan.co.kr/article/202604041648003",
+   "verdict": "일치",
+   "memo": "정규리그 통산 100번째 현대가 더비"
+  },
+  {
+   "id": "9132dbadba",
+   "where": "6면 box '12월 이적설에는 양쪽 모'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12월 이적설에는 양쪽 모두 부인",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.10)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024688",
+   "verdict": "일치",
+   "memo": "선수 측 사실무근, 구단 매각 생각 없다"
+  },
+  {
+   "id": "a712e6ccae",
+   "where": "6면 box '12월 이적설에는 양쪽 모'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "12월 10일 스포티비뉴스는 이승우 이적설에 대해 선수 측이 전혀 모르는 내용이라고 했고, 구단도 어떤 팀과도 이야기하지 않았으며 선수를 매각할 생각이 없다는 뜻을 선수 측에 전했다고 보도했다.",
+   "grade": "보도",
+   "source_name": "스포티비뉴스 (2026.12.10)",
+   "source_url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024688",
+   "verdict": "일치",
+   "memo": "선수 측 전혀 모르는 내용, 구단은 어떤 팀과도 이야기 안 했고 매각 생각 없다고 전함"
+  },
+  {
+   "id": "7f64d73630",
+   "where": "6면 box '12월 이적설에는 양쪽 모'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "오마이스타는 12월 11일 이승우와 전북의 계약이 2028년까지로 알려져 있다고 전했다.",
+   "grade": "보도",
+   "source_name": "오마이스타 (2026.12.11)",
+   "source_url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003293665",
+   "verdict": "일치",
+   "memo": "계약 기간 2028년까지로 알려졌다"
+  },
+  {
+   "id": "b03c4094e0",
+   "where": "7면 quiz '오늘의 퀴즈'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "Q. 1. 31일 전북과 재계약한 미드필더는? / A. 김진규",
+   "grade": "보도",
+   "source_name": "인터풋볼",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "verdict": "일치",
+   "memo": "김진규 재계약"
+  }
+ ]
+}

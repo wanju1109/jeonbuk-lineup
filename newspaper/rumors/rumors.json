@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 06:10",
+ "updated": "2027-01-01 06:13",
  "events": [
   {
    "date": "2026-11-03",
@@ -405,6 +405,21 @@
    "id": "3fcd8eb2e3",
    "pid": "20250159",
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20250159.png"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "김진규",
+   "role": "player",
+   "direction": "stay",
+   "club": null,
+   "stage": "오피셜",
+   "title": "전북, 김진규와 재계약 발표",
+   "outlet": "인터풋볼",
+   "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701867",
+   "note": "계약 만료를 앞두고 해외 진출을 고민하던 김진규와 재계약에 합의했다고 구단이 31일 발표했다. 계약 기간은 기사에 나오지 않는다.",
+   "id": "856956a463",
+   "pid": "20150052",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20150052.png"
   }
  ]
 }
