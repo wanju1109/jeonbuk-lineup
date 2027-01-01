@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 06:13",
+ "updated": "2027-01-02 06:12",
  "events": [
   {
    "date": "2026-11-03",
@@ -408,6 +408,21 @@
   },
   {
    "date": "2026-12-31",
+   "player": "감보아",
+   "role": "player",
+   "direction": "out",
+   "club": null,
+   "stage": "오피셜",
+   "title": "전북, 감보아와 결별 발표",
+   "outlet": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2667290",
+   "note": "구단이 31일 SNS로 동행을 마무리한다고 알렸다. 2025년 7월 합류 뒤 약 1년 6개월 만이다.",
+   "id": "9e17b848a9",
+   "pid": "20250353",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20250353.png"
+  },
+  {
+   "date": "2026-12-31",
    "player": "김진규",
    "role": "player",
    "direction": "stay",
@@ -420,6 +435,36 @@
    "id": "856956a463",
    "pid": "20150052",
    "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20150052.png"
+  },
+  {
+   "date": "2026-12-31",
+   "player": "츄마시",
+   "role": "player",
+   "direction": "out",
+   "club": null,
+   "stage": "오피셜",
+   "title": "전북, 츄마시와 결별 발표",
+   "outlet": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2667290",
+   "note": "감보아와 함께 구단 SNS로 결별이 발표됐다. 2026시즌에는 슈퍼컵과 리그 개막전에 한 번씩 나섰다.",
+   "id": "6d8a76463b",
+   "pid": "20250335",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2026/K05/player_20250335.png"
+  },
+  {
+   "date": "2027-01-01",
+   "player": "황승준",
+   "role": "player",
+   "direction": "out",
+   "club": "서울 이랜드",
+   "stage": "단독",
+   "title": "황승준, 서울 이랜드 이적 임박 보도",
+   "outlet": "인터풋볼",
+   "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "note": "축구계 관계자를 인용해 곧 공식 발표가 나온다고 전했다. 이적 형태는 기사에 나오지 않는다.",
+   "id": "5234e3348f",
+   "pid": "20250079",
+   "photo": "https://d2tfp74nsbbrkr.cloudfront.net/v1/player/2025/K05/player_20250079.png"
   }
  ]
 }

@@ -4,7 +4,7 @@
   "start": "2026-12-07",
   "end": "2027-03-31"
  },
- "updated": "2026-12-31 06:10",
+ "updated": "2027-01-02 06:12",
  "moves": [
   {
    "dir": "out",
@@ -187,6 +187,32 @@
    "outlet": "스포티비뉴스",
    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023448",
    "note": "재계약 없이 결별 보도"
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "감보아",
+   "pos": "MF",
+   "club": null,
+   "how": "결별",
+   "date": "2026-12-31",
+   "basis": "오피셜",
+   "outlet": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2667290",
+   "note": "구단 SNS 발표"
+  },
+  {
+   "dir": "out",
+   "group": "player",
+   "name": "츄마시",
+   "pos": "FW",
+   "club": null,
+   "how": "결별",
+   "date": "2026-12-31",
+   "basis": "오피셜",
+   "outlet": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2667290",
+   "note": "구단 SNS 발표"
   }
  ]
 }

@@ -1,0 +1,602 @@
+{
+ "no": 72,
+ "date": "2027-01-02",
+ "rows": [
+  {
+   "id": "3411d93250",
+   "where": "1면 제목(headline)",
+   "kind": "제목",
+   "risk": [],
+   "text": "전북, 외국인 선수 감보아·츄마시와 결별 발표",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "구단 SNS로 두 선수와 동행 마무리 발표(31일) 확인"
+  },
+  {
+   "id": "9c483ae121",
+   "where": "요약(summary)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북현대가 31일 감보아, 츄마시와 동행을 마무리한다고 발표했다. 유스 출신 풀백 황승준의 서울 이랜드 이적 보도도 나왔다. 구단의 전주성 먹거리 분석과 시즌결산 26/32 김태환.",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "결별 발표 이투데이, 황승준 보도 인터풋볼, 먹거리 분석 투데이안 원문 대조"
+  },
+  {
+   "id": "187f071075",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "K리그1 2026 최종 5위 · 승점 55",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx data.standings 전북 rank 5, pts 55"
+  },
+  {
+   "id": "f0f14303db",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "감보아·츄마시 결별 발표 (12.31)",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "31일 구단 SNS 발표"
+  },
+  {
+   "id": "7ba1c4ab00",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "황승준 서울 이랜드 이적 보도 (1.1)",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "1일 17:07 [단독] 보도"
+  },
+  {
+   "id": "5e1ffa11b1",
+   "where": "띠(strip)",
+   "kind": "제목",
+   "risk": [],
+   "text": "시즌결산 26/32 오늘의 선수 김태환",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "ctx season_series seq 26, total 32, player 김태환"
+  },
+  {
+   "id": "18bf6ab377",
+   "where": "1면 hero '감보아·츄마시, 전북과 작'",
+   "kind": "제목",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "감보아·츄마시, 전북과 작별 / 2025년 여름 이적시장에서 함께 온 두 외국인 선수가 약 1년 6개월 만에 팀을 떠난다",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "지난해 여름 이적시장 합류, 약 1년 6개월 만 확인"
+  },
+  {
+   "id": "0109e3f0a0",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "두 선수 모두 2025년 여름 이적시장에서 전북에 왔고, 약 1년 6개월 만에 팀을 떠난다.",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "츄마시 6월, 감보아 7월 합류, 약 1년 6개월 만"
+  },
+  {
+   "id": "b6e652f87e",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "포르투갈 출신 수비형 미드필더 감보아는 2025년 7월 합류해 그해 K리그1 13경기와 코리아컵 3경기에 나섰다.",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "포르투갈 연령별 대표 출신 수비형 MF, 2025년 7월 합류, K리그1 13경기·코리아컵 3경기"
+  },
+  {
+   "id": "768334e223",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그1 통산 34경기에서 골과 도움은 없었다.",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "K리그1 통산 34경기 무득점 무도움. ctx 선수 기록 34경기와도 일치"
+  },
+  {
+   "id": "ff1e60d959",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "가나 국가대표 출신 윙어 츄마시는 2025년 8월 코리아컵 준결승 2차전 강원전에서 후반 추가시간 역전 결승골을 넣었다.",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "가나 국가대표 출신 측면 공격수, 2025년 8월 강원전 코리아컵 준결승 2차전 후반 추가시간 역전 결승골"
+  },
+  {
+   "id": "9a192d86c0",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "1일에는 인터풋볼이 전북 유스 출신 2005년생 풀백 황승준이 서울 이랜드로 이적한다고 단독 보도했다.",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "[단독], 2005년생 풀백, 전북 유스, 서울 이랜드 이적"
+  },
+  {
+   "id": "2d7286b4d3",
+   "where": "1면 article",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "이적 형태는 나오지 않았다.",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "임대·완전 이적 여부 기사에 없음 확인"
+  },
+  {
+   "id": "a4223ae494",
+   "where": "1면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "전북 유스 출신 풀백",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "전북 유스 시스템에서 성장한 성골 유스"
+  },
+  {
+   "id": "6590df148f",
+   "where": "1면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2025 K3리그 27경기 3골",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "2025시즌 K3리그 27경기 3골"
+  },
+  {
+   "id": "eb4e9f8732",
+   "where": "1면 cutout",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "서울 이랜드 이적 보도",
+   "grade": "보도",
+   "source_name": "인터풋볼 (2027.01.01)",
+   "source_url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701931",
+   "verdict": "일치",
+   "memo": "서울 이랜드 이적 단독 보도"
+  },
+  {
+   "id": "a6fc194e22",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "감보아 K리그1 통산 출전 · 34경기",
+   "grade": "보도",
+   "source_name": "이투데이 (2026.12.31)",
+   "source_url": "https://www.etoday.co.kr/news/view/2667290",
+   "verdict": "일치",
+   "memo": "K리그1 통산 34경기. ctx 선수 기록(2025 13, 2026 21)과 일치"
+  },
+  {
+   "id": "379975d94f",
+   "where": "1면 figs '오늘의 숫자'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "김태환 K리그1 통산 출전 · 467경기",
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "dossier.profile.summary.k1.apps 467"
+  },
+  {
+   "id": "c735dafec1",
+   "where": "2면 article '전주성 먹거리 매출 절반은'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "주문은 킥오프 직전에 몰렸다.",
+   "grade": "보도",
+   "source_name": "투데이안 (2027.01.01)",
+   "source_url": "https://www.todayan.com/news/articleView.html?idxno=641980",
+   "verdict": "일치",
+   "memo": "킥오프 직전 주문 집중"
+  },
+  {
+   "id": "f46c34072b",
+   "where": "2면 article '전주성 먹거리 매출 절반은'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "킥오프 전 1시간 동안 매출의 44.7%가 나왔고, 킥오프 45분 전부터 15분 전까지 30분 동안에만 24.9%가 나왔다.",
+   "grade": "보도",
+   "source_name": "투데이안 (2027.01.01)",
+   "source_url": "https://www.todayan.com/news/articleView.html?idxno=641980",
+   "verdict": "일치",
+   "memo": "경기 시작 전 1시간 44.7%, 45분 전~15분 전 30분 24.9%"
+  },
+  {
+   "id": "a5d59475fb",
+   "where": "2면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 전주월드컵경기장 관중석",
+   "ref": {
+    "image": "commons:전주월드컵경기장:11",
+    "desc": "전주월드컵경기장: 전주월드컵경기장 관중석"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 전주월드컵경기장 관중석"
+  },
+  {
+   "id": "4f40993d30",
+   "where": "2면 bars '주문이 몰린 시간'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "킥오프 전 1시간 · 44.7 · 44.7%",
+   "grade": "보도",
+   "source_name": "투데이안 (2027.01.01)",
+   "source_url": "https://www.todayan.com/news/articleView.html?idxno=641980",
+   "verdict": "일치",
+   "memo": "44.7%"
+  },
+  {
+   "id": "dc14ed26ed",
+   "where": "2면 bars '주문이 몰린 시간'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "킥오프 45분 전~15분 전 · 24.9 · 24.9%",
+   "grade": "보도",
+   "source_name": "투데이안 (2027.01.01)",
+   "source_url": "https://www.todayan.com/news/articleView.html?idxno=641980",
+   "verdict": "일치",
+   "memo": "12.2%+12.7%=24.9%"
+  },
+  {
+   "id": "a91993e983",
+   "where": "2면 bars '주문이 몰린 시간'",
+   "kind": "본문",
+   "risk": [
+    "일정·장소"
+   ],
+   "text": "킥오프 45분~60분 뒤 (하프타임 포함) · 10.9 · 10.9%",
+   "grade": "보도",
+   "source_name": "투데이안 (2027.01.01)",
+   "source_url": "https://www.todayan.com/news/articleView.html?idxno=641980",
+   "verdict": "일치",
+   "memo": "하프타임 포함 킥오프 45~60분 후 10.9%"
+  },
+  {
+   "id": "314831bd93",
+   "where": "3면 article '김태환'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026년 1월 전북과 재계약했고, 같은 달 주장으로 선임됐다.",
+   "grade": "보도",
+   "source_name": "전북일보 (2026.01.19)",
+   "source_url": "https://www.jjan.kr/article/20260119500448",
+   "verdict": "일치",
+   "memo": "1월 7일 재계약(뉴시스), 1월 19일 주장 선임(전북일보) 확인"
+  },
+  {
+   "id": "6b8d8fd5db",
+   "where": "3면 article '김태환'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2010년 FC서울에서 프로에 데뷔해 성남, 울산, 상주를 거쳐 2024년 전북에 왔다.",
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.01.07)",
+   "source_url": "https://www.newsis.com/view/NISX20260107_0003468818",
+   "verdict": "일치",
+   "memo": "2010년 FC서울 데뷔, 성남·울산 거쳐 2024년 전북. 상주는 ctx 시즌 기록 2017~2018 상주"
+  },
+  {
+   "id": "e74ca5da21",
+   "where": "3면 article '김태환'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그1 통산 467경기 22골 57도움이다.",
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "dossier.profile.summary.k1 apps 467 goals 22 assists 57"
+  },
+  {
+   "id": "60c109ea83",
+   "where": "3면 photo 사진 설명",
+   "kind": "사진설명",
+   "risk": [],
+   "text": "자료 사진 · 김태환 경기 사진 (2025.07.02 FC 서울 vs 전북)",
+   "ref": {
+    "image": "commons:김태환:250702",
+    "desc": "김태환 경기 사진. 2025.07.02 FC 서울 vs 전북"
+   },
+   "grade": "사진정보",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "library desc: 김태환 경기 사진. 2025.07.02 FC 서울 vs 전북"
+  },
+  {
+   "id": "0564af63e5",
+   "where": "4면 list '김태환에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [],
+   "text": "[1] 카타르 월드컵에 다녀온 풀백 · A매치 31경기에 나섰다. 2022 카타르 월드컵과 2023 아시안컵 대표팀에 뽑혔다.",
+   "ref": {
+    "source_name": "뉴시스 (2026.01.07)",
+    "source_url": "https://www.newsis.com/view/NISX20260107_0003468818"
+   },
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.01.07)",
+   "source_url": "https://www.newsis.com/view/NISX20260107_0003468818",
+   "verdict": "일치",
+   "memo": "A매치 31경기, 2022 카타르 월드컵·2023 아시안컵 경험"
+  },
+  {
+   "id": "c314d0a4ff",
+   "where": "4면 list '김태환에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "[2] 별명은 치타 · 빠른 발과 저돌적인 드리블이 강점이라 '치타'로 불린다. 2024년 1월 전북은 그를 자유계약(FA)으로 데려왔다.",
+   "ref": {
+    "source_name": "골닷컴 (2024.01.13)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%91%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A2%E1%86%A8-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%AA%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8--%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%85%E1%85%B2-%E1%84%8E%E1%85%AC%E1%84%80%E1%85%A9%E1%84%8B%E1%85%B4-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%91%E1%85%AE%E1%86%B7-%E1%84%83%E1%85%AC%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/blta83369ba4fa4b9fe"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.01.13)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%91%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A2%E1%86%A8-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%AA%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8--%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%85%E1%85%B2-%E1%84%8E%E1%85%AC%E1%84%80%E1%85%A9%E1%84%8B%E1%85%B4-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%91%E1%85%AE%E1%86%B7-%E1%84%83%E1%85%AC%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/blta83369ba4fa4b9fe",
+   "verdict": "일치",
+   "memo": "FA 영입(1월 14일 발표), 빠른 발과 저돌적인 드리블, 치타. 전북일보 2026.01.19에도 같은 표현"
+  },
+  {
+   "id": "8a3a4032f6",
+   "where": "4면 list '김태환에 대해 몰랐던 것'",
+   "kind": "등급표",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "[3] 울산에서만 K리그1 217경기 · K리그1 통산 467경기 가운데 217경기를 울산에서 뛰었다. 전북에서는 78경기다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052"
+   },
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "profile.teams 울산 k1 217, 전북 k1 78, 합계 467"
+  },
+  {
+   "id": "18c4250a41",
+   "where": "4면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "K리그1 통산 출전",
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "k1 apps 467"
+  },
+  {
+   "id": "d50f5c9e97",
+   "where": "4면 cutout",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2010년 서울에서 데뷔",
+   "grade": "보도",
+   "source_name": "뉴시스 (2026.01.07)",
+   "source_url": "https://www.newsis.com/view/NISX20260107_0003468818",
+   "verdict": "일치",
+   "memo": "2010년 FC서울에서 프로 데뷔"
+  },
+  {
+   "id": "22b4815f7b",
+   "where": "4면 timeline '서울에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "2010 FC서울에서 프로 데뷔 · 첫 시즌 K리그1 12경기.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052"
+   },
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "seasons 2010 서울 k1 12경기. 데뷔 연도는 뉴시스 2026.01.07"
+  },
+  {
+   "id": "8d80699c1c",
+   "where": "4면 timeline '서울에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2013 성남으로 · 두 시즌 K리그1 70경기 8골 8도움.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052"
+   },
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "seasons 2013 34경기 3골 4도움 + 2014 36경기 5골 4도움 = 70경기 8골 8도움, teams 성남 70/8/8"
+  },
+  {
+   "id": "523ae6bee4",
+   "where": "4면 timeline '서울에서 전주성까지'",
+   "kind": "경과",
+   "risk": [],
+   "text": "2015 울산으로 · 상주에서 뛴 기간을 빼고 2023년까지 울산에서 뛰었다.",
+   "ref": {
+    "source_name": "K리그 선수 기록",
+    "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052"
+   },
+   "grade": "기록",
+   "source_name": "K리그 선수 기록(ctx dossier.profile)",
+   "source_url": "https://www.kleague.com/record/playerDetail.do?playerId=20100052",
+   "verdict": "일치",
+   "memo": "seasons 2015~2016 울산, 2017~2018 상주, 2018~2023 울산"
+  },
+  {
+   "id": "7be4a71d7e",
+   "where": "4면 timeline '서울에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2024.01 자유계약으로 전북 입단 · 구단은 그를 최고의 오른쪽 풀백이라고 소개했다.",
+   "ref": {
+    "source_name": "골닷컴 (2024.01.13)",
+    "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%91%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A2%E1%86%A8-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%AA%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8--%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%85%E1%85%B2-%E1%84%8E%E1%85%AC%E1%84%80%E1%85%A9%E1%84%8B%E1%85%B4-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%91%E1%85%AE%E1%86%B7-%E1%84%83%E1%85%AC%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/blta83369ba4fa4b9fe"
+   },
+   "grade": "보도",
+   "source_name": "골닷컴 (2024.01.13)",
+   "source_url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8%E1%84%92%E1%85%A7%E1%86%AB%E1%84%83%E1%85%A2--%E1%84%80%E1%85%AE%E1%86%A8%E1%84%80%E1%85%A1%E1%84%83%E1%85%A2%E1%84%91%E1%85%AD-%E1%84%91%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A2%E1%86%A8-%E1%84%80%E1%85%B5%E1%86%B7%E1%84%90%E1%85%A2%E1%84%92%E1%85%AA%E1%86%AB-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8--%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%87%E1%85%AE%E1%86%A8-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%85%E1%85%B2-%E1%84%8E%E1%85%AC%E1%84%80%E1%85%A9%E1%84%8B%E1%85%B4-%E1%84%92%E1%85%A1%E1%86%B8%E1%84%8C%E1%85%A1%E1%86%A8%E1%84%91%E1%85%AE%E1%86%B7-%E1%84%83%E1%85%AC%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/blta83369ba4fa4b9fe",
+   "verdict": "일치",
+   "memo": "자유계약 영입, 구단 표현 대한민국 최고의 우측 풀백"
+  },
+  {
+   "id": "0c0112e4e2",
+   "where": "4면 timeline '서울에서 전주성까지'",
+   "kind": "경과",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "2026.01 재계약, 그리고 주장 · 7일 재계약을 발표했고, 19일 주장으로 선임됐다.",
+   "ref": {
+    "source_name": "전북일보 (2026.01.19)",
+    "source_url": "https://www.jjan.kr/article/20260119500448"
+   },
+   "grade": "보도",
+   "source_name": "전북일보 (2026.01.19)",
+   "source_url": "https://www.jjan.kr/article/20260119500448",
+   "verdict": "일치",
+   "memo": "19일 주장 선임(전북일보). 7일 재계약 발표는 뉴시스 2026.01.07 원문 확인"
+  },
+  {
+   "id": "5ecb6e43ac",
+   "where": "5면 article '완장을 차고 뛴 23경기'",
+   "kind": "본문",
+   "risk": [
+    "기록·처음"
+   ],
+   "text": "김태환은 개막전부터 10라운드 포항전까지 10경기 연속 선발로 나섰다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 1~10라운드 모두 starter true"
+  },
+  {
+   "id": "3ac2759346",
+   "where": "5면 article '완장을 차고 뛴 23경기'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "다시 그라운드에 선 것은 7월 4일 강원과의 홈경기였다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 4/26 포항 51분 뒤 다음 출전 7/4 16라운드 강원 홈"
+  },
+  {
+   "id": "de72da5d10",
+   "where": "5면 article '완장을 차고 뛴 23경기'",
+   "kind": "본문",
+   "risk": [
+    "소속·경력"
+   ],
+   "text": "9월 20일 광주와의 홈경기(2-2)에서 패스 성공 64개를 기록했다.",
+   "grade": "기록",
+   "source_name": "",
+   "source_url": "",
+   "verdict": "일치",
+   "memo": "dossier.matches 9/20 광주 홈 2-2 패스 성공 64, 시즌 최다"
+  }
+ ]
+}
