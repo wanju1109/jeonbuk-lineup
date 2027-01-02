@@ -219,6 +219,8 @@ svg text{font-family:var(--f-body)}
 .archive li a span{font-family:var(--f-data);color:var(--muted);margin-right:6px;font-size:12.5px}
 .archive li a[aria-current="page"]{background:color-mix(in srgb,var(--lime) 30%,transparent)}
 .table2 td:first-child{color:var(--muted);white-space:nowrap;padding-right:14px}
+/* 좁은 화면: 이름이 긴 줄 하나 때문에 값 칸이 한두 글자 폭으로 눌리지 않게, 이름을 위에 값을 아래에 쌓는다 */
+@media (max-width:640px){.table2,.table2 tbody,.table2 tr,.table2 td{display:block;width:auto}.table2 tr{padding:8px 0;border-bottom:1px solid var(--rule)}.table2 td{border-bottom:0;padding:0 6px}.table2 td:first-child{white-space:normal;font-size:12.5px;padding-right:6px;margin-bottom:2px}}
 .quote{font-family:var(--f-quote);font-weight:800;font-size:clamp(22px,3.2vw,30px);line-height:1.4;color:var(--green);margin:0;text-wrap:balance}
 .quote + .by{margin-top:8px}
 
